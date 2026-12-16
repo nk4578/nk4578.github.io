@@ -338,7 +338,7 @@
     var list = [
       { key: 'ac', name: 'エアコン（COP ' + (num('cop') || 5).toFixed(1) + '）', icon: '❄️', unit: u.ac },
       { key: 'gas', name: 'ガスファンヒーター', icon: '🔥', unit: u.gas },
-      { key: 'oil', name: '石油ファンヒーター', icon: '🛢️', unit: u.oil },
+      { key: 'oil', name: '石油ファンヒーター', icon: '⛽', unit: u.oil },
       { key: 'eh', name: '電気ヒーター（COP 1.0）', icon: '⚡', unit: u.eh }
     ];
     list.forEach(function (item) { item.cost = item.unit * heatMonth; });
