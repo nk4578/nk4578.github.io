@@ -116,7 +116,7 @@ a:hover { color: var(--primary-dark); }
 }
 .cat-head p { margin: 0; color: var(--muted); font-size: .95rem; }
 
-.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
 
 .card {
   display: flex; flex-direction: column; gap: 8px;
