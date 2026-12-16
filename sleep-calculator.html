@@ -220,10 +220,11 @@
     return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
   }
   function mode() { return document.querySelector('input[name="mode"]:checked').value; }
-  var cycles = [6, 5, 4, 3];
+  var orderWake = [6, 5, 4, 3], orderBed = [3, 4, 5, 6];
 
   function calc() {
     var m = mode(), base = readTime(), items = [];
+    var cycles = m === 'wake' ? orderWake : orderBed;
     $('res-title').textContent = m === 'wake' ? '추천 취침 시간' : '추천 기상 시간';
     $('time-label').textContent = m === 'wake' ? '기상 시간' : '취침 시간';
     for (var k = 0; k < cycles.length; k++) {
@@ -231,7 +232,6 @@
       var t = m === 'wake' ? base - (15 + sleepMin) : base + (15 + sleepMin);
       items.push({ t: ((t % 1440) + 1440) % 1440, c: c, sleepMin: sleepMin });
     }
-    items.sort(function (a, b) { return a.t - b.t; });
     var html = '';
     for (var i = 0; i < items.length; i++) {
       var it = items[i];
