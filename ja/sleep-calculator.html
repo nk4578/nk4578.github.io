@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>睡眠サイクル計算機 — おすすめの就寝・起床時刻 | くらしツールハブ</title>
+  <meta name="description" content="起きる時刻、または寝る時刻を入れると、90分の睡眠サイクルに合わせた就寝時刻・起床時刻を4つ提案します。入眠までの15分も考慮。無料・登録不要。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/sleep-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/sleep-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/sleep-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sleep-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/sleep-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="睡眠サイクル計算機 | くらしツールハブ">
+  <meta property="og:description" content="90分サイクルで、就寝・起床のベストな時刻を4つ提案。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/sleep-calculator.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "睡眠サイクル計算機",
+  "url": "https://nk4578.github.io/ja/sleep-calculator.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "90分の睡眠サイクルから、おすすめの就寝時刻・起床時刻を計算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 睡眠サイクル</nav>
+      <div class="page-head">
+        <h1>睡眠サイクル計算機</h1>
+        <p>睡眠は約90分の周期で浅い眠りと深い眠りを繰り返します。同じ7時間でも、周期の途中で起こされると強い眠気が残り、周期の切れ目で目覚めるとすっきりします。起きる時刻、または寝る時刻を入れると、周期の切れ目に合う時刻を4つ提案します。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">今夜の予定</h2>
+          <div class="field">
+            <span class="label">わかっているのはどちらですか</span>
+            <div class="segmented">
+              <input type="radio" name="mode" id="mode-wake" value="wake" checked><label for="mode-wake">起きる時刻</label>
+              <input type="radio" name="mode" id="mode-bed" value="bed"><label for="mode-bed">寝る時刻</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="time" id="time-label">起きる時刻</label>
+            <input type="time" id="time" value="07:00">
+            <span class="hint">24時間表示です。</span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="now-btn">今の時刻を入れる</button>
+          </div>
+          <p class="tool-meta">各候補には、横になってから眠りに入るまでの15分が含まれています。</p>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="panel">
+            <h2 id="res-title">おすすめの就寝時刻</h2>
+            <div class="sleep-list" id="sleep-list"></div>
+            <p class="tool-meta">緑の枠は5サイクル（約7時間30分）。成人に必要な7〜9時間のちょうど中間です。</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">なぜ90分なのか</h2>
+        <p>
+          人の睡眠は、ひとつの状態が続くものではありません。約90分の周期で、浅い睡眠から深いノンレム睡眠、そしてレム睡眠へと移り、
+          周期の終わりに近づくと再び浅い眠りに戻ります。目覚めやすいのはこの終わりの部分です。深い睡眠の最中に鳴った目覚ましは、
+          長く眠っていても半時間ほど頭が重い状態を残します。
+        </p>
+        <p>
+          この計算機は、90分 × 6・5・4・3サイクルに、入眠までの15分を足して逆算します。表示された時刻は、周期の浅いところに当たるはずの時刻です。
+        </p>
+
+        <h3>必要な睡眠時間の目安</h3>
+        <ul>
+          <li><strong>成人（18〜64歳）</strong>：7〜9時間。5サイクル（7.5時間）が中間です。</li>
+          <li><strong>10代（14〜17歳）</strong>：8〜10時間。6サイクル（9時間）が無理のない目安です。</li>
+          <li><strong>65歳以上</strong>：7〜8時間。就寝・起床が早くなりがちです。</li>
+        </ul>
+
+        <h3>同じ時間で、よりよく眠るために</h3>
+        <ol>
+          <li>休日も含めて起床時刻をそろえる。体内時計は起きる時刻を基準に調整されます。</li>
+          <li>寝る前の30〜60分は画面の明るさを落とす。早く眠りに入ることは、長く眠るのと同じ効果があります。</li>
+          <li>寝室を暗く、涼しく。布団は睡眠以外に使わない。</li>
+          <li>カフェインの半減期は約5時間。16時のコーヒーは21時にも残っています。</li>
+        </ol>
+        <p>十分な時間眠っているのに日中の眠気が強い、いびきが大きい、といった場合は計算機ではなく医療機関の受診が先です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>自分の周期は90分ちょうどではありません。意味がないのでしょうか。</summary>
+          <div class="faq-body"><p>個人差は約70〜120分あり、一晩のうちに少しずつ長くなります。90分は平均値なので、提案された時刻を出発点にして、1週間の体調を見ながら10〜15分ずつ調整するのが実用的です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>4・5・6サイクルのどれを選べばいいですか。</summary>
+          <div class="faq-body"><p>7〜9時間に収まるものを選びます。4サイクル（6時間）はたまの短い夜には使えますが、習慣にはしないほうがいいでしょう。6サイクル（9時間）は10代や睡眠不足の回復に向いています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>寝つきが悪い場合はどう反映されますか。</summary>
+          <div class="faq-body"><p>入眠まで15分と仮定しています。実際にもっと時間がかかる場合は、表示された就寝時刻より10分早めに横になってください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>医療的な助言ですか。</summary>
+          <div class="faq-body"><p>いいえ。睡眠周期の一般的なモデルを使った予定づくりの道具です。睡眠障害の診断や治療の代わりにはなりません。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="large-memo.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">便利ツール · 文章</span>
+            <h3>大きな文字メモ・文字数カウンター</h3>
+            <p>文字数を数えて、大きな文字で表示・印刷できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">お金 · 資産形成</span>
+            <h3>複利・老後資産シミュレーター</h3>
+            <p>毎月の積立が将来いくらになるかを試算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・年金額は、国税庁・日本年金機構などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var list = $('sleep-list');
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function fmt(mins) {
+    mins = ((mins % 1440) + 1440) % 1440;
+    return pad(Math.floor(mins / 60)) + ':' + pad(mins % 60);
+  }
+  function dur(mins) {
+    var h = Math.floor(mins / 60), m = mins % 60;
+    return h + '時間' + (m ? m + '分' : '');
+  }
+  function readTime() {
+    var v = $('time').value || '07:00', p = v.split(':');
+    return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
+  }
+  function mode() { return document.querySelector('input[name="mode"]:checked').value; }
+  var cycles = [6, 5, 4, 3];
+
+  function calc() {
+    var m = mode(), base = readTime(), items = [];
+    $('res-title').textContent = m === 'wake' ? 'おすすめの就寝時刻' : 'おすすめの起床時刻';
+    $('time-label').textContent = m === 'wake' ? '起きる時刻' : '寝る時刻';
+    for (var k = 0; k < cycles.length; k++) {
+      var c = cycles[k], sleepMin = c * 90;
+      var t = m === 'wake' ? base - (15 + sleepMin) : base + (15 + sleepMin);
+      items.push({ t: ((t % 1440) + 1440) % 1440, c: c, sleepMin: sleepMin });
+    }
+    items.sort(function (a, b) { return a.t - b.t; });
+    var html = '';
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i];
+      html += '<div class="sleep-item' + (it.c === 5 ? ' best' : '') + '">' +
+        '<div><div class="sleep-time">' + fmt(it.t) + '</div>' +
+        '<span class="sleep-cycles">' + it.c + 'サイクル</span></div>' +
+        '<div class="sleep-meta">睡眠 ' + dur(it.sleepMin) + '<br>' +
+        '入眠まで15分を見込んだ時刻</div></div>';
+    }
+    list.innerHTML = html;
+  }
+
+  $('time').addEventListener('input', calc);
+  var radios = document.querySelectorAll('input[name="mode"]');
+  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', calc);
+  $('now-btn').addEventListener('click', function () {
+    var d = new Date();
+    $('time').value = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    calc();
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

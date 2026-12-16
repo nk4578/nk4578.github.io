@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ふるさと納税 控除上限額シミュレーター（年収・家族構成）| くらしツールハブ</title>
+  <meta name="description" content="年収と家族構成から、ふるさと納税の控除上限額（自己負担2,000円で済む寄付額）の目安を計算します。所得税の限界税率と住民税所得割から算出。年収別の早見表つき。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/furusato-tax.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/furusato-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="ふるさと納税 控除上限額シミュレーター | くらしツールハブ">
+  <meta property="og:description" content="年収と家族構成から、寄付の上限額の目安を計算。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/furusato-tax.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ふるさと納税 控除上限額シミュレーター",
+  "url": "https://nk4578.github.io/ja/furusato-tax.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "年収と家族構成から、ふるさと納税で自己負担2,000円に収まる寄付の上限額を試算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › ふるさと納税</nav>
+      <div class="page-head">
+        <h1>ふるさと納税 控除上限額シミュレーター</h1>
+        <p>ふるさと納税は「いくらまでなら自己負担2,000円で済むか」がすべてです。年収と家族構成を入れると、所得税の限界税率と住民税所得割から、控除される寄付額の上限（目安）を計算します。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">年収と家族構成</h2>
+          <div class="field">
+            <label for="income">給与収入（年収）</label>
+            <div class="input-affix"><input type="number" id="income" value="500" min="0" max="5000" step="10" inputmode="decimal"><span class="affix">万円</span></div>
+            <span class="hint">給与所得者（会社員・公務員など）を想定しています。事業所得の方は別の計算が必要です。</span>
+          </div>
+          <div class="field">
+            <label for="family">家族構成</label>
+            <select id="family">
+              <option value="0">独身（配偶者なし）</option>
+              <option value="1">夫婦（配偶者あり）</option>
+              <option value="2" selected>夫婦＋子ども1人</option>
+              <option value="3">夫婦＋子ども2人</option>
+              <option value="4">夫婦＋子ども3人</option>
+            </select>
+            <span class="hint">配偶者・扶養親族はすべて一般の区分（所得税38万円・住民税33万円）で計算します。</span>
+          </div>
+          <p class="tool-meta">社会保険料は給与収入の15%として概算しています。医療費控除・住宅ローン控除・iDeCo などがある場合は上限が変わります。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">控除される寄付の上限額（目安）</div>
+            <div class="result-main" id="res-limit">—</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>給与所得（収入 − 給与所得控除）</dt><dd id="row-salary">¥0</dd></div>
+              <div><dt>社会保険料（収入 × 15%・概算）</dt><dd id="row-social">¥0</dd></div>
+              <div><dt>所得税の課税所得</dt><dd id="row-taxable">¥0</dd></div>
+              <div><dt>所得税の限界税率</dt><dd id="row-rate">0%</dd></div>
+              <div><dt>住民税所得割額（課税所得 × 10%）</dt><dd id="row-resident">¥0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">参考のシミュレーションです。実際の控除額は、各種控除や自治体の制度により変わります。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">年収別の上限額（同じ家族構成の場合）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">給与収入</th><th class="num">控除上限額（目安）</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="tool-meta">2,000円を差し引いた金額が、所得税と住民税から控除される寄付額です。上限を超えた分は自己負担になります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">上限額はどう決まるのか</h2>
+        <p>
+          ふるさと納税の控除は、所得税からの還付（寄付額 − 2,000円を所得控除）と、住民税からの控除（基本分10%と特例分）に分かれます。
+          特例分は「住民税所得割額の20%」が上限なので、控除される寄付額の上限は次の式で求められます。
+        </p>
+        <p style="background:#f3f7ff;border-left:4px solid var(--primary);padding:12px 14px;border-radius:0 10px 10px 0">
+          控除上限額 ＝ 住民税所得割額 × 20% ÷（90% − 所得税の限界税率 × 1.021）＋ 2,000円
+        </p>
+        <p>
+          所得税の限界税率が高い人ほど、分母が小さくなって上限額が大きくなります。年収の壁が見えるのはこのためです。
+          年収500万円・独身なら約6万円、年収1,000万円・夫婦子ども2人なら約15万円が目安になります。
+        </p>
+
+        <h3>申告のしかたで変わること</h3>
+        <ul>
+          <li><strong>ワンストップ特例</strong>：寄付先が5自治体以内で、確定申告をしない給与所得者なら、申請書を出せば確定申告不要で住民税から控除されます。</li>
+          <li><strong>確定申告</strong>：6自治体以上に寄付した場合、医療費控除などで確定申告をする場合は、ワンストップ特例は使えません。</li>
+          <li><strong>寄付の期限</strong>：その年の1月1日〜12月31日の寄付が対象です。駆け込みは決済日の扱いに注意してください。</li>
+        </ul>
+
+        <h3>この計算機で反映していないもの</h3>
+        <ul>
+          <li>住民税の調整控除（合計所得によっては数千円単位で差が出ます）。</li>
+          <li>医療費控除、住宅ローン控除、生命保険料控除などの各種所得控除。</li>
+          <li>iDeCo の掛金控除、副業の所得、退職所得。</li>
+          <li>住民税の均等割、森林環境税（年1,000円）。</li>
+        </ul>
+        <p>数万円単位の差が出ることもあるため、寄付の前に、楽天・ふるさとチョイス・さとふるなど各ポータルの詳細シミュレーターで最終確認することをおすすめします。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>上限額を超えて寄付するとどうなりますか。</summary>
+          <div class="faq-body"><p>超えた分は控除されず、全額が自己負担になります。2,000円の自己負担と合わせて、実質的な支出になるので、上限の少し手前（9割程度）で収める人が多いです。</p></div>
+        </details>
+        <details class="faq">
+          <summary>年収は「額面」ですか「手取り」ですか。</summary>
+          <div class="faq-body"><p>額面です。源泉徴収票の「支払金額」を入れてください。「給与所得控除後の金額」ではありません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>家族構成が途中で変わった場合は。</summary>
+          <div class="faq-body"><p>その年の1月1日時点の住民税の課税状況で決まります。年の途中で子どもが生まれた場合など、翌年以降の扱いが変わるため、自治体の案内を確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した年収は保存されますか。</summary>
+          <div class="faq-body"><p>いいえ。ブラウザ内で計算するだけで、送信も保存もしません。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">お金 · 資産形成</span>
+            <h3>複利・老後資産シミュレーター</h3>
+            <p>毎月の積立が将来いくらになるかを試算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>受給開始年齢による月額の増減を比較できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・年金額は、国税庁・日本年金機構などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  function floor1000(v) { return Math.floor(v / 1000) * 1000; }
+
+  // 給与所得控除（令和2年分以降）
+  function salaryDeduction(income) {
+    if (income <= 1625000) return 550000;
+    if (income <= 1800000) return income * 0.4 - 100000;
+    if (income <= 3600000) return income * 0.3 + 80000;
+    if (income <= 6600000) return income * 0.2 + 440000;
+    if (income <= 8500000) return income * 0.1 + 1100000;
+    return 1950000;
+  }
+  // 所得税の限界税率（速算表の課税所得区分）
+  function taxRate(taxable) {
+    if (taxable <= 1950000) return 0.05;
+    if (taxable <= 3300000) return 0.10;
+    if (taxable <= 6950000) return 0.20;
+    if (taxable <= 9000000) return 0.23;
+    if (taxable <= 18000000) return 0.33;
+    if (taxable <= 40000000) return 0.40;
+    return 0.45;
+  }
+
+  function compute(income, family) {
+    var spouse = family >= 1 ? 1 : 0;
+    var kids = family >= 2 ? family - 1 : 0;
+    var salaryIncome = Math.max(0, income - salaryDeduction(income));
+    var social = income * 0.15;
+    var taxable = floor1000(Math.max(0, salaryIncome - social - 480000 - spouse * 380000 - kids * 380000));
+    var taxableResident = floor1000(Math.max(0, salaryIncome - social - 430000 - spouse * 330000 - kids * 330000));
+    var rate = taxRate(taxable);
+    var residentTax = taxableResident * 0.10;
+    var limit = floor1000(residentTax * 0.2 / (0.9 - rate * 1.021) + 2000);
+    return { salaryIncome: salaryIncome, social: social, taxable: taxable, rate: rate, residentTax: residentTax, limit: limit };
+  }
+
+  function family() { return parseInt($('family').value, 10); }
+
+  function calc() {
+    var income = num('income') * 10000;
+    var f = compute(income, family());
+    $('res-limit').textContent = f.limit > 2000 ? yen(f.limit) : '—';
+    $('res-sub').textContent = '年収' + nf.format(num('income')) + '万円 · 社会保険料は収入の15%と仮定';
+    $('row-salary').textContent = yen(f.salaryIncome);
+    $('row-social').textContent = yen(f.social);
+    $('row-taxable').textContent = yen(f.taxable);
+    $('row-rate').textContent = (f.rate * 100).toFixed(0) + '%';
+    $('row-resident').textContent = yen(f.residentTax);
+
+    var incomes = [300, 400, 500, 600, 700, 800, 1000, 1200];
+    var rows = '';
+    for (var i = 0; i < incomes.length; i++) {
+      var c = compute(incomes[i] * 10000, family());
+      rows += '<tr><td class="num">' + incomes[i] + '万円</td><td class="num">' + yen(c.limit) + '</td></tr>';
+    }
+    $('tbody').innerHTML = rows;
+  }
+
+  $('income').addEventListener('input', calc);
+  $('family').addEventListener('change', calc);
+  calc();
+})();
+
+  </script>
+</body>
+</html>

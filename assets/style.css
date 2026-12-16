@@ -316,3 +316,51 @@ details.faq .faq-body p { margin: 0 0 8px; }
 .footer-bottom p { margin: 0 0 6px; }
 
 .tool-meta { font-size: .82rem; color: var(--muted); margin-top: 14px; line-height: 1.6; }
+
+/* ---------- Language switcher ---------- */
+.lang-switch {
+  display: flex; align-items: center; gap: 2px; margin-left: 10px;
+  padding-left: 8px; border-left: 1px solid var(--line);
+}
+.lang-switch a {
+  font-size: .82rem; font-weight: 700; text-decoration: none;
+  color: #5a6473; padding: 5px 8px; border-radius: 999px; white-space: nowrap;
+}
+.lang-switch a:hover { background: #f1f4fa; color: var(--text); }
+.lang-switch a[aria-current="true"] { background: var(--primary-soft); color: var(--primary-dark); }
+
+@media (max-width: 720px) {
+  .lang-switch { margin-left: auto; padding-left: 0; border-left: 0; }
+  .lang-switch a { padding: 4px 6px; font-size: .78rem; }
+}
+
+/* ---------- Sleep cycle result list ---------- */
+.sleep-list { display: grid; gap: 10px; }
+.sleep-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: 13px 16px;
+}
+.sleep-item .sleep-time {
+  font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em;
+  color: #10265e; font-variant-numeric: tabular-nums; line-height: 1.2;
+}
+.sleep-item .sleep-meta { font-size: .85rem; color: var(--muted); text-align: right; line-height: 1.5; }
+.sleep-item .sleep-cycles {
+  display: inline-block; font-size: .74rem; font-weight: 800; color: var(--accent);
+  background: #e6f6f4; border-radius: 999px; padding: 2px 9px; margin-bottom: 3px;
+}
+.sleep-item.best { border-color: #9fd8cf; background: #f4fdfb; }
+
+/* ---------- Unit row (number + unit) ---------- */
+.unit-row { display: flex; align-items: center; gap: 8px; }
+.unit-row .unit { font-size: .9rem; color: var(--muted); font-weight: 700; white-space: nowrap; }
+
+/* ---------- Time input ---------- */
+input[type="time"] {
+  width: 100%; font: inherit; color: var(--text); background: #fff;
+  border: 1.5px solid #cfd6e4; border-radius: var(--radius-sm);
+  padding: 12px 13px; min-height: 48px; outline: none;
+}
+input[type="time"]:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
+input[type="range"] { accent-color: var(--primary); }

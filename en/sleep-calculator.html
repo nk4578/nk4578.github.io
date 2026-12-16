@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sleep Cycle Calculator — Best Bedtime &amp; Wake-Up Time | LifeToolHub</title>
+  <meta name="description" content="Enter the time you need to wake up, or when you are going to bed, and get four bedtimes or wake-up times based on 90-minute sleep cycles. Free, instant, no sign-up.">
+  <link rel="canonical" href="https://nk4578.github.io/en/sleep-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/sleep-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/sleep-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sleep-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/sleep-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Sleep Cycle Calculator | LifeToolHub">
+  <meta property="og:description" content="Four bedtimes or wake-up times built on 90-minute sleep cycles.">
+  <meta property="og:url" content="https://nk4578.github.io/en/sleep-calculator.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Sleep Cycle Calculator",
+  "url": "https://nk4578.github.io/en/sleep-calculator.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Bedtime and wake-up suggestions based on 90-minute sleep cycles.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Sleep Cycle</nav>
+      <div class="page-head">
+        <h1>Sleep Cycle Calculator</h1>
+        <p>Sleep runs in cycles of roughly 90 minutes. Waking between cycles feels very different from waking in the middle of deep sleep — the same seven hours can leave you rested or wrecked. Tell the calculator when you need to get up, or when you are going to bed, and it suggests four times that land at the end of a cycle.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Plan your night</h2>
+          <div class="field">
+            <span class="label">What do you know?</span>
+            <div class="segmented">
+              <input type="radio" name="mode" id="mode-wake" value="wake" checked><label for="mode-wake">My wake-up time</label>
+              <input type="radio" name="mode" id="mode-bed" value="bed"><label for="mode-bed">My bedtime</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="time" id="time-label">I need to wake up at</label>
+            <input type="time" id="time" value="07:00">
+            <span class="hint">Times are shown in 12-hour format on your device's clock.</span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="now-btn">Use the current time</button>
+          </div>
+          <p class="tool-meta">Each suggestion includes about 15 minutes to fall asleep before the first cycle starts.</p>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="panel">
+            <h2 id="res-title">Times to go to bed</h2>
+            <div class="sleep-list" id="sleep-list"></div>
+            <p class="tool-meta" id="res-note">The highlighted option is five cycles, about 7.5 hours — the middle of the 7–9 hour range most adults need.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">Why 90 minutes?</h2>
+        <p>
+          Human sleep is not one continuous state. Through the night you move in cycles of roughly 90 minutes, from light
+          sleep into deep slow-wave sleep and then into REM sleep, and back toward light sleep at the end. The last part of
+          each cycle is the easiest to wake from. An alarm in the middle of deep sleep produces grogginess that can last
+          half an hour, even after a long night.
+        </p>
+        <p>
+          The calculator works backwards from a target: 90 minutes per cycle, six, five, four or three cycles, plus 15
+          minutes to fall asleep. The result is a set of times that should land at the light end of a cycle.
+        </p>
+
+        <h3>How much sleep do you actually need?</h3>
+        <ul>
+          <li><strong>Adults (18–64):</strong> 7–9 hours. Five cycles (7.5 h) sits in the middle.</li>
+          <li><strong>Teenagers (14–17):</strong> 8–10 hours. Six cycles (9 h) is usually the better default.</li>
+          <li><strong>Adults 65 and over:</strong> 7–8 hours, often with earlier sleep and wake times.</li>
+        </ul>
+
+        <h3>Getting more out of the same hours</h3>
+        <ol>
+          <li>Keep the wake-up time fixed, including weekends; the body clock anchors on it.</li>
+          <li>Dim screens for the last 30–60 minutes. Falling asleep faster is the same as sleeping longer.</li>
+          <li>Keep the bedroom cool and dark, and use the bed only for sleep.</li>
+          <li>Caffeine has a half-life of about five hours. A 4 p.m. coffee still matters at 9 p.m.</li>
+        </ol>
+        <p>
+          Persistent insomnia, loud snoring, or daytime sleepiness despite enough hours is worth a doctor's visit, not a
+          better bedtime calculator.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>My cycles are not exactly 90 minutes. Is this useless?</summary>
+          <div class="faq-body"><p>No. Individual cycles run from about 70 to 120 minutes and lengthen through the night, so 90 minutes is an average. Treat the suggested times as a strong starting point, then adjust by 10–15 minutes based on how you actually feel over a week.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Should I pick four, five or six cycles?</summary>
+          <div class="faq-body"><p>Pick the number that gets you closest to 7–9 hours without cutting into your evening. Four cycles (6 hours) works for an occasional short night but is not a good habit. Six cycles (9 hours) suits teenagers and people recovering from sleep debt.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does the calculator account for time to fall asleep?</summary>
+          <div class="faq-body"><p>Yes — 15 minutes is added between lying down and the start of the first cycle. If you usually take longer, move your bedtime 10 minutes earlier than suggested.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is this medical advice?</summary>
+          <div class="faq-body"><p>No. It is a simple planning tool based on a common model of sleep cycles. Sleep disorders need a clinician.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="large-memo.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">Utility · Writing</span>
+            <h3>Large-Text Notepad &amp; Word Counter</h3>
+            <p>Count words and characters, then show the text in large type.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">Money · Savings</span>
+            <h3>Compound Interest Calculator</h3>
+            <p>See what steady monthly saving turns into over time.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var list = $('sleep-list');
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function fmt(mins) {
+    mins = ((mins % 1440) + 1440) % 1440;
+    var h = Math.floor(mins / 60), m = mins % 60;
+    var ampm = h < 12 ? 'AM' : 'PM', hh = h % 12;
+    if (hh === 0) hh = 12;
+    return hh + ':' + pad(m) + ' ' + ampm;
+  }
+  function dur(mins) {
+    var h = Math.floor(mins / 60), m = mins % 60;
+    return h + ' h' + (m ? ' ' + m + ' min' : '');
+  }
+  function readTime() {
+    var v = $('time').value || '07:00', p = v.split(':');
+    return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
+  }
+  function mode() { return document.querySelector('input[name="mode"]:checked').value; }
+  var cycles = [6, 5, 4, 3];
+
+  function calc() {
+    var m = mode(), base = readTime(), items = [];
+    $('res-title').textContent = m === 'wake' ? 'Times to go to bed' : 'Times to wake up';
+    $('time-label').textContent = m === 'wake' ? 'I need to wake up at' : 'I am going to bed at';
+    for (var k = 0; k < cycles.length; k++) {
+      var c = cycles[k], sleepMin = c * 90;
+      var t = m === 'wake' ? base - (15 + sleepMin) : base + (15 + sleepMin);
+      items.push({ t: ((t % 1440) + 1440) % 1440, c: c, sleepMin: sleepMin });
+    }
+    items.sort(function (a, b) { return a.t - b.t; });
+    var html = '';
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i];
+      html += '<div class="sleep-item' + (it.c === 5 ? ' best' : '') + '">' +
+        '<div><div class="sleep-time">' + fmt(it.t) + '</div>' +
+        '<span class="sleep-cycles">' + it.c + ' cycles</span></div>' +
+        '<div class="sleep-meta">' + dur(it.sleepMin) + ' of sleep<br>' +
+        (m === 'wake' ? 'if you fall asleep 15 min after getting in' : 'after lying down and falling asleep in 15 min') +
+        '</div></div>';
+    }
+    list.innerHTML = html;
+  }
+
+  $('time').addEventListener('input', calc);
+  var radios = document.querySelectorAll('input[name="mode"]');
+  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', calc);
+  $('now-btn').addEventListener('click', function () {
+    var d = new Date();
+    $('time').value = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    calc();
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compound Interest Calculator (Monthly Deposits) | LifeToolHub</title>
+  <meta name="description" content="See what a lump sum plus monthly deposits grows to. Enter a starting amount, monthly contribution, annual return and years to get the ending balance, your contributions and interest earned.">
+  <link rel="canonical" href="https://nk4578.github.io/en/compound-interest.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/compound-interest.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/compound-interest.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/compound-interest.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/compound-interest.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Compound Interest Calculator | LifeToolHub">
+  <meta property="og:description" content="Lump sum plus monthly deposits, compounded monthly, split into contributions and interest.">
+  <meta property="og:url" content="https://nk4578.github.io/en/compound-interest.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Compound Interest Calculator",
+  "url": "https://nk4578.github.io/en/compound-interest.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Monthly-compounded savings growth calculator showing balance, contributions and interest.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › Compound Interest</nav>
+      <div class="page-head">
+        <h1>Compound Interest Calculator</h1>
+        <p>Enter a starting amount, a monthly deposit, an expected annual return and a time horizon. The calculator shows the ending balance, then splits it into the money you put in and the money your money earned.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your numbers</h2>
+          <div class="field">
+            <label for="initial">Starting amount</label>
+            <div class="input-affix"><input type="number" id="initial" value="10000" min="0" step="100" inputmode="decimal"><span class="affix">USD</span></div>
+          </div>
+          <div class="field">
+            <label for="monthly">Monthly deposit</label>
+            <div class="input-affix"><input type="number" id="monthly" value="300" min="0" step="50" inputmode="decimal"><span class="affix">USD</span></div>
+            <span class="hint">Added at the end of each month, so it earns interest from the following month.</span>
+          </div>
+          <div class="field">
+            <label for="rate">Expected annual return</label>
+            <div class="input-affix"><input type="number" id="rate" value="7" min="0" max="30" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">A broad stock index has historically returned roughly 7% a year after inflation, but returns vary and can be negative.</span>
+          </div>
+          <div class="field">
+            <label for="years">Time horizon</label>
+            <div class="input-affix"><input type="number" id="years" value="25" min="1" max="60" step="1" inputmode="numeric"><span class="affix">years</span></div>
+          </div>
+          <p class="tool-meta">The calculator compounds monthly. It does not subtract taxes, fund fees or inflation.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">Balance at the end of the period</div>
+            <div class="result-main" id="res-total">$0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Total contributed (starting amount + deposits)</dt><dd id="res-principal">$0</dd></div>
+              <div><dt>Sum of monthly deposits</dt><dd id="res-monthly-sum">$0</dd></div>
+              <div class="minus"><dt>Interest earned</dt><dd id="res-interest">$0</dd></div>
+              <div><dt>Return on the money you contributed</dt><dd id="res-yield">0%</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">A simulation for reference only. Actual returns, fees and taxes will differ, and investment values can fall.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">Year by year</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Period</th><th class="num">Contributed</th><th class="num">Interest</th><th class="num">Balance</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the calculation works</h2>
+        <p>Each month the balance grows by one twelfth of the annual return, then your deposit is added. Over <em>n</em> months at a monthly rate <em>i</em>:</p>
+        <ul>
+          <li><strong>Lump sum:</strong> starting amount × (1 + <em>i</em>)<sup>n</sup></li>
+          <li><strong>Monthly deposits:</strong> deposit × ((1 + <em>i</em>)<sup>n</sup> − 1) ÷ <em>i</em></li>
+          <li><strong>Interest</strong> is the balance minus everything you contributed.</li>
+        </ul>
+        <p>
+          The reason the numbers surprise people is that later interest is earned on earlier interest. With a 7% return,
+          money roughly doubles every ten years by the rule of 72, and a fixed monthly deposit keeps buying new compounding
+          streams, so the curve steepens rather than staying straight.
+        </p>
+
+        <h3>Three things this number does not include</h3>
+        <ul>
+          <li><strong>Inflation.</strong> $500,000 in 25 years buys less than $500,000 today. At 3% inflation, purchasing power is roughly halved over 24 years.</li>
+          <li><strong>Taxes.</strong> A taxable brokerage account is taxed on dividends and gains along the way; a 401(k) or IRA defers tax but taxes withdrawals.</li>
+          <li><strong>Fees.</strong> A 1% annual fee on a 7% return removes about 20% of the final balance over 25 years.</li>
+        </ul>
+
+        <h3>How to use it for planning</h3>
+        <ol>
+          <li>Run your current numbers first, without changing anything, to see the default picture.</li>
+          <li>Change one input at a time: an extra $100 a month matters more in the early years than a higher return you cannot control.</li>
+          <li>Compare a conservative return (4–5%) with an optimistic one (8%) to see how wide the range really is, and plan on the low end.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Should I use the nominal or the inflation-adjusted return?</summary>
+          <div class="faq-body"><p>Either works if you are consistent. Using a nominal return (say 7%) gives a future dollar amount, which overstates purchasing power. Using a real return (say 4–5%) gives today's dollars. Most people find the second easier to interpret.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why does the interest look small in the first few years?</summary>
+          <div class="faq-body"><p>Compounding needs a base. In year one you earn about 7% of a small balance, which is a few hundred dollars. By year 20 you are earning 7% of a much larger balance, which is thousands a year — that difference is the whole point.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does it matter when in the month I deposit?</summary>
+          <div class="faq-body"><p>Only slightly. This calculator adds deposits at the end of each month. Depositing at the beginning instead changes the result by about half a month of interest per deposit, which is minor over decades.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my input saved anywhere?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and nothing is transmitted or stored. Refresh the page and you start over.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>Add your employer's match and salary growth to see the retirement balance it produces.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Work out the best bedtime for the wake-up time you actually need.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function money(v) { return usd.format(Math.round(v)); }
+  var tbody = $('tbody');
+
+  function calc() {
+    var P = num('initial'), m = num('monthly'), ratePct = num('rate'), r = ratePct / 100;
+    var y = Math.min(60, Math.max(0, Math.round(num('years'))));
+    var i = r / 12, N = y * 12;
+    var fvP = P * Math.pow(1 + i, N);
+    var fvM = i > 0 ? m * (Math.pow(1 + i, N) - 1) / i : m * N;
+    var total = fvP + fvM, principal = P + m * N, interest = total - principal;
+
+    $('res-total').textContent = money(total);
+    $('res-principal').textContent = money(principal);
+    $('res-monthly-sum').textContent = money(m * N);
+    $('res-interest').textContent = money(interest);
+    $('res-yield').textContent = principal > 0 ? (interest / principal * 100).toFixed(1) + '%' : '0%';
+    $('res-sub').textContent = y + ' years · ' + ratePct.toFixed(1) + '% a year · compounded monthly';
+
+    var marks = [];
+    if (y <= 10) { for (var k = 1; k <= y; k++) marks.push(k); }
+    else { marks.push(1); for (var k2 = 5; k2 <= y; k2 += 5) marks.push(k2); if (marks[marks.length - 1] !== y) marks.push(y); }
+
+    var rows = '';
+    for (var idx = 0; idx < marks.length; idx++) {
+      var kk = marks[idx], n = kk * 12;
+      var a = P * Math.pow(1 + i, n);
+      var b = i > 0 ? m * (Math.pow(1 + i, n) - 1) / i : m * n;
+      var bal = a + b, paid = P + m * n;
+      rows += '<tr><td>Year ' + kk + '</td><td class="num">' + money(paid) + '</td><td class="num">' + money(bal - paid) + '</td><td class="num">' + money(bal) + '</td></tr>';
+    }
+    tbody.innerHTML = rows || '<tr><td colspan="4">Enter a period of at least one year to see the year-by-year table.</td></tr>';
+  }
+
+  ['initial', 'monthly', 'rate', 'years'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>複利・老後資産シミュレーター（毎月積立）| くらしツールハブ</title>
+  <meta name="description" content="初期投資額・毎月の積立額・年利・期間から、最終的な資産額と元本、運用収益の内訳を円単位で計算します。月次複利に対応した無料シミュレーター。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/compound-interest.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/compound-interest.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/compound-interest.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/compound-interest.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/compound-interest.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="複利・老後資産シミュレーター | くらしツールハブ">
+  <meta property="og:description" content="毎月の積立が複利でどこまで増えるかを円単位で試算。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/compound-interest.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "複利・老後資産シミュレーター",
+  "url": "https://nk4578.github.io/ja/compound-interest.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "初期投資額と毎月の積立額から、複利での資産形成を円単位で試算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 複利シミュレーター</nav>
+      <div class="page-head">
+        <h1>複利・老後資産シミュレーター</h1>
+        <p>初期投資額と毎月の積立額、想定年利、積立期間を入れると、期末の資産額と、そのうち「自分が出した元本」と「運用で増えた分」の内訳を表示します。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">条件を入力</h2>
+          <div class="field">
+            <label for="initial">初期投資額</label>
+            <div class="input-affix"><input type="number" id="initial" value="1000000" min="0" step="10000" inputmode="decimal"><span class="affix">円</span></div>
+          </div>
+          <div class="field">
+            <label for="monthly">毎月の積立額</label>
+            <div class="input-affix"><input type="number" id="monthly" value="30000" min="0" step="1000" inputmode="decimal"><span class="affix">円</span></div>
+            <span class="hint">各月末に積み立てる前提で計算します。</span>
+          </div>
+          <div class="field">
+            <label for="rate">想定年利（運用利回り）</label>
+            <div class="input-affix"><input type="number" id="rate" value="4" min="0" max="30" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">全世界株式の長期平均は年4〜7%程度とされますが、運用成果は変動し、元本割れもあります。</span>
+          </div>
+          <div class="field">
+            <label for="years">積立期間</label>
+            <div class="input-affix"><input type="number" id="years" value="20" min="1" max="60" step="1" inputmode="numeric"><span class="affix">年</span></div>
+          </div>
+          <p class="tool-meta">税金・信託報酬などの手数料・物価上昇は含みません。あくまで参考のシミュレーションです。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">期間終了時の資産額（目安）</div>
+            <div class="result-main" id="res-total">¥0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>元本合計（初期投資額＋積立額）</dt><dd id="res-principal">¥0</dd></div>
+              <div><dt>積立額の合計</dt><dd id="res-monthly-sum">¥0</dd></div>
+              <div class="minus"><dt>運用収益（複利で増えた分）</dt><dd id="res-gain">¥0</dd></div>
+              <div><dt>元本に対する収益率</dt><dd id="res-yield">0%</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">参考のシミュレーションです。実際の税制・手数料・運用成績により結果は変わります。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">年ごとの推移</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>経過</th><th class="num">元本</th><th class="num">運用収益</th><th class="num">資産残高</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">計算のしくみ</h2>
+        <p>1か月ごとに残高が年利の12分の1だけ増え、そのあとに積立額が加わります。月利を <em>i</em>、月数を <em>n</em> とすると、</p>
+        <ul>
+          <li><strong>初期投資額の分</strong>：初期投資額 × (1 + <em>i</em>)<sup>n</sup></li>
+          <li><strong>毎月積立の分</strong>：積立額 × ((1 + <em>i</em>)<sup>n</sup> − 1) ÷ <em>i</em></li>
+          <li><strong>運用収益</strong>：資産残高 − 元本合計</li>
+        </ul>
+        <p>
+          複利の効果が実感しにくいのは、序盤は「増えた利息」が小さいからです。ところが後半になると、それまでに増えた利息にも利息が付きます。
+          年4%なら約18年、年7%なら約10年で元本が2倍になる計算です（72の法則）。毎月の積立は、この複利の流れを新しく作り続けます。
+        </p>
+
+        <h3>この数字に含まれていないもの</h3>
+        <ul>
+          <li><strong>税金</strong>：NISA の非課税枠を除き、課税口座では運用益に約20.315%の税金がかかります。</li>
+          <li><strong>手数料</strong>：投資信託の信託報酬や販売手数料は、年0.1〜1%程度でも長期では無視できません。</li>
+          <li><strong>物価上昇</strong>：年2%の物価上昇が続くと、20年後の100万円の購買力は約67万円になります。</li>
+          <li><strong>相場の変動</strong>：年平均4%でも、途中で大きく下がる年があります。取り崩し時期と重なると結果は変わります。</li>
+        </ul>
+
+        <h3>使い方のコツ</h3>
+        <ol>
+          <li>まず何も変えずに計算し、現在の積立額でどのくらいになるかを確認します。</li>
+          <li>積立額を月5,000円増やした場合と、年利を1%上げた場合を比べてみてください。前者のほうが確実です。</li>
+          <li>年利は控えめ（3〜5%）で試し、その金額で生活できるかを基準に考えます。</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>年利は何%で入れておけばいいですか。</summary>
+          <div class="faq-body"><p>長期・分散・低コストの運用を前提に、名目で年3〜5%、控えめに見るなら2〜3%が無難です。10%を超える前提は、計画としては危険です。物価上昇を差し引いた「実質」で考えるなら、さらに1〜2%低く見積もります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>NISA の場合も同じ計算ですか。</summary>
+          <div class="faq-body"><p>運用部分は同じですが、NISA は運用益が非課税なので、表示された資産額をそのまま受け取れるイメージになります。課税口座の場合は、運用収益に対して約20.315%が差し引かれます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>毎月ではなく年1回の積立でも計算できますか。</summary>
+          <div class="faq-body"><p>この計算機は月次積立専用です。年1回の場合は、毎月の積立額を「年間積立額 ÷ 12」にすると近い値になります。正確には金融機関のシミュレーターをご利用ください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか。</summary>
+          <div class="faq-body"><p>いいえ。すべてブラウザ内で計算され、送信も保存もされません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>受給開始年齢を変えると、月額と生涯の受取額がどう変わるかを確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="furusato-tax.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">税金 · ふるさと納税</span>
+            <h3>ふるさと納税 控除上限額シミュレーター</h3>
+            <p>年収と家族構成から、自己負担2,000円で済む寄付の上限額を確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・年金額は、国税庁・日本年金機構などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  var tbody = $('tbody');
+
+  function calc() {
+    var P = num('initial'), m = num('monthly'), ratePct = num('rate'), r = ratePct / 100;
+    var y = Math.min(60, Math.max(0, Math.round(num('years'))));
+    var i = r / 12, N = y * 12;
+    var fvP = P * Math.pow(1 + i, N);
+    var fvM = i > 0 ? m * (Math.pow(1 + i, N) - 1) / i : m * N;
+    var total = fvP + fvM, principal = P + m * N, gain = total - principal;
+
+    $('res-total').textContent = yen(total);
+    $('res-principal').textContent = yen(principal);
+    $('res-monthly-sum').textContent = yen(m * N);
+    $('res-gain').textContent = yen(gain);
+    $('res-yield').textContent = principal > 0 ? (gain / principal * 100).toFixed(1) + '%' : '0%';
+    $('res-sub').textContent = y + '年間 · 年' + ratePct.toFixed(1) + '% · 月次複利';
+
+    var marks = [];
+    if (y <= 10) { for (var k = 1; k <= y; k++) marks.push(k); }
+    else { marks.push(1); for (var k2 = 5; k2 <= y; k2 += 5) marks.push(k2); if (marks[marks.length - 1] !== y) marks.push(y); }
+
+    var rows = '';
+    for (var idx = 0; idx < marks.length; idx++) {
+      var kk = marks[idx], n = kk * 12;
+      var a = P * Math.pow(1 + i, n);
+      var b = i > 0 ? m * (Math.pow(1 + i, n) - 1) / i : m * n;
+      var bal = a + b, paid = P + m * n;
+      rows += '<tr><td>' + kk + '年目</td><td class="num">' + yen(paid) + '</td><td class="num">' + yen(bal - paid) + '</td><td class="num">' + yen(bal) + '</td></tr>';
+    }
+    tbody.innerHTML = rows || '<tr><td colspan="4">期間を1年以上にすると年ごとの表が表示されます。</td></tr>';
+  }
+
+  ['initial', 'monthly', 'rate', 'years'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

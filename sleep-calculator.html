@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수면 주기 계산기 (취침·기상 시간 추천) | 생활툴허브</title>
+  <meta name="description" content="기상 시간 또는 취침 시간을 넣으면 90분 수면 주기에 맞는 시간 4개를 추천합니다. 잠드는 시간 15분을 포함해 계산하는 무료 수면 계산기.">
+  <link rel="canonical" href="https://nk4578.github.io/sleep-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/sleep-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/sleep-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sleep-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/sleep-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="수면 주기 계산기 | 생활툴허브">
+  <meta property="og:description" content="90분 주기로 최적의 취침·기상 시간을 4개 추천합니다.">
+  <meta property="og:url" content="https://nk4578.github.io/sleep-calculator.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "수면 주기 계산기",
+  "url": "https://nk4578.github.io/sleep-calculator.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "90분 수면 주기로 최적의 취침·기상 시간을 추천합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#daily-utils">일상 유틸리티</a> › 수면 주기 계산기</nav>
+      <div class="page-head">
+        <h1>수면 주기 계산기</h1>
+        <p>수면은 약 90분을 주기로 얕은 잠과 깊은 잠을 오갑니다. 같은 7시간이라도 주기 중간에서 깨면 피곤하고, 주기가 끝나는 지점에서 깨면 개운합니다. 기상 시간 또는 취침 시간을 넣으면 90분 주기에 맞는 시간 4개를 추천해 드립니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">오늘 밤 계획</h2>
+          <div class="field">
+            <span class="label">무엇을 알고 있나요?</span>
+            <div class="segmented">
+              <input type="radio" name="mode" id="mode-wake" value="wake" checked><label for="mode-wake">기상 시간</label>
+              <input type="radio" name="mode" id="mode-bed" value="bed"><label for="mode-bed">취침 시간</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="time" id="time-label">기상 시간</label>
+            <input type="time" id="time" value="07:00">
+            <span class="hint">24시간 기준으로 표시됩니다.</span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="now-btn">지금 시간 넣기</button>
+          </div>
+          <p class="tool-meta">추천 시간에는 잠자리에 눕고 잠들기까지 15분이 포함되어 있습니다.</p>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="panel">
+            <h2 id="res-title">추천 취침 시간</h2>
+            <div class="sleep-list" id="sleep-list"></div>
+            <p class="tool-meta">초록색은 5주기(7시간 30분)로, 성인 권장 수면 7~9시간의 가운데입니다.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">왜 90분인가요?</h2>
+        <p>
+          사람의 잠은 한 상태로 이어지지 않습니다. 약 90분을 주기로 얕은 잠, 깊은 서파 수면, 렘수면을 거쳐 다시 얕은 잠으로 돌아옵니다.
+          깨기 쉬운 지점은 이 주기의 끝부분입니다. 깊은 잠 한가운데서 울린 알람은 오래 잤어도 한참 동안 머리가 무거운 상태를 남깁니다.
+        </p>
+        <p>
+          계산기는 90분 × 6·5·4·3주기에 잠드는 시간 15분을 더해 거꾸로 계산합니다. 표시된 시간은 주기의 얕은 구간에 해당하는 시각입니다.
+        </p>
+
+        <h3>필요한 수면 시간</h3>
+        <ul>
+          <li><strong>성인(18~64세)</strong>: 7~9시간. 5주기(7시간 30분)가 중간값입니다.</li>
+          <li><strong>청소년(14~17세)</strong>: 8~10시간. 6주기(9시간)가 무리 없는 기준입니다.</li>
+          <li><strong>65세 이상</strong>: 7~8시간. 잠드는 시각과 깨는 시각이 앞당겨지는 경우가 많습니다.</li>
+        </ul>
+
+        <h3>같은 시간으로 더 잘 자는 법</h3>
+        <ol>
+          <li>주말에도 기상 시간을 맞추세요. 생체 시계는 일어나는 시각을 기준으로 조정됩니다.</li>
+          <li>잠자기 30~60분 전에는 화면 밝기를 줄이세요. 빨리 잠드는 것이 오래 자는 것과 같은 효과를 냅니다.</li>
+          <li>방은 어둡고 서늘하게, 침대는 잠에만 쓰세요.</li>
+          <li>카페인의 반감기는 약 5시간입니다. 오후 4시 커피는 밤 9시에도 남아 있습니다.</li>
+        </ol>
+        <p>충분히 자는데도 낮에 너무 졸리거나 코골이가 심하다면 계산기보다 병원 진료가 먼저입니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>제 주기는 90분이 아닌데 의미가 있나요?</summary>
+          <div class="faq-body"><p>개인차는 70~120분 정도이고 밤이 지나면서 조금씩 길어집니다. 90분은 평균값이니, 추천 시간을 출발점으로 삼고 일주일 동안 몸 상태를 보며 10~15분씩 조정하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>4·5·6주기 중 무엇을 고르면 되나요?</summary>
+          <div class="faq-body"><p>7~9시간에 들어오는 것을 고르세요. 4주기(6시간)는 가끔 짧게 잘 때는 괜찮지만 습관이 되면 부족합니다. 6주기(9시간)는 청소년이나 수면 부족을 회복할 때 맞습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>잠이 잘 안 오면 어떻게 반영되나요?</summary>
+          <div class="faq-body"><p>잠드는 데 15분 걸린다고 가정했습니다. 실제로 더 오래 걸린다면 추천 취침 시간보다 10분 일찍 눕으세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>의학적 조언인가요?</summary>
+          <div class="faq-body"><p>아니요. 수면 주기의 일반적인 모델을 이용한 계획 도구입니다. 수면 장애 진단이나 치료를 대신하지 않습니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="char-counter.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">유틸 · 글쓰기</span>
+            <h3>큰글씨 글자수·메모 변환기</h3>
+            <p>글자수를 세고, 큰 글씨 화면으로 바꿔 보여 줄 수 있습니다.</p>
+            <span class="card-cta">사용해 보기 →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">세금 · 금융</span>
+            <h3>복리·은퇴자산 계산기</h3>
+            <p>매달 모으는 돈이 20년 뒤 얼마가 되는지 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·연금·수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var list = $('sleep-list');
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function fmt(mins) {
+    mins = ((mins % 1440) + 1440) % 1440;
+    return pad(Math.floor(mins / 60)) + ':' + pad(mins % 60);
+  }
+  function dur(mins) {
+    var h = Math.floor(mins / 60), m = mins % 60;
+    return h + '시간' + (m ? ' ' + m + '분' : '');
+  }
+  function readTime() {
+    var v = $('time').value || '07:00', p = v.split(':');
+    return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
+  }
+  function mode() { return document.querySelector('input[name="mode"]:checked').value; }
+  var cycles = [6, 5, 4, 3];
+
+  function calc() {
+    var m = mode(), base = readTime(), items = [];
+    $('res-title').textContent = m === 'wake' ? '추천 취침 시간' : '추천 기상 시간';
+    $('time-label').textContent = m === 'wake' ? '기상 시간' : '취침 시간';
+    for (var k = 0; k < cycles.length; k++) {
+      var c = cycles[k], sleepMin = c * 90;
+      var t = m === 'wake' ? base - (15 + sleepMin) : base + (15 + sleepMin);
+      items.push({ t: ((t % 1440) + 1440) % 1440, c: c, sleepMin: sleepMin });
+    }
+    items.sort(function (a, b) { return a.t - b.t; });
+    var html = '';
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i];
+      html += '<div class="sleep-item' + (it.c === 5 ? ' best' : '') + '">' +
+        '<div><div class="sleep-time">' + fmt(it.t) + '</div>' +
+        '<span class="sleep-cycles">' + it.c + '주기</span></div>' +
+        '<div class="sleep-meta">수면 ' + dur(it.sleepMin) + '<br>' +
+        '잠드는 시간 15분 포함</div></div>';
+    }
+    list.innerHTML = html;
+  }
+
+  $('time').addEventListener('input', calc);
+  var radios = document.querySelectorAll('input[name="mode"]');
+  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', calc);
+  $('now-btn').addEventListener('click', function () {
+    var d = new Date();
+    $('time').value = pad(d.getHours()) + ':' + pad(d.getMinutes());
+    calc();
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>401(k) &amp; Employer Match Retirement Calculator | LifeToolHub</title>
+  <meta name="description" content="Enter your salary, contribution rate and employer match to project your 401(k) balance at retirement and see how much of it your employer contributed. Free and private.">
+  <link rel="canonical" href="https://nk4578.github.io/en/401k-ira-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/401k-ira-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="401(k) &amp; Employer Match Calculator | LifeToolHub">
+  <meta property="og:description" content="Project your retirement balance and the value of your employer match.">
+  <meta property="og:url" content="https://nk4578.github.io/en/401k-ira-calculator.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "401(k) and Employer Match Retirement Calculator",
+  "url": "https://nk4578.github.io/en/401k-ira-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Projects a 401(k) balance from salary, contribution rate, employer match, return and years to retirement.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › 401(k) Calculator</nav>
+      <div class="page-head">
+        <h1>401(k) &amp; Employer Match Retirement Calculator</h1>
+        <p>An employer match is free money, but most people never check what it turns into. Enter your salary, how much you contribute, how your employer matches, and how long until retirement — the calculator shows the projected balance and how much of it came from your employer.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your details</h2>
+          <div class="field">
+            <label for="salary">Annual salary</label>
+            <div class="input-affix"><input type="number" id="salary" value="75000" min="0" step="1000" inputmode="decimal"><span class="affix">USD</span></div>
+          </div>
+          <div class="field">
+            <label for="own">You contribute <span id="own-val">10</span>% of salary</label>
+            <input type="range" id="own" min="0" max="30" step="1" value="10" style="width:100%;min-height:36px">
+            <span class="hint">Many plans default to 3–6%. The IRS sets an annual limit on pre-tax contributions.</span>
+          </div>
+          <div class="field">
+            <label for="match-rate">Employer match rate</label>
+            <div class="input-affix"><input type="number" id="match-rate" value="50" min="0" max="200" step="5" inputmode="decimal"><span class="affix">% of your contribution</span></div>
+            <span class="hint">A common formula is 50% of what you put in, up to a cap.</span>
+          </div>
+          <div class="field">
+            <label for="match-cap">Match cap</label>
+            <div class="input-affix"><input type="number" id="match-cap" value="6" min="0" max="30" step="0.5" inputmode="decimal"><span class="affix">% of salary</span></div>
+            <span class="hint">Employer money stops once your contribution reaches this share of salary.</span>
+          </div>
+          <div class="field">
+            <label for="balance">Current 401(k) balance</label>
+            <div class="input-affix"><input type="number" id="balance" value="0" min="0" step="1000" inputmode="decimal"><span class="affix">USD</span></div>
+          </div>
+          <div class="field">
+            <label for="rate">Expected annual return</label>
+            <div class="input-affix"><input type="number" id="rate" value="7" min="0" max="20" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+          </div>
+          <div class="field">
+            <label for="growth">Annual salary growth</label>
+            <div class="input-affix"><input type="number" id="growth" value="3" min="0" max="15" step="0.5" inputmode="decimal"><span class="affix">%</span></div>
+          </div>
+          <div class="field">
+            <span class="label">Ages</span>
+            <div class="unit-row">
+              <div style="flex:1"><label for="age" class="hint" style="margin-bottom:4px">Current age</label><input type="number" id="age" value="30" min="16" max="80" step="1" inputmode="numeric"></div>
+              <div style="flex:1"><label for="ret" class="hint" style="margin-bottom:4px">Retirement age</label><input type="number" id="ret" value="65" min="17" max="90" step="1" inputmode="numeric"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">Projected balance at retirement</div>
+            <div class="result-main" id="res-total">$0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Your contributions</dt><dd id="res-own">$0</dd></div>
+              <div class="minus"><dt>Employer match</dt><dd id="res-match">$0</dd></div>
+              <div><dt>Investment growth</dt><dd id="res-growth">$0</dd></div>
+              <div class="total"><dt>Total contributed (you + employer)</dt><dd id="res-contrib">$0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">A reference simulation. It ignores IRS limits, vesting, plan fees, taxes and inflation, so the real number will differ.</div>
+          </div>
+          <div class="panel" style="margin-top:16px">
+            <h2>First-year contribution</h2>
+            <p class="tool-meta" style="margin:0">Your contribution + employer match: <strong id="res-first">$0</strong></p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">Balance by age</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Age</th><th class="num">Your contributions</th><th class="num">Employer match</th><th class="num">Balance</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the employer match works</h2>
+        <p>
+          Employer matches are written as two numbers: a <strong>rate</strong> and a <strong>cap</strong>. “50% of the first 6%
+          of salary” means the employer adds 50 cents for every dollar you contribute, but only up to the point where your
+          contribution reaches 6% of salary. Contribute 6% of a $75,000 salary ($4,500) and the employer adds $2,250.
+          Contribute 12% and the employer still adds $2,250 — the cap has been reached.
+        </p>
+        <p>
+          That is why the single most valuable move for most people is to contribute at least the cap. Below it, every
+          dollar you add is matched; above it, only your own money is going in.
+        </p>
+
+        <h3>What the projection assumes</h3>
+        <ul>
+          <li>Contributions and the match are added at the end of each year, and the whole balance grows at the return you enter.</li>
+          <li>Salary grows by the percentage you enter, and your contribution stays at the same share of salary.</li>
+          <li>The IRS annual elective deferral limit is not applied. If your contribution would exceed the limit, the calculator will overstate the balance.</li>
+          <li>Vesting is ignored. Employer money that is not yet vested is not really yours if you leave, so early-career balances can be optimistic.</li>
+          <li>Taxes are ignored: traditional 401(k) money is taxed on withdrawal, and Roth money is taxed now.</li>
+        </ul>
+
+        <h3>Reasonable inputs</h3>
+        <ul>
+          <li><strong>Return:</strong> 6–7% nominal is a common planning assumption for a diversified stock-heavy portfolio; 4–5% is more conservative.</li>
+          <li><strong>Salary growth:</strong> 3% is roughly the long-run average including promotions; use 0% for a fixed-salary scenario.</li>
+          <li><strong>Retirement age:</strong> compare 62, 65 and 67. The difference is usually larger than people expect, because the last years compound the most.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What is a typical employer match?</summary>
+          <div class="faq-body"><p>The most common formula in the US is 50% of contributions up to 6% of salary, which works out to a maximum employer contribution of 3% of pay. Some employers offer 100% up to 3–4%, or a flat contribution regardless of what you put in. Check your plan's summary description for the exact formula and the vesting schedule.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Should I contribute more than the match?</summary>
+          <div class="faq-body"><p>Usually yes, once you have an emergency fund and no high-interest debt. Contributions reduce taxable income now, grow tax-deferred, and the annual limit is far above most match caps. The match is simply the part with an immediate 50–100% return.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is the balance lower than I expected?</summary>
+          <div class="faq-body"><p>Check three things: whether your contribution rate is a percentage of salary rather than a dollar amount, whether the match cap is limiting employer money, and how many years remain. Ten years of saving at 30 is a very different number from thirty years at 45.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does this include catch-up contributions after 50?</summary>
+          <div class="faq-body"><p>No. If you are over 50, the IRS allows an additional catch-up contribution, which would raise the real balance. Add it to your contribution rate mentally or run the calculator with a higher rate.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>See how much each year of waiting changes your monthly benefit.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">Money · Savings</span>
+            <h3>Compound Interest Calculator</h3>
+            <p>Compare a taxable account or IRA side by side with these contributions.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) ? v : 0; }
+  function money(v) { return usd.format(Math.round(v)); }
+  var tbody = $('tbody');
+
+  function calc() {
+    var salary = num('salary'), own = num('own'), matchRate = num('match-rate') / 100,
+        cap = num('match-cap') / 100, startBal = num('balance'), r = num('rate') / 100,
+        g = num('growth') / 100;
+    var curAge = Math.round(num('age')), retAge = Math.round(num('ret'));
+    if (retAge <= curAge) {
+      $('res-total').textContent = '—';
+      $('res-sub').textContent = 'Retirement age must be later than your current age.';
+      $('tbody').innerHTML = '';
+      return;
+    }
+    var years = retAge - curAge, bal = startBal, sal = salary,
+        ownTotal = 0, matchTotal = 0, marks = [], running = [];
+    for (var k = 1; k <= years; k++) {
+      var contrib = sal * own / 100;
+      var match = Math.min(contrib, sal * cap) * matchRate;
+      bal = bal * (1 + r) + contrib + match;
+      ownTotal += contrib;
+      matchTotal += match;
+      if (k === 1 || k % 5 === 0 || k === years) marks.push({ k: k, age: curAge + k, bal: bal, own: ownTotal, match: matchTotal });
+      sal *= (1 + g);
+    }
+    var growthAmt = bal - startBal - ownTotal - matchTotal;
+    $('res-total').textContent = money(bal);
+    $('res-sub').textContent = 'at age ' + retAge + ' · ' + years + ' years of saving · ' + money(salary * own / 100) + ' in year one';
+    $('res-own').textContent = money(ownTotal);
+    $('res-match').textContent = money(matchTotal);
+    $('res-growth').textContent = money(growthAmt);
+    $('res-contrib').textContent = money(ownTotal + matchTotal);
+    $('res-first').textContent = money(salary * own / 100) + ' + ' + money(Math.min(salary * own / 100, salary * cap) * matchRate);
+
+    var rows = '';
+    for (var i = 0; i < marks.length; i++) {
+      var m = marks[i];
+      rows += '<tr><td>Age ' + m.age + '</td><td class="num">' + money(m.own) + '</td><td class="num">' + money(m.match) + '</td><td class="num">' + money(m.bal) + '</td></tr>';
+    }
+    tbody.innerHTML = rows;
+  }
+
+  ['salary', 'own', 'match-rate', 'match-cap', 'age', 'ret', 'balance', 'rate', 'growth'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  $('own').addEventListener('input', function () {
+    $('own-val').textContent = this.value;
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

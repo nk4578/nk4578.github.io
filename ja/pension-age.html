@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>老齢年金 繰上げ・繰下げ受給シミュレーター（60〜75歳）| くらしツールハブ</title>
+  <meta name="description" content="受給開始年齢を60〜75歳で選ぶと、繰上げ減額・繰下げ増額後の月額と年額、65歳受給と比べた損益分岐点を計算します。基礎年金・厚生年金の両方に対応。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/pension-age.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/pension-age.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="老齢年金 繰上げ・繰下げ受給シミュレーター | くらしツールハブ">
+  <meta property="og:description" content="60〜75歳の受給開始年齢による増減率・月額・損益分岐点を比較。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/pension-age.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "老齢年金 繰上げ・繰下げ受給シミュレーター",
+  "url": "https://nk4578.github.io/ja/pension-age.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "受給開始年齢60〜75歳による年金の増減率・月額・損益分岐点を比較します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#retirement">年金・老後</a> › 年金の繰上げ・繰下げ</nav>
+      <div class="page-head">
+        <h1>老齢年金 繰上げ・繰下げ受給シミュレーター</h1>
+        <p>年金は65歳で受け取るのが基準ですが、60〜75歳のあいだで開始時期を選べます。早く受け取れば1か月ごとに減り、遅らせれば増えます。受給開始年齢を選ぶと、増減率・月額・年額と、65歳受給と比べた損益分岐点を表示します。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">受給の条件</h2>
+          <div class="field">
+            <label for="age">受給開始年齢</label>
+            <select id="age">
+              <option value="60">60歳（繰上げ・30%減）</option>
+              <option value="61">61歳（24%減）</option>
+              <option value="62">62歳（18%減）</option>
+              <option value="63">63歳（12%減）</option>
+              <option value="64">64歳（6%減）</option>
+              <option value="65" selected>65歳（基準）</option>
+              <option value="66">66歳（+8.4%）</option>
+              <option value="67">67歳（+16.8%）</option>
+              <option value="68">68歳（+25.2%）</option>
+              <option value="69">69歳（+33.6%）</option>
+              <option value="70">70歳（+42%）</option>
+              <option value="71">71歳（+50.4%）</option>
+              <option value="72">72歳（+58.8%）</option>
+              <option value="73">73歳（+67.2%）</option>
+              <option value="74">74歳（+75.6%）</option>
+              <option value="75">75歳（+84%）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="basic">老齢基礎年金（満額・月額）</label>
+            <div class="input-affix"><input type="number" id="basic" value="69308" min="0" step="100" inputmode="decimal"><span class="affix">円 / 月</span></div>
+            <span class="hint">2025年度（令和7年度）の満額は月額69,308円です。ご自身の年金振込通知書の額に置き換えてください。</span>
+          </div>
+          <div class="field">
+            <label for="employee">厚生年金（報酬比例部分・月額）</label>
+            <div class="input-affix"><input type="number" id="employee" value="0" min="0" step="1000" inputmode="decimal"><span class="affix">円 / 月</span></div>
+            <span class="hint">会社員だった方は加算できます。加給年金・振替加算は含みません。</span>
+          </div>
+          <p class="tool-meta">繰上げは1か月あたり0.5%減（最大30%減）、繰下げは1か月あたり0.7%増（75歳まで、最大84%増）。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">受給開始後の月額（目安）</div>
+            <div class="result-main" id="res-monthly">¥0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>65歳受給と比べた増減率</dt><dd id="res-pct">±0%</dd></div>
+              <div><dt>年額</dt><dd id="res-annual">¥0</dd></div>
+              <div><dt>基礎年金部分</dt><dd id="res-basic">¥0</dd></div>
+              <div><dt>厚生年金部分</dt><dd id="res-employee">¥0</dd></div>
+              <div class="total"><dt>65歳受給との損益分岐点</dt><dd id="res-break">65歳（基準）</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">参考のシミュレーションです。実際の年金額は加入期間・報酬・制度改正により異なります。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">受給開始年齢ごとの比較</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>開始年齢</th><th class="num">月額</th><th class="num">増減率</th><th class="num">年額</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="tool-meta">入力した基礎年金・厚生年金の額に対する試算です。物価スライドやマクロ経済スライドは反映していません。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">繰上げ・繰下げのしくみ</h2>
+        <p>
+          老齢基礎年金と老齢厚生年金は、65歳より早く受け取ると1か月あたり0.5%減額され、60歳まで繰り上げると30%減の70%になります。
+          逆に65歳より後に繰り下げると1か月あたり0.7%増え、70歳で42%増、75歳で84%増の184%になります。
+          2022年4月から繰下げの上限が70歳から75歳に延びました。
+        </p>
+        <p>
+          増減率は一生続きます。減額された年金はあとから取り戻せず、増額された年金も受給開始後に元に戻すことはできません
+          （繰下げは65歳到達後なら請求前ならいつでも開始できます）。
+        </p>
+
+        <h3>損益分岐点の読み方</h3>
+        <p>
+          早く受け取ると、少ない額を長く受け取ります。遅く受け取ると、多い額を短く受け取ります。合計が逆転する年齢が「損益分岐点」です。
+          65歳基準で、60歳繰上げなら約77歳、70歳繰下げなら約82歳、75歳繰下げなら約87歳が目安になります。
+          つまり、それ以上長生きすると思うなら繰下げが有利、そうでなければ繰上げも合理的です。
+        </p>
+
+        <h3>見落としやすい注意点</h3>
+        <ul>
+          <li><strong>繰上げると障害年金・遺族年金にも影響します。</strong> 繰上げ受給中は、障害基礎年金の受給が制限される場合があります。</li>
+          <li><strong>加給年金・振替加算は別扱いです。</strong> 繰下げ中は加給年金が支給されず、繰下げた分だけ受け取りが遅れます。</li>
+          <li><strong>税金と社会保険料。</strong> 年金額が増えると、所得税・住民税、国民健康保険料や介護保険料も上がります。手取りの増加は表示額より小さくなります。</li>
+          <li><strong>在職中の繰上げ。</strong> 厚生年金に加入しながら繰上げると、在職老齢年金により一部が支給停止されることがあります。</li>
+          <li><strong>繰下げの請求は65歳以降いつでも。</strong> 70歳まで待つ必要はなく、66歳でも67歳でも請求した時点から増額率が適用されます。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>繰下げは何歳まで待つのが得ですか。</summary>
+          <div class="faq-body"><p>増額率は75歳まで続くため、長生きに備えるなら75歳まで待つほど月額は大きくなります。ただし損益分岐点も後ろにずれ、75歳繰下げでは約87歳になります。健康状態と生活資金に余裕があるかで判断します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>基礎年金だけ繰り下げて、厚生年金は65歳から受け取れますか。</summary>
+          <div class="faq-body"><p>できます。基礎年金と厚生年金は別々に繰上げ・繰下げができ、片方だけ繰り下げることも可能です。この計算機は両方に同じ率を適用しているので、片方だけの場合は金額を分けて計算してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>繰上げしたあとで取り消せますか。</summary>
+          <div class="faq-body"><p>できません。繰上げの請求をすると、その決定は取り消せず、減額率も一生続きます。請求前に、ねんきん定期便や年金事務所で額を確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>表示される額は手取りですか。</summary>
+          <div class="faq-body"><p>いいえ。税や社会保険料を差し引く前の額です。実際の振込額は、所得税・住民税・国民健康保険料・介護保険料などを引いた金額になります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">お金 · 資産形成</span>
+            <h3>複利・老後資産シミュレーター</h3>
+            <p>年金受給までの生活費を、資産でどこまで賄えるかを試算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="furusato-tax.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">税金 · ふるさと納税</span>
+            <h3>ふるさと納税 控除上限額シミュレーター</h3>
+            <p>現役世代のうちに、寄付の上限額を確認しておきましょう。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・年金額は、国税庁・日本年金機構などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  function rateFor(age) {
+    if (age < 65) return 1 - 0.005 * (65 - age) * 12;
+    return 1 + 0.007 * (age - 65) * 12;
+  }
+
+  function calc() {
+    var age = parseInt($('age').value, 10);
+    var basic = num('basic'), employee = num('employee');
+    var total = basic + employee, rt = rateFor(age);
+    var monthly = total * rt, annual = monthly * 12;
+    var pct = (rt - 1) * 100;
+
+    $('res-monthly').textContent = yen(monthly);
+    $('res-annual').textContent = yen(annual);
+    $('res-pct').textContent = age === 65 ? '±0%' : (pct > 0 ? '+' : '−') + Math.abs(pct).toFixed(1) + '%';
+    $('res-basic').textContent = yen(basic * rt);
+    $('res-employee').textContent = yen(employee * rt);
+    $('res-sub').textContent = age + '歳から受給 · 65歳受給の' + (rt * 100).toFixed(1) + '%';
+
+    if (age === 65) {
+      $('res-break').textContent = '65歳（基準）';
+    } else {
+      var t = (rt * age - 65) / (rt - 1);
+      $('res-break').textContent = isFinite(t) ? '約' + t.toFixed(1) + '歳' : '—';
+    }
+
+    var ages = [60, 62, 65, 67, 70, 75], rows = '';
+    for (var i = 0; i < ages.length; i++) {
+      var a = ages[i], r2 = rateFor(a), m2 = total * r2;
+      var mark = a === age ? ' style="background:#eef4ff;font-weight:800"' : '';
+      rows += '<tr><td' + mark + '>' + a + '歳</td><td class="num">' + yen(m2) + '</td><td class="num">' +
+        (r2 >= 1 ? '+' : '−') + Math.abs((r2 - 1) * 100).toFixed(0) + '%</td><td class="num">' + yen(a === 65 ? m2 * 12 : m2 * 12) + '</td></tr>';
+    }
+    $('tbody').innerHTML = rows;
+  }
+
+  $('age').addEventListener('change', calc);
+  $('basic').addEventListener('input', calc);
+  $('employee').addEventListener('input', calc);
+  calc();
+})();
+
+  </script>
+</body>
+</html>

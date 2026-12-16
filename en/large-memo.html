@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Large-Text Notepad &amp; Word/Char Counter | LifeToolHub</title>
+  <meta name="description" content="Count words, characters, sentences, paragraphs and reading time as you type, then view or print your text in large type. Free, private, no sign-up.">
+  <link rel="canonical" href="https://nk4578.github.io/en/large-memo.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/char-counter.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/large-memo.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/large-memo.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/char-counter.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Large-Text Notepad &amp; Word Counter | LifeToolHub">
+  <meta property="og:description" content="Live word and character counts plus a large-type reading view.">
+  <meta property="og:url" content="https://nk4578.github.io/en/large-memo.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Large-Text Notepad and Word Counter",
+  "url": "https://nk4578.github.io/en/large-memo.html",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Word, character, sentence and reading-time counter with a large-type notepad view.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Large-Text Notepad</nav>
+      <div class="page-head">
+        <h1>Large-Text Notepad &amp; Word/Char Counter</h1>
+        <p>Paste a draft, a message or a memo and the counter updates as you type: characters with and without spaces, words, sentences, paragraphs and reading time. Switch the same text into a large-type notepad to read it across a room, show it to someone who needs bigger letters, or print it.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your text</h2>
+          <div class="field">
+            <label for="text">Paste or type here</label>
+            <textarea id="text" placeholder="Type or paste your text. Counts update automatically."></textarea>
+            <span class="hint">Your text never leaves this browser. It is not sent to a server or saved.</span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn" id="copy-btn">Copy all</button>
+            <button type="button" class="btn ghost" id="trim-btn">Tidy spaces &amp; blank lines</button>
+            <button type="button" class="btn ghost" id="clear-btn">Clear</button>
+          </div>
+          <p class="tool-meta" id="copy-msg" aria-live="polite"></p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="panel" style="margin-bottom:16px">
+            <h2 id="result-title">Counts</h2>
+            <div class="stat-grid">
+              <div class="stat"><div class="stat-label">Characters (with spaces)</div><div class="stat-value" id="stat-chars">0</div></div>
+              <div class="stat"><div class="stat-label">Characters (no spaces)</div><div class="stat-value" id="stat-chars-no-space">0</div></div>
+              <div class="stat"><div class="stat-label">Words</div><div class="stat-value" id="stat-words">0</div></div>
+              <div class="stat"><div class="stat-label">Sentences</div><div class="stat-value" id="stat-sentences">0</div></div>
+              <div class="stat"><div class="stat-label">Paragraphs</div><div class="stat-value" id="stat-paragraphs">0</div></div>
+              <div class="stat"><div class="stat-label">Lines</div><div class="stat-value" id="stat-lines">0</div></div>
+              <div class="stat"><div class="stat-label">Reading time</div><div class="stat-value" id="stat-read">0 sec</div></div>
+              <div class="stat"><div class="stat-label">UTF-8 bytes</div><div class="stat-value" id="stat-bytes">0</div></div>
+            </div>
+            <p class="tool-meta" style="margin-top:12px">Reading time assumes 200 words per minute. Sentences are counted by end punctuation, so an unpunctuated list counts as one.</p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="preview-title">
+        <h2 id="preview-title">Large-text notepad</h2>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px">
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="theme-btn" aria-pressed="false">Dark background</button>
+            <button type="button" class="btn ghost" id="full-btn">Full screen</button>
+            <button type="button" class="btn ghost" id="print-btn">Print</button>
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:12px">
+          <label for="font-size">Text size: <span id="font-size-val">40</span>px</label>
+          <input type="range" id="font-size" min="24" max="80" step="2" value="40" style="width:100%;min-height:36px">
+        </div>
+        <div class="big-preview" id="preview" style="font-size:40px" aria-live="polite">Your text appears here in large type.</div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">What each count means</h2>
+        <ul>
+          <li><strong>Characters (with spaces)</strong> — every visible character plus spaces and line breaks. This is the number most forms and post limits use.</li>
+          <li><strong>Characters (no spaces)</strong> — the same text with all whitespace removed.</li>
+          <li><strong>Words</strong> — runs of non-space characters. Hyphenated words count once.</li>
+          <li><strong>Sentences</strong> — counted by periods, question marks and exclamation points.</li>
+          <li><strong>Paragraphs</strong> — blocks separated by a blank line.</li>
+          <li><strong>Reading time</strong> — words divided by 200 per minute, a common average for adult readers.</li>
+          <li><strong>UTF-8 bytes</strong> — the storage size of the text: 1 byte per ASCII character, 2–4 bytes for accented letters, CJK characters and emoji.</li>
+        </ul>
+
+        <h3>Where this is useful</h3>
+        <ul>
+          <li>Checking a college essay, cover letter or personal statement against a character limit.</li>
+          <li>Trimming a post that a platform will cut off, before you publish it.</li>
+          <li>Estimating speaking time for a script — 130–150 words per minute is a natural pace.</li>
+          <li>Showing a phone number, address or medication schedule to someone in type large enough to read from across the room.</li>
+          <li>Printing a reminder in large type and sticking it on the fridge.</li>
+        </ul>
+
+        <h3>Tips for hitting a limit exactly</h3>
+        <ol>
+          <li>Press “Tidy spaces &amp; blank lines” first — double spaces and stray blank lines are often 5–10% of the count.</li>
+          <li>Check whether the limit counts spaces. The gap between the two numbers is often 15–20%.</li>
+          <li>If a byte limit is given (for example 2,000 bytes), use the UTF-8 count rather than the character count.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Is my text uploaded anywhere?</summary>
+          <div class="faq-body"><p>No. Counting and the large-type preview happen entirely in your browser. Nothing is sent to a server, and closing or refreshing the page discards the text.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I print the large-text view?</summary>
+          <div class="faq-body"><p>Yes. Use the Print button or your browser's print command (Ctrl+P / Cmd+P) and choose “Save as PDF” if you want a file. The preview uses the size you selected with the slider.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do emoji count as one character?</summary>
+          <div class="faq-body"><p>The character count treats each visible symbol as one, so an emoji counts as 1 even though it takes 4 bytes in UTF-8. That is why the byte count can be much larger than the character count.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why does a platform show a different character count?</summary>
+          <div class="faq-body"><p>Sites differ on whether line breaks count as one or two characters, whether they count UTF-16 units, and whether they strip spaces first. This tool uses the most common convention: line break = 1 character, spaces included.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Find a bedtime that fits the wake-up time you need.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare benefits at 62, 67 and 70 before you decide.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US');
+  var textEl = $('text'), preview = $('preview');
+  var PLACEHOLDER = 'Your text appears here in large type.';
+
+  function words(str) {
+    var t = str.trim();
+    return t ? t.split(/\s+/).length : 0;
+  }
+  function sentences(str) {
+    var parts = str.split(/[.!?…]+/);
+    var n = 0;
+    for (var i = 0; i < parts.length; i++) if (parts[i].trim()) n++;
+    return n;
+  }
+  function paragraphs(str) {
+    var parts = str.split(/\n\s*\n/);
+    var n = 0;
+    for (var i = 0; i < parts.length; i++) if (parts[i].trim()) n++;
+    return n;
+  }
+  function readingTime(w) {
+    var sec = Math.round(w / 200 * 60);
+    if (sec < 60) return sec + ' sec';
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ' min' + (s ? ' ' + s + ' sec' : '');
+  }
+
+  function recalc() {
+    var str = textEl.value;
+    var chars = Array.from(str).length;
+    var noSpace = Array.from(str.replace(/\s/g, '')).length;
+    var w = words(str);
+    $('stat-chars').textContent = nf.format(chars);
+    $('stat-chars-no-space').textContent = nf.format(noSpace);
+    $('stat-words').textContent = nf.format(w);
+    $('stat-sentences').textContent = nf.format(sentences(str));
+    $('stat-paragraphs').textContent = nf.format(paragraphs(str));
+    $('stat-lines').textContent = nf.format(str.length ? str.split(/\r\n|\r|\n/).length : 0);
+    $('stat-read').textContent = w ? readingTime(w) : '0 sec';
+    $('stat-bytes').textContent = nf.format(typeof TextEncoder !== 'undefined' ? new TextEncoder().encode(str).length : chars);
+    preview.textContent = str.length ? str : PLACEHOLDER;
+    preview.style.opacity = str.length ? '1' : '.55';
+  }
+
+  textEl.addEventListener('input', recalc);
+
+  $('font-size').addEventListener('input', function () {
+    $('font-size-val').textContent = this.value;
+    preview.style.fontSize = this.value + 'px';
+  });
+
+  $('theme-btn').addEventListener('click', function () {
+    var dark = preview.classList.toggle('dark');
+    this.textContent = dark ? 'Light background' : 'Dark background';
+    this.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  });
+
+  $('full-btn').addEventListener('click', function () {
+    if (!document.fullscreenElement) {
+      if (preview.requestFullscreen) preview.requestFullscreen();
+      else if (preview.webkitRequestFullscreen) preview.webkitRequestFullscreen();
+    } else if (document.exitFullscreen) { document.exitFullscreen(); }
+  });
+
+  $('print-btn').addEventListener('click', function () {
+    if (!textEl.value) { $('copy-msg').textContent = 'Add some text first.'; return; }
+    window.print();
+  });
+
+  $('copy-btn').addEventListener('click', function () {
+    var msg = $('copy-msg'), text = textEl.value;
+    if (!text) { msg.textContent = 'There is nothing to copy yet.'; return; }
+    function done() { msg.textContent = 'Copied to the clipboard.'; setTimeout(function () { msg.textContent = ''; }, 2500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      textEl.select();
+      try { document.execCommand('copy'); done(); }
+      catch (e) { msg.textContent = 'Copy failed. Select the text and copy it manually.'; }
+    }
+  });
+
+  $('trim-btn').addEventListener('click', function () {
+    var lines = textEl.value.split(/\r\n|\r|\n/).map(function (l) {
+      return l.replace(/[ \t]+$/g, '').replace(/^[ \t]+/g, '').replace(/[ \t]{2,}/g, ' ');
+    }).filter(function (l) { return l.trim().length > 0; });
+    textEl.value = lines.join('\n');
+    recalc();
+  });
+
+  $('clear-btn').addEventListener('click', function () {
+    textEl.value = '';
+    $('copy-msg').textContent = '';
+    recalc();
+    textEl.focus();
+  });
+
+  recalc();
+})();
+
+  </script>
+</body>
+</html>

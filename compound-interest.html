@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>복리·은퇴자산 계산기 (원 단위 적립식) | 생활툴허브</title>
+  <meta name="description" content="초기 투자금·매월 적립액·연 수익률·기간을 넣으면 최종 자산과 원금, 이자를 나눠서 보여 주는 무료 복리 계산기. 적립식·거치식 모두 계산되고 입력값은 브라우저에서만 처리됩니다.">
+  <link rel="canonical" href="https://nk4578.github.io/compound-interest.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/compound-interest.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/compound-interest.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/compound-interest.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/compound-interest.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="복리·은퇴자산 계산기 | 생활툴허브">
+  <meta property="og:description" content="매달 모은 돈이 복리로 얼마가 되는지 원 단위로 계산합니다.">
+  <meta property="og:url" content="https://nk4578.github.io/compound-interest.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "복리·은퇴자산 계산기",
+  "url": "https://nk4578.github.io/compound-interest.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "초기 투자금과 매월 적립액, 연 수익률, 기간으로 최종 자산과 원금·이자를 계산합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#tax-finance">세금·금융</a> › 복리 계산기</nav>
+      <div class="page-head">
+        <h1>복리·은퇴자산 계산기</h1>
+        <p>초기 투자금과 매월 적립액, 연 수익률, 기간을 입력하면 최종 자산과 원금 합계, 이자를 나눠서 보여 드립니다. 적립식으로 매달 꾸준히 모으는 경우와 목돈만 굴리는 경우를 모두 계산할 수 있습니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">조건 입력</h2>
+          <div class="field">
+            <label for="initial">초기 투자금</label>
+            <div class="input-affix"><input type="number" id="initial" value="10000000" min="0" step="100000" inputmode="decimal"><span class="affix">원</span></div>
+          </div>
+          <div class="field">
+            <label for="monthly">매월 적립액</label>
+            <div class="input-affix"><input type="number" id="monthly" value="300000" min="0" step="10000" inputmode="decimal"><span class="affix">원</span></div>
+            <span class="hint">매월 말에 적립한다고 가정합니다.</span>
+          </div>
+          <div class="field">
+            <label for="rate">연 수익률</label>
+            <div class="input-affix"><input type="number" id="rate" value="5" min="0" max="30" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">예금·채권은 3~4%, 주식형 펀드는 장기 5~7%를 가정하기도 합니다. 수익률은 보장되지 않습니다.</span>
+          </div>
+          <div class="field">
+            <label for="years">적립 기간</label>
+            <div class="input-affix"><input type="number" id="years" value="20" min="1" max="60" step="1" inputmode="numeric"><span class="affix">년</span></div>
+          </div>
+          <p class="tool-meta">세금, 수수료, 물가상승률은 반영하지 않습니다. 참고용 시뮬레이션입니다.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">기간 종료 시 예상 자산</div>
+            <div class="result-main" id="res-total">0원</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>원금 합계 (초기 투자금 + 적립액)</dt><dd id="res-principal">0원</dd></div>
+              <div><dt>적립액 합계</dt><dd id="res-monthly-sum">0원</dd></div>
+              <div class="minus"><dt>이자 (복리 수익)</dt><dd id="res-gain">0원</dd></div>
+              <div><dt>원금 대비 수익률</dt><dd id="res-yield">0%</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">참고용 시뮬레이션이며 실제 세금·수수료·수익률과 차이가 있을 수 있습니다.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">연도별 자산 추이</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>기간</th><th class="num">원금</th><th class="num">이자</th><th class="num">자산 잔액</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">복리는 이렇게 계산합니다</h2>
+        <p>한 달마다 잔액이 연 수익률의 12분의 1만큼 늘고, 그다음에 적립액이 더해집니다. 월 이자율을 <em>i</em>, 개월 수를 <em>n</em>이라고 하면</p>
+        <ul>
+          <li><strong>초기 투자금</strong>: 초기 투자금 × (1 + <em>i</em>)<sup>n</sup></li>
+          <li><strong>매월 적립액</strong>: 적립액 × ((1 + <em>i</em>)<sup>n</sup> − 1) ÷ <em>i</em></li>
+          <li><strong>이자</strong>: 최종 자산 − 원금 합계</li>
+        </ul>
+        <p>
+          복리가 무섭게 느껴지는 이유는 이자에 다시 이자가 붙기 때문입니다. 연 5%면 약 14년, 연 7%면 약 10년마다 원금이 두 배가 됩니다(72의 법칙).
+          앞부분에서 붙은 이자가 뒤로 갈수록 커지므로, 20년 그래프는 직선이 아니라 점점 가팔라지는 곡선이 됩니다.
+        </p>
+
+        <h3>이 숫자에 빠진 것</h3>
+        <ul>
+          <li><strong>세금</strong>: 일반 계좌라면 이자·배당·매매차익에 15.4%(지방세 포함)가 붙습니다. ISA·연금저축·IRP는 과세가 미뤄지거나 감면됩니다.</li>
+          <li><strong>수수료</strong>: 펀드 보수 연 1%는 20년 수익의 20% 가까이를 가져갑니다. 수수료는 수익률만큼 확실하게 작용합니다.</li>
+          <li><strong>물가상승률</strong>: 연 2% 물가상승이면 20년 뒤 1억 원의 구매력은 약 6,700만 원입니다.</li>
+          <li><strong>변동성</strong>: 평균 5%라도 해마다 다르고, 마이너스인 해도 있습니다. 은퇴 직전 하락은 결과를 크게 바꿉니다.</li>
+        </ul>
+
+        <h3>은퇴 준비에 쓸 때</h3>
+        <ol>
+          <li>지금 적립액 그대로 먼저 계산해 보세요. 목표 금액과 얼마나 차이 나는지 확인하는 것이 출발점입니다.</li>
+          <li>적립액을 월 10만 원 늘렸을 때와 수익률을 1%p 올렸을 때를 비교해 보세요. 앞의 것이 통제 가능합니다.</li>
+          <li>수익률은 보수적으로(3~5%) 넣고, 그 금액으로 생활이 가능한지 확인하세요.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>수익률은 몇 %로 넣어야 하나요?</summary>
+          <div class="faq-body"><p>정답은 없지만, 장기·분산·저비용 투자를 전제로 연 4~6%를 많이 씁니다. 원금 손실 가능성을 감수할 수 없다면 3% 안팎으로 잡으세요. 10% 이상을 전제로 세운 계획은 위험합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>목돈만 넣고 굴리는 경우도 계산되나요?</summary>
+          <div class="faq-body"><p>됩니다. 매월 적립액을 0으로 두면 초기 투자금만으로 계산됩니다. 반대로 초기 투자금을 0으로 두면 적립식만 계산됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>연금저축·IRP도 같은 방식인가요?</summary>
+          <div class="faq-body"><p>운용 수익은 같은 방식으로 붙지만, 세액공제와 과세이연, 55세 이후 연금 수령 조건이 따로 있습니다. 이 계산기는 세제 혜택을 반영하지 않습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 금액이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 모두 브라우저 안에서 계산되며 서버로 전송되거나 저장되지 않습니다. 새로 고치면 초기값으로 돌아갑니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>매달 실제로 들어오는 금액을 확인하고 적립 계획을 세워 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="basic-pension.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">복지 · 기초연금</span>
+            <h3>기초연금 수급 모의계산기</h3>
+            <p>은퇴 후 공적 연금으로 받을 수 있는 금액을 함께 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·연금·수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ko-KR');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function won(v) { return nf.format(Math.round(v)) + '원'; }
+  var tbody = $('tbody');
+
+  function calc() {
+    var P = num('initial'), m = num('monthly'), ratePct = num('rate'), r = ratePct / 100;
+    var y = Math.min(60, Math.max(0, Math.round(num('years'))));
+    var i = r / 12, N = y * 12;
+    var fvP = P * Math.pow(1 + i, N);
+    var fvM = i > 0 ? m * (Math.pow(1 + i, N) - 1) / i : m * N;
+    var total = fvP + fvM, principal = P + m * N, gain = total - principal;
+
+    $('res-total').textContent = won(total);
+    $('res-principal').textContent = won(principal);
+    $('res-monthly-sum').textContent = won(m * N);
+    $('res-gain').textContent = won(gain);
+    $('res-yield').textContent = principal > 0 ? (gain / principal * 100).toFixed(1) + '%' : '0%';
+    $('res-sub').textContent = y + '년 · 연 ' + ratePct.toFixed(1) + '% · 월 복리 기준';
+
+    var marks = [];
+    if (y <= 10) { for (var k = 1; k <= y; k++) marks.push(k); }
+    else { marks.push(1); for (var k2 = 5; k2 <= y; k2 += 5) marks.push(k2); if (marks[marks.length - 1] !== y) marks.push(y); }
+
+    var rows = '';
+    for (var idx = 0; idx < marks.length; idx++) {
+      var kk = marks[idx], n = kk * 12;
+      var a = P * Math.pow(1 + i, n);
+      var b = i > 0 ? m * (Math.pow(1 + i, n) - 1) / i : m * n;
+      var bal = a + b, paid = P + m * n;
+      rows += '<tr><td>' + kk + '년차</td><td class="num">' + won(paid) + '</td><td class="num">' + won(bal - paid) + '</td><td class="num">' + won(bal) + '</td></tr>';
+    }
+    tbody.innerHTML = rows || '<tr><td colspan="4">기간을 1년 이상으로 입력하면 연도별 표가 표시됩니다.</td></tr>';
+  }
+
+  ['initial', 'monthly', 'rate', 'years'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>
