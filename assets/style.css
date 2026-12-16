@@ -367,3 +367,10 @@ input[type="range"] { accent-color: var(--primary); }
 
 /* ---------- Japanese line breaking ---------- */
 html[lang="ja"] body { word-break: normal; overflow-wrap: break-word; line-break: strict; }
+
+/* Mobile header: brand and language switch share the first row */
+@media (max-width: 720px) {
+  .header-inner .brand { order: 1; }
+  .header-inner .lang-switch { order: 2; }
+  .header-inner .site-nav { order: 3; }
+}
