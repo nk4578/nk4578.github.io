@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027년 자동차세 연납 할인 계산기 (1월 4.58% 공제) | 생활툴허브</title>
+  <meta name="description" content="배기량·차령만 넣으면 2027년 자동차세 연세액과 1월 연납 공제율 4.58%(334/365×5%) 적용 절감액을 바로 계산합니다. 전기·수소차 정액세, 차령 3년 이상 최대 50% 경감 반영.">
+  <link rel="canonical" href="https://nk4578.github.io/car-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="2027년 자동차세 연납 할인 계산기 | 생활툴허브">
+  <meta property="og:description" content="2027년 자동차세 연세액과 1월 연납(4.58% 공제) 절감액을 10초 만에 계산해 보세요.">
+  <meta property="og:url" content="https://nk4578.github.io/car-tax.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "2027년 자동차세 연납 할인 계산기",
+    "url": "https://nk4578.github.io/car-tax.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "inLanguage": "ko-KR",
+    "description": "배기량·차령·전기차 여부로 2027년 자동차세 연세액과 1월 연납 공제액을 계산하는 무료 도구"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">홈</a> › <a href="index.html#tax-finance">세금·금융 계산기</a> › 자동차세 연납 할인 계산기
+      </nav>
+      <div class="page-head">
+        <h1>2027년 자동차세 연납 할인 계산기</h1>
+        <p>배기량과 차령을 넣고, 연납 신청 시기(보통 1월 16~31일)를 고르면 2027년 자동차세 연세액과 연납 공제액, 실제 납부할 금액을 바로 계산해 드립니다. 전기차·수소차의 정액 자동차세도 지원합니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <!-- 입력 -->
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">차량 정보 입력</h2>
+
+          <div class="field">
+            <span class="label" id="cartype-label">차종</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="cartype-label">
+              <input type="radio" name="cartype" id="type-ice" value="ice" checked>
+              <label for="type-ice">내연기관 승용차</label>
+              <input type="radio" name="cartype" id="type-ev" value="ev">
+              <label for="type-ev">전기·수소차</label>
+            </div>
+            <span class="hint">자가용(비영업용) 승용차 기준입니다. 하이브리드는 배기량 기준 내연기관으로 계산합니다.</span>
+          </div>
+
+          <div class="field" id="cc-field">
+            <label for="cc">배기량 (cc)</label>
+            <div class="input-affix">
+              <input type="number" id="cc" inputmode="numeric" min="0" max="10000" step="1" value="1998">
+              <span class="affix">cc</span>
+            </div>
+            <span class="hint" id="cc-rate-hint">현재 구간: 1,600cc 초과 → cc당 200원 (비영업용 승용차)</span>
+            <div class="chips" aria-label="배기량 빠른 선택">
+              <button type="button" class="chip" data-cc="998">경차 998cc</button>
+              <button type="button" class="chip" data-cc="1598">준중형 1,598cc</button>
+              <button type="button" class="chip" data-cc="1998">중형 1,998cc</button>
+              <button type="button" class="chip" data-cc="2497">대형 2,497cc</button>
+            </div>
+          </div>
+
+          <div class="field" id="age-field">
+            <label for="age">차령 (년)</label>
+            <div class="input-affix">
+              <input type="number" id="age" inputmode="numeric" min="0" max="40" step="1" value="3">
+              <span class="affix">년</span>
+            </div>
+            <span class="hint">2027년 기준 차령 = 2027 − 최초 등록 연도 + 1. 3년 이상부터 매년 5%씩, 12년 이상은 최대 50% 경감됩니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="month">연납 신청 시기</label>
+            <select id="month">
+              <option value="1" selected>1월 (1.16~31) · 공제율 약 4.58%</option>
+              <option value="3">3월 (3.16~31) · 공제율 약 3.77%</option>
+              <option value="6">6월 (6.16~30) · 공제율 약 2.52%</option>
+              <option value="9">9월 (9.16~30) · 공제율 약 1.26%</option>
+            </select>
+            <span class="hint">연납 공제는 남은 기간에 대해 연 5% 이자율을 일할 계산합니다(2026년 개정 지방세법 시행령). 1월이 가장 유리합니다.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="reset-btn">기본값으로 초기화</button>
+          </div>
+        </section>
+
+        <!-- 결과 -->
+        <aside class="result" aria-live="polite" aria-labelledby="result-title">
+          <div class="result-label" id="result-title">2027년 자동차세 연납 시 최종 납부액</div>
+          <div class="result-main" id="res-pay">–</div>
+          <div class="result-sub" id="res-sub">–</div>
+
+          <dl class="rows" id="res-rows">
+            <div><dt>자동차세 본세 (경감 전)</dt><dd id="row-base">–</dd></div>
+            <div class="minus"><dt>차령 경감</dt><dd id="row-relief">–</dd></div>
+            <div><dt>지방교육세 (본세의 30%)</dt><dd id="row-edu">–</dd></div>
+            <div class="total"><dt>연세액 합계 (정기 납부 시)</dt><dd id="row-annual">–</dd></div>
+            <div class="minus"><dt>연납 공제액 <span class="sub-note" id="row-disc-rate"></span></dt><dd id="row-discount">–</dd></div>
+            <div class="total"><dt>연납 시 납부액</dt><dd id="row-pay">–</dd></div>
+          </dl>
+
+          <p class="callout" id="res-callout">차령 3년 이상이면 매년 5%씩 경감되어 최대 50%까지 자동차세가 줄어듭니다.</p>
+          <p class="tool-meta">기준: 지방세법 제127조·제128조, 같은 법 시행령 제122조·제125조 (2026년 12월 확인). 10원 단위 절사·지자체 조례(표준세율 ±50%)에 따라 실제 고지서와 10원~수% 차이가 날 수 있습니다. 정확한 세액은 위택스에서 차량번호로 확인하세요.</p>
+        </aside>
+      </div>
+
+      <!-- 계산 기준 안내 -->
+      <section class="section" aria-labelledby="guide-title">
+        <h2 id="guide-title">자동차세 연납 할인, 이렇게 계산합니다</h2>
+        <p>
+          자동차세는 6월(제1기분)과 12월(제2기분)에 두 번 나누어 고지되는 지방세입니다. 미리 한꺼번에 내면
+          남은 기간에 해당하는 세액에 연 5% 이자율을 일할 적용해 공제해 주는데, 이것이 <strong>자동차세 연납</strong>입니다.
+          2026년부터는 공제율이 날짜에 비례해 계산되도록 개정되어, 1월에 연납하면 2월 1일부터 12월 31일까지 334일분에
+          대해 <strong>연세액 × 334/365 × 5% ≈ 4.58%</strong>를 공제받습니다.
+        </p>
+
+        <h3>1. 자동차세 본세 = 배기량 × cc당 세액</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>배기량</th><th class="num">비영업용 승용차 cc당 세액</th><th>비고</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1,000cc 이하</td><td class="num">80원</td><td>경차 등</td></tr>
+              <tr><td>1,000cc 초과 ~ 1,600cc 이하</td><td class="num">140원</td><td>준중형</td></tr>
+              <tr><td>1,600cc 초과</td><td class="num">200원</td><td>중형·대형 (전체 배기량에 적용)</td></tr>
+              <tr><td>전기차·수소차 등</td><td class="num">연 100,000원 정액</td><td>차령 경감 없음 · 지방교육세 30,000원 별도</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2. 지방교육세 = 자동차세의 30%</h3>
+        <p>비영업용 승용차에는 자동차세액의 30%가 지방교육세로 함께 붙습니다. 따라서 실제 연세액은 <strong>자동차세 × 1.3</strong>입니다(차령 경감 후 세액 기준).</p>
+
+        <h3>3. 차령 경감 = 3년 이상부터 매년 5%, 최대 50%</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>차령</th><th class="num">경감률</th><th>차령</th><th class="num">경감률</th></tr></thead>
+            <tbody>
+              <tr><td>2년 이하</td><td class="num">0%</td><td>8년</td><td class="num">30%</td></tr>
+              <tr><td>3년</td><td class="num">5%</td><td>9년</td><td class="num">35%</td></tr>
+              <tr><td>4년</td><td class="num">10%</td><td>10년</td><td class="num">40%</td></tr>
+              <tr><td>5년</td><td class="num">15%</td><td>11년</td><td class="num">45%</td></tr>
+              <tr><td>6년</td><td class="num">20%</td><td>12년 이상</td><td class="num">50%</td></tr>
+              <tr><td>7년</td><td class="num">25%</td><td>—</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>차령은 「과세연도 − 차령기산일이 속한 연도 + 1」로 셉니다. 예를 들어 2025년에 처음 등록한 차의 2027년 차령은 3년이 되어 5%가 경감됩니다. 정액세가 적용되는 전기·수소차에는 차령 경감이 적용되지 않습니다.</p>
+
+        <h3>4. 연납 시기별 공제율 (2027년 평년 365일 기준)</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>신고·납부 기간</th><th>공제 대상 기간</th><th class="num">연세액 대비 공제율</th></tr></thead>
+            <tbody>
+              <tr><td>1월 16~31일</td><td>2월 1일 ~ 12월 31일 (334일)</td><td class="num">약 4.58%</td></tr>
+              <tr><td>3월 16~31일</td><td>4월 1일 ~ 12월 31일 (275일)</td><td class="num">약 3.77%</td></tr>
+              <tr><td>6월 16~30일</td><td>제2기분 (184일)</td><td class="num">약 2.52%</td></tr>
+              <tr><td>9월 16~30일</td><td>10월 1일 ~ 12월 31일 (92일)</td><td class="num">약 1.26%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>공제율은 모두 「연세액 × 남은 일수 ÷ 365 × 5%」로 계산됩니다. 1월 연납이 가장 유리하며, 연납은 자동이체로 자동 처리되지 않으므로 위택스(서울은 ETAX)나 관할 구청·주민센터에서 직접 신청해야 합니다.</p>
+
+        <h3>계산 예시</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>차량</th><th class="num">연세액 (정기 납부)</th><th class="num">1월 연납 공제액</th><th class="num">1월 연납 납부액</th></tr></thead>
+            <tbody>
+              <tr><td>경차 998cc (2년 이하)</td><td class="num">103,790원</td><td class="num">약 4,740원</td><td class="num">약 99,040원</td></tr>
+              <tr><td>준중형 1,598cc (2년 이하)</td><td class="num">290,830원</td><td class="num">약 13,300원</td><td class="num">약 277,530원</td></tr>
+              <tr><td>중형 1,999cc (2년 이하)</td><td class="num">519,740원</td><td class="num">약 23,780원</td><td class="num">약 495,960원</td></tr>
+              <tr><td>전기차 (정액 13만원)</td><td class="num">130,000원</td><td class="num">약 5,940원</td><td class="num">약 124,050원</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+
+        <details class="faq">
+          <summary>1월 연납 공제율은 왜 5%가 아니라 4.58%인가요?</summary>
+          <div class="faq-body"><p>법에 정한 이자율은 연 5%이지만, 1월에 내는 세금은 이미 지나간 1월분을 제외한 2월~12월(334일분)에만 적용되기 때문입니다. 연세액 × 334÷365 × 5% ≈ 4.58%가 실제 할인율입니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>전기차도 자동차세 연납 할인을 받을 수 있나요?</summary>
+          <div class="faq-body"><p>네. 비영업용 전기·수소 승용차는 배기량과 관계없이 자동차세 10만 원 + 지방교육세 3만 원 = 연 13만 원이 부과되고, 1월 연납 시 같은 4.58%가 공제됩니다. 다만 차령 경감은 적용되지 않습니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>작년에 연납했는데 올해도 신청해야 하나요?</summary>
+          <div class="faq-body"><p>네. 연납한 적이 있으면 지자체가 1월에 연세액 납부서를 보내 주기도 하지만, 납부는 본인이 직접 해야 합니다. 자동이체로는 연납이 처리되지 않으니 납부 기간(통상 1월 16~31일) 안에 위택스·ETAX·STAX 등으로 내면 됩니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>경차처럼 연세액이 10만 원 이하인 차는 어떻게 되나요?</summary>
+          <div class="faq-body"><p>연세액이 10만 원 이하인 차는 6월 제1기분에 1년 치가 한꺼번에 부과될 수 있고, 이 경우 연납은 1월과 3월에만 신청할 수 있습니다. 정확한 대상 여부는 지자체 안내를 확인해 주세요.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>계산 결과와 실제 고지서 금액이 다를 수 있나요?</summary>
+          <div class="faq-body"><p>지자체는 조례로 표준세율의 50% 범위에서 세율을 조정할 수 있고, 10원 미만 절사나 반기별 일할 계산 방식에 따라 10원~수% 차이가 날 수 있습니다. 정확한 세액은 위택스(또는 서울 ETAX)에서 차량번호로 조회하는 것이 가장 정확합니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>중고차를 샀는데 차령은 어떻게 세나요?</summary>
+          <div class="faq-body"><p>차령은 소유 기간이 아니라 최초 등록일부터 셉니다. 「2027 − 최초 등록 연도 + 1」로 계산하되, 최초 등록일이 7~12월이면 상반기(제1기분)에는 1년을 더하지 않아 반기마다 차령이 다를 수 있습니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>4대보험료와 소득세를 뺀 월 실수령액을 계산해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="basic-pension.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">복지 · 기초연금</span>
+            <h3>기초연금 수급 모의계산기</h3>
+            <p>부모님·본인의 기초연금 수급 가능성을 간단히 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>세금·금융 계산기, 시니어·복지 진단, 일상 유틸리티를 한 곳에 모은 무료 한국어 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·급여·복지 수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var nf = new Intl.NumberFormat('ko-KR');
+    function won(n) { return nf.format(Math.round(n)) + '원'; }
+    function floor10(n) { return Math.floor(n / 10) * 10; }
+    function num(v) { var n = parseFloat(v); return isFinite(n) && n > 0 ? n : 0; }
+
+    var ccInput = $('cc'), ageInput = $('age'), monthSel = $('month');
+    var ccField = $('cc-field'), ageField = $('age-field'), ccRateHint = $('cc-rate-hint');
+    var radios = document.querySelectorAll('input[name="cartype"]');
+    var DAYS = { 1: 334, 3: 275, 6: 184, 9: 92 };
+    var rateLabel = { 1: '약 4.58%', 3: '약 3.77%', 6: '약 2.52%', 9: '약 1.26%' };
+
+    function carType() {
+      for (var i = 0; i < radios.length; i++) if (radios[i].checked) return radios[i].value;
+      return 'ice';
+    }
+
+    function recalc() {
+      var type = carType();
+      var isEv = (type === 'ev');
+      ccField.classList.toggle('hidden', isEv);
+      ageField.classList.toggle('hidden', isEv);
+
+      var cc = Math.floor(num(ccInput.value));
+      var age = Math.floor(num(ageInput.value));
+      var month = monthSel.value;
+
+      var base, rate;
+      if (isEv) {
+        base = 100000;
+        rate = 0;
+      } else {
+        if (cc <= 0) {
+          $('res-pay').textContent = '배기량 입력';
+          $('res-sub').textContent = '배기량(cc)을 1 이상 입력해 주세요.';
+          ['row-base','row-relief','row-edu','row-annual','row-discount','row-pay'].forEach(function (id) { $(id).textContent = '–'; });
+          $('row-disc-rate').textContent = '';
+          return;
+        }
+        rate = cc <= 1000 ? 80 : (cc <= 1600 ? 140 : 200);
+        base = cc * rate;
+        ccRateHint.textContent = cc <= 1000
+          ? '현재 구간: 1,000cc 이하 → cc당 80원 (비영업용 승용차)'
+          : (cc <= 1600 ? '현재 구간: 1,000cc 초과 ~ 1,600cc 이하 → cc당 140원 (비영업용 승용차)'
+                       : '현재 구간: 1,600cc 초과 → cc당 200원 (비영업용 승용차)');
+      }
+
+      var reliefRate = 0;
+      if (!isEv && age >= 3) {
+        reliefRate = Math.min(0.05 * (Math.min(age, 12) - 2), 0.5);
+        if (reliefRate < 0) reliefRate = 0;
+      }
+
+      var autoTax = base * (1 - reliefRate);
+      var eduTax = autoTax * 0.3;
+      var annual = autoTax + eduTax;
+
+      var days = DAYS[month];
+      var discount = annual * days / 365 * 0.05;
+      var annualR = floor10(annual);
+      var discountR = floor10(discount);
+      var pay = floor10(annualR - discountR);
+
+      $('row-base').textContent = isEv ? won(base) + ' (정액)' : won(base);
+      $('row-relief').textContent = reliefRate > 0
+        ? '−' + won(base * reliefRate) + ' (' + Math.round(reliefRate * 100) + '%)'
+        : (isEv ? '해당 없음 (전기·수소차)' : '해당 없음 (차령 2년 이하)');
+      $('row-edu').textContent = won(eduTax);
+      $('row-annual').textContent = won(annualR);
+      $('row-disc-rate').textContent = month + '월 연납 · 연세액의 ' + rateLabel[month] + ' (' + days + '/365×5%)';
+      $('row-discount').textContent = '−' + won(discountR);
+      $('row-pay').textContent = won(pay);
+
+      $('res-pay').textContent = won(pay);
+      $('res-sub').textContent = '연세액 ' + won(annualR) + ' · 연납으로 ' + won(discountR) + ' 절약';
+
+      var callout = $('res-callout');
+      if (isEv) {
+        callout.textContent = '전기·수소 승용차는 배기량과 관계없이 연 13만 원(자동차세 10만 원 + 지방교육세 3만 원) 정액이며 차령 경감은 적용되지 않습니다.';
+      } else if (age >= 12) {
+        callout.textContent = '차령 12년 이상으로 최대 경감률 50%가 적용되었습니다.';
+      } else if (age >= 3) {
+        callout.textContent = '차령 ' + age + '년 → ' + Math.round(reliefRate * 100) + '% 경감 적용. ' + (12 - Math.min(age, 12) === 0 ? '' : '앞으로 매년 5%씩 더 경감됩니다.');
+      } else {
+        callout.textContent = '차령 2년 이하(3년 미만)는 차령 경감이 없습니다. 3년이 되는 해부터 매년 5%씩 경감됩니다.';
+      }
+    }
+
+    // 이벤트
+    radios.forEach(function (r) { r.addEventListener('change', function () {
+      if (carType() === 'ev') { monthSel.value = '1'; }
+      recalc();
+    }); });
+    [ccInput, ageInput].forEach(function (el) { el.addEventListener('input', recalc); });
+    monthSel.addEventListener('change', recalc);
+    document.querySelectorAll('.chip[data-cc]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        ccInput.value = btn.getAttribute('data-cc');
+        recalc();
+      });
+    });
+    $('reset-btn').addEventListener('click', function () {
+      document.getElementById('type-ice').checked = true;
+      ccInput.value = 1998;
+      ageInput.value = 3;
+      monthSel.value = '1';
+      recalc();
+    });
+
+    recalc();
+  })();
+  </script>
+</body>
+</html>

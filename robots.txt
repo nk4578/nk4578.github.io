@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nk4578.github.io/sitemap.xml

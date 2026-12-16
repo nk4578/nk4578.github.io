@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>기초연금 수급 모의계산기 (2026년 기준) | 생활툴허브</title>
+  <meta name="description" content="만 65세 이상 단독·부부 가구의 월 근로소득, 기타소득, 일반·금융재산, 부채를 간단히 입력하면 소득인정액을 계산해 2026년 기초연금 선정기준액(단독 247만원·부부 395.2만원)과 비교하고 예상 수급 가능성을 안내합니다.">
+  <link rel="canonical" href="https://nk4578.github.io/basic-pension.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="기초연금 수급 모의계산기 | 생활툴허브">
+  <meta property="og:description" content="소득인정액을 계산해 기초연금 수급 가능성과 예상 지급액을 간단히 확인해 보세요.">
+  <meta property="og:url" content="https://nk4578.github.io/basic-pension.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "기초연금 수급 모의계산기",
+    "url": "https://nk4578.github.io/basic-pension.html",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "All",
+    "inLanguage": "ko-KR",
+    "description": "소득인정액을 계산해 기초연금 수급 가능성을 확인하는 무료 모의계산기"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="index.html">홈</a> › <a href="index.html#senior-welfare">시니어·복지 진단</a> › 기초연금 수급 모의계산기
+      </nav>
+      <div class="page-head">
+        <h1>기초연금 수급 모의계산기</h1>
+        <p>만 65세 이상 부모님이나 본인이 기초연금을 받을 수 있을지, 월 소득인정액이 2026년 선정기준액(단독 247만원·부부 395만 2천원) 이하인지 간단히 확인해 보세요. 근로소득·기타소득·재산·부채를 입력하면 소득인정액과 예상 지급액을 바로 계산해 드립니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <!-- 입력 -->
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">가구 정보 입력</h2>
+
+          <div class="field">
+            <span class="label" id="age-label">나이</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="age-label">
+              <input type="radio" name="age" id="age-over" value="over" checked>
+              <label for="age-over">만 65세 이상</label>
+              <input type="radio" name="age" id="age-under" value="under">
+              <label for="age-under">만 65세 미만</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="label" id="house-label">가구 유형</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="house-label">
+              <input type="radio" name="house" id="house-single" value="single" checked>
+              <label for="house-single">단독 가구</label>
+              <input type="radio" name="house" id="house-couple" value="couple">
+              <label for="house-couple">부부 가구</label>
+            </div>
+            <span class="hint">부부 가구는 두 사람의 소득·재산을 합산해서 입력합니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="region">거주 지역 (기본재산액 공제)</label>
+            <select id="region">
+              <option value="metro" selected>대도시 — 특별시·광역시의 구, 특례시 (1억 3,500만원)</option>
+              <option value="city">중소도시 — 도·특별자치도의 시, 세종시 (8,500만원)</option>
+              <option value="rural">농어촌 — 도·특별자치도의 군 (7,250만원)</option>
+            </select>
+            <span class="hint">예: 인천광역시 부평구는 대도시, 경기 성남시는 중소도시, 강원 영월군은 농어촌입니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="work">월 근로소득 (만원)</label>
+            <div class="input-affix">
+              <input type="number" id="work" inputmode="numeric" min="0" max="2000" step="10" value="100">
+              <span class="affix">만원</span>
+            </div>
+            <span class="hint">세전 월급여 기준. 월 116만원까지 기본공제 후 남은 금액의 30%를 추가 공제합니다.</span>
+          </div>
+
+          <div class="field hidden" id="earners-field">
+            <label for="earners">근로소득이 있는 배우자 수</label>
+            <select id="earners">
+              <option value="1" selected>1명 (한 사람만 근로소득)</option>
+              <option value="2">2명 (부부 모두 근로소득)</option>
+            </select>
+            <span class="hint">근로소득 공제(116만원)는 근로소득이 있는 사람마다 각각 적용됩니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="other">월 기타소득 (만원)</label>
+            <div class="input-affix">
+              <input type="number" id="other" inputmode="numeric" min="0" max="2000" step="10" value="30">
+              <span class="affix">만원</span>
+            </div>
+            <span class="hint">국민연금·사업소득·임대소득·이자소득 등 근로소득을 제외한 월 소득 합계입니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="gen">일반재산 (만원)</label>
+            <div class="input-affix">
+              <input type="number" id="gen" inputmode="numeric" min="0" max="1000000" step="100" value="10000">
+              <span class="affix">만원</span>
+            </div>
+            <span class="hint">집·토지의 시가표준액(공시가격), 전월세 보증금, 자동차 등. 1억원 = 10,000 입력.</span>
+          </div>
+
+          <div class="field">
+            <label for="fin">금융재산 (만원)</label>
+            <div class="input-affix">
+              <input type="number" id="fin" inputmode="numeric" min="0" max="1000000" step="100" value="3000">
+              <span class="affix">만원</span>
+            </div>
+            <span class="hint">예금·적금·주식·보험 해약환급금 등. 2,000만원까지 공제됩니다. 3,000만원 = 3,000 입력.</span>
+          </div>
+
+          <div class="field">
+            <label for="debt">부채 (만원)</label>
+            <div class="input-affix">
+              <input type="number" id="debt" inputmode="numeric" min="0" max="1000000" step="100" value="0">
+              <span class="affix">만원</span>
+            </div>
+            <span class="hint">금융기관 대출금, 임대보증금 등 공제되는 부채입니다.</span>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn ghost" id="reset-btn">기본값으로 초기화</button>
+          </div>
+        </section>
+
+        <!-- 결과 -->
+        <aside class="result" aria-live="polite" aria-labelledby="result-title">
+          <span class="badge ok" id="res-badge">수급 가능성 있음</span>
+          <div class="result-label" id="result-title">월 소득인정액 (추정)</div>
+          <div class="result-main" id="res-recognized">–</div>
+          <div class="result-sub" id="res-sub">–</div>
+
+          <dl class="rows">
+            <div><dt>월 소득평가액 <span class="sub-note" id="note-income"></span></dt><dd id="row-income">–</dd></div>
+            <div><dt>재산의 월 소득환산액 <span class="sub-note" id="note-property"></span></dt><dd id="row-property">–</dd></div>
+            <div class="total"><dt>소득인정액</dt><dd id="row-recognized">–</dd></div>
+            <div><dt>선정기준액 (<span id="note-house">단독</span> 가구, 2026년)</dt><dd id="row-standard">–</dd></div>
+            <div><dt>기준 대비</dt><dd id="row-diff">–</dd></div>
+            <div class="total"><dt>예상 기초연금액 (월)</dt><dd id="row-pension">–</dd></div>
+          </dl>
+
+          <p class="callout" id="res-callout">입력한 소득인정액이 선정기준액 이하이면 기초연금 수급 가능성이 있습니다.</p>
+          <p class="tool-meta">기준: 보건복지부 고시 제2026-156호(2026년 선정기준액·기준연금액), 기초연금법 제5조·제8조 및 시행규칙 제4조 — 2026년 12월 확인. 2027년 선정기준액·기준연금액은 매년 1월 새로 고시됩니다. 실제 수급 여부와 지급액은 국민연금 가입기간·급여액, 소득역전방지 감액, 부양의무자 등에 따라 달라질 수 있으므로 반드시 주민센터·복지로·국민연금공단(1355)에서 최종 확인하세요.</p>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="guide-title">
+        <h2 id="guide-title">기초연금 제도와 2026년 기준</h2>
+        <p>
+          기초연금은 만 65세 이상이면서 소득인정액이 선정기준액 이하인 노인 가구에 매월 일정 금액을 지급하는 복지 제도입니다.
+          2026년 기준 선정기준액은 <strong>단독가구 월 247만원</strong>, <strong>부부가구 월 395만 2천원</strong>이며,
+          최대 지급액(기준연금액)은 단독가구 <strong>월 349,700원</strong>, 부부가구는 <strong>월 559,520원</strong>(각 279,760원, 20% 감액)입니다.
+        </p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>구분</th><th class="num">2026년 선정기준액 (월 소득인정액)</th><th class="num">최대 기초연금액 (월)</th></tr></thead>
+            <tbody>
+              <tr><td>단독 가구</td><td class="num">2,470,000원</td><td class="num">349,700원</td></tr>
+              <tr><td>부부 가구</td><td class="num">3,952,000원</td><td class="num">559,520원 (각 279,760원)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>소득인정액 = 월 소득평가액 + 재산의 월 소득환산액</h3>
+        <ul>
+          <li><strong>월 소득평가액</strong> = 0.7 × (근로소득 − 116만원) + 기타소득. 근로소득은 월 116만원을 기본공제한 뒤 남은 금액의 30%를 추가로 빼줍니다. 근로소득이 116만원 이하면 근로소득 평가액은 0원입니다.</li>
+          <li><strong>재산의 월 소득환산액</strong> = [(일반재산 − 기본재산액) + (금융재산 − 2,000만원) − 부채] × 연 4% ÷ 12. 각 항목에서 공제 후 금액이 0보다 작으면 0으로 봅니다.</li>
+          <li><strong>기본재산액</strong>: 대도시 1억 3,500만원 / 중소도시 8,500만원 / 농어촌 7,250만원.</li>
+          <li><strong>고급자동차·회원권</strong>은 연 4%가 아니라 월 100%의 소득환산율이 적용되므로 이 계산기에서는 별도로 다루지 않았습니다.</li>
+        </ul>
+
+        <h3>계산 예시</h3>
+        <ul>
+          <li><strong>단독 대도시</strong>: 월 근로소득 100만원, 기타소득 30만원, 일반재산 1억원, 금융재산 3,000만원, 부채 0원 → 소득평가액 30만원 + 재산 소득환산액 약 3만 3,333원 = 소득인정액 약 <strong>33만 3,333원</strong> → 선정기준액 247만원 이하로 수급 가능성 있음, 최대 월 349,700원.</li>
+          <li><strong>부부 중소도시</strong>: 월 근로소득 200만원(1명), 기타소득 20만원, 일반재산 2억원, 금융재산 5,000만원, 부채 2,000만원 → 소득평가액 78만 8,000원 + 재산 소득환산액 약 41만 6,667원 = 소득인정액 약 <strong>120만 4,667원</strong> → 선정기준액 395만 2천원 이하로 수급 가능성 있음, 부부 합계 최대 월 559,520원.</li>
+        </ul>
+
+        <h3>수급 가능성 판정과 지급액 감액</h3>
+        <ol>
+          <li>소득인정액이 선정기준액 이하이면 수급 대상이 될 수 있습니다. 다만 소득인정액과 기초연금액을 합한 금액이 선정기준액을 넘으면 <strong>소득역전방지 감액</strong>이 적용됩니다.</li>
+          <li>지급액은 선정기준액에서 소득인정액을 뺀 금액을 기준으로 줄어들며, 최소 기준연금액의 10%(단독 약 3만 4,970원, 부부 약 6만 9,940원)는 남습니다.</li>
+          <li>국민연금을 받는 경우에는 국민연금 급여액(소득재분배 부분)에 따라 추가로 감액될 수 있어, 이 계산기의 예상액보다 적을 수 있습니다.</li>
+          <li>부부가 모두 수급권자이면 각자의 기초연금액에서 20%가 감액됩니다(위 표의 부부 최대액에 반영).</li>
+        </ol>
+
+        <h3>신청 방법</h3>
+        <ul>
+          <li><strong>신청 시기</strong>: 만 65세 생일이 속한 달의 1개월 전부터 신청할 수 있고, 연금은 만 65세 생일이 속한 달부터 지급됩니다.</li>
+          <li><strong>신청 장소</strong>: 주소지 읍면동 주민센터(행정복지센터) 또는 국민연금공단 지사, 복지로(www.bokjiro.go.kr)·정부24 온라인 신청.</li>
+          <li><strong>준비물</strong>: 신분증, 본인·배우자 명의 통장, 전·월세 계약서 등 소득·재산 확인 자료.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+
+        <details class="faq">
+          <summary>2027년에는 기준이 바뀌나요?</summary>
+          <div class="faq-body"><p>선정기준액과 기준연금액은 매년 1월 보건복지부 고시로 새로 정해집니다. 이 계산기는 2026년 고시 기준(시행 2026.7.30.)으로 계산하며, 2027년 고시가 나오면 업데이트합니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>국민연금을 받고 있어도 기초연금을 받을 수 있나요?</summary>
+          <div class="faq-body"><p>소득인정액이 선정기준액 이하이면 받을 수 있지만, 국민연금 급여액(소득재분배급여금액)이 일정 수준을 넘으면 기초연금액이 감액됩니다. 국민연금 월 급여가 기준연금액의 150%(2026년 약 52만 4,550원) 이하면 감액 없이 기준연금액을 받고, 그보다 많으면 급여액에 따라 줄어듭니다. 이 계산기는 국민연금 연계 감액은 반영하지 않았으므로 실제 지급액은 국민연금공단(1355)에서 확인하세요.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>집 한 채만 있어도 기초연금을 받을 수 있나요?</summary>
+          <div class="faq-body"><p>가능합니다. 거주 지역에 따라 대도시 1억 3,500만원, 중소도시 8,500만원, 농어촌 7,250만원까지 기본재산액으로 공제되므로, 공시가격이 그 이하인 집은 재산 소득환산액이 0원으로 계산됩니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>부부가 같이 받으면 왜 20%가 깎이나요?</summary>
+          <div class="faq-body"><p>부부가 모두 기초연금 수급권자이면 각자의 기초연금액에서 20%를 감액합니다. 2026년 기준 부부 각 279,760원, 합계 559,520원입니다.</p></div>
+        </details>
+
+        <details class="faq">
+          <summary>소득이 전혀 없으면 얼마를 받나요?</summary>
+          <div class="faq-body"><p>소득과 재산이 기준 이하이면 단독가구는 월 최대 349,700원, 부부가구는 합계 월 최대 559,520원을 받을 수 있습니다. 다만 소득인정액이 기준연금액의 40% 이하인 저소득층에는 별도의 기준연금액 규정이 적용될 수 있어, 실제 금액은 신청 시 확인하는 것이 정확합니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>4대보험료와 소득세를 뺀 월 실수령액을 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="car-tax.html">
+            <span class="card-icon" aria-hidden="true">🚗</span>
+            <span class="card-tag">세금 · 자동차세</span>
+            <h3>2027년 자동차세 연납 할인 계산기</h3>
+            <p>1월 연납으로 아끼는 자동차세를 계산해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>세금·금융 계산기, 시니어·복지 진단, 일상 유틸리티를 한 곳에 모은 무료 한국어 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·급여·복지 수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var nf = new Intl.NumberFormat('ko-KR');
+    function won(n) { return nf.format(Math.floor(n)) + '원'; }
+    function man(v) { return nf.format(Math.floor(v / 10000)) + '만원'; }
+    function num(v) { var n = parseFloat(String(v).replace(/,/g, '')); return isFinite(n) && n > 0 ? n : 0; }
+
+    // ---- 2026년 기준 상수 ----
+    var STANDARD_SINGLE = 2470000, STANDARD_COUPLE = 3952000;
+    var BASE_PENSION_SINGLE = 349700, BASE_PENSION_COUPLE_TOTAL = 559520; // 각 279,760 (20% 감액)
+    var BASIC_PROPERTY = { metro: 135000000, city: 85000000, rural: 72500000 };
+    var FIN_EXEMPT = 20000000;
+    var WORK_BASE_DEDUCTION = 1160000; // 근로소득 기본공제 (사람당)
+    var PROPERTY_RATE = 0.04;           // 재산 소득환산율 연 4%
+
+    var inputs = ['work', 'other', 'gen', 'fin', 'debt'];
+    var earnersField = $('earners-field');
+
+    function recalc() {
+      var ageOver = document.getElementById('age-over').checked;
+      var isCouple = document.getElementById('house-couple').checked;
+      earnersField.classList.toggle('hidden', !isCouple);
+
+      var region = $('region').value;
+      var earners = isCouple ? parseInt($('earners').value, 10) : 1;
+      var work = num($('work').value) * 10000;
+      var other = num($('other').value) * 10000;
+      var gen = num($('gen').value) * 10000;
+      var fin = num($('fin').value) * 10000;
+      var debt = num($('debt').value) * 10000;
+
+      // 1) 월 소득평가액
+      var workDeducted = Math.max(0, work - WORK_BASE_DEDUCTION * earners);
+      var workEval = workDeducted * 0.7;
+      var incomeEval = workEval + other;
+
+      // 2) 재산의 월 소득환산액
+      var basicProperty = BASIC_PROPERTY[region];
+      var genExcess = Math.max(0, gen - basicProperty);
+      var finExcess = Math.max(0, fin - FIN_EXEMPT);
+      var propertyBase = Math.max(0, genExcess + finExcess - debt);
+      var propertyConverted = propertyBase * PROPERTY_RATE / 12;
+
+      var recognized = incomeEval + propertyConverted;
+      var standard = isCouple ? STANDARD_COUPLE : STANDARD_SINGLE;
+      var diff = standard - recognized; // 양수면 기준 이하
+      var eligible = ageOver && recognized <= standard;
+
+      // 3) 예상 기초연금액 (소득역전방지 감액만 반영)
+      var prelim = isCouple ? BASE_PENSION_COUPLE_TOTAL : BASE_PENSION_SINGLE;
+      var pension = 0;
+      if (ageOver) {
+        if (recognized <= standard) {
+          if (recognized + prelim >= standard) {
+            var floorAmt = Math.floor(BASE_PENSION_SINGLE * (isCouple ? 0.2 : 0.1) / 10) * 10;
+            pension = Math.min(prelim, Math.max(floorAmt, standard - recognized));
+          } else {
+            pension = prelim;
+          }
+        }
+      }
+      pension = Math.floor(pension / 10) * 10;
+
+      // ---- 화면 반영 ----
+      $('row-income').textContent = won(incomeEval);
+      $('row-property').textContent = won(propertyConverted);
+      $('row-recognized').textContent = won(recognized);
+      $('row-standard').textContent = won(standard);
+      $('row-diff').textContent = diff >= 0 ? '기준 이하 (' + won(diff) + ' 여유)' : '기준 초과 (' + won(-diff) + ' 초과)';
+      $('row-pension').textContent = pension > 0 ? won(pension) : '0원';
+      $('res-recognized').textContent = won(recognized);
+
+      $('note-income').textContent = '근로소득 평가 ' + won(workEval) + ' + 기타소득 ' + won(other);
+      $('note-property').textContent = '재산 공제 후 ' + man(propertyBase) + ' × 4% ÷ 12';
+      $('note-house').textContent = isCouple ? '부부' : '단독';
+
+      var badge = $('res-badge');
+      var sub = $('res-sub');
+      var callout = $('res-callout');
+
+      if (!ageOver) {
+        badge.className = 'badge warn';
+        badge.textContent = '만 65세 미만 — 신청 대상 아님';
+        sub.textContent = '만 65세 생일이 속한 달부터 기초연금을 받을 수 있고, 생일 1개월 전부터 신청할 수 있습니다. (참고용 소득인정액 계산)';
+        callout.textContent = '연령 요건(만 65세 이상)을 충족하지 않아 현재는 기초연금 수급 대상이 아닙니다. 위 소득인정액은 65세가 되었을 때의 기준을 미리 확인해 보기 위한 참고값입니다.';
+      } else if (eligible) {
+        badge.className = 'badge ok';
+        badge.textContent = '수급 가능성 있음';
+        sub.textContent = '2026년 ' + (isCouple ? '부부' : '단독') + ' 선정기준액 ' + won(standard) + ' 이하 · 기준 대비 ' + won(Math.max(0, diff)) + ' 여유';
+        callout.textContent = pension >= prelim
+          ? '소득인정액이 선정기준액 이하로 예상 기초연금액은 최대 ' + won(prelim) + '입니다. 국민연금 수급 여부에 따라 감액될 수 있으니 국민연금공단(1355)에서 최종 확인하세요.'
+          : '소득인정액과 기초연금액을 합친 금액이 선정기준액을 넘어 소득역전방지 감액이 적용된 예상액입니다. 실제 지급액은 심사 결과에 따라 달라질 수 있습니다.';
+      } else {
+        badge.className = 'badge bad';
+        badge.textContent = '수급 대상 아님 (기준 초과)';
+        sub.textContent = '2026년 ' + (isCouple ? '부부' : '단독') + ' 선정기준액 ' + won(standard) + '보다 ' + won(recognized - standard) + ' 초과';
+        callout.textContent = '소득인정액이 선정기준액을 초과해 수급 대상에서 제외될 가능성이 높습니다. 다만 실제 심사에서는 소득·재산의 세부 산정 방식에 따라 달라질 수 있으므로 주민센터·복지로 모의계산으로 다시 확인해 보세요.';
+      }
+      $('res-callout').className = 'callout' + (eligible ? ' good' : ' warn');
+    }
+
+    document.querySelectorAll('input[name="age"], input[name="house"]').forEach(function (el) {
+      el.addEventListener('change', recalc);
+    });
+    ['region', 'earners'].forEach(function (id) { $(id).addEventListener('change', recalc); });
+    inputs.forEach(function (id) { $(id).addEventListener('input', recalc); });
+
+    $('reset-btn').addEventListener('click', function () {
+      document.getElementById('age-over').checked = true;
+      document.getElementById('house-single').checked = true;
+      $('region').value = 'metro';
+      $('earners').value = '1';
+      $('work').value = 100;
+      $('other').value = 30;
+      $('gen').value = 10000;
+      $('fin').value = 3000;
+      $('debt').value = 0;
+      recalc();
+    });
+
+    recalc();
+  })();
+  </script>
+</body>
+</html>
