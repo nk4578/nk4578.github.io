@@ -374,3 +374,31 @@ html[lang="ja"] body { word-break: normal; overflow-wrap: break-word; line-break
   .header-inner .lang-switch { order: 2; }
   .header-inner .site-nav { order: 3; }
 }
+
+/* ---------- Quick related calculators (right below the result) ---------- */
+.quick-links { padding-top: 26px; }
+.quick-links h2 { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.quick-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+}
+.quick-card {
+  display: flex; align-items: center; gap: 12px; min-width: 0;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius-sm); padding: 14px 16px;
+  box-shadow: var(--shadow); text-decoration: none; color: inherit;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.quick-card:hover { transform: translateY(-2px); border-color: #b9c7f5; color: inherit; }
+.quick-card:focus-visible { outline: 3px solid rgba(29, 78, 216, .35); outline-offset: 2px; }
+.quick-icon {
+  flex: none; width: 42px; height: 42px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 1.25rem; background: var(--primary-soft);
+}
+.quick-text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.quick-name { font-weight: 800; font-size: .98rem; line-height: 1.4; letter-spacing: -.01em; color: var(--text); }
+.quick-desc { font-size: .84rem; line-height: 1.5; color: var(--muted); }
+.quick-arrow { flex: none; font-weight: 800; color: var(--primary); font-size: 1.05rem; line-height: 1; }
+@media (max-width: 640px) {
+  .quick-grid { grid-template-columns: 1fr; }
+  .quick-card { padding: 13px 14px; }
+}
