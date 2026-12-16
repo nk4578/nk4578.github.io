@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>暖房費比較計算機｜エアコン・電気ヒーター・ガス・灯油を同じ熱量で比較 | くらしツールハブ</title>
+  <meta name="description" content="電気料金（円/kWh）・都市ガス料金・灯油価格と暖房の出力・使用時間を入れると、エアコン（COP考慮）・電気ヒーター・ガスファンヒーター・石油ファンヒーターの1か月の暖房費を同じ熱量で計算し、安い順に表示します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/heating-cost.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/heating-cost.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="暖房費比較計算機｜エアコン・電気・ガス・灯油 | くらしツールハブ">
+  <meta property="og:description" content="同じ熱量あたりの暖房費を、4つの暖房器具で安い順に比較します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/heating-cost.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261216b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "暖房費比較計算機（エアコン・電気ヒーター・ガス・灯油）",
+  "url": "https://nk4578.github.io/ja/heating-cost.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "電気・都市ガス・灯油の単価から、エアコン・電気ヒーター・ガスファンヒーター・石油ファンヒーターの暖房費を同じ熱量で比較します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 暖房費比較計算機</nav>
+      <div class="page-head">
+        <h1>暖房費比較計算機（エアコン・電気ヒーター・ガス・灯油）</h1>
+        <p>
+          電気代は円/kWh、都市ガスは円/m³、灯油は円/L。単位がばらばらなので、電気代が高い・ガス代が安いと言われても、
+          自分の家でどれが一番安いのかは分かりにくいものです。この計算機は4つの暖房器具を
+          <strong>「同じ熱量（1kWhの熱）」あたりの金額</strong>に置き換えて、安い順に並べます。
+          電気料金・ガス料金・灯油価格は、ご家庭の請求書や店頭価格に書き換えてお使いください。
+        </p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">ご家庭の条件</h2>
+
+          <div class="field">
+            <label for="rate">電気料金の単価</label>
+            <div class="input-affix"><input type="number" id="rate" value="31" min="5" max="120" step="0.1" inputmode="decimal"><span class="affix">円/kWh</span></div>
+            <span class="hint">初期値は家電公取協の目安単価31円/kWh（税込）。実際の請求は地域・プランでおおむね26〜41円、第3段階では40円台になることもあります。</span>
+          </div>
+
+          <div class="field">
+            <label for="gas">都市ガス料金の単価</label>
+            <div class="input-affix"><input type="number" id="gas" value="130" min="50" max="600" step="1" inputmode="decimal"><span class="affix">円/m³</span></div>
+            <span class="hint">初期値は東京ガス一般料金（東京地区等）B表の基準単位料金130.46円/m³（税込・2026年10月1日約款）。原料費調整で毎月上下します。基本料金は含めていません。</span>
+          </div>
+
+          <div class="field">
+            <label for="kerosene">灯油の価格</label>
+            <div class="input-affix"><input type="number" id="kerosene" value="147" min="30" max="500" step="1" inputmode="decimal"><span class="affix">円/L</span></div>
+            <span class="hint">初期値は2026年12月14日調査の全国平均（店頭18L 2,654円 → 1Lあたり約147円）。配達価格はこれより高くなります。</span>
+          </div>
+
+          <div class="field">
+            <label for="cop">エアコンのCOP（暖房）</label>
+            <div class="input-affix"><input type="number" id="cop" value="5" min="1" max="10" step="0.1" inputmode="decimal"><span class="affix">倍</span></div>
+            <span class="hint">電力1kWhで運べる熱の量です。6〜10畳用の機種で4〜6程度。お使いの機種のカタログ値にすると精度が上がります。</span>
+          </div>
+
+          <div class="field">
+            <label for="kw">暖房の出力（熱量）</label>
+            <div class="input-affix"><input type="number" id="kw" value="2" min="0.2" max="10" step="0.1" inputmode="decimal"><span class="affix">kW</span></div>
+            <div class="chips">
+              <button type="button" class="chip" data-kw="1">1.0kW（小さな部屋）</button>
+              <button type="button" class="chip" data-kw="2">2.0kW（6〜10畳）</button>
+              <button type="button" class="chip" data-kw="3">3.0kW（10〜14畳）</button>
+              <button type="button" class="chip" data-kw="4">4.0kW（広いリビング）</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="hours">1日の暖房時間</label>
+            <div class="input-affix"><input type="number" id="hours" value="6" min="0" max="24" step="0.5" inputmode="decimal"><span class="affix">時間</span></div>
+            <div class="chips">
+              <button type="button" class="chip" data-hours="3">3時間</button>
+              <button type="button" class="chip" data-hours="6">6時間</button>
+              <button type="button" class="chip" data-hours="9">9時間</button>
+              <button type="button" class="chip" data-hours="12">12時間</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="days">1か月の使用日数</label>
+            <div class="input-affix"><input type="number" id="days" value="30" min="1" max="31" step="1" inputmode="numeric"><span class="affix">日</span></div>
+          </div>
+
+          <div class="field">
+            <span class="label">器具の効率（初期値のままでも計算できます）</span>
+            <div class="unit-row">
+              <div style="flex:1"><label for="eff-gas" class="hint" style="margin-bottom:4px">ガスファンヒーター</label><div class="input-affix"><input type="number" id="eff-gas" value="90" min="50" max="110" step="1" inputmode="decimal"><span class="affix">%</span></div></div>
+              <div style="flex:1"><label for="eff-oil" class="hint" style="margin-bottom:4px">石油ファンヒーター</label><div class="input-affix"><input type="number" id="eff-oil" value="95" min="50" max="110" step="1" inputmode="decimal"><span class="affix">%</span></div></div>
+            </div>
+            <span class="hint">電気ヒーター（パネル・オイル・ハロゲン）は熱への変換効率がほぼ100%（COP 1.0）として計算します。</span>
+          </div>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="result">
+            <div class="result-label" id="res-title">1か月の暖房費（安い順）</div>
+            <div class="result-main" id="res-best">—</div>
+            <div class="result-sub" id="res-sub"></div>
+            <div class="sleep-list" id="rank-list" style="margin-top:12px"></div>
+            <div class="callout warn" style="margin-top:14px">
+              ガス・灯油の基本料金、電気の基本料金、燃料費調整・再エネ賦課金は含まない目安です。
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:16px">
+            <h2>同じ熱量（1kWhの熱）あたりの費用</h2>
+            <dl class="rows" id="unit-rows"></dl>
+            <p class="tool-meta">
+              1kWhの熱＝860kcalです。エアコンは電気1kWhでCOP倍の熱を動かせるため、単価が大きく下がります。
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">暖房時間別の1か月費用</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>1日の暖房時間</th><th class="num">エアコン</th><th class="num">電気ヒーター</th><th class="num">ガス</th><th class="num">灯油</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="tool-meta">出力・単価・COP・効率は入力した値を使っています。同じ熱量を出す条件での比較です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">なぜ「熱量あたり」で比べるのか</h2>
+        <p>
+          電気はkWh、ガスはm³、灯油はL。売り方が違うので、単価をそのまま並べても意味がありません。
+          暖房の目的は「部屋に熱を入れること」ですから、入れた熱1kWhあたりいくらかかったかで比べるのが正しい比較になります。
+        </p>
+        <ul>
+          <li><strong>電気1kWh＝熱860kcal。</strong> 電気ヒーターはほぼ100%熱に変わるので、電気単価がそのまま熱1kWhの値段です。</li>
+          <li><strong>都市ガス（13A）1m³＝45MJ＝約12.5kWhの熱。</strong> 燃焼熱がすべて部屋に来るわけではなく、ファンヒーターの効率は8〜9割程度です。</li>
+          <li><strong>灯油1L＝36.7MJ＝約10.2kWhの熱。</strong> 石油ファンヒーターは燃焼熱のほぼ全部を部屋に出すので、効率は高めです。</li>
+          <li><strong>エアコンは「熱を運ぶ」機械。</strong> 電気1kWhでCOP倍（3〜6倍）の熱を室外から室内へ移すため、熱1kWhあたりの単価が最も安くなります。</li>
+        </ul>
+
+        <h3>初期値で計算すると</h3>
+        <p>
+          出力2.0kWで1日6時間、30日暖房すると、必要な熱は360kWhです。この熱を出す費用は、
+          エアコン（COP5.0）約2,200円、ガスファンヒーター約4,200円、石油ファンヒーター約5,500円、電気ヒーター約11,200円。
+          同じ部屋を同じ温度にするのに、器具を変えるだけで月に9,000円ほどの差が出ます。冬の4か月なら3万円を超える差です。
+        </p>
+
+        <h3>4つの暖房器具の特徴</h3>
+        <ul>
+          <li><strong>エアコン（ヒートポンプ）</strong>: 熱量あたりで最も安い。ただし外気温が下がるほど能力と効率が落ち、霜取り運転も入ります。−5℃以下が続く地域では、カタログのCOPより実力は下がります。</li>
+          <li><strong>電気ヒーター</strong>: 熱量あたりでは最も高い。一方で、買ってすぐ使える・1部屋だけを短時間で暖められる・工事が要らないという利点があります。洗面所やトイレの短時間利用なら総額では負けません。</li>
+          <li><strong>ガスファンヒーター</strong>: 熱量あたりは中位。立ち上がりが速く、給湯・調理と同じガス契約で使えます。燃焼式なので換気が必要です。</li>
+          <li><strong>石油ファンヒーター</strong>: 熱量あたりはガスと同程度かやや高め。灯油の価格変動が大きく、給油の手間と灯油の保管場所が要ります。換気は必須です。</li>
+        </ul>
+        <p>
+          なお、ガス・灯油の暖房は「部屋全体」を暖め、電気ヒーターやエアコンは「1部屋」を暖めます。
+          家全体を暖めるガス代と、1部屋だけのヒーター代を比べると、総額では順位が入れ替わることがあります。
+        </p>
+
+        <h3>暖房費を抑えるコツ</h3>
+        <ol>
+          <li>設定温度を1℃下げる。暖房エネルギーは数%単位で減り、体感は湿度と風でかなり変わります。</li>
+          <li>使わない部屋のドアを閉め、エアコンの風向きを下向きに。温風は天井にたまりやすいためです。</li>
+          <li>窓に厚手のカーテン、隙間に隙間テープ。ガラスからの熱の逃げは想像より大きいものです。</li>
+          <li>エアコンのフィルターを月1回掃除する。目詰まりは能力低下と電気代増に直結します。</li>
+          <li>灯油は価格の安い時期・店舗でまとめ買いする。冬場は毎週のように価格が動きます。</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="basis">
+        <h2 id="basis">計算の前提</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>項目</th><th>値</th><th>出典・基準</th></tr></thead>
+            <tbody>
+              <tr><td>電気1kWhの熱量</td><td>860kcal（3.6MJ）</td><td>1kWh＝3,600kJの換算</td></tr>
+              <tr><td>都市ガス13A 1m³の熱量</td><td>45MJ（約12.5kWh・約10,750kcal）</td><td>東京ガス ガス基本約款の標準熱量</td></tr>
+              <tr><td>灯油1Lの熱量</td><td>36.7MJ（約10.2kWh）</td><td>灯油の標準的な発熱量</td></tr>
+              <tr><td>電気単価の初期値</td><td>31円/kWh（税込）</td><td>全国家庭電気製品公正取引協議会「新電力料金目安単価」（2022年7月改定）</td></tr>
+              <tr><td>都市ガス単価の初期値</td><td>130円/m³（税込）</td><td>東京ガス一般料金（東京地区等）B表 基準単位料金130.46円/m³・2026年10月1日実施約款</td></tr>
+              <tr><td>灯油価格の初期値</td><td>147円/L（税込）</td><td>資源エネルギー庁「石油製品価格調査」2026年12月14日調査・店頭18L全国平均2,654円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tool-meta">基準日 2026年12月16日。単価は契約や店舗で変わるため、請求書・検針票・店頭価格の数字に置き換えてご利用ください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>やっぱりエアコンが一番安いのですか。</summary>
+          <div class="faq-body"><p>熱量あたりでは、ほぼ常にエアコンが最も安くなります。ただし外気温が低い日は能力・効率が落ち、霜取りで一時的に止まることもあります。また、家全体を暖めるガス温水式暖房と、1部屋だけのエアコンを総額で比べると話が変わります。比べる相手と範囲をそろえてください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>電気ヒーターは本当にそんなに高いのですか。</summary>
+          <div class="faq-body"><p>熱を作る効率が100%なので、電気単価がそのまま熱の値段になります。31円/kWhなら熱1kWhが31円、ガスは11円前後です。ただしヒーターは部屋を選んで短時間だけ使えるため、使う量が少なければ請求額は小さく済みます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>都市ガスとプロパンガス（LPガス）は同じですか。</summary>
+          <div class="faq-body"><p>違います。プロパンガスは1m³あたりの熱量が約24MJ（都市ガス13Aの約半分）で、単価も高めです。プロパンガスの場合は、料金表の単価を入れ、熱量を24MJ/m³として計算し直す必要があります。この計算機は都市ガス13A（45MJ/m³）前提です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>灯油の価格はどう入れればいいですか。</summary>
+          <div class="faq-body"><p>18Lのポリタンク価格を18で割った金額（1Lあたり）を入れてください。配達の場合は配達価格を使います。2026年12月時点の全国平均は店頭2,654円/18L、配達2,839円/18Lで、1Lあたり約147円・約158円です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>計算結果が実際の請求額と合いません。</summary>
+          <div class="faq-body"><p>基本料金・燃料費調整額・再エネ賦課金・電気の段階料金を含めていないためです。また、暖房以外の使用（給湯・調理・家電）も請求額には入っています。差額の理由を知りたいときは、請求書の使用量と金額から1kWhあたり・1m³あたりの実質単価を出して、上の欄に入れ直すのが一番早道です。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">お金 · 資産形成</span>
+            <h3>複利・老後資産シミュレーター</h3>
+            <p>暖房費の見直しで浮いたお金を、毎月の積立に回したらどうなるかを試せます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>冬は寝つきや目覚めが乱れやすい季節。就寝・起床の時刻を整えるのに。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の請求額は、各電力・ガス会社の料金表とご家庭の使用量によって決まります。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var yen = new Intl.NumberFormat('ja-JP');
+  var KWH_PER_M3_GAS = 12.5;   // 45MJ/m3
+  var KWH_PER_L_OIL = 10.2;    // 36.7MJ/L
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) ? v : 0; }
+  function yen0(v) { return '約' + yen.format(Math.round(v)) + '円'; }
+  function per(v) { return yen.format(Math.round(v * 10) / 10) + '円'; }
+
+  function unitPrices() {
+    var rate = num('rate'), gas = num('gas'), oil = num('kerosene'), cop = num('cop');
+    var effG = Math.max(num('eff-gas'), 1) / 100, effO = Math.max(num('eff-oil'), 1) / 100;
+    var copSafe = cop > 0 ? cop : 5;
+    return {
+      ac: rate / copSafe,
+      eh: rate,
+      gas: gas / (KWH_PER_M3_GAS * effG),
+      oil: oil / (KWH_PER_L_OIL * effO)
+    };
+  }
+
+  function calc() {
+    var kilowatts = num('kw'), hours = num('hours'), days = num('days');
+    var heatMonth = kilowatts * hours * days;
+    var u = unitPrices();
+
+    var list = [
+      { key: 'ac', name: 'エアコン（COP ' + (num('cop') || 5).toFixed(1) + '）', icon: '❄️', unit: u.ac },
+      { key: 'gas', name: 'ガスファンヒーター', icon: '🔥', unit: u.gas },
+      { key: 'oil', name: '石油ファンヒーター', icon: '🛢️', unit: u.oil },
+      { key: 'eh', name: '電気ヒーター（COP 1.0）', icon: '⚡', unit: u.eh }
+    ];
+    list.forEach(function (item) { item.cost = item.unit * heatMonth; });
+    var sorted = list.slice().sort(function (a, b) { return a.cost - b.cost; });
+
+    $('res-best').textContent = yen0(sorted[0].cost);
+    $('res-sub').textContent = '1か月の暖房熱量 ' + (Math.round(heatMonth * 10) / 10) + 'kWh｜' + sorted[0].name + '｜1日' + hours + '時間・' + days + '日';
+
+    var html = '';
+    for (var i = 0; i < sorted.length; i++) {
+      var s = sorted[i];
+      html += '<div class="sleep-item' + (i === 0 ? ' best' : '') + '">' +
+        '<div><div class="sleep-time">' + yen0(s.cost) + '</div>' +
+        '<span class="sleep-cycles">' + (i + 1) + '位</span></div>' +
+        '<div class="sleep-meta">' + s.icon + ' ' + s.name + '<br>熱1kWhあたり ' + per(s.unit) + '</div></div>';
+    }
+    $('rank-list').innerHTML = html;
+
+    var rows = '';
+    for (var j = 0; j < sorted.length; j++) {
+      rows += '<div><dt>' + sorted[j].icon + ' ' + sorted[j].name + '</dt><dd>' + per(sorted[j].unit) + '</dd></div>';
+    }
+    $('unit-rows').innerHTML = rows;
+
+    var steps = [3, 6, 9, 12], tbody = '';
+    for (var k = 0; k < steps.length; k++) {
+      var h = steps[k], heat = kilowatts * h * days;
+      tbody += '<tr><td>1日 ' + h + '時間</td>' +
+        '<td class="num">' + yen0(u.ac * heat) + '</td>' +
+        '<td class="num">' + yen0(u.eh * heat) + '</td>' +
+        '<td class="num">' + yen0(u.gas * heat) + '</td>' +
+        '<td class="num">' + yen0(u.oil * heat) + '</td></tr>';
+    }
+    $('tbody').innerHTML = tbody;
+  }
+
+  ['rate', 'gas', 'kerosene', 'cop', 'kw', 'hours', 'days', 'eff-gas', 'eff-oil'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+
+  var kwChips = document.querySelectorAll('.chip[data-kw]');
+  for (var i = 0; i < kwChips.length; i++) {
+    kwChips[i].addEventListener('click', function () {
+      $('kw').value = this.getAttribute('data-kw');
+      calc();
+    });
+  }
+  var hourChips = document.querySelectorAll('.chip[data-hours]');
+  for (var j = 0; j < hourChips.length; j++) {
+    hourChips[j].addEventListener('click', function () {
+      $('hours').value = this.getAttribute('data-hours');
+      calc();
+    });
+  }
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>

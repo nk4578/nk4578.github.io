@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>난방비 비교 계산기 — 도시가스 vs 전기히터 (같은 열량 기준) | 생활툴허브</title>
+  <meta name="description" content="전기히터 소비전력·사용시간과 도시가스 사용량·단가를 넣으면 이번 달 난방비를 계산하고, 1kWh=860kcal 같은 열량 기준으로 전기히터와 도시가스 중 어느 쪽이 얼마나 저렴한지 비교합니다.">
+  <link rel="canonical" href="https://nk4578.github.io/heating-cost.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/heating-cost.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="난방비 비교 계산기 — 도시가스 vs 전기히터 | 생활툴허브">
+  <meta property="og:description" content="같은 열량(1kWh=860kcal) 기준으로 전기히터와 도시가스 난방비를 비교합니다.">
+  <meta property="og:url" content="https://nk4578.github.io/heating-cost.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261216b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "난방비 비교 계산기 (도시가스 vs 전기히터)",
+  "url": "https://nk4578.github.io/heating-cost.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "전기히터 소비전력·사용시간과 도시가스 사용량으로 이번 달 난방비를 계산하고, 1kWh=860kcal 같은 열량 기준으로 두 난방 방식의 비용을 비교합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#daily-utils">일상 유틸리티</a> › 난방비 비교 계산기</nav>
+      <div class="page-head">
+        <h1>난방비 비교 계산기 — 도시가스 vs 전기히터</h1>
+        <p>
+          같은 방을 데우는데 도시가스 보일러가 나을까, 전기히터가 나을까. 두 난방기는 사용량을 재는 단위가 달라서
+          고지서만 봐서는 비교가 되지 않습니다. 전기히터의 소비전력과 사용시간, 도시가스 사용량과 단가를 넣으면
+          이번 달 예상 난방비를 계산하고, 1kWh(860kcal)라는 <strong>같은 열량 기준</strong>으로 두 방식의 비용을 다시 견주어 보여 드립니다.
+        </p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">우리 집 난방 조건</h2>
+
+          <div class="field">
+            <label for="watt">전기히터 소비전력</label>
+            <div class="input-affix"><input type="number" id="watt" value="2000" min="100" max="6000" step="100" inputmode="numeric"><span class="affix">W</span></div>
+            <div class="chips">
+              <button type="button" class="chip" data-watt="600">600W</button>
+              <button type="button" class="chip" data-watt="1000">1,000W</button>
+              <button type="button" class="chip" data-watt="1500">1,500W 온풍기</button>
+              <button type="button" class="chip" data-watt="2000">2,000W</button>
+              <button type="button" class="chip" data-watt="3000">3,000W</button>
+            </div>
+            <span class="hint">기기 명판이나 제품 설명의 소비전력(최대 출력 기준)을 넣으세요.</span>
+          </div>
+
+          <div class="field">
+            <label for="hours">하루 사용시간</label>
+            <div class="input-affix"><input type="number" id="hours" value="5" min="0" max="24" step="0.5" inputmode="decimal"><span class="affix">시간</span></div>
+            <div class="chips">
+              <button type="button" class="chip" data-hours="2">2시간</button>
+              <button type="button" class="chip" data-hours="4">4시간</button>
+              <button type="button" class="chip" data-hours="6">6시간</button>
+              <button type="button" class="chip" data-hours="8">8시간</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="days">한 달 사용일수</label>
+            <div class="input-affix"><input type="number" id="days" value="30" min="1" max="31" step="1" inputmode="numeric"><span class="affix">일</span></div>
+          </div>
+
+          <div class="field">
+            <label for="price-e">전기요금 단가</label>
+            <div class="input-affix"><input type="number" id="price-e" value="230" min="50" max="800" step="1" inputmode="decimal"><span class="affix">원/kWh</span></div>
+            <span class="hint">기본값은 주택용 저압 2단계(214.6원) + 기후환경요금(9원) + 연료비조정(5원) ≈ 229원입니다. 3단계로 넘어가면 307.3원이 됩니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="gas-m3">도시가스 사용량 (한 달)</label>
+            <div class="input-affix"><input type="number" id="gas-m3" value="60" min="0" max="500" step="1" inputmode="decimal"><span class="affix">m³</span></div>
+            <span class="hint">고지서의 당월 사용량을 넣으세요. 취사·온수 사용분이 섞여 있다면 여름철 사용량을 빼면 난방분에 가까워집니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="price-g">도시가스 단가</label>
+            <div class="input-affix"><input type="number" id="price-g" value="990" min="300" max="3000" step="10" inputmode="decimal"><span class="affix">원/m³</span></div>
+            <span class="hint">기본값은 서울도시가스 주택용 22.5268원/MJ × 43.96MJ/m³ ≈ 990원(부가세 별도)입니다. 지역마다 다르니 고지서 단가로 바꿔 주세요.</span>
+          </div>
+
+          <div class="field">
+            <label for="eff">도시가스 보일러 효율</label>
+            <div class="input-affix"><input type="number" id="eff" value="90" min="50" max="110" step="1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">일반 보일러 85~90%, 콘덴싱 보일러 92~98% 수준입니다.</span>
+          </div>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="result">
+            <div class="result-label" id="res-title">이번 달 예상 난방비</div>
+            <div class="result-main" id="res-total">—</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>전기히터 사용량<span class="sub-note" id="res-kwh-note"></span></dt><dd id="res-kwh">—</dd></div>
+              <div><dt>전기히터 예상 요금</dt><dd id="res-elec">—</dd></div>
+              <div><dt>도시가스 사용량</dt><dd id="res-gasvol">—</dd></div>
+              <div class="minus"><dt>도시가스 예상 요금</dt><dd id="res-gas">—</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">
+              기본요금(가스 월 1,250원 등)과 부가세, 누진제 단계 상승은 넣지 않은 참고용 추정치입니다.
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:16px">
+            <h2>같은 열량 기준 비교</h2>
+            <dl class="rows">
+              <div><dt>전기히터 — 열 1kWh당<span class="sub-note">1,000W를 1시간 = 1kWh = 860kcal</span></dt><dd id="res-unit-e">—</dd></div>
+              <div><dt>도시가스 — 열 1kWh당<span class="sub-note">보일러 효율 반영</span></dt><dd id="res-unit-g">—</dd></div>
+              <div class="total"><dt>차이</dt><dd id="res-ratio">—</dd></div>
+            </dl>
+            <p class="tool-meta" id="res-verdict" style="margin-top:12px"></p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="month-table">
+        <h2 id="month-table">하루 사용시간별 한 달 요금</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>하루 사용</th><th class="num">전기히터 사용량</th><th class="num">전기히터 요금</th><th class="num">같은 열량을 도시가스로</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="tool-meta">입력한 소비전력·단가·보일러 효율을 그대로 적용했습니다. 도시가스 쪽 금액은 전기히터와 같은 열량을 보일러로 냈을 때의 가스 요금입니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">왜 '같은 열량'으로 바꿔야 하나요?</h2>
+        <p>
+          전기히터 요금은 kWh(전력량)로, 도시가스 요금은 m³(부피)로 매겨집니다. 단위가 다르니 고지서의 숫자를 그대로 비교하면
+          어느 쪽이 싼지 알 수 없습니다. 두 값을 같은 잣대인 <strong>열량(칼로리)</strong>으로 바꾸면 비로소 같은 일을 하는 데 드는 돈이 비교됩니다.
+        </p>
+        <ul>
+          <li><strong>전기 1kWh = 860kcal</strong>의 열을 냅니다. 저항식 전기히터(열선·할로겐·오일 라디에이터)는 전기를 열로 거의 100% 바꾸므로, 전기 단가가 곧 열 1kWh의 값입니다.</li>
+          <li><strong>도시가스 1m³ ≈ 10,500kcal</strong>입니다. 공급 지역과 계절 평균열량에 따라 10,300~10,800kcal 사이에서 움직입니다.</li>
+          <li>가스는 연소열이 모두 방으로 가지 않습니다. 보일러 효율 90%라면 1m³가 실제로 방에 넣는 열은 약 9,450kcal입니다.</li>
+        </ul>
+        <p>
+          기본값(전기 230원/kWh, 가스 990원/m³, 보일러 효율 90%)을 넣으면 <strong>열 1kWh당 전기히터 230원, 도시가스 약 90원</strong>이 됩니다.
+          같은 열량을 내는 데 도시가스가 약 2.5분의 1인 셈입니다. 전기 단가가 3단계(307.3원)로 올라가면 격차는 더 벌어집니다.
+        </p>
+
+        <h3>기본값 그대로 계산하면 (2,000W · 하루 5시간 · 30일)</h3>
+        <p>
+          전기히터는 300kWh를 쓰고 요금은 69,000원입니다. 이 히터가 한 달 동안 낸 열은 258,000kcal입니다.
+          같은 열을 도시가스 보일러로 내려면 약 27m³가 필요하고, 요금은 약 27,000원입니다.
+          다만 아래에서 보듯 실제 집의 지출은 이 비교와 다르게 나오는 경우가 많습니다.
+        </p>
+
+        <h3>그런데도 전기히터가 유리한 경우</h3>
+        <ul>
+          <li><strong>방 하나만 데울 때.</strong> 보일러는 집 전체 배관을 돌립니다. 아침·저녁에 서재나 안방 한 칸만 쓴다면, 열량 단가는 비싸도 총액은 히터 쪽이 작을 수 있습니다.</li>
+          <li><strong>짧게 쓰는 공간.</strong> 화장실·현관처럼 10~20분만 데우는 곳은 보일러를 켜는 것보다 히터가 빠르고 낭비가 적습니다.</li>
+          <li><strong>에어컨 난방(히트펌프).</strong> 에어컨은 전기 1kWh로 열 3~4kWh를 옮겨 옵니다(COP 3~4). 열 1kWh당 60~80원 수준이라 가스와 비슷하거나 더 쌉니다. 이 계산기의 '전기히터'는 COP 1.0인 저항식 히터 기준입니다.</li>
+        </ul>
+
+        <h3>겨울 난방비를 줄이는 방법</h3>
+        <ol>
+          <li><strong>실내 온도를 1℃ 낮추기.</strong> 난방 에너지가 약 7% 줄어든다고 흔히 안내됩니다. 20~22℃에 습도 40~50%를 맞추면 덜 추워집니다.</li>
+          <li><strong>외출 모드와 타이머.</strong> 아무도 없는 방을 계속 데우는 것이 가장 큰 낭비입니다. 히터는 사람이 있는 동안만.</li>
+          <li><strong>틈새를 막기.</strong> 문풍지·창문 단열필름·두꺼운 커튼만으로 체감 온도가 달라집니다.</li>
+          <li><strong>누진제를 의식하기.</strong> 전기히터를 하루 8시간씩 쓰면 400kWh를 넘겨 3단계(307.3원/kWh)로 올라갈 수 있습니다. 같은 사용량이라도 지난달보다 요금이 크게 뛰는 이유입니다.</li>
+          <li><strong>가스 사용량의 '바닥'을 확인하기.</strong> 여름철 가스 사용량이 난방 외 취사·온수 몫입니다. 겨울 사용량에서 빼면 난방분만 남습니다.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="basis">
+        <h2 id="basis">계산에 쓴 기준</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>항목</th><th>값</th><th>근거</th></tr></thead>
+            <tbody>
+              <tr><td>전기 1kWh의 열량</td><td>860kcal</td><td>1kWh = 3,600kJ ≈ 860kcal</td></tr>
+              <tr><td>도시가스 1m³의 열량</td><td>약 10,500kcal</td><td>지역·계절 평균열량 10,300~10,800kcal의 중간값</td></tr>
+              <tr><td>전기 단가 기본값</td><td>230원/kWh</td><td>한전 주택용(저압) 2단계 214.6원 + 기후환경요금 9원 + 2026년 4분기 연료비조정 5원. 부가세·기본요금 제외</td></tr>
+              <tr><td>도시가스 단가 기본값</td><td>990원/m³</td><td>서울도시가스 주택용 22.5268원/MJ(2026-12-01 시행) × 43.96MJ/m³. 부가세·기본요금 월 1,250원 별도, 지역별 차이 있음</td></tr>
+              <tr><td>보일러 효율</td><td>90% (기본값)</td><td>일반 보일러 85~90%, 콘덴싱 92~98%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tool-meta">기준 시점 2026년 12월. 요금 단가는 한전·도시가스사 고지서와 요금표에 따라 달라지므로, 정확한 금액은 고지서의 단가를 직접 넣어 확인하세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>계산 결과가 실제 고지서와 다른 이유는 무엇인가요?</summary>
+          <div class="faq-body"><p>세 가지가 빠져 있기 때문입니다. 첫째, 전기요금의 기본요금과 부가세·전력산업기반기금, 둘째, 누진제 단계 상승(400kWh 초과 시 3단계 307.3원), 셋째, 가스 기본요금과 부가세입니다. 또 계량기 보정계수와 그 달 평균열량에 따라 실제 사용열량이 조금씩 달라집니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>도시가스 사용량에는 난방 외 사용분이 섞여 있지 않나요?</summary>
+          <div class="faq-body"><p>섞여 있습니다. 같은 계량기로 취사와 온수를 함께 쓰기 때문입니다. 난방분만 보고 싶다면 여름철(난방을 켜지 않는 달) 사용량을 겨울 사용량에서 빼서 넣으세요. 예를 들어 겨울 60m³, 여름 15m³라면 난방분은 45m³입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>전기히터가 가스보다 2.5배 비싼데, 왜 집에서는 히터를 쓰나요?</summary>
+          <div class="faq-body"><p>비교 기준이 '열량'이기 때문입니다. 보일러는 집 전체를 데우고, 히터는 사람이 있는 방 한 칸만 데웁니다. 집 전체를 20℃로 유지하는 가스 요금과 한 칸만 22℃로 올리는 히터 요금은 총액에서 순서가 뒤집히기도 합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>에어컨 난방도 계산할 수 있나요?</summary>
+          <div class="faq-body"><p>이 계산기는 COP 1.0인 저항식 전기히터를 기준으로 합니다. 에어컨(히트펌프)은 같은 전기로 3~4배의 열을 내므로, 기기 표시 제품의 COP로 나눠 보세요. COP 4라면 전기 단가 230원일 때 열 1kWh당 약 58원이 됩니다. 다만 외기온도가 크게 떨어지면 실제 COP는 표시값보다 낮아집니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>히터를 하루 종일 켜 두면 요금이 얼마나 오르나요?</summary>
+          <div class="faq-body"><p>위 표에서 사용시간을 24로 바꾸면 바로 확인할 수 있습니다. 2,000W 기준 하루 24시간이면 720kWh로, 이 한 대만으로도 3단계 누진 구간에 들어갑니다. 실제로는 실내 온도 조절로 자동으로 꺼지지만, 계산은 최대 출력이 계속 유지된다고 가정합니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="car-tax.html">
+            <span class="card-icon" aria-hidden="true">🚗</span>
+            <span class="card-tag">세금 · 자동차세</span>
+            <h3>2027년 자동차세 연납 할인 계산기</h3>
+            <p>1월에 몰아서 내는 고정비, 얼마나 아끼는지 미리 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>겨울철 고지서를 감당할 수 있는지, 통장에 들어오는 금액으로 확인하세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·요금·수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var won = new Intl.NumberFormat('ko-KR');
+  var KCAL_PER_KWH = 860, KCAL_PER_M3 = 10500;
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) ? v : 0; }
+  function money(v) { return won.format(Math.round(v)) + '원'; }
+  function nfmt(v, d) { return won.format(Number(v.toFixed(d === undefined ? 0 : d))); }
+
+  function calc() {
+    var watt = num('watt'), hours = num('hours'), days = num('days'),
+        pe = num('price-e'), gasM3 = num('gas-m3'), pg = num('price-g'), effPct = num('eff');
+    var eff = effPct > 0 ? effPct / 100 : 0.9;
+
+    var kwh = watt / 1000 * hours * days;
+    var elecCost = kwh * pe;
+    var gasCost = gasM3 * pg;
+
+    var unitE = pe;
+    var unitG = pg * (KCAL_PER_KWH / (KCAL_PER_M3 * eff));
+    var heatE = kwh * KCAL_PER_KWH;
+    var gasEqM3 = heatE / (KCAL_PER_M3 * eff);
+    var gasEqCost = gasEqM3 * pg;
+
+    $('res-total').textContent = money(elecCost + gasCost);
+    $('res-sub').textContent = '전기히터 ' + nfmt(kwh, 1) + 'kWh · 도시가스 ' + nfmt(gasM3, 1) + 'm³ 기준';
+    $('res-kwh').textContent = nfmt(kwh, 1) + ' kWh';
+    $('res-kwh-note').textContent = nfmt(watt) + 'W × ' + nfmt(hours, 1) + '시간 × ' + nfmt(days) + '일';
+    $('res-elec').textContent = money(elecCost);
+    $('res-gasvol').textContent = nfmt(gasM3, 1) + ' m³';
+    $('res-gas').textContent = money(gasCost);
+
+    $('res-unit-e').textContent = money(unitE);
+    $('res-unit-g').textContent = money(unitG);
+    if (unitG > 0 && unitE > unitG) {
+      $('res-ratio').textContent = '도시가스가 ' + (unitE / unitG).toFixed(1) + '배 저렴';
+    } else if (unitE > 0 && unitG > unitE) {
+      $('res-ratio').textContent = '전기히터가 ' + (unitG / unitE).toFixed(1) + '배 저렴';
+    } else {
+      $('res-ratio').textContent = '비슷함';
+    }
+    $('res-verdict').textContent =
+      '이번 달 전기히터가 낸 열(' + nfmt(heatE) + 'kcal)을 도시가스로 내려면 약 ' + nfmt(gasEqM3, 1) + 'm³, 요금은 약 ' + money(gasEqCost) +
+      '입니다. 반대로 지금 쓰는 가스(' + nfmt(gasM3, 1) + 'm³)와 같은 열을 전기히터로 내면 ' + nfmt(gasM3 * KCAL_PER_M3 * eff / KCAL_PER_KWH, 1) + 'kWh, 요금은 약 ' +
+      money(gasM3 * KCAL_PER_M3 * eff / KCAL_PER_KWH * pe) + '입니다.';
+
+    var rows = '', steps = [2, 4, 6, 8, 10, 12];
+    for (var i = 0; i < steps.length; i++) {
+      var h = steps[i], k = watt / 1000 * h * days;
+      var heat = k * KCAL_PER_KWH;
+      var gm3 = heat / (KCAL_PER_M3 * eff);
+      rows += '<tr><td>하루 ' + h + '시간</td><td class="num">' + nfmt(k, 1) + ' kWh</td><td class="num">' + money(k * pe) +
+        '</td><td class="num">' + money(gm3 * pg) + ' <span class="sub-note">(' + nfmt(gm3, 1) + 'm³)</span></td></tr>';
+    }
+    $('tbody').innerHTML = rows;
+  }
+
+  ['watt', 'hours', 'days', 'price-e', 'gas-m3', 'price-g', 'eff'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+
+  var wattChips = document.querySelectorAll('.chip[data-watt]');
+  for (var i = 0; i < wattChips.length; i++) {
+    wattChips[i].addEventListener('click', function () {
+      $('watt').value = this.getAttribute('data-watt');
+      calc();
+    });
+  }
+  var hourChips = document.querySelectorAll('.chip[data-hours]');
+  for (var j = 0; j < hourChips.length; j++) {
+    hourChips[j].addEventListener('click', function () {
+      $('hours').value = this.getAttribute('data-hours');
+      calc();
+    });
+  }
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>

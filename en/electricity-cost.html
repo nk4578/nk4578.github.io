@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appliance Electricity Cost Calculator (Watts × Hours × Rate) | LifeToolHub</title>
+  <meta name="description" content="Enter an appliance's wattage, hours of use and your electricity rate to see the cost per day, month and year. Includes heater, dryer and AC presets plus a wattage table with cost per hour.">
+  <link rel="canonical" href="https://nk4578.github.io/en/electricity-cost.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/electricity-cost.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Appliance Electricity Cost Calculator | LifeToolHub">
+  <meta property="og:description" content="What does a 1,500W heater actually cost to run? Enter watts, hours and your rate.">
+  <meta property="og:url" content="https://nk4578.github.io/en/electricity-cost.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261216b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Appliance Electricity Cost Calculator",
+  "url": "https://nk4578.github.io/en/electricity-cost.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Calculates the electricity cost of an appliance from its wattage, hours of use and a price per kWh, with presets and a typical-wattage table.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Electricity Cost Calculator</nav>
+      <div class="page-head">
+        <h1>Appliance Electricity Cost Calculator</h1>
+        <p>
+          A space heater, a dryer and a fridge all show a number of watts — and that number says nothing until you
+          multiply it by hours and by what you pay per kilowatt-hour. Enter the three values and you get the cost per
+          day, per month and per year. Pick a preset below to start from a typical appliance.
+        </p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your appliance</h2>
+
+          <div class="field">
+            <label for="watt">Power rating</label>
+            <div class="input-affix"><input type="number" id="watt" value="1500" min="1" max="20000" step="10" inputmode="numeric"><span class="affix">watts</span></div>
+            <div class="chips" id="presets">
+              <button type="button" class="chip" data-watt="1500">Space heater 1,500W</button>
+              <button type="button" class="chip" data-watt="1500">Oil radiator 1,500W</button>
+              <button type="button" class="chip" data-watt="1200">Window AC 1,200W</button>
+              <button type="button" class="chip" data-watt="3500">Central AC 3,500W</button>
+              <button type="button" class="chip" data-watt="5000">Clothes dryer 5,000W</button>
+              <button type="button" class="chip" data-watt="4000">Water heater 4,000W</button>
+              <button type="button" class="chip" data-watt="150">Refrigerator 150W</button>
+              <button type="button" class="chip" data-watt="7200">EV charger 7,200W</button>
+              <button type="button" class="chip" data-watt="450">Gaming PC 450W</button>
+              <button type="button" class="chip" data-watt="9">LED bulb 9W</button>
+            </div>
+            <span class="hint">Use the label's rated wattage. Heaters and dryers run at full power while on; a fridge cycles on and off, so its average draw is lower than the label.</span>
+          </div>
+
+          <div class="field">
+            <label for="hours">Hours used per day</label>
+            <div class="input-affix"><input type="number" id="hours" value="4" min="0" max="24" step="0.5" inputmode="decimal"><span class="affix">hours</span></div>
+            <div class="chips">
+              <button type="button" class="chip" data-hours="1">1 h</button>
+              <button type="button" class="chip" data-hours="4">4 h</button>
+              <button type="button" class="chip" data-hours="8">8 h</button>
+              <button type="button" class="chip" data-hours="24">24 h</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="days">Days per month</label>
+            <div class="input-affix"><input type="number" id="days" value="30" min="1" max="31" step="1" inputmode="numeric"><span class="affix">days</span></div>
+            <span class="hint">The yearly figure uses 12 months of this pattern, not 365 days.</span>
+          </div>
+
+          <div class="field">
+            <label for="rate">Electricity rate</label>
+            <div class="input-affix"><input type="number" id="rate" value="0.18" min="0.01" max="2" step="0.001" inputmode="decimal"><span class="affix">$/kWh</span></div>
+            <span class="hint">The U.S. average residential price was 18.17¢/kWh in September 2026 (EIA); states ranged from about 13¢ to 31¢. Your own marginal rate is on your bill.</span>
+          </div>
+        </section>
+
+        <aside aria-labelledby="res-title">
+          <div class="result">
+            <div class="result-label" id="res-title">Cost to run</div>
+            <div class="result-main" id="res-month">—</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Per hour</dt><dd id="res-hour">—</dd></div>
+              <div><dt>Per day<span class="sub-note" id="res-kwh-day"></span></dt><dd id="res-day">—</dd></div>
+              <div><dt>Per month<span class="sub-note" id="res-kwh-month"></span></dt><dd id="res-month2">—</dd></div>
+              <div class="total"><dt>Per year<span class="sub-note" id="res-kwh-year"></span></dt><dd id="res-year">—</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">
+              A straight watts × hours estimate. It ignores fixed monthly charges, tiered pricing, demand charges and tax.
+            </div>
+          </div>
+
+          <div class="panel" style="margin-top:16px">
+            <h2>Same cost, in everyday terms</h2>
+            <dl class="rows">
+              <div><dt>Energy used per month</dt><dd id="res-kwh">—</dd></div>
+              <div><dt>Equivalent 100W bulbs running</dt><dd id="res-bulbs">—</dd></div>
+              <div><dt>Cost of 100 hours of use</dt><dd id="res-100h">—</dd></div>
+            </dl>
+            <p class="tool-meta" id="res-note"></p>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">Typical wattage and cost per hour</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Appliance</th><th class="num">Typical power</th><th class="num">kWh per hour</th><th class="num">Cost per hour</th><th class="num">Cost for 30 hours</th></tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="tool-meta">Cost per hour at the rate you entered above. Wattages are typical nameplate values — check your own label, since models of the same type vary by a factor of two.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the calculation works</h2>
+        <p>
+          Electricity is billed in kilowatt-hours. One kWh is 1,000 watts running for one hour, so the formula is
+          <strong>watts ÷ 1,000 × hours × rate</strong>. A 1,500W heater on for 4 hours uses 6 kWh a day. At 18¢/kWh that
+          is $1.08 a day, $32.40 a month and $389 a year — for one appliance, in one room.
+        </p>
+        <p>
+          The watts on a label are the maximum the appliance draws while it is actually working. Two consequences follow.
+          A dryer's heating element runs at full power the whole cycle, so the label is close to the truth. A refrigerator
+          runs its compressor perhaps a third of the time, so 150W on the label means roughly 50W of average draw — about
+          36 kWh a month, not 108.
+        </p>
+
+        <h3>Why the rate matters more than the appliance</h3>
+        <p>
+          The same 1,500W heater costs $32 a month at 18¢/kWh and $56 a month at 31¢/kWh. Rates differ by more than
+          2× across states, and within one utility they differ by season and by how much you use. Before shopping for a
+          more efficient appliance, find your own marginal rate: take the total bill, subtract fixed charges if they are
+          listed separately, and divide by the kWh used. That number, not the national average, is what a decision should
+          be based on.
+        </p>
+
+        <h3>Heating is where the money goes</h3>
+        <ul>
+          <li><strong>Resistance heat is the most expensive heat.</strong> A 1,500W space heater turns one kWh into one kWh of heat, so you pay the full rate for every unit of warmth.</li>
+          <li><strong>A heat pump moves heat instead of making it.</strong> At a COP of 3, one kWh of electricity delivers three kWh of heat, so the same room costs a third as much to heat. That is why a heat pump or a modern mini-split usually beats a plug-in heater on cost per hour of warmth, even though its installation costs more.</li>
+          <li><strong>Spot heating can still win.</strong> Heating one occupied room with a $1 heater can cost less in total than heating a whole house to 70°F, because the comparison is heat delivered to the rooms you use, not price per kWh of heat.</li>
+          <li><strong>Clothes dryers are the quiet second place.</strong> 5,000W for an hour is 5 kWh — as much as running a space heater for more than three hours.</li>
+        </ul>
+
+        <h3>Finding the watts and hours without guessing</h3>
+        <ol>
+          <li><strong>Label or manual:</strong> the rating plate on the back or bottom lists watts (sometimes amps — multiply by 120V or 240V).</li>
+          <li><strong>Kill-a-Watt meter:</strong> plug the appliance into a $20 meter and read the actual kWh over a day. This is the only accurate way for fridges, TVs and anything with a standby draw.</li>
+          <li><strong>Smart plug:</strong> many report daily kWh in an app, which also tells you how long the appliance really runs — usually less than people assume.</li>
+          <li><strong>Smart meter data:</strong> some utilities show hourly usage; compare an hour with the appliance on against one with it off.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Does a 1,500W heater really use 1,500W all the time?</summary>
+          <div class="faq-body"><p>While it is heating, yes — resistance heaters have no variable output unless they have a low/high switch or a thermostat that cycles them. If the thermostat turns the element off half the time, actual use is about half. Space heaters with a "low" setting often draw 750W on low and 1,500W on high.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is it cheaper to leave a heater on low all day or heat the room when I get home?</summary>
+          <div class="faq-body"><p>For a single room, heating it when you need it is almost always cheaper, because heat leaks out at a rate proportional to the temperature difference. The exception is a well-insulated house with a heat pump, where recovering from a deep setback can trigger expensive auxiliary resistance heat. Run both patterns through the calculator: 24 hours at half power versus 4 hours at full power is a fair approximation.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is my bill higher than this calculator says?</summary>
+          <div class="faq-body"><p>Three usual reasons: fixed customer charges that apply no matter how much you use, tiered or time-of-use pricing where the marginal rate is higher than the average you entered, and other appliances running at the same time. The calculator prices one appliance in isolation.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What rate should I enter if my bill has several lines?</summary>
+          <div class="faq-body"><p>Use the all-in rate: total bill divided by kWh used. That spreads fixed charges across usage and gives the number that actually changes when you run an appliance for another hour. If your utility has time-of-use rates, run the calculator twice — once at the peak rate and once at the off-peak rate.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do 240V appliances cost more to run than 120V ones?</summary>
+          <div class="faq-body"><p>No. Voltage changes the current, not the energy. A 5,000W dryer costs the same per hour whether it is wired for 120V or 240V; what matters is the watts and the hours.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">Money · Savings</span>
+            <h3>Compound Interest Calculator</h3>
+            <p>See what the money you stop wasting on standby power becomes over 20 years.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Plan bedtime and wake-up times around 90-minute sleep cycles.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with your utility, the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var APPLIANCES = [
+    ['Space heater', 1500],
+    ['Oil-filled radiator', 1500],
+    ['Window air conditioner', 1200],
+    ['Central air conditioner', 3500],
+    ['Clothes dryer', 5000],
+    ['Electric water heater', 4000],
+    ['Refrigerator (label)', 150],
+    ['EV charger, Level 2', 7200],
+    ['Gaming PC', 450],
+    ['Microwave', 1200],
+    ['Hair dryer', 1500],
+    ['LED bulb', 9]
+  ];
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) ? v : 0; }
+  function money(v) { return usd.format(v); }
+  function kwh(v, d) { return (Math.round(v * Math.pow(10, d)) / Math.pow(10, d)).toLocaleString('en-US') + ' kWh'; }
+
+  function calc() {
+    var w = num('watt'), h = num('hours'), days = num('days'), rate = num('rate');
+    var kWhDay = w / 1000 * h;
+    var kWhMonth = kWhDay * days;
+    var kWhYear = kWhMonth * 12;
+
+    $('res-month').textContent = money(kWhMonth * rate);
+    $('res-sub').textContent = w.toLocaleString('en-US') + 'W × ' + h + ' h/day × ' + days + ' days at $' + rate.toFixed(3).replace(/0$/, '') + '/kWh';
+    $('res-hour').textContent = money(w / 1000 * rate);
+    $('res-day').textContent = money(kWhDay * rate);
+    $('res-month2').textContent = money(kWhMonth * rate);
+    $('res-year').textContent = money(kWhYear * rate);
+    $('res-kwh-day').textContent = kwh(kWhDay, 2) + ' per day';
+    $('res-kwh-month').textContent = kwh(kWhMonth, 1) + ' per month';
+    $('res-kwh-year').textContent = kwh(kWhYear, 0) + ' per year';
+    $('res-kwh').textContent = kwh(kWhMonth, 1);
+    $('res-bulbs').textContent = (w / 100).toFixed(1) + ' × 100W';
+    $('res-100h').textContent = money(w / 1000 * 100 * rate);
+    $('res-note').textContent = 'At ' + money(rate) + '/kWh, one hour of this appliance costs ' + money(w / 1000 * rate) +
+      '. Doubling the hours doubles the cost; switching the appliance to one that uses half the watts halves it.';
+
+    var rows = '';
+    for (var i = 0; i < APPLIANCES.length; i++) {
+      var name = APPLIANCES[i][0], watts = APPLIANCES[i][1];
+      var perHour = watts / 1000 * rate;
+      rows += '<tr><td>' + name + '</td><td class="num">' + watts.toLocaleString('en-US') + 'W</td>' +
+        '<td class="num">' + (watts / 1000).toLocaleString('en-US', { maximumFractionDigits: 2 }) + '</td>' +
+        '<td class="num">' + money(perHour) + '</td><td class="num">' + money(perHour * 30) + '</td></tr>';
+    }
+    $('tbody').innerHTML = rows;
+  }
+
+  ['watt', 'hours', 'days', 'rate'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  var wattChips = document.querySelectorAll('.chip[data-watt]');
+  for (var i = 0; i < wattChips.length; i++) {
+    wattChips[i].addEventListener('click', function () {
+      $('watt').value = this.getAttribute('data-watt');
+      calc();
+    });
+  }
+  var hourChips = document.querySelectorAll('.chip[data-hours]');
+  for (var j = 0; j < hourChips.length; j++) {
+    hourChips[j].addEventListener('click', function () {
+      $('hours').value = this.getAttribute('data-hours');
+      calc();
+    });
+  }
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>
