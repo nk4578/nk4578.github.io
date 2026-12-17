@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savings &amp; CD After-Tax Interest Calculator | LifeToolHub</title>
+  <meta name="description" content="Enter a lump-sum CD or monthly savings amount, term in months, APY and tax rate. See before-tax interest, tax owed, after-tax interest, after-tax value and how much a tax-free Roth IRA or HSA would keep.">
+  <link rel="canonical" href="https://nk4578.github.io/en/deposit-interest.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/deposit-interest.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/deposit-interest.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/deposit-interest.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/deposit-interest.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Savings &amp; CD After-Tax Interest Calculator | LifeToolHub">
+  <meta property="og:description" content="Taxable vs tax-free (Roth IRA / HSA) comparison for a CD or monthly savings plan.">
+  <meta property="og:url" content="https://nk4578.github.io/en/deposit-interest.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Savings & CD After-Tax Interest Calculator",
+  "url": "https://nk4578.github.io/en/deposit-interest.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Compare before-tax and after-tax interest on a CD or monthly savings plan, and compare taxable rates with a tax-free Roth IRA or HSA.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › Deposit &amp; CD After-Tax Interest</nav>
+      <div class="page-head">
+        <h1>Savings &amp; CD After-Tax Interest Calculator</h1>
+        <p>Enter a lump-sum CD or a monthly savings deposit, the term in months, the APY and your tax rate. The calculator shows the interest before tax, the tax you would owe, the after-tax interest and the after-tax value — then compares a taxable account with a tax-free 0% account such as a qualified Roth IRA or HSA.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your numbers</h2>
+          <div class="field">
+            <span class="label" id="type-label">Account type</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="type-label">
+              <input type="radio" name="ptype" id="type-cd" value="cd" checked><label for="type-cd">Lump-sum CD</label>
+              <input type="radio" name="ptype" id="type-savings" value="savings"><label for="type-savings">Monthly savings</label>
+            </div>
+          </div>
+          <div class="field" id="field-principal">
+            <label for="principal">Deposit amount</label>
+            <div class="input-affix"><input type="number" id="principal" value="10000" min="0" step="100" inputmode="decimal"><span class="affix">USD</span></div>
+            <span class="hint">A single lump sum left on deposit for the full term.</span>
+          </div>
+          <div class="field hidden" id="field-monthly">
+            <label for="monthly">Monthly deposit</label>
+            <div class="input-affix"><input type="number" id="monthly" value="500" min="0" step="50" inputmode="decimal"><span class="affix">USD</span></div>
+            <span class="hint">Added at the end of each month, so it earns interest from the following month.</span>
+          </div>
+          <div class="field">
+            <label for="months">Term</label>
+            <div class="input-affix"><input type="number" id="months" value="12" min="1" max="120" step="1" inputmode="numeric"><span class="affix">months</span></div>
+            <div class="chips" role="group" aria-label="Quick term selection">
+              <button type="button" class="chip" data-months="6">6 months</button>
+              <button type="button" class="chip" data-months="12">12 months</button>
+              <button type="button" class="chip" data-months="24">24 months</button>
+              <button type="button" class="chip" data-months="60">60 months</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="rate">APY</label>
+            <div class="input-affix"><input type="number" id="rate" value="4.5" min="0" max="30" step="0.01" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">Use the APY the bank quotes. This calculator compounds it monthly; some CDs compound daily or pay simple interest, so results can differ slightly.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="tax-label">Tax treatment</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="tax-label">
+              <input type="radio" name="tax" id="tax-22" value="t22" data-rate="0.22" checked><label for="tax-22">Taxable 22%</label>
+              <input type="radio" name="tax" id="tax-12" value="t12" data-rate="0.12"><label for="tax-12">Taxable 12%</label>
+              <input type="radio" name="tax" id="tax-0" value="t0" data-rate="0"><label for="tax-0">Tax-free 0%</label>
+            </div>
+            <span class="hint">Interest in a regular savings account or CD is taxed as ordinary income at your federal (and state) marginal rate — 12% and 22% are common federal brackets. The 0% option approximates qualified withdrawals from a Roth IRA or HSA; a traditional IRA or 401(k) is tax-deferred, not tax-free.</span>
+          </div>
+          <p class="tool-meta">Compounded monthly. State and local income tax, early-withdrawal penalties and account fees are not included.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">After-tax value at maturity (contributions + after-tax interest)</div>
+            <div class="result-main" id="res-total">$0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Total contributed</dt><dd id="res-principal">$0</dd></div>
+              <div><dt>Interest before tax</dt><dd id="res-interest">$0</dd></div>
+              <div><dt>Tax on interest <span class="sub-note" id="res-tax-label">Taxable 22%</span></dt><dd id="res-tax">$0</dd></div>
+              <div class="minus"><dt>After-tax interest</dt><dd id="res-net-interest">$0</dd></div>
+              <div><dt>Extra kept if tax-free <span class="sub-note">compared with tax at your selected rate</span></dt><dd id="res-saving">$0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">An estimate for planning only, not tax advice. Actual tax depends on your full return, state rules and account type — confirm with a tax professional or the IRS.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="compound-interest.html">
+            <span class="quick-icon" aria-hidden="true">📈</span>
+            <span class="quick-text">
+              <span class="quick-name">Compound Interest Calculator</span>
+              <span class="quick-desc">See what a lump sum plus monthly deposits grows to over years, split into contributions and interest.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="401k-ira-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">401(k) &amp; Employer Match Calculator</span>
+              <span class="quick-desc">Put a tax-advantaged account to work and see what your employer match adds by retirement.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">Taxable vs tax-free: side by side</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Tax treatment</th><th class="num">Tax rate</th><th class="num">Tax</th><th class="num">After-tax interest</th><th class="num">After-tax value</th></tr></thead>
+            <tbody id="compare-body"></tbody>
+          </table>
+        </div>
+        <p>All rows use the same deposit, term and APY — only the tax treatment changes. The 0% row shows what a tax-free account (qualified Roth IRA or HSA) would keep. Those accounts have eligibility, contribution limits and withdrawal rules of their own, and CDs are generally held inside an IRA rather than bought as an IRA itself.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the after-tax interest is calculated</h2>
+        <ul>
+          <li><strong>Lump-sum CD</strong>: balance = principal × (1 + <em>i</em>)<sup>n</sup>, where <em>i</em> is the monthly rate (APY ÷ 12) and <em>n</em> is the number of months. Interest = balance − principal.</li>
+          <li><strong>Monthly savings</strong>: balance = deposit × ((1 + <em>i</em>)<sup>n</sup> − 1) ÷ <em>i</em>; deposits are added at the end of each month. Interest = balance − deposits × <em>n</em>.</li>
+          <li><strong>Tax</strong> = interest before tax × tax rate. <strong>After-tax value</strong> = contributions + interest − tax.</li>
+        </ul>
+        <p>
+          Why a CD usually earns more than a monthly savings plan at the same APY: the whole lump sum is earning interest from day one, while each monthly deposit only starts earning when it arrives. At 4.5% APY for 12 months, a $10,000 CD earns about $459 in interest, while saving about $833 a month earns a bit under half of that.
+        </p>
+
+        <h3>What this calculator leaves out</h3>
+        <ul>
+          <li><strong>State and local tax</strong>: most states tax interest too; a few do not. Add your state rate on top of the federal rate if you want a fuller picture.</li>
+          <li><strong>Early-withdrawal penalties</strong>: breaking a CD early typically costs several months of interest.</li>
+          <li><strong>Compounding conventions</strong>: APY is shown here as an annual rate compounded monthly. Daily compounding, simple-interest CDs and promotional rates change the number a little.</li>
+          <li><strong>Tax-deferred vs tax-free</strong>: a traditional IRA or 401(k) is taxed when you withdraw, so its 0% today is not the whole story. Qualified Roth IRA and HSA withdrawals are the usual tax-free cases.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What tax rate should I enter for savings interest?</summary>
+          <div class="faq-body"><p>Interest from a regular savings account or CD is taxed as ordinary income at your marginal federal rate — plus state tax unless you live in a state with no income tax. The 12% and 22% presets are common federal brackets; if you know your bracket, pick the closest one and keep in mind that state tax would make the real tax higher.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is a Roth IRA or HSA really 0%?</summary>
+          <div class="faq-body"><p>Qualified withdrawals from a Roth IRA (after age 59½ and the five-year rule) and qualified medical withdrawals from an HSA are federal-income-tax-free. Contributions to those accounts may not be deductible, and HSA funds can only be used tax-free for qualified medical expenses. The 0% row is a comparison of the tax benefit, not a recommendation to use one account over another.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Should I choose a CD or a high-yield savings account?</summary>
+          <div class="faq-body"><p>A CD locks in a rate for the term, which helps when rates may fall, but you pay a penalty to withdraw early. A high-yield savings account keeps your money liquid and its rate moves with the market. Compare the APY, the term and how soon you might need the cash before deciding.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does the calculator use simple interest or compound interest?</summary>
+          <div class="faq-body"><p>It compounds monthly. The APY you enter is treated as an annual rate divided by 12 each month. Some CDs pay simple interest or compound daily, so the real maturity value may differ by a small amount.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is anything I type saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and nothing is transmitted or stored. Refresh the page and you start over.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>Add your employer's match and salary growth to see the retirement balance it produces.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare your monthly benefit at every claiming age from 62 to 70 and when waiting pays off.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function money(v) { return usd.format(Math.round(v)); }
+  function mode() { return document.querySelector('input[name="ptype"]:checked').value; }
+  function monthsVal() { var v = Math.round(num('months')); return Math.min(120, Math.max(1, v)); }
+  var TAXES = [
+    { id: 't22', name: 'Taxable 22%', label: 'Taxable 22% (federal bracket)', rate: 0.22 },
+    { id: 't12', name: 'Taxable 12%', label: 'Taxable 12% (federal bracket)', rate: 0.12 },
+    { id: 't0', name: 'Tax-free 0%', label: 'Tax-free 0% (Roth IRA / HSA)', rate: 0 }
+  ];
+  var compareBody = $('compare-body');
+
+  function calc() {
+    var isSavings = mode() === 'savings';
+    $('field-principal').classList.toggle('hidden', isSavings);
+    $('field-monthly').classList.toggle('hidden', !isSavings);
+
+    var ratePct = num('rate'), r = ratePct / 100, i = r / 12;
+    var n = monthsVal();
+    var contributed, interest;
+    if (isSavings) {
+      var m = num('monthly');
+      contributed = m * n;
+      var bal = i > 0 ? m * (Math.pow(1 + i, n) - 1) / i : m * n;
+      interest = bal - contributed;
+    } else {
+      var p = num('principal');
+      contributed = p;
+      interest = p * Math.pow(1 + i, n) - p;
+    }
+
+    var selectedId = document.querySelector('input[name="tax"]:checked').value;
+    var selected = TAXES[0];
+    for (var t = 0; t < TAXES.length; t++) { if (TAXES[t].id === selectedId) selected = TAXES[t]; }
+
+    var tax = interest * selected.rate;
+    var netInterest = interest - tax;
+    var total = contributed + netInterest;
+    var saving = interest * selected.rate;
+
+    $('res-total').textContent = money(total);
+    $('res-principal').textContent = money(contributed);
+    $('res-interest').textContent = money(interest);
+    $('res-tax').textContent = money(tax);
+    $('res-net-interest').textContent = money(netInterest);
+    $('res-saving').textContent = money(saving);
+    $('res-tax-label').textContent = selected.label;
+    $('res-sub').textContent = (isSavings ? 'Monthly savings · ' + money(num('monthly')) + ' a month × ' : 'CD · ') +
+      money(contributed) + ' · ' + n + ' months · ' + ratePct.toFixed(2) + '% APY · ' + selected.name + ' · compounded monthly';
+
+    var rows = '';
+    for (var k = 0; k < TAXES.length; k++) {
+      var tt = TAXES[k];
+      var tx = interest * tt.rate;
+      var net = interest - tx;
+      var tot = contributed + net;
+      var hl = tt.id === selectedId ? ' style="background:#eaf0ff;font-weight:700"' : '';
+      rows += '<tr' + hl + '><td>' + tt.label + '</td><td class="num">' + (tt.rate * 100).toFixed(0) + '%</td><td class="num">' + money(tx) +
+        '</td><td class="num">' + money(net) + '</td><td class="num">' + money(tot) + '</td></tr>';
+    }
+    compareBody.innerHTML = rows;
+  }
+
+  ['principal', 'monthly', 'months', 'rate'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="ptype"], input[name="tax"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-months]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('months').value = btn.getAttribute('data-months');
+      calc();
+    });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

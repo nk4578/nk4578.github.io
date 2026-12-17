@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>定期預金・積立 税引後受取額・NISA比較計算機 | くらしツールハブ</title>
+  <meta name="description" content="元金（または毎月の積立額）・期間・年利・課税区分（課税20.315%／NISA非課税0%）を入れると、税引前利息・税金・税引後受取額と、非課税だった場合の節税額を計算します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/deposit-interest.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/deposit-interest.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/deposit-interest.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/deposit-interest.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/deposit-interest.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="定期預金・積立 税引後受取額・NISA比較計算機 | くらしツールハブ">
+  <meta property="og:description" content="課税20.315%とNISA非課税0%を比較して、定期預金・積立の税引後受取額を計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/deposit-interest.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "定期預金・積立 税引後受取額・NISA比較計算機",
+  "url": "https://nk4578.github.io/ja/deposit-interest.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "定期預金・毎月積立の税引前利息、税金、税引後受取額を計算し、課税口座とNISA非課税の差を比較します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 定期預金・積立 税引後受取額</nav>
+      <div class="page-head">
+        <h1>定期預金・積立 税引後受取額・NISA比較計算機</h1>
+        <p>一括で預ける定期預金と、毎月積み立てる積立定期の、税引前利息・税金・税引後受取額を計算します。課税口座の20.315%と、NISAで非課税（0%）だった場合を同じ条件で並べて比較できます。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">条件を入力</h2>
+          <div class="field">
+            <span class="label" id="type-label">預け入れ方</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="type-label">
+              <input type="radio" name="ptype" id="type-deposit" value="deposit" checked><label for="type-deposit">一括定期</label>
+              <input type="radio" name="ptype" id="type-savings" value="savings"><label for="type-savings">毎月積立</label>
+            </div>
+          </div>
+          <div class="field" id="field-principal">
+            <label for="principal">元金</label>
+            <div class="input-affix"><input type="number" id="principal" value="1000000" min="0" step="10000" inputmode="decimal"><span class="affix">円</span></div>
+            <span class="hint">満期に利息を一括で受け取る単利の定期預金を想定しています。</span>
+          </div>
+          <div class="field hidden" id="field-monthly">
+            <label for="monthly">毎月の積立額</label>
+            <div class="input-affix"><input type="number" id="monthly" value="30000" min="0" step="1000" inputmode="decimal"><span class="affix">円</span></div>
+            <span class="hint">毎月の初めに同額を積み立てる前提で計算します。</span>
+          </div>
+          <div class="field">
+            <label for="months">期間</label>
+            <div class="input-affix"><input type="number" id="months" value="12" min="1" max="120" step="1" inputmode="numeric"><span class="affix">か月</span></div>
+            <div class="chips" role="group" aria-label="期間の早見選択">
+              <button type="button" class="chip" data-months="6">6か月</button>
+              <button type="button" class="chip" data-months="12">12か月</button>
+              <button type="button" class="chip" data-months="24">24か月</button>
+              <button type="button" class="chip" data-months="60">60か月</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="rate">年利（税引前）</label>
+            <div class="input-affix"><input type="number" id="rate" value="0.5" min="0" max="30" step="0.01" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">金融機関・期間・キャンペーンによって金利は異なります。適用される年利を入れてください。</span>
+          </div>
+          <div class="field">
+            <span class="label" id="tax-label">課税区分</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="tax-label">
+              <input type="radio" name="tax" id="tax-taxable" value="taxable" data-rate="0.20315" checked><label for="tax-taxable">課税 20.315%</label>
+              <input type="radio" name="tax" id="tax-nisa" value="nisa" data-rate="0"><label for="tax-nisa">NISA 非課税 0%</label>
+            </div>
+            <span class="hint">NISAは株式・投資信託が対象で、銀行の定期預金はNISAで運用できません。同じ金額・利回りでNISA口座の投資信託に運用できた場合との比較としてご覧ください。</span>
+          </div>
+          <p class="tool-meta">単利ベースの目安です。実際の利息は日割り計算や金融機関の端数処理、中途解約の有無によって変わります。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">税引後受取額（元本 + 税引後利息）</div>
+            <div class="result-main" id="res-total">¥0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>元本合計</dt><dd id="res-principal">¥0</dd></div>
+              <div><dt>税引前利息</dt><dd id="res-interest">¥0</dd></div>
+              <div><dt>税金 <span class="sub-note" id="res-tax-label">課税 20.315%</span></dt><dd id="res-tax">¥0</dd></div>
+              <div class="minus"><dt>税引後利息</dt><dd id="res-net-interest">¥0</dd></div>
+              <div><dt>NISA非課税なら節税額 <span class="sub-note">選択中の課税区分の税金と比較</span></dt><dd id="res-saving">¥0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">目安の計算です。実際の税額・利息は金融機関の計算方法や個別の制度で変わります。投資信託の運用には価格変動があります。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="compound-interest.html">
+            <span class="quick-icon" aria-hidden="true">📈</span>
+            <span class="quick-text">
+              <span class="quick-name">複利・老後資産シミュレーター</span>
+              <span class="quick-desc">利息や運用益に再び利息が付くと、毎月の積立はどこまで増える？</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="pension-age.html">
+            <span class="quick-icon" aria-hidden="true">🧓</span>
+            <span class="quick-text">
+              <span class="quick-name">老齢年金 繰上げ・繰下げ受給シミュレーター</span>
+              <span class="quick-desc">受給開始を遅らせると年金はいくら増える？ 損益分岐点も確認できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">課税口座とNISA非課税の比較</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>課税区分</th><th class="num">税率</th><th class="num">税金</th><th class="num">税引後利息</th><th class="num">税引後受取額</th></tr></thead>
+            <tbody id="compare-body"></tbody>
+          </table>
+        </div>
+        <p>同じ元本・期間・年利で、課税区分だけを変えた比較です。NISAは株式・投資信託が対象で定期預金は対象外なので、NISAの行は「同じ利回りで非課税運用できた場合」の参考値です。新NISAには年間の投資枠や生涯の非課税保有限度額があり、投資信託の実際の運用には価格変動や信託報酬があります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">利息と税金の計算のしくみ</h2>
+        <ul>
+          <li><strong>一括定期の税引前利息</strong>：元金 × 年利 × (か月数 ÷ 12)</li>
+          <li><strong>毎月積立の税引前利息</strong>：毎月の積立額 × (年利 ÷ 12) × n × (n + 1) ÷ 2 &nbsp;— 毎月月初に積み立てる単利の計算で、1回目の積立が nか月分、最後の積立が1か月分の利息を受け取ります。</li>
+          <li><strong>税金</strong>：税引前利息 × 税率、<strong>税引後受取額</strong>＝元本合計 + 税引前利息 − 税金</li>
+        </ul>
+        <p>
+          同じ金利・期間なら、一括定期のほうが毎月積立より利息が多くなります。毎月積立は平均の預入期間が全体の半分ほどになるためです。
+          たとえば100万円を12か月・年0.5%の一括定期に預けると税引前利息は5,000円、毎月3万円を12か月積み立てると975円になります。
+        </p>
+
+        <h3>税金20.315%の内訳（課税口座）</h3>
+        <ul>
+          <li><strong>所得税 15%</strong>、<strong>復興特別所得税 0.315%</strong>（所得税の2.1%）、<strong>地方税 5%</strong>の合計が20.315%です。</li>
+          <li>利息は満期時に元本と一緒に受け取るのが一般的で、金融機関が税金を差し引いた後の金額を支払います。</li>
+          <li>NISAの非課税は、投資信託などの運用益・配当が非課税になる制度で、銀行預金そのものがNISA口座に入るわけではありません。定期預金の比較用としてご利用ください。</li>
+        </ul>
+
+        <h3>この計算機に含まれていないもの</h3>
+        <ul>
+          <li><strong>日割り計算・端数処理</strong>：金融機関は実際の預入日数で利息を計算し、円未満を切り捨てることが多いです。</li>
+          <li><strong>中途解約</strong>：満期前に解約すると、一般に普通預金の金利が適用されます。</li>
+          <li><strong>複利・キャンペーン金利</strong>：複利型の商品やキャンペーン金利、預入額に応じた上乗せがあります。</li>
+          <li><strong>投資信託のコストと変動</strong>：NISAの行は比較のための目安で、実際の運用成果を保証するものではありません。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>定期預金の利息は単利ですか、複利ですか。</summary>
+          <div class="faq-body"><p>日本の銀行の定期預金は、通常は単利です。この計算機も単利で計算しています。満期に利息を受け取るタイプが一般的で、利息を元本に組み入れて複利にするには「利息を元本に組入れる」タイプの商品や、満期後に再預入する必要があります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>NISAの欄は何を比べているのですか。</summary>
+          <div class="faq-body"><p>銀行の定期預金はNISAの対象外です。NISAの行は、同じ金額・期間・利回りでNISA口座の投資信託などが非課税で運用できた場合に、税金20.315%を払わずに済む額の目安を示しています。実際の投資信託は価格が変動し、信託報酬などの手数料もかかります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>税金が20.315%になるのはなぜですか。</summary>
+          <div class="faq-body"><p>利息などの利子所得には、所得税15%と復興特別所得税0.315%（所得税の2.1%）、地方税5%がかかり、合計20.315%になります。金融機関が利息の支払い時に源泉徴収するので、自分で確定申告する必要は通常ありません（申告不要制度）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>毎月積立は、いつ入金する前提で計算していますか。</summary>
+          <div class="faq-body"><p>毎月の初めに同額を積み立てる前提です。1回目の積立が期間いっぱい、2回目以降は1か月ずつ短い期間利息が付きます。実際の積立定期は毎月の払込日が決まっており、利息は日割りで計算されます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか。</summary>
+          <div class="faq-body"><p>いいえ。すべてブラウザ内で計算され、送信も保存もされません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="furusato-tax.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">税金 · ふるさと納税</span>
+            <h3>ふるさと納税 控除上限額シミュレーター</h3>
+            <p>年収と家族構成から、自己負担2,000円で済む寄付の上限額を確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>受給開始年齢を変えると、月額と生涯の受取額がどう変わるかを確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・利息は、国税庁・金融機関などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  function mode() { return document.querySelector('input[name="ptype"]:checked').value; }
+  function monthsVal() { var v = Math.round(num('months')); return Math.min(120, Math.max(1, v)); }
+  var TAXES = [
+    { id: 'taxable', name: '課税 20.315%', label: '課税口座 20.315%', rate: 0.20315 },
+    { id: 'nisa', name: 'NISA 非課税 0%', label: 'NISA 非課税 0%（参考）', rate: 0 }
+  ];
+  var compareBody = $('compare-body');
+
+  function calc() {
+    var isSavings = mode() === 'savings';
+    $('field-principal').classList.toggle('hidden', isSavings);
+    $('field-monthly').classList.toggle('hidden', !isSavings);
+
+    var ratePct = num('rate'), r = ratePct / 100;
+    var n = monthsVal();
+    var principal, interest;
+    if (isSavings) {
+      var m = num('monthly');
+      principal = m * n;
+      interest = m * (r / 12) * n * (n + 1) / 2;
+    } else {
+      var p = num('principal');
+      principal = p;
+      interest = p * r * n / 12;
+    }
+
+    var selectedId = document.querySelector('input[name="tax"]:checked').value;
+    var selected = TAXES[0];
+    for (var t = 0; t < TAXES.length; t++) { if (TAXES[t].id === selectedId) selected = TAXES[t]; }
+
+    var tax = interest * selected.rate;
+    var netInterest = interest - tax;
+    var total = principal + netInterest;
+    var saving = interest * selected.rate;
+
+    $('res-total').textContent = yen(total);
+    $('res-principal').textContent = yen(principal);
+    $('res-interest').textContent = yen(interest);
+    $('res-tax').textContent = yen(tax);
+    $('res-net-interest').textContent = yen(netInterest);
+    $('res-saving').textContent = yen(saving);
+    $('res-tax-label').textContent = selected.label;
+    $('res-sub').textContent = (isSavings ? '毎月積立 · ' + yen(num('monthly')) + ' × ' : '一括定期 · 元金 ') +
+      yen(principal) + ' · ' + n + 'か月 · 年' + ratePct.toFixed(2) + '% · ' + selected.name + ' · 単利';
+
+    var rows = '';
+    for (var i = 0; i < TAXES.length; i++) {
+      var tt = TAXES[i];
+      var tx = interest * tt.rate;
+      var net = interest - tx;
+      var tot = principal + net;
+      var hl = tt.id === selectedId ? ' style="background:#eaf0ff;font-weight:700"' : '';
+      rows += '<tr' + hl + '><td>' + tt.label + '</td><td class="num">' + (tt.rate * 100).toFixed(3).replace(/\.?0+$/, '') + '%</td><td class="num">' + yen(tx) +
+        '</td><td class="num">' + yen(net) + '</td><td class="num">' + yen(tot) + '</td></tr>';
+    }
+    compareBody.innerHTML = rows;
+  }
+
+  ['principal', 'monthly', 'months', 'rate'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="ptype"], input[name="tax"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-months]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('months').value = btn.getAttribute('data-months');
+      calc();
+    });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>
