@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>老後資金 取り崩しシミュレーター — 何歳で尽きる？ | くらしツールハブ</title>
+  <meta name="description" content="現在の年齢・退職年齢・老後資金・毎月の生活費・想定年利回り・物価上昇率・老齢年金の見込額を入力すると、老後資金が何歳で尽きるかを計算します。老後資金1,000万〜1億円 × 月の生活費15・20・25万円の早見表付き。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/retirement-drawdown.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/retirement-drawdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/retirement-drawdown.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="老後資金 取り崩しシミュレーター | くらしツールハブ">
+  <meta property="og:description" content="老後資金が何歳で尽きるかを計算し、1,000万〜1億円 × 月の生活費別の早見表で比較します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/retirement-drawdown.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "老後資金 取り崩しシミュレーター",
+  "url": "https://nk4578.github.io/ja/retirement-drawdown.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "老後資金・毎月の生活費・想定利回り・物価上昇率・老齢年金から、資金が何歳で尽きるかを計算し、資産額 × 生活費別の早見表を表示します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 老後資金 取り崩しシミュレーター</nav>
+      <div class="page-head">
+        <h1>老後資金 取り崩しシミュレーター</h1>
+        <p>退職後に取り崩す老後資金は何歳までもつでしょうか。現在の年齢、退職年齢、老後資金、毎月の生活費、想定年利回りと物価上昇率、老齢年金の見込額を入力すると、資金が底をつく年齢を計算します。下の表では、老後資金1,000万〜1億円と毎月の生活費15・20・25万円の組み合わせごとに、尽きる年齢を一覧できます。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">条件を入力</h2>
+          <div class="field">
+            <label for="cur">現在の年齢</label>
+            <div class="input-affix"><input type="number" id="cur" value="60" min="20" max="90" step="1" inputmode="numeric"><span class="affix">歳</span></div>
+            <span class="hint">今日時点の年齢です。</span>
+          </div>
+          <div class="field">
+            <label for="retAge">退職年齢</label>
+            <div class="input-affix"><input type="number" id="retAge" value="65" min="20" max="100" step="1" inputmode="numeric"><span class="affix">歳</span></div>
+            <span class="hint">この年齢から、給与ではなく老後資金から生活費を取り崩します。</span>
+          </div>
+          <div class="field">
+            <label for="savings">老後資金</label>
+            <div class="input-affix"><input type="number" id="savings" value="30000000" min="0" step="100000" inputmode="decimal"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="老後資金の早見選択">
+              <button type="button" class="chip" data-savings="10000000">1,000万</button>
+              <button type="button" class="chip" data-savings="20000000">2,000万</button>
+              <button type="button" class="chip" data-savings="30000000">3,000万</button>
+              <button type="button" class="chip" data-savings="50000000">5,000万</button>
+            </div>
+            <span class="hint">預金・投資・退職金など、老後の生活費に充てられる資産の合計を現在の価値で入れてください。</span>
+          </div>
+          <div class="field">
+            <label for="expense">月の生活費</label>
+            <div class="input-affix"><input type="number" id="expense" value="250000" min="0" step="10000" inputmode="decimal"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="月の生活費の早見選択">
+              <button type="button" class="chip" data-expense="150000">15万</button>
+              <button type="button" class="chip" data-expense="200000">20万</button>
+              <button type="button" class="chip" data-expense="250000">25万</button>
+            </div>
+            <span class="hint">現在の価値で毎月必要な生活費です。入力した物価上昇率にしたがって毎年上がります。</span>
+          </div>
+          <div class="field">
+            <label for="ret">想定年利回り</label>
+            <div class="input-affix"><input type="number" id="ret" value="2" min="0" max="15" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">退職後に老後資金を運用する際の年率の目安です。控えめに1〜3%程度で試してみてください。</span>
+          </div>
+          <div class="field">
+            <label for="inf">年間の物価上昇率</label>
+            <div class="input-affix"><input type="number" id="inf" value="1" min="0" max="10" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">生活費と老齢年金が毎年上がる割合と仮定します。</span>
+          </div>
+          <div class="field">
+            <label for="pension">老齢年金 月額の見込み</label>
+            <div class="input-affix"><input type="number" id="pension" value="140000" min="0" step="5000" inputmode="decimal"><span class="affix">円</span></div>
+            <span class="hint">現在の価値で入力します（ねんきん定期便の年金額の目安など）。受け取らない場合は0にしてください。</span>
+          </div>
+          <div class="field">
+            <label for="penAge">年金の受給開始年齢</label>
+            <div class="input-affix"><input type="number" id="penAge" value="65" min="50" max="90" step="1" inputmode="numeric"><span class="affix">歳</span></div>
+            <span class="hint">老齢年金は原則65歳から受給できます（60〜75歳の間で繰上げ・繰下げも可能）。</span>
+          </div>
+          <p class="tool-meta">税金・社会保険料・医療費・介護費は含まない簡易シミュレーションです。計算はすべてブラウザ内で行われます。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">老後資金が尽きる年齢</div>
+            <div class="result-main" id="res-main">0歳</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>退職時点（<span id="res-age-tag">65歳</span>）の老後資金</dt><dd id="res-pot">¥0</dd></div>
+              <div><dt>退職1年目の月の生活費 <span class="sub-note">物価上昇を反映</span></dt><dd id="res-exp">¥0</dd></div>
+              <div><dt>老齢年金 月額 <span class="sub-note">受給開始時点、物価上昇を反映</span></dt><dd id="res-pen">¥0</dd></div>
+              <div><dt>退職1年目の年間不足額 <span class="sub-note">生活費 − 年金</span></dt><dd id="res-short">¥0</dd></div>
+              <div><dt>資金がもつ期間 <span class="sub-note">退職後</span></dt><dd id="res-lasts">0か月</dd></div>
+              <div><dt>90歳時点の残高</dt><dd id="res-bal90">¥0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">目安のシミュレーションです。実際の運用収益は年によって変わり、退職直後に下落すると資金は早く尽きます。税金・社会保険料・医療費・介護費は含んでいません。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">老後資金 × 月の生活費別 尽きる年齢の早見表</h2>
+        <div class="field">
+          <span class="label" id="tbl-label">表の計算条件</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="tbl-label">
+            <input type="radio" name="tblmode" id="tbl-savings" value="savings" checked><label for="tbl-savings">老後資金のみ（年金なし）</label>
+            <input type="radio" name="tblmode" id="tbl-pension" value="pension"><label for="tbl-pension">老齢年金を含む</label>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>老後資金</th><th class="num">月15万円</th><th class="num">月20万円</th><th class="num">月25万円</th></tr></thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+        <p>退職年齢の時点で左の金額があり、上で入力した年利回り・物価上昇率・老齢年金をそのまま当てはめた結果です。月の生活費は現在の価値で、数字は資金が尽きる年齢（小数切り捨て）です。「100歳以上」は100歳まで資金が残る場合で、網掛けのマスは入力した老後資金・月の生活費に最も近い条件です。</p>
+      </section>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="deposit-interest.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">定期預金・積立 税引後受取額・NISA比較計算機</span>
+              <span class="quick-desc">老後資金を定期預金に預ける場合の税引後利息と、NISA非課税との差を確認できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="compound-interest.html">
+            <span class="quick-icon" aria-hidden="true">📈</span>
+            <span class="quick-text">
+              <span class="quick-name">複利・老後資産シミュレーター</span>
+              <span class="quick-desc">退職までに毎月いくら積み立てれば、老後資金がいくらになるかを計算できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">老後資金が尽きる年齢の計算方法</h2>
+        <ul>
+          <li><strong>退職前</strong>：老後資金は毎月、利回りの分だけ増え、現在の生活費は給与でまかなうため老後資金からは取り崩しません。</li>
+          <li><strong>退職後</strong>：毎月、①残高に月利回りを反映し、②その月の生活費（物価上昇を反映）から老齢年金を差し引いた額を取り崩します。残高が0になる月の年齢が「尽きる年齢」です。</li>
+          <li><strong>月利回り</strong> = (1 + 年利回り)<sup>1/12</sup> − 1、&nbsp;<strong>月の物価上昇率</strong> = (1 + 年物価上昇率)<sup>1/12</sup> − 1</li>
+        </ul>
+        <p>
+          たとえば60歳・65歳退職、老後資金3,000万円、月の生活費25万円、年利回り2.0%、物価上昇率1.0%、老齢年金 月14万円（65歳から）の場合、
+          退職時点の残高は約3,312万円になり、資金は<strong>約92.3歳</strong>で尽きます。退職後およそ27年3か月もつ計算です。
+        </p>
+
+        <h3>計算の前提</h3>
+        <ul>
+          <li><strong>利回りと物価上昇率は毎年一定</strong>と仮定します。実際の運用収益は年によって変わり、退職直後に下落すると、同じ平均利回りでも資金は早く尽きます（収益率の順序リスク）。</li>
+          <li><strong>生活費と老齢年金は同じ物価上昇率で上がる</strong>と仮定します。年金は実際にも物価に応じて改定されます。</li>
+          <li><strong>年金の受給開始前</strong>は、年金なしで生活費の全額を老後資金から取り崩します。</li>
+          <li><strong>退職後の追加積立や就労収入はない</strong>ものとします。</li>
+        </ul>
+
+        <h3>この計算機に含まれていないもの</h3>
+        <ul>
+          <li><strong>税金・社会保険料</strong>：年金の所得税、介護保険料・国民健康保険料など</li>
+          <li><strong>医療費・介護費</strong>：年齢とともに増える通院・入院・介護の費用</li>
+          <li><strong>住居費・ローン返済・子や孫への支援</strong>など、家庭ごとに異なる支出</li>
+          <li><strong>相場の変動・物価ショック</strong>：退職直後の下落、物価の急上昇</li>
+          <li><strong>制度変更</strong>：年金制度の見直しによる受給額の変化</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>老後資金は足りるかどうか、どう確認すればいいですか。</summary>
+          <div class="faq-body"><p>まずこの計算機で「尽きる年齢」を確認してください。100歳より前に尽きる場合は、①月の生活費を下げる ②退職を遅らせる ③年金の受給開始を繰り下げて月額を増やす、の3つを比べてみましょう。よく言われる「4%ルール」（毎年4%ずつ取り崩す）では、1,000万円なら年40万円・月約3.3万円が目安です。年金の見込額を0にして、老後資金だけで何歳までもつかも確認しておくと安心です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>老齢年金の見込額はどこで確認できますか。</summary>
+          <div class="faq-body"><p>ねんきん定期便や「ねんきんネット」で、将来の年金額の目安を確認できます。この計算機は現在の価値の金額を受け取るので、表示された年金額の目安をそのまま入れてください。受給開始を65歳から遅らせると1か月あたり0.7%（最大75歳で84%）増え、早めると1か月あたり0.4%（最大60歳で30%）減ります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>物価上昇率を0%にするとどうなりますか。</summary>
+          <div class="faq-body"><p>生活費と年金が上がらないと仮定して、現在の価値のまま計算します。物価が上がらなければ資金が何年もつかを確認でき、1〜2%で計算した場合と比べると、物価上昇が「尽きる年齢」をどれだけ早めるかがわかります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>「100歳以上」なら安心ですか。</summary>
+          <div class="faq-body"><p>いいえ。目安の計算であり、保証ではありません。税金・社会保険料・医療費・介護費は含んでおらず、退職直後の相場下落で結果は大きく変わります。利回りを控えめ（1〜2%）にした場合や、生活費を少し多めにした場合でも試して、余裕があるかを確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか。</summary>
+          <div class="faq-body"><p>いいえ。すべてブラウザ内で計算され、送信も保存もされません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>受給開始年齢を変えると、月額と生涯の受取額がどう変わるかを確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="furusato-tax.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">税金 · ふるさと納税</span>
+            <h3>ふるさと納税 控除上限額シミュレーター</h3>
+            <p>現役時代の年収と家族構成から、寄付の上限額の目安を確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安のシミュレーションであり、法的効力はありません。実際の税額・年金額は、国税庁・日本年金機構などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  function ageVal(id, lo, hi, def) {
+    var v = Math.round(num(id));
+    if (!v) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+
+  var ROWS = [
+    { v: 10000000, label: '1,000万円' },
+    { v: 20000000, label: '2,000万円' },
+    { v: 30000000, label: '3,000万円' },
+    { v: 50000000, label: '5,000万円' },
+    { v: 70000000, label: '7,000万円' },
+    { v: 100000000, label: '1億円' }
+  ];
+  var COLS = [150000, 200000, 250000];
+  var CAP = 100;
+
+  function simulate(potStart, startAge, expToday, o) {
+    var i = Math.pow(1 + o.ret / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + o.inf / 100, 1 / 12) - 1;
+    var bal = potStart, bal90 = null;
+    var maxM = Math.round((CAP - startAge) * 12);
+    for (var m = 1; m <= maxM; m++) {
+      var age = startAge + (m - 1) / 12;
+      bal *= (1 + i);
+      var factor = Math.pow(1 + f, (age - o.curAge) * 12);
+      var w = expToday * factor;
+      if (o.pen > 0 && age >= o.penAge - 1e-9) w -= o.pen * factor;
+      if (w > 0 && w > bal) {
+        return {
+          deplete: startAge + (m - 1 + bal / w) / 12,
+          bal90: bal90 !== null ? bal90 : (startAge <= 90 ? 0 : null),
+          bal100: 0
+        };
+      }
+      bal -= w;
+      if (bal90 === null && startAge <= 90 && age + 1 / 12 >= 90 - 1e-9) bal90 = bal;
+    }
+    return { deplete: null, bal90: bal90, bal100: bal };
+  }
+
+  function cellLabel(d) {
+    if (d === null) return '100歳以上';
+    return Math.floor(d + 1e-9) + '歳';
+  }
+
+  function buildMatrix(o, retAge, potInput, expInput) {
+    var usePen = document.querySelector('input[name="tblmode"]:checked').value === 'pension';
+    var to = { ret: o.ret, inf: o.inf, pen: usePen ? o.pen : 0, penAge: o.penAge, curAge: o.curAge };
+    var nearestRow = 0, best = Infinity, r, c, d, html = '';
+    for (r = 0; r < ROWS.length; r++) { d = Math.abs(ROWS[r].v - potInput); if (d < best) { best = d; nearestRow = r; } }
+    var nearestCol = 0; best = Infinity;
+    for (c = 0; c < COLS.length; c++) { d = Math.abs(COLS[c] - expInput); if (d < best) { best = d; nearestCol = c; } }
+    for (r = 0; r < ROWS.length; r++) {
+      html += '<tr' + (r === nearestRow ? ' style="background:#f5f8ff"' : '') + '><td>' + ROWS[r].label + '</td>';
+      for (c = 0; c < COLS.length; c++) {
+        var rr = simulate(ROWS[r].v, retAge, COLS[c], to);
+        var hl = (r === nearestRow && c === nearestCol) ? ' style="background:#eaf0ff;font-weight:700"' : '';
+        html += '<td class="num"' + hl + '>' + cellLabel(rr.deplete) + '</td>';
+      }
+      html += '</tr>';
+    }
+    $('matrix-body').innerHTML = html;
+  }
+
+  function calc() {
+    var cur = ageVal('cur', 20, 90, 60);
+    var retAge = ageVal('retAge', 20, 100, 65);
+    if (retAge < cur) retAge = cur;
+    var pot = num('savings'), exp = num('expense');
+    var retPct = num('ret'), infPct = num('inf');
+    var pen = num('pension'), penAge = ageVal('penAge', 50, 90, 65);
+
+    var i = Math.pow(1 + retPct / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + infPct / 100, 1 / 12) - 1;
+    var o = { ret: retPct, inf: infPct, pen: pen, penAge: penAge, curAge: cur };
+    var potAtRet = pot * Math.pow(1 + i, (retAge - cur) * 12);
+    var res = simulate(potAtRet, retAge, exp, o);
+
+    var expAtRet = exp * Math.pow(1 + f, (retAge - cur) * 12);
+    var penAtStart = pen > 0 ? pen * Math.pow(1 + f, (Math.max(retAge, penAge) - cur) * 12) : 0;
+    var shortfall = 0;
+    for (var k = 1; k <= 12; k++) {
+      var a = retAge + (k - 1) / 12;
+      var fac = Math.pow(1 + f, (a - cur) * 12);
+      shortfall += exp * fac - (pen > 0 && a >= penAge - 1e-9 ? pen * fac : 0);
+    }
+
+    var subBase = '年利回り ' + retPct.toFixed(1) + '% · 物価 ' + infPct.toFixed(1) + '% · ' +
+      (pen > 0 ? '年金 月' + nf.format(Math.round(pen / 10000)) + '万円（' + penAge + '歳から）' : '年金なし');
+
+    $('res-age-tag').textContent = retAge + '歳';
+    if (res.deplete === null) {
+      $('res-main').textContent = '100歳まで維持';
+      $('res-sub').textContent = '100歳時点の残高 ' + yen(res.bal100) + ' · ' + subBase;
+      $('res-lasts').textContent = '100歳まで維持';
+    } else {
+      var months = Math.max(0, Math.round((res.deplete - retAge) * 12));
+      var yy = Math.floor(months / 12), mm = months % 12;
+      var lastTxt = months <= 0 ? '0か月' : ((yy > 0 ? yy + '年' : '') + (mm > 0 || yy === 0 ? mm + 'か月' : ''));
+      $('res-main').textContent = res.deplete.toFixed(1) + '歳';
+      $('res-sub').textContent = (months <= 0 ? '退職（' + retAge + '歳）と同時に資金が底をつきます' : '退職（' + retAge + '歳）後 ' + lastTxt + ' で資金が底をつきます') + ' · ' + subBase;
+      $('res-lasts').textContent = lastTxt;
+    }
+    $('res-pot').textContent = yen(potAtRet);
+    $('res-exp').textContent = yen(expAtRet);
+    $('res-pen').textContent = pen > 0 ? yen(penAtStart) : '¥0';
+    $('res-short').textContent = shortfall > 0 ? yen(shortfall) : 'なし（年金が生活費を上回る）';
+    $('res-bal90').textContent = res.bal90 === null ? '—' : (res.bal90 > 0 ? yen(res.bal90) : '¥0（尽きた）');
+
+    buildMatrix(o, retAge, pot, exp);
+  }
+
+  ['cur', 'retAge', 'savings', 'expense', 'ret', 'inf', 'pension', 'penAge'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="tblmode"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-savings]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('savings').value = btn.getAttribute('data-savings');
+      calc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-expense]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('expense').value = btn.getAttribute('data-expense');
+      calc();
+    });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

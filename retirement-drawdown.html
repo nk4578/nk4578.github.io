@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>노후자금 소진 나이 계산기 — 내 자산은 몇 살에 바닥날까? | 생활툴허브</title>
+  <meta name="description" content="현재 나이·은퇴 나이, 노후자금, 월 생활비, 연 수익률·물가상승률, 국민연금 예상 수령액을 넣으면 노후자금이 몇 살에 소진되는지 계산합니다. 자산 1억~10억 원 × 월 지출 200·250·300만 원 소진 나이 비교표를 한눈에 보여 드립니다.">
+  <link rel="canonical" href="https://nk4578.github.io/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/retirement-drawdown.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/retirement-drawdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/retirement-drawdown.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="노후자금 소진 나이 계산기 | 생활툴허브">
+  <meta property="og:description" content="노후자금이 몇 살에 바닥나는지 계산하고, 자산 1억~10억 원 × 월 지출별 소진 나이를 비교표로 보여 드립니다.">
+  <meta property="og:url" content="https://nk4578.github.io/retirement-drawdown.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "노후자금 소진 나이 계산기",
+  "url": "https://nk4578.github.io/retirement-drawdown.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "노후자금·월 생활비·수익률·물가상승률·국민연금으로 자금이 몇 살에 소진되는지 계산하고, 자산 규모 × 월 지출별 소진 나이를 비교합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#tax-finance">세금·금융</a> › 노후자금 소진 나이 계산기</nav>
+      <div class="page-head">
+        <h1>노후자금 소진 나이 계산기</h1>
+        <p>모아 둔 노후자금이 몇 살까지 버틸까요? 현재 나이와 은퇴 나이, 노후자금, 매달 쓰는 생활비, 예상 수익률과 물가상승률, 국민연금 예상 수령액을 넣으면 자금이 바닥나는 나이를 계산합니다. 아래 표에서는 자산 1억~10억 원과 월 지출 200·250·300만 원 조합마다 자금이 소진되는 나이를 한눈에 비교할 수 있습니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">조건 입력</h2>
+          <div class="field">
+            <label for="cur">현재 나이</label>
+            <div class="input-affix"><input type="number" id="cur" value="60" min="20" max="90" step="1" inputmode="numeric"><span class="affix">세</span></div>
+            <span class="hint">만 나이 기준입니다.</span>
+          </div>
+          <div class="field">
+            <label for="retAge">은퇴 나이</label>
+            <div class="input-affix"><input type="number" id="retAge" value="65" min="20" max="100" step="1" inputmode="numeric"><span class="affix">세</span></div>
+            <span class="hint">이 나이부터 월급 대신 노후자금에서 생활비를 꺼냅니다.</span>
+          </div>
+          <div class="field">
+            <label for="savings">보유 노후자금</label>
+            <div class="input-affix"><input type="number" id="savings" value="300000000" min="0" step="1000000" inputmode="decimal"><span class="affix">원</span></div>
+            <div class="chips" role="group" aria-label="노후자금 빠른 선택">
+              <button type="button" class="chip" data-savings="100000000">1억</button>
+              <button type="button" class="chip" data-savings="300000000">3억</button>
+              <button type="button" class="chip" data-savings="500000000">5억</button>
+              <button type="button" class="chip" data-savings="1000000000">10억</button>
+            </div>
+            <span class="hint">예금·주식·퇴직연금 등 은퇴 후 생활비로 쓸 수 있는 자산을 모두 합한 금액을 오늘 가치로 넣으세요.</span>
+          </div>
+          <div class="field">
+            <label for="expense">월 생활비</label>
+            <div class="input-affix"><input type="number" id="expense" value="2500000" min="0" step="100000" inputmode="decimal"><span class="affix">원</span></div>
+            <div class="chips" role="group" aria-label="월 생활비 빠른 선택">
+              <button type="button" class="chip" data-expense="2000000">200만</button>
+              <button type="button" class="chip" data-expense="2500000">250만</button>
+              <button type="button" class="chip" data-expense="3000000">300만</button>
+            </div>
+            <span class="hint">오늘 가치 기준으로 매달 필요한 생활비입니다. 입력한 물가상승률에 따라 해마다 불어납니다.</span>
+          </div>
+          <div class="field">
+            <label for="ret">연 예상 수익률</label>
+            <div class="input-affix"><input type="number" id="ret" value="3.5" min="0" max="15" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">은퇴 후 노후자금을 운용할 때 기대하는 연 수익률입니다. 보수적으로 2~4%를 넣어 보세요.</span>
+          </div>
+          <div class="field">
+            <label for="inf">연 물가상승률</label>
+            <div class="input-affix"><input type="number" id="inf" value="2" min="0" max="10" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">생활비와 국민연금이 해마다 오르는 비율로 가정합니다. 최근 한국은행 물가 목표는 2% 수준입니다.</span>
+          </div>
+          <div class="field">
+            <label for="pension">국민연금 예상 월 수령액</label>
+            <div class="input-affix"><input type="number" id="pension" value="1000000" min="0" step="10000" inputmode="decimal"><span class="affix">원</span></div>
+            <span class="hint">오늘 가치 기준으로 넣으세요. 국민연금공단 '내 연금 알아보기'의 예상연금액을 참고하면 됩니다. 받지 못하면 0을 넣으세요.</span>
+          </div>
+          <div class="field">
+            <label for="penAge">국민연금 수령 시작 나이</label>
+            <div class="input-affix"><input type="number" id="penAge" value="65" min="50" max="90" step="1" inputmode="numeric"><span class="affix">세</span></div>
+            <span class="hint">국민연금 수급 연령은 출생연도에 따라 62~65세(1969년생 이후 65세)입니다. 조기·연기 연금을 고려하면 실제 시작 나이를 넣으세요.</span>
+          </div>
+          <p class="tool-meta">세금·건강보험료·의료비·간병비는 반영하지 않은 단순 시뮬레이션입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">노후자금 소진 나이</div>
+            <div class="result-main" id="res-main">0세</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>은퇴 시점(<span id="res-age-tag">65세</span>) 노후자금</dt><dd id="res-pot">0원</dd></div>
+              <div><dt>은퇴 첫해 월 생활비 <span class="sub-note">물가상승 반영</span></dt><dd id="res-exp">0원</dd></div>
+              <div><dt>국민연금 월 수령액 <span class="sub-note">수령 시작 시점, 물가상승 반영</span></dt><dd id="res-pen">0원</dd></div>
+              <div><dt>은퇴 첫해 연간 부족액 <span class="sub-note">생활비 − 국민연금</span></dt><dd id="res-short">0원</dd></div>
+              <div><dt>자금이 버티는 기간 <span class="sub-note">은퇴 후</span></dt><dd id="res-lasts">0개월</dd></div>
+              <div><dt>90세 예상 잔액</dt><dd id="res-bal90">0원</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">참고용 시뮬레이션입니다. 실제 수익률은 해마다 달라지고 은퇴 직후 하락하면 자금이 더 빨리 바닥날 수 있습니다. 세금·건강보험료·의료비·간병비는 반영하지 않았습니다.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">자산 × 월 생활비별 소진 나이 비교표</h2>
+        <div class="field">
+          <span class="label" id="tbl-label">표 계산 기준</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="tbl-label">
+            <input type="radio" name="tblmode" id="tbl-savings" value="savings" checked><label for="tbl-savings">노후자금만 (연금 미포함)</label>
+            <input type="radio" name="tblmode" id="tbl-pension" value="pension"><label for="tbl-pension">국민연금 포함</label>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>노후자금</th><th class="num">월 200만 원</th><th class="num">월 250만 원</th><th class="num">월 300만 원</th></tr></thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+        <p>은퇴 나이 시점에 왼쪽 금액이 있고, 위에서 입력한 연 수익률·물가상승률·국민연금을 그대로 적용한 결과입니다. 월 생활비는 오늘 가치 기준이며, 숫자는 자금이 바닥나는 나이(만 나이, 소수점 버림)입니다. '100세 이상'은 100세까지 자금이 남는다는 뜻이고, 음영 표시한 칸은 입력한 노후자금·월 생활비와 가장 가까운 조건입니다.</p>
+      </section>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="deposit-interest.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">예·적금 세후이자 &amp; 비과세 계산기</span>
+              <span class="quick-desc">노후자금을 예금에 둘 때 세후 이자와 65세 이상 비과세종합저축 절세액을 확인해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="compound-interest.html">
+            <span class="quick-icon" aria-hidden="true">📈</span>
+            <span class="quick-text">
+              <span class="quick-name">복리·은퇴자산 계산기</span>
+              <span class="quick-desc">은퇴 전까지 매달 얼마를 모으면 노후자금이 얼마가 되는지 계산해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">노후자금 소진 나이는 이렇게 계산합니다</h2>
+        <ul>
+          <li><strong>은퇴 전</strong>: 노후자금은 매달 수익률만큼 불어나고, 현재 생활비는 월급으로 충당한다고 가정해 노후자금에서 빼지 않습니다.</li>
+          <li><strong>은퇴 후</strong>: 매달 ① 남은 잔고에 월 수익률을 반영하고 ② 그 달의 생활비(물가상승률 반영)에서 국민연금을 뺀 금액을 꺼냅니다. 잔고가 0이 되는 달의 나이가 소진 나이입니다.</li>
+          <li><strong>월 수익률</strong> = (1 + 연 수익률)<sup>1/12</sup> − 1, &nbsp;<strong>월 물가상승률</strong> = (1 + 연 물가상승률)<sup>1/12</sup> − 1</li>
+        </ul>
+        <p>
+          예를 들어 60세·은퇴 65세, 노후자금 3억 원, 월 생활비 250만 원, 연 수익률 3.5%, 물가상승률 2%, 국민연금 월 100만 원(65세부터)을 넣으면
+          은퇴 시점 잔고는 약 3억 5,630만 원으로 불어나고, 자금은 <strong>만 85.8세</strong>에 소진됩니다. 은퇴 후 약 20년 10개월을 버티는 셈입니다.
+        </p>
+
+        <h3>계산에 반영한 가정</h3>
+        <ul>
+          <li><strong>수익률과 물가상승률은 매년 일정</strong>하다고 봅니다. 실제 수익률은 해마다 다르고, 은퇴 초반에 하락하면 같은 평균 수익률이라도 자금이 더 빨리 바닥날 수 있습니다(수익률 순서 위험).</li>
+          <li><strong>생활비와 국민연금은 같은 물가상승률로 오른다</strong>고 가정합니다. 국민연금은 실제로도 매년 물가상승률에 맞춰 조정됩니다.</li>
+          <li><strong>국민연금 수령 시작 나이 전</strong>에는 연금 없이 생활비 전액을 노후자금에서 꺼냅니다.</li>
+          <li><strong>은퇴 후 추가 적립이나 근로소득은 없다</strong>고 봅니다.</li>
+        </ul>
+
+        <h3>이 계산기에 반영하지 않은 것</h3>
+        <ul>
+          <li><strong>세금·건강보험료</strong>: 연금소득세, 건강보험료(피부양자 자격 상실 시 월 보험료) 등</li>
+          <li><strong>의료비·간병비</strong>: 나이가 들수록 늘어나는 병원비, 요양·간병 비용</li>
+          <li><strong>주거비·대출 상환·자녀 지원</strong> 등 가구마다 다른 지출</li>
+          <li><strong>수익률 변동과 물가 충격</strong>: 물가가 한 해 크게 뛰는 경우, 은퇴 직후 시장 하락</li>
+          <li><strong>국민연금 제도 변경</strong>과 개인의 가입 이력에 따른 수급액 차이</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>노후자금이 충분한지 어떻게 알 수 있나요?</summary>
+          <div class="faq-body"><p>이 계산기에서 소진 나이를 먼저 확인해 보세요. 자금이 100세 전에 소진된다면 ① 월 생활비를 줄이거나 ② 은퇴 시점을 늦추거나 ③ 국민연금 수령을 늦춰 수령액을 늘리는 방법을 비교해 볼 수 있습니다. 흔히 말하는 '4% 룰'(연 4%씩 인출)은 1억 원이면 연 400만 원, 월 약 33만 원으로, 30년 이상 버틸 수 있는지가 기준입니다. 국민연금을 뺀 순수 노후자금으로도 한 번 계산해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>국민연금 예상 수령액은 어디서 확인하나요?</summary>
+          <div class="faq-body"><p>국민연금공단 '내 연금 알아보기'(전자민원)나 '내 연금' 앱에서 '예상연금액'을 조회할 수 있습니다. 이 계산기는 오늘 화폐가치 기준 금액을 받으므로, 조회한 예상연금액을 그대로 넣으세요. 수령 나이를 65세보다 늦추면 연 7.2%씩(최대 5년 36%) 늘어난 금액을, 앞당기면 줄어든 금액을 넣으면 됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>물가상승률을 0%로 두면 어떻게 되나요?</summary>
+          <div class="faq-body"><p>생활비와 국민연금이 오르지 않는다고 보고 오늘의 화폐가치로만 계산합니다. "물가가 오르지 않는다면 자금이 몇 년을 버티는가"를 볼 수 있고, 물가상승률을 2~3%로 넣었을 때와 비교하면 물가가 소진 나이를 얼마나 앞당기는지도 알 수 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>소진 나이가 나왔는데 실제도 그럴까요?</summary>
+          <div class="faq-body"><p>아니요. 참고용 추정치입니다. 수익률은 해마다 다르고, 은퇴 직후 1~2년의 하락은 같은 평균 수익률이라도 자금을 훨씬 빨리 바닥나게 합니다. 의료비·간병비, 세금과 건강보험료도 빠져 있어 실제 지출은 더 클 수 있습니다. 수익률을 보수적으로(2~3%) 낮춰서도 계산해 보고, 생활비에 여유를 더한 값으로 다시 확인해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 금액이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 모든 계산은 브라우저 안에서 처리되며 입력한 금액이 서버로 전송되거나 저장되지 않습니다. 페이지를 새로 고치면 초기값으로 돌아갑니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="basic-pension.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">복지 · 기초연금</span>
+            <h3>기초연금 수급 모의계산기</h3>
+            <p>만 65세 이상이라면 기초연금 수급 가능성과 예상 지급액을 함께 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>은퇴 전 매달 모을 수 있는 금액을 확인하고 노후자금 계획을 세워 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 세액·연금·수급 여부는 관련 기관의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ko-KR');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function won(v) { return nf.format(Math.round(v)) + '원'; }
+  function wonShort(v) { return nf.format(Math.round(v / 10000)) + '만 원'; }
+  function ageVal(id, lo, hi, def) {
+    var v = Math.round(num(id));
+    if (!v) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+
+  var ROWS = [
+    { v: 100000000, label: '1억 원' },
+    { v: 200000000, label: '2억 원' },
+    { v: 300000000, label: '3억 원' },
+    { v: 500000000, label: '5억 원' },
+    { v: 700000000, label: '7억 원' },
+    { v: 1000000000, label: '10억 원' }
+  ];
+  var COLS = [2000000, 2500000, 3000000];
+  var CAP = 100;
+
+  function simulate(potStart, startAge, expToday, o) {
+    var i = Math.pow(1 + o.ret / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + o.inf / 100, 1 / 12) - 1;
+    var bal = potStart, bal90 = null;
+    var maxM = Math.round((CAP - startAge) * 12);
+    for (var m = 1; m <= maxM; m++) {
+      var age = startAge + (m - 1) / 12;
+      bal *= (1 + i);
+      var factor = Math.pow(1 + f, (age - o.curAge) * 12);
+      var w = expToday * factor;
+      if (o.pen > 0 && age >= o.penAge - 1e-9) w -= o.pen * factor;
+      if (w > 0 && w > bal) {
+        return {
+          deplete: startAge + (m - 1 + bal / w) / 12,
+          bal90: bal90 !== null ? bal90 : (startAge <= 90 ? 0 : null),
+          bal100: 0
+        };
+      }
+      bal -= w;
+      if (bal90 === null && startAge <= 90 && age + 1 / 12 >= 90 - 1e-9) bal90 = bal;
+    }
+    return { deplete: null, bal90: bal90, bal100: bal };
+  }
+
+  function cellLabel(d) {
+    if (d === null) return '100세 이상';
+    return Math.floor(d + 1e-9) + '세';
+  }
+
+  function buildMatrix(o, retAge, potInput, expInput) {
+    var usePen = document.querySelector('input[name="tblmode"]:checked').value === 'pension';
+    var to = { ret: o.ret, inf: o.inf, pen: usePen ? o.pen : 0, penAge: o.penAge, curAge: o.curAge };
+    var nearestRow = 0, best = Infinity, r, c, d, html = '';
+    for (r = 0; r < ROWS.length; r++) { d = Math.abs(ROWS[r].v - potInput); if (d < best) { best = d; nearestRow = r; } }
+    var nearestCol = 0; best = Infinity;
+    for (c = 0; c < COLS.length; c++) { d = Math.abs(COLS[c] - expInput); if (d < best) { best = d; nearestCol = c; } }
+    for (r = 0; r < ROWS.length; r++) {
+      html += '<tr' + (r === nearestRow ? ' style="background:#f5f8ff"' : '') + '><td>' + ROWS[r].label + '</td>';
+      for (c = 0; c < COLS.length; c++) {
+        var rr = simulate(ROWS[r].v, retAge, COLS[c], to);
+        var hl = (r === nearestRow && c === nearestCol) ? ' style="background:#eaf0ff;font-weight:700"' : '';
+        html += '<td class="num"' + hl + '>' + cellLabel(rr.deplete) + '</td>';
+      }
+      html += '</tr>';
+    }
+    $('matrix-body').innerHTML = html;
+  }
+
+  function calc() {
+    var cur = ageVal('cur', 20, 90, 60);
+    var retAge = ageVal('retAge', 20, 100, 65);
+    if (retAge < cur) retAge = cur;
+    var pot = num('savings'), exp = num('expense');
+    var retPct = num('ret'), infPct = num('inf');
+    var pen = num('pension'), penAge = ageVal('penAge', 50, 90, 65);
+
+    var i = Math.pow(1 + retPct / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + infPct / 100, 1 / 12) - 1;
+    var o = { ret: retPct, inf: infPct, pen: pen, penAge: penAge, curAge: cur };
+    var potAtRet = pot * Math.pow(1 + i, (retAge - cur) * 12);
+    var res = simulate(potAtRet, retAge, exp, o);
+
+    var expAtRet = exp * Math.pow(1 + f, (retAge - cur) * 12);
+    var penAtStart = pen > 0 ? pen * Math.pow(1 + f, (Math.max(retAge, penAge) - cur) * 12) : 0;
+    var shortfall = 0;
+    for (var k = 1; k <= 12; k++) {
+      var a = retAge + (k - 1) / 12;
+      var fac = Math.pow(1 + f, (a - cur) * 12);
+      shortfall += exp * fac - (pen > 0 && a >= penAge - 1e-9 ? pen * fac : 0);
+    }
+
+    var subBase = '연 수익률 ' + retPct.toFixed(1) + '% · 물가 ' + infPct.toFixed(1) + '% · ' +
+      (pen > 0 ? '국민연금 월 ' + wonShort(pen) + '(' + penAge + '세부터)' : '국민연금 없음');
+
+    $('res-age-tag').textContent = retAge + '세';
+    if (res.deplete === null) {
+      $('res-main').textContent = '100세까지 유지';
+      $('res-sub').textContent = '100세 예상 잔액 ' + won(res.bal100) + ' · ' + subBase;
+      $('res-lasts').textContent = '100세까지 유지';
+    } else {
+      var months = Math.max(0, Math.round((res.deplete - retAge) * 12));
+      var yy = Math.floor(months / 12), mm = months % 12;
+      var lastTxt = months <= 0 ? '0개월' : ((yy > 0 ? yy + '년 ' : '') + (mm > 0 || yy === 0 ? mm + '개월' : '')).trim();
+      $('res-main').textContent = res.deplete.toFixed(1) + '세';
+      $('res-sub').textContent = (months <= 0 ? '은퇴(' + retAge + '세)와 동시에 자금이 바닥납니다' : '은퇴(' + retAge + '세) 후 ' + lastTxt + ' 만에 자금이 바닥납니다') + ' · ' + subBase;
+      $('res-lasts').textContent = lastTxt;
+    }
+    $('res-pot').textContent = won(potAtRet);
+    $('res-exp').textContent = won(expAtRet);
+    $('res-pen').textContent = pen > 0 ? won(penAtStart) : '0원';
+    $('res-short').textContent = shortfall > 0 ? won(shortfall) : '없음 (연금이 생활비보다 많음)';
+    $('res-bal90').textContent = res.bal90 === null ? '—' : (res.bal90 > 0 ? won(res.bal90) : '0원 (소진됨)');
+
+    buildMatrix(o, retAge, pot, exp);
+  }
+
+  ['cur', 'retAge', 'savings', 'expense', 'ret', 'inf', 'pension', 'penAge'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="tblmode"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-savings]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('savings').value = btn.getAttribute('data-savings');
+      calc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-expense]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('expense').value = btn.getAttribute('data-expense');
+      calc();
+    });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>

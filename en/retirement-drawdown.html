@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retirement Drawdown Calculator — When Will My Savings Run Out? | LifeToolHub</title>
+  <meta name="description" content="Enter your current age, retirement age, savings, monthly expenses, expected return, inflation and Social Security benefit to see the age your retirement savings run out. Includes a comparison table of $100,000–$1,000,000 savings at three monthly spending levels.">
+  <link rel="canonical" href="https://nk4578.github.io/en/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/retirement-drawdown.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/retirement-drawdown.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/retirement-drawdown.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/retirement-drawdown.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Retirement Drawdown Calculator | LifeToolHub">
+  <meta property="og:description" content="See the age your retirement savings would run out, and compare $100k–$1M at three monthly spending levels.">
+  <meta property="og:url" content="https://nk4578.github.io/en/retirement-drawdown.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Retirement Drawdown Calculator",
+  "url": "https://nk4578.github.io/en/retirement-drawdown.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Calculate the age your retirement savings run out from your savings, monthly spending, return, inflation and Social Security, and compare savings levels against monthly spending.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › Retirement Drawdown</nav>
+      <div class="page-head">
+        <h1>Retirement Drawdown Calculator</h1>
+        <p>Will your nest egg last? Enter your current age, retirement age, savings, monthly living expenses, expected return and inflation, and your Social Security benefit. The calculator shows the age at which your retirement savings would run out — and the table below compares $100,000 to $1,000,000 in savings at three monthly spending levels.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your numbers</h2>
+          <div class="field">
+            <label for="cur">Current age</label>
+            <div class="input-affix"><input type="number" id="cur" value="60" min="20" max="90" step="1" inputmode="numeric"><span class="affix">yrs</span></div>
+            <span class="hint">Your age today.</span>
+          </div>
+          <div class="field">
+            <label for="retAge">Retirement age</label>
+            <div class="input-affix"><input type="number" id="retAge" value="65" min="20" max="100" step="1" inputmode="numeric"><span class="affix">yrs</span></div>
+            <span class="hint">From this age you draw living expenses from savings instead of a paycheck.</span>
+          </div>
+          <div class="field">
+            <label for="savings">Retirement savings</label>
+            <div class="input-affix"><input type="number" id="savings" value="400000" min="0" step="1000" inputmode="decimal"><span class="affix">USD</span></div>
+            <div class="chips" role="group" aria-label="Quick savings selection">
+              <button type="button" class="chip" data-savings="100000">$100k</button>
+              <button type="button" class="chip" data-savings="400000">$400k</button>
+              <button type="button" class="chip" data-savings="750000">$750k</button>
+              <button type="button" class="chip" data-savings="1000000">$1M</button>
+            </div>
+            <span class="hint">Everything you can use for living costs in retirement — 401(k), IRA, brokerage, savings and cash — in today's dollars.</span>
+          </div>
+          <div class="field">
+            <label for="expense">Monthly living expenses</label>
+            <div class="input-affix"><input type="number" id="expense" value="3500" min="0" step="100" inputmode="decimal"><span class="affix">USD/mo</span></div>
+            <div class="chips" role="group" aria-label="Quick expense selection">
+              <button type="button" class="chip" data-expense="2000">$2,000</button>
+              <button type="button" class="chip" data-expense="3000">$3,000</button>
+              <button type="button" class="chip" data-expense="4000">$4,000</button>
+            </div>
+            <span class="hint">In today's dollars. It rises each year with the inflation rate you enter.</span>
+          </div>
+          <div class="field">
+            <label for="ret">Expected annual return</label>
+            <div class="input-affix"><input type="number" id="ret" value="4.5" min="0" max="15" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">What you expect the savings to earn in retirement. A conservative, diversified portfolio might target 3–5%; returns are not guaranteed.</span>
+          </div>
+          <div class="field">
+            <label for="inf">Annual inflation</label>
+            <div class="input-affix"><input type="number" id="inf" value="2.5" min="0" max="10" step="0.1" inputmode="decimal"><span class="affix">%</span></div>
+            <span class="hint">Living expenses and Social Security are both assumed to rise at this rate.</span>
+          </div>
+          <div class="field">
+            <label for="pension">Social Security monthly benefit</label>
+            <div class="input-affix"><input type="number" id="pension" value="2000" min="0" step="50" inputmode="decimal"><span class="affix">USD/mo</span></div>
+            <span class="hint">In today's dollars, as shown on your Social Security statement. Enter 0 if you do not expect a benefit.</span>
+          </div>
+          <div class="field">
+            <label for="penAge">Social Security start age</label>
+            <div class="input-affix"><input type="number" id="penAge" value="67" min="50" max="90" step="1" inputmode="numeric"><span class="affix">yrs</span></div>
+            <span class="hint">Full retirement age is 67 for people born in 1960 or later. You can claim from 62 (reduced) to 70 (increased).</span>
+          </div>
+          <p class="tool-meta">A simplified simulation — income tax, Medicare premiums, medical and long-term care costs are not included. Everything is calculated in your browser.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">Age your savings run out</div>
+            <div class="result-main" id="res-main">0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Savings at retirement (<span id="res-age-tag">65</span>)</dt><dd id="res-pot">$0</dd></div>
+              <div><dt>First-year monthly expenses <span class="sub-note">with inflation</span></dt><dd id="res-exp">$0</dd></div>
+              <div><dt>Social Security monthly benefit <span class="sub-note">when claimed, with inflation</span></dt><dd id="res-pen">$0</dd></div>
+              <div><dt>First-year annual shortfall <span class="sub-note">expenses − Social Security</span></dt><dd id="res-short">$0</dd></div>
+              <div><dt>How long the money lasts <span class="sub-note">after retirement</span></dt><dd id="res-lasts">0</dd></div>
+              <div><dt>Projected balance at 90</dt><dd id="res-bal90">$0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">An estimate for planning only, not financial advice. Actual returns vary year to year, and a poor market early in retirement can make savings run out sooner. Taxes, Medicare premiums, medical and long-term care costs are not included.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">When savings run out: savings × monthly spending</h2>
+        <div class="field">
+          <span class="label" id="tbl-label">Table basis</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="tbl-label">
+            <input type="radio" name="tblmode" id="tbl-savings" value="savings" checked><label for="tbl-savings">Savings only (no Social Security)</label>
+            <input type="radio" name="tblmode" id="tbl-pension" value="pension"><label for="tbl-pension">Include Social Security</label>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Savings</th><th class="num">$2,000/mo</th><th class="num">$3,000/mo</th><th class="num">$4,000/mo</th></tr></thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+        <p>Assumes the savings balance on the left is on hand at retirement age, with the return, inflation and Social Security settings entered above applied unchanged. Monthly spending is in today's dollars, and each number is the age at which the money runs out (rounded down). "100+" means the money lasts past age 100; the shaded cell is the closest match to the savings and monthly spending you entered.</p>
+      </section>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="deposit-interest.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">Savings &amp; CD After-Tax Interest Calculator</span>
+              <span class="quick-desc">Keep part of the nest egg in a CD? See the interest before and after tax, and compare with a tax-free account.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="compound-interest.html">
+            <span class="quick-icon" aria-hidden="true">📈</span>
+            <span class="quick-text">
+              <span class="quick-name">Compound Interest Calculator</span>
+              <span class="quick-desc">See how much your savings grow before retirement with a lump sum and monthly deposits.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the age your savings run out is calculated</h2>
+        <ul>
+          <li><strong>Before retirement</strong>: savings grow at the annual return each month, and living costs are assumed to come from your paycheck, so nothing is withdrawn.</li>
+          <li><strong>In retirement</strong>: each month the balance earns the monthly return, then the month's living expenses (with inflation) minus Social Security are withdrawn. The age at which the balance reaches zero is the age your savings run out.</li>
+          <li><strong>Monthly return</strong> = (1 + annual return)<sup>1/12</sup> − 1, &nbsp;<strong>monthly inflation</strong> = (1 + annual inflation)<sup>1/12</sup> − 1</li>
+        </ul>
+        <p>
+          For example, age 60, retire at 65, $400,000 in savings, $3,500 a month in living expenses, a 4.5% annual return, 2.5% inflation and a $2,000 Social Security benefit from age 67:
+          the balance grows to about $498,500 by retirement, and the money runs out at about <strong>age 93.5</strong> — roughly 28 years and 6 months into retirement.
+        </p>
+
+        <h3>Assumptions behind the calculation</h3>
+        <ul>
+          <li><strong>Return and inflation stay constant every year.</strong> Real returns vary, and a decline early in retirement can drain the funds much faster even at the same average return (sequence-of-returns risk).</li>
+          <li><strong>Living expenses and Social Security rise at the same inflation rate.</strong> Social Security does receive a cost-of-living adjustment each year.</li>
+          <li><strong>Before the claiming age</strong>, the full living expenses are withdrawn from savings with no Social Security.</li>
+          <li><strong>No additional savings or earned income</strong> after retirement.</li>
+        </ul>
+
+        <h3>What this calculator leaves out</h3>
+        <ul>
+          <li><strong>Taxes and Medicare premiums</strong>: federal and state income tax on withdrawals and Social Security, IRMAA surcharges</li>
+          <li><strong>Medical and long-term care costs</strong>: health costs and nursing or assisted-living bills that tend to rise with age</li>
+          <li><strong>Housing, debt and family support</strong>: mortgage payments, home repairs, gifts to children</li>
+          <li><strong>Market swings and inflation shocks</strong>: a bad first year of retirement, a spike in inflation</li>
+          <li><strong>Program changes</strong>: future Social Security reforms or benefit adjustments</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How do I know whether my retirement savings are enough?</summary>
+          <div class="faq-body"><p>Start by checking the age your savings run out with this calculator. If the money runs out before 100, compare three levers: spending less each month, retiring later, or delaying Social Security to raise the monthly benefit. The common "4% rule" — withdrawing 4% of the balance in the first year — means $400,000 gives $16,000 a year (about $1,333 a month) before Social Security. Try the calculation with Social Security set to 0 to see how the savings alone hold up.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Should I enter Social Security in today's dollars?</summary>
+          <div class="faq-body"><p>Yes. Your Social Security statement shows estimated benefits in today's dollars, and this calculator inflates the amount with the inflation rate you enter. If you plan to claim at 70, set the start age to 70 and use the benefit for that age (roughly 124% of your full retirement age amount); claiming at 62 pays about 70%.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What happens if I set inflation to 0%?</summary>
+          <div class="faq-body"><p>The calculation runs in today's dollars, with expenses and Social Security never rising. It shows how long the savings last if prices stay flat, and comparing it with a 2–3% inflation rate shows how much rising costs shorten the runway.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does a "100+" result mean I'm safe?</summary>
+          <div class="faq-body"><p>Not guaranteed. The simulation assumes a steady return and leaves out taxes, Medicare premiums, medical and long-term care costs, and market drops. A bad first few years of retirement can change the result a lot. Try a conservative return (3–4%) and a higher monthly expense to see how much cushion you have.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is anything I type saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and nothing is transmitted or stored. Refresh the page and you start over.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare your monthly benefit at every claiming age from 62 to 70 and when waiting pays off.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See how much your employer match adds to the retirement balance before you start drawing it down.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with the IRS, the Social Security Administration or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function money(v) { return usd.format(Math.round(v)); }
+  function ageVal(id, lo, hi, def) {
+    var v = Math.round(num(id));
+    if (!v) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+
+  var ROWS = [
+    { v: 100000, label: '$100,000' },
+    { v: 200000, label: '$200,000' },
+    { v: 300000, label: '$300,000' },
+    { v: 500000, label: '$500,000' },
+    { v: 750000, label: '$750,000' },
+    { v: 1000000, label: '$1,000,000' }
+  ];
+  var COLS = [2000, 3000, 4000];
+  var CAP = 100;
+
+  function simulate(potStart, startAge, expToday, o) {
+    var i = Math.pow(1 + o.ret / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + o.inf / 100, 1 / 12) - 1;
+    var bal = potStart, bal90 = null;
+    var maxM = Math.round((CAP - startAge) * 12);
+    for (var m = 1; m <= maxM; m++) {
+      var age = startAge + (m - 1) / 12;
+      bal *= (1 + i);
+      var factor = Math.pow(1 + f, (age - o.curAge) * 12);
+      var w = expToday * factor;
+      if (o.pen > 0 && age >= o.penAge - 1e-9) w -= o.pen * factor;
+      if (w > 0 && w > bal) {
+        return {
+          deplete: startAge + (m - 1 + bal / w) / 12,
+          bal90: bal90 !== null ? bal90 : (startAge <= 90 ? 0 : null),
+          bal100: 0
+        };
+      }
+      bal -= w;
+      if (bal90 === null && startAge <= 90 && age + 1 / 12 >= 90 - 1e-9) bal90 = bal;
+    }
+    return { deplete: null, bal90: bal90, bal100: bal };
+  }
+
+  function cellLabel(d) {
+    if (d === null) return '100+';
+    return String(Math.floor(d + 1e-9));
+  }
+
+  function buildMatrix(o, retAge, potInput, expInput) {
+    var usePen = document.querySelector('input[name="tblmode"]:checked').value === 'pension';
+    var to = { ret: o.ret, inf: o.inf, pen: usePen ? o.pen : 0, penAge: o.penAge, curAge: o.curAge };
+    var nearestRow = 0, best = Infinity, r, c, d, html = '';
+    for (r = 0; r < ROWS.length; r++) { d = Math.abs(ROWS[r].v - potInput); if (d < best) { best = d; nearestRow = r; } }
+    var nearestCol = 0; best = Infinity;
+    for (c = 0; c < COLS.length; c++) { d = Math.abs(COLS[c] - expInput); if (d < best) { best = d; nearestCol = c; } }
+    for (r = 0; r < ROWS.length; r++) {
+      html += '<tr' + (r === nearestRow ? ' style="background:#f5f8ff"' : '') + '><td>' + ROWS[r].label + '</td>';
+      for (c = 0; c < COLS.length; c++) {
+        var rr = simulate(ROWS[r].v, retAge, COLS[c], to);
+        var hl = (r === nearestRow && c === nearestCol) ? ' style="background:#eaf0ff;font-weight:700"' : '';
+        html += '<td class="num"' + hl + '>' + cellLabel(rr.deplete) + '</td>';
+      }
+      html += '</tr>';
+    }
+    $('matrix-body').innerHTML = html;
+  }
+
+  function calc() {
+    var cur = ageVal('cur', 20, 90, 60);
+    var retAge = ageVal('retAge', 20, 100, 65);
+    if (retAge < cur) retAge = cur;
+    var pot = num('savings'), exp = num('expense');
+    var retPct = num('ret'), infPct = num('inf');
+    var pen = num('pension'), penAge = ageVal('penAge', 50, 90, 67);
+
+    var i = Math.pow(1 + retPct / 100, 1 / 12) - 1;
+    var f = Math.pow(1 + infPct / 100, 1 / 12) - 1;
+    var o = { ret: retPct, inf: infPct, pen: pen, penAge: penAge, curAge: cur };
+    var potAtRet = pot * Math.pow(1 + i, (retAge - cur) * 12);
+    var res = simulate(potAtRet, retAge, exp, o);
+
+    var expAtRet = exp * Math.pow(1 + f, (retAge - cur) * 12);
+    var penAtStart = pen > 0 ? pen * Math.pow(1 + f, (Math.max(retAge, penAge) - cur) * 12) : 0;
+    var shortfall = 0;
+    for (var k = 1; k <= 12; k++) {
+      var a = retAge + (k - 1) / 12;
+      var fac = Math.pow(1 + f, (a - cur) * 12);
+      shortfall += exp * fac - (pen > 0 && a >= penAge - 1e-9 ? pen * fac : 0);
+    }
+
+    var subBase = retPct.toFixed(1) + '% return · ' + infPct.toFixed(1) + '% inflation · ' +
+      (pen > 0 ? 'Social Security ' + money(pen) + '/mo from ' + penAge : 'no Social Security');
+
+    $('res-age-tag').textContent = String(retAge);
+    if (res.deplete === null) {
+      $('res-main').textContent = 'Lasts past 100';
+      $('res-sub').textContent = 'Projected balance at 100: ' + money(res.bal100) + ' · ' + subBase;
+      $('res-lasts').textContent = 'Past age 100';
+    } else {
+      var months = Math.max(0, Math.round((res.deplete - retAge) * 12));
+      var yy = Math.floor(months / 12), mm = months % 12;
+      var lastTxt = months <= 0 ? '0 mo' : ((yy > 0 ? yy + ' yr ' : '') + (mm > 0 || yy === 0 ? mm + ' mo' : '')).trim();
+      $('res-main').textContent = 'Age ' + res.deplete.toFixed(1);
+      $('res-sub').textContent = (months <= 0 ? 'Savings are exhausted right at retirement (' + retAge + ')' : 'Savings run out ' + lastTxt + ' after retiring at ' + retAge) + ' · ' + subBase;
+      $('res-lasts').textContent = lastTxt;
+    }
+    $('res-pot').textContent = money(potAtRet);
+    $('res-exp').textContent = money(expAtRet);
+    $('res-pen').textContent = pen > 0 ? money(penAtStart) : '$0';
+    $('res-short').textContent = shortfall > 0 ? money(shortfall) : 'None (benefit exceeds expenses)';
+    $('res-bal90').textContent = res.bal90 === null ? '—' : (res.bal90 > 0 ? money(res.bal90) : '$0 (depleted)');
+
+    buildMatrix(o, retAge, pot, exp);
+  }
+
+  ['cur', 'retAge', 'savings', 'expense', 'ret', 'inf', 'pension', 'penAge'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="tblmode"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-savings]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('savings').value = btn.getAttribute('data-savings');
+      calc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-expense]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('expense').value = btn.getAttribute('data-expense');
+      calc();
+    });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>
