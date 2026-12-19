@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Severance &amp; Unemployment Benefit Estimator (2026) | LifeToolHub</title>
+  <meta name="description" content="Estimate your 2026 weekly unemployment benefit by state, how many weeks it lasts and your total benefits, plus severance pay by years of service. Pick a state, enter your salary and years of service for a weekly and total estimate.">
+  <link rel="canonical" href="https://nk4578.github.io/en/unemployment-benefit.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/unemployment-benefit.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/unemployment-benefit.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/unemployment-benefit.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/unemployment-benefit.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Severance &amp; Unemployment Benefit Estimator | LifeToolHub">
+  <meta property="og:description" content="Estimate weekly unemployment benefits by state for 2026, how many weeks they last, and severance pay for your years of service.">
+  <meta property="og:url" content="https://nk4578.github.io/en/unemployment-benefit.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Severance & Unemployment Benefit Estimator",
+  "url": "https://nk4578.github.io/en/unemployment-benefit.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate weekly unemployment benefits by state for 2026, how many weeks they last, total benefits and severance pay from salary and years of service.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › Unemployment &amp; Severance</nav>
+      <div class="page-head">
+        <h1>Severance &amp; Unemployment Benefit Estimator</h1>
+        <p>If you lose your job, two numbers decide what happens to your income: the weekly unemployment benefit and the severance package. Pick your state, enter your salary and years of service to estimate your 2026 weekly benefit (capped at your state's maximum), how many weeks it can last, your total unemployment benefits, and your severance pay.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your numbers</h2>
+          <div class="field">
+            <label for="state">State</label>
+            <select id="state"></select>
+            <span class="hint">Each state sets its own maximum weekly benefit and maximum number of weeks. The 2026 maximums are shown in the list.</span>
+          </div>
+          <div class="field">
+            <label for="salary">Annual salary (gross)</label>
+            <div class="input-affix"><input type="number" id="salary" value="60000" min="0" step="1000" inputmode="decimal"><span class="affix">USD/yr</span></div>
+            <div class="chips" role="group" aria-label="Quick salary selection">
+              <button type="button" class="chip" data-salary="40000">$40k</button>
+              <button type="button" class="chip" data-salary="60000">$60k</button>
+              <button type="button" class="chip" data-salary="80000">$80k</button>
+              <button type="button" class="chip" data-salary="100000">$100k</button>
+            </div>
+            <span class="hint">Your regular pay before being laid off. Weekly wage = annual salary ÷ 52.</span>
+          </div>
+          <div class="field">
+            <label for="years">Years of service with the employer</label>
+            <div class="input-affix"><input type="number" id="years" value="5" min="0" max="50" step="0.5" inputmode="decimal"><span class="affix">yrs</span></div>
+            <span class="hint">Used for the severance estimate. Count full years plus partial years (for example 5.5).</span>
+          </div>
+          <div class="field">
+            <label for="sevRate">Severance: weeks of pay per year of service</label>
+            <div class="input-affix"><input type="number" id="sevRate" value="1" min="0" max="8" step="0.5" inputmode="decimal"><span class="affix">wks/yr</span></div>
+            <div class="chips" role="group" aria-label="Severance rate presets">
+              <button type="button" class="chip" data-sev="0">None</button>
+              <button type="button" class="chip" data-sev="1">1 wk/yr</button>
+              <button type="button" class="chip" data-sev="2">2 wks/yr</button>
+            </div>
+            <span class="hint">Federal law does not require severance. One week of pay per year of service is a common employer policy; check your handbook, offer letter or union contract.</span>
+          </div>
+          <p class="tool-meta">A simplified estimate — state formulas, base-period earnings, dependents, taxes and eligibility are not fully modeled. Everything is calculated in your browser and nothing is sent to a server.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">Estimated weekly unemployment benefit</div>
+            <div class="result-main" id="res-main">$0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Weekly wage before layoff <span class="sub-note">annual salary ÷ 52</span></dt><dd id="res-wage">$0</dd></div>
+              <div><dt>50% of weekly wage</dt><dd id="res-half">$0</dd></div>
+              <div><dt>State maximum (2026)</dt><dd id="res-max">$0</dd></div>
+              <div><dt>Maximum weeks</dt><dd id="res-weeks">0</dd></div>
+              <div><dt>Total unemployment benefits <span class="sub-note">before tax</span></dt><dd id="res-total">$0</dd></div>
+              <div><dt>Severance pay <span class="sub-note">gross</span></dt><dd id="res-sev">$0</dd></div>
+              <div><dt>Combined before tax <span class="sub-note">severance + unemployment</span></dt><dd id="res-combined">$0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">An estimate for planning only, not legal or tax advice. Actual benefits depend on your earnings in each quarter of the base period, the reason you lost your job, and your state's rules and duration schedule. Unemployment benefits are taxable for federal income tax, and severance is taxable wages.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See how long your savings would last if the job search takes months, not weeks.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="social-security-age.html">
+            <span class="quick-icon" aria-hidden="true">🗓️</span>
+            <span class="quick-text">
+              <span class="quick-name">Social Security Claiming Age Estimator</span>
+              <span class="quick-desc">Compare your monthly Social Security benefit at every claiming age from 62 to 70.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="matrix-title">
+        <h2 id="matrix-title">Estimated benefit in <span id="matrix-state">your state</span> by salary</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Annual salary</th><th class="num">Weekly wage</th><th class="num">Weekly benefit</th><th class="num">Total over <span id="matrix-weeks">26</span> weeks</th></tr></thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+        <p>Each row applies half of the weekly wage, capped at the state maximum, then multiplies by the state's maximum weeks. The shaded row is the salary closest to what you entered. Dependents' allowances, state minimums and total-benefit caps are not included.</p>
+      </section>
+
+      <section class="section" aria-labelledby="states-title">
+        <h2 id="states-title">2026 state maximums at a glance</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>State</th><th class="num">Max weekly benefit</th><th class="num">Max weeks</th><th class="num">Max total</th></tr></thead>
+            <tbody>
+              <tr><td>Washington</td><td class="num">$1,208</td><td class="num">26</td><td class="num">$31,408</td></tr>
+              <tr><td>Massachusetts</td><td class="num">$1,154</td><td class="num">30</td><td class="num">$34,620</td></tr>
+              <tr><td>Maine</td><td class="num">$1,135</td><td class="num">26</td><td class="num">$29,510</td></tr>
+              <tr><td>New Jersey</td><td class="num">$905</td><td class="num">26</td><td class="num">$23,530</td></tr>
+              <tr><td>New York</td><td class="num">$869</td><td class="num">26</td><td class="num">$22,594</td></tr>
+              <tr><td>Illinois</td><td class="num">$859</td><td class="num">26</td><td class="num">$22,334</td></tr>
+              <tr><td>Texas</td><td class="num">$619</td><td class="num">26</td><td class="num">$16,094</td></tr>
+              <tr><td>Pennsylvania</td><td class="num">$593</td><td class="num">26</td><td class="num">$15,418</td></tr>
+              <tr><td>California</td><td class="num">$450</td><td class="num">26</td><td class="num">$11,700</td></tr>
+              <tr><td>North Carolina</td><td class="num">$350</td><td class="num">12</td><td class="num">$4,200</td></tr>
+              <tr><td>Florida</td><td class="num">$275</td><td class="num">12</td><td class="num">$3,300</td></tr>
+              <tr><td>Mississippi</td><td class="num">$235</td><td class="num">26</td><td class="num">$6,110</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Base maximums without dependent allowances. All 50 states and DC are in the dropdown above. Sources: U.S. Department of Labor, <em>Significant Provisions of State Unemployment Insurance Laws</em> (January and July 2026 editions), and state agency schedules for states that reset their maximum in mid-2026 (checked December 2026). Figures are ceilings, not typical payments.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the estimates are calculated</h2>
+        <ul>
+          <li><strong>Weekly benefit</strong>: most states target about half of your regular weekly wage, often calculated from your highest-earning quarter in the base period (for example, high-quarter wages ÷ 26). The result is capped at the state's maximum weekly benefit. This estimator uses 50% of your weekly wage (annual salary ÷ 52), capped at the state maximum.</li>
+          <li><strong>How long it lasts</strong>: each state sets a maximum number of weeks, usually 26 and shorter in some states. Some states tie the number of weeks to their unemployment rate. This estimator uses the state maximum; your actual weeks depend on your base-period wages.</li>
+          <li><strong>Severance</strong> = weekly wage × weeks of pay per year of service × years of service. Example: $60,000 a year is $1,154 a week; 5 years at 1 week per year gives $5,769.</li>
+          <li><strong>Worked example</strong>: California, $60,000 salary, 5 years of service, 1 week per year. 50% of the $1,154 weekly wage is $577, which is above California's $450 maximum, so the weekly benefit is <strong>$450</strong>. Over up to 26 weeks that is <strong>$11,700</strong>, plus <strong>$5,769</strong> of severance — $17,469 before tax.</li>
+        </ul>
+
+        <h3>Does severance affect unemployment benefits?</h3>
+        <p>It depends on the state. Under the U.S. Department of Labor's comparison of state laws, states fall into three groups:</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Effect of severance (dismissal pay)</th><th>States</th></tr></thead>
+            <tbody>
+              <tr><td>Benefits denied for each week the severance covers</td><td>AZ, AR, CO, CT, FL, GA, NE, NV, NC, RI, TN, TX, VT, WY</td></tr>
+              <tr><td>Weekly benefit reduced by the weekly share of the severance</td><td>AK, DE, DC, IN, IA, KS, LA, ME, MD, MI, MN, NH, NM, NY, OH, PA, SD, UT, VA, WI</td></tr>
+              <tr><td>No dismissal-pay reduction listed, or severance excluded</td><td>AL, CA, HI, ID, IL, KY, MA, MS, MO, MT, NJ, ND, OK, OR, SC, WA, WV</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Lump-sum severance and salary continuation can be treated differently, and state rules change. Always report any severance when you file and confirm the rule with your state unemployment agency.</p>
+
+        <h3>What this estimator does not include</h3>
+        <ul>
+          <li><strong>Base-period rules</strong>: states look at wages in the first four of the last five completed calendar quarters (with an alternate base period in many states), and pay based on the highest quarter — not simply your annual salary.</li>
+          <li><strong>Eligibility requirements</strong>: enough earnings in the base period, a job loss not caused by your own misconduct, being able and available to work, and actively seeking work.</li>
+          <li><strong>Waiting week</strong>: most states do not pay the first week of a claim; a few pay it later.</li>
+          <li><strong>Dependents' allowances, state minimums and total-benefit caps</strong>: several states add money for dependents or cap total benefits at a share of base-period wages.</li>
+          <li><strong>Federal income tax and other deductions</strong>: unemployment benefits are taxable federally; severance is taxable wages.</li>
+          <li><strong>Extended or emergency benefits</strong>: federal extensions apply only in certain economic conditions and are not included.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How much unemployment will I get each week?</summary>
+          <div class="faq-body"><p>Most states pay roughly half of your regular weekly wage, up to a state maximum. At $60,000 a year ($1,154 a week), half is $577 — in California the maximum is $450, so the benefit is capped at $450; in Pennsylvania the maximum is $593, so you would receive $577. Enter your state and salary above to see both numbers.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How long do unemployment benefits last?</summary>
+          <div class="faq-body"><p>Most states pay up to 26 weeks. Several states pay fewer: North Carolina, Florida and Arkansas 12 weeks; Iowa, Kansas and Oklahoma 16; Missouri, South Carolina, Tennessee and Louisiana 20; Arizona and Montana 24. A few states (such as Georgia, Kentucky and Massachusetts) adjust the number of weeks with the unemployment rate or local rates. Federal extended benefits are not included in this estimate.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is severance pay required by law?</summary>
+          <div class="faq-body"><p>No federal law requires severance pay. It is usually set by an employer's policy, an employment contract or a union agreement. One week of pay per year of service is a common policy, and two weeks per year is also used. Check your employee handbook or offer letter. The federal WARN Act requires advance notice for certain large layoffs, but it does not require severance pay.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I collect unemployment while receiving severance?</summary>
+          <div class="faq-body"><p>It varies by state. Some states deny benefits for each week that severance covers, others reduce your weekly benefit by the weekly share of the severance, and others do not count severance at all. Salary continuation is more likely to delay benefits than a lump sum. Report your severance when you file your claim and check your state agency's rule.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are unemployment benefits taxable?</summary>
+          <div class="faq-body"><p>Yes. Unemployment benefits are taxable income for federal income tax, and some states tax them while others exempt them. You can ask the state to withhold federal tax when you file (Form W-4V) or make estimated payments. Severance pay is taxable wages and is usually subject to Social Security and Medicare tax.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Am I eligible for unemployment benefits?</summary>
+          <div class="faq-body"><p>You generally need enough earnings in your base period (many states require at least $1,000–$3,000 in your highest quarter and total base-period earnings of 1.5 times that), a job loss through no fault of your own (layoff, reduced hours, firing without misconduct, or quitting for good cause), the ability and availability to work, and active work search. Self-employed and gig workers are not eligible in most states unless the state has a special program.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do you store the salary or state I enter?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and is never sent to or saved on a server. Refresh the page and the inputs return to their defaults.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">More tools you may find useful</h2>
+        <div class="grid">
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See how your retirement account grows — and why it usually makes sense not to cash it out after a layoff.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">Money · Savings</span>
+            <h3>Compound Interest Calculator</h3>
+            <p>Model the emergency fund that will bridge the gap between your last paycheck and your next job.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts with your state unemployment agency, the IRS or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US');
+  function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
+  function usd(v) { return '$' + nf.format(Math.round(v)); }
+  function usd2(v) { return '$' + nf.format(Math.round(v * 100) / 100); }
+
+  // 2026 maximum weekly benefit and maximum weeks by state (base maximum, no dependent allowance).
+  // Sources: U.S. DOL Significant Provisions of State UI Laws (Jan/Jul 2026) and state agency 2026 schedules.
+  var STATES = [
+    { code: 'AL', name: 'Alabama', max: 275, weeks: 14 },
+    { code: 'AK', name: 'Alaska', max: 442, weeks: 26 },
+    { code: 'AZ', name: 'Arizona', max: 320, weeks: 24 },
+    { code: 'AR', name: 'Arkansas', max: 451, weeks: 12 },
+    { code: 'CA', name: 'California', max: 450, weeks: 26 },
+    { code: 'CO', name: 'Colorado', max: 884, weeks: 26 },
+    { code: 'CT', name: 'Connecticut', max: 796, weeks: 26 },
+    { code: 'DE', name: 'Delaware', max: 450, weeks: 26 },
+    { code: 'DC', name: 'District of Columbia', max: 444, weeks: 26 },
+    { code: 'FL', name: 'Florida', max: 275, weeks: 12 },
+    { code: 'GA', name: 'Georgia', max: 365, weeks: 26 },
+    { code: 'HI', name: 'Hawaii', max: 868, weeks: 26 },
+    { code: 'ID', name: 'Idaho', max: 624, weeks: 26 },
+    { code: 'IL', name: 'Illinois', max: 859, weeks: 26 },
+    { code: 'IN', name: 'Indiana', max: 390, weeks: 26 },
+    { code: 'IA', name: 'Iowa', max: 790, weeks: 16 },
+    { code: 'KS', name: 'Kansas', max: 663, weeks: 16 },
+    { code: 'KY', name: 'Kentucky', max: 746, weeks: 24 },
+    { code: 'LA', name: 'Louisiana', max: 282, weeks: 20 },
+    { code: 'ME', name: 'Maine', max: 1135, weeks: 26 },
+    { code: 'MD', name: 'Maryland', max: 430, weeks: 26 },
+    { code: 'MA', name: 'Massachusetts', max: 1154, weeks: 30 },
+    { code: 'MI', name: 'Michigan', max: 530, weeks: 26 },
+    { code: 'MN', name: 'Minnesota', max: 983, weeks: 26 },
+    { code: 'MS', name: 'Mississippi', max: 235, weeks: 26 },
+    { code: 'MO', name: 'Missouri', max: 320, weeks: 20 },
+    { code: 'MT', name: 'Montana', max: 805, weeks: 24 },
+    { code: 'NE', name: 'Nebraska', max: 582, weeks: 26 },
+    { code: 'NV', name: 'Nevada', max: 657, weeks: 26 },
+    { code: 'NH', name: 'New Hampshire', max: 427, weeks: 26 },
+    { code: 'NJ', name: 'New Jersey', max: 905, weeks: 26 },
+    { code: 'NM', name: 'New Mexico', max: 674, weeks: 26 },
+    { code: 'NY', name: 'New York', max: 869, weeks: 26 },
+    { code: 'NC', name: 'North Carolina', max: 350, weeks: 12 },
+    { code: 'ND', name: 'North Dakota', max: 800, weeks: 26 },
+    { code: 'OH', name: 'Ohio', max: 842, weeks: 26 },
+    { code: 'OK', name: 'Oklahoma', max: 649, weeks: 16 },
+    { code: 'OR', name: 'Oregon', max: 902, weeks: 26 },
+    { code: 'PA', name: 'Pennsylvania', max: 593, weeks: 26 },
+    { code: 'RI', name: 'Rhode Island', max: 971, weeks: 26 },
+    { code: 'SC', name: 'South Carolina', max: 350, weeks: 20 },
+    { code: 'SD', name: 'South Dakota', max: 575, weeks: 26 },
+    { code: 'TN', name: 'Tennessee', max: 325, weeks: 20 },
+    { code: 'TX', name: 'Texas', max: 619, weeks: 26 },
+    { code: 'UT', name: 'Utah', max: 806, weeks: 26 },
+    { code: 'VT', name: 'Vermont', max: 751, weeks: 26 },
+    { code: 'VA', name: 'Virginia', max: 478, weeks: 26 },
+    { code: 'WA', name: 'Washington', max: 1208, weeks: 26 },
+    { code: 'WV', name: 'West Virginia', max: 662, weeks: 26 },
+    { code: 'WI', name: 'Wisconsin', max: 370, weeks: 26 },
+    { code: 'WY', name: 'Wyoming', max: 671, weeks: 26 }
+  ];
+  var MATRIX_SALARIES = [30000, 40000, 50000, 60000, 75000, 100000, 150000];
+
+  var sel = $('state');
+  STATES.forEach(function (s, i) {
+    var o = document.createElement('option');
+    o.value = String(i);
+    o.textContent = s.name + ' — max ' + usd(s.max) + '/wk · up to ' + s.weeks + ' wks';
+    if (s.code === 'CA') o.selected = true;
+    sel.appendChild(o);
+  });
+
+  function stateObj() { return STATES[parseInt(sel.value, 10) || 0]; }
+  function weeklyFor(salary, st) { return Math.min(st.max, salary / 52 * 0.5); }
+
+  function buildMatrix(salary, st) {
+    var html = '', nearest = 0, best = Infinity, i;
+    for (i = 0; i < MATRIX_SALARIES.length; i++) {
+      var d = Math.abs(MATRIX_SALARIES[i] - salary);
+      if (d < best) { best = d; nearest = i; }
+    }
+    for (i = 0; i < MATRIX_SALARIES.length; i++) {
+      var sal = MATRIX_SALARIES[i];
+      var wk = weeklyFor(sal, st);
+      var hl = i === nearest ? ' style="background:#eaf0ff;font-weight:700"' : '';
+      html += '<tr' + (i === nearest ? ' style="background:#f5f8ff"' : '') + '>';
+      html += '<td>' + usd(sal) + '</td>';
+      html += '<td class="num">' + usd2(sal / 52) + '</td>';
+      html += '<td class="num"' + hl + '>' + usd(wk) + '</td>';
+      html += '<td class="num">' + usd(wk * st.weeks) + '</td>';
+      html += '</tr>';
+    }
+    $('matrix-body').innerHTML = html;
+    $('matrix-state').textContent = st.name;
+    $('matrix-weeks').textContent = String(st.weeks);
+  }
+
+  function calc() {
+    var st = stateObj();
+    var salary = num('salary');
+    var years = num('years');
+    var sevRate = num('sevRate');
+
+    var weeklyWage = salary / 52;
+    var half = weeklyWage * 0.5;
+    var benefit = salary > 0 ? Math.min(st.max, half) : 0;
+    var total = benefit * st.weeks;
+    var severance = weeklyWage * sevRate * years;
+
+    $('res-main').textContent = usd(benefit) + '/wk';
+    $('res-sub').textContent = salary > 0
+      ? st.name + ' · ' + (half > st.max ? 'capped at the 2026 state maximum' : '50% of your weekly wage') + ' · up to ' + st.weeks + ' weeks'
+      : 'Enter your annual salary';
+    $('res-wage').textContent = usd2(weeklyWage);
+    $('res-half').textContent = usd2(half);
+    $('res-max').textContent = usd(st.max) + '/wk';
+    $('res-weeks').textContent = 'up to ' + st.weeks + ' weeks';
+    $('res-total').textContent = usd(total);
+    $('res-sev').textContent = usd(severance) + (sevRate > 0 && years > 0 ? ' (' + sevRate + ' wk/yr × ' + years + ' yrs)' : '');
+    $('res-combined').textContent = usd(total + severance);
+
+    buildMatrix(salary, st);
+  }
+
+  ['salary', 'years', 'sevRate'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  sel.addEventListener('change', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-salary]'), function (btn) {
+    btn.addEventListener('click', function () { $('salary').value = btn.getAttribute('data-salary'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-sev]'), function (btn) {
+    btn.addEventListener('click', function () { $('sevRate').value = btn.getAttribute('data-sev'); calc(); });
+  });
+  calc();
+})();
+
+  </script>
+</body>
+</html>
