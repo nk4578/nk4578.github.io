@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loan &amp; Mortgage Payoff Calculator — Monthly Payment &amp; Total Interest (2026) | LifeToolHub</title>
+  <meta name="description" content="Enter a loan amount, interest rate and term in years or months to compare monthly payments (first and last month), total interest and total repayment under equal-payment (amortized), equal-principal and interest-only repayment. Includes a year-by-year and payment-by-payment schedule and rate tables.">
+  <link rel="canonical" href="https://nk4578.github.io/en/loan-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/loan-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/loan-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/loan-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/loan-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Loan &amp; Mortgage Payoff Calculator | LifeToolHub">
+  <meta property="og:description" content="Compare monthly payment, total interest and total repayment for amortized, equal-principal and interest-only loans, with a full payment schedule.">
+  <meta property="og:url" content="https://nk4578.github.io/en/loan-calculator.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan & Mortgage Payoff Calculator",
+  "url": "https://nk4578.github.io/en/loan-calculator.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Enter a loan amount, annual interest rate and term to compare monthly payments (first and last month), total interest and total repayment under equal-payment (amortized), equal-principal and interest-only repayment, with a year-by-year and payment-by-payment schedule.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money</a> › Loan &amp; Mortgage Payoff Calculator</nav>
+      <div class="page-head">
+        <h1>Loan &amp; Mortgage Payoff Calculator</h1>
+        <p>Enter a loan amount, an annual interest rate and a term in years or months to see the <strong>monthly payment in the first and last month, total interest and total repayment</strong> under three repayment plans — <strong>equal payment (amortized), equal principal and interest-only</strong> — side by side. A year-by-year and payment-by-payment schedule shows exactly where each payment goes.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your numbers</h2>
+          <div class="field">
+            <label for="principal">Loan amount</label>
+            <div class="input-affix"><input type="number" id="principal" value="300000" min="0" step="1000" inputmode="decimal"><span class="affix">USD</span></div>
+            <div class="chips" role="group" aria-label="Quick loan amount selection">
+              <button type="button" class="chip" data-principal="100000">$100k</button>
+              <button type="button" class="chip" data-principal="200000">$200k</button>
+              <button type="button" class="chip" data-principal="300000">$300k</button>
+              <button type="button" class="chip" data-principal="500000">$500k</button>
+            </div>
+            <span class="hint">The amount you borrow. Do not include closing costs, fees or mortgage insurance.</span>
+          </div>
+          <div class="field">
+            <label for="rate">Annual interest rate</label>
+            <div class="input-affix"><input type="number" id="rate" value="6.5" min="0" max="30" step="0.01" inputmode="decimal"><span class="affix">%</span></div>
+            <div class="chips" role="group" aria-label="Quick rate selection">
+              <button type="button" class="chip" data-rate="5">5%</button>
+              <button type="button" class="chip" data-rate="6">6%</button>
+              <button type="button" class="chip" data-rate="7">7%</button>
+              <button type="button" class="chip" data-rate="8">8%</button>
+            </div>
+            <span class="hint">The note rate (the interest rate written in your loan agreement), not the APR. The monthly rate is the annual rate ÷ 12. For an adjustable-rate loan, use the current rate or a rate you want to test.</span>
+          </div>
+          <div class="field">
+            <label for="term">Loan term</label>
+            <div class="input-affix"><input type="number" id="term" value="30" min="1" max="50" step="1" inputmode="numeric"><span class="affix" id="term-affix">yrs</span></div>
+            <div class="segmented" role="radiogroup" aria-label="Term unit">
+              <input type="radio" name="unit" id="unit-year" value="year" checked><label for="unit-year">Years</label>
+              <input type="radio" name="unit" id="unit-month" value="month"><label for="unit-month">Months</label>
+            </div>
+            <div class="chips" role="group" aria-label="Quick term selection">
+              <button type="button" class="chip" data-term="10">10 yrs</button>
+              <button type="button" class="chip" data-term="15">15 yrs</button>
+              <button type="button" class="chip" data-term="20">20 yrs</button>
+              <button type="button" class="chip" data-term="30">30 yrs</button>
+            </div>
+            <span class="hint">Years are multiplied by 12 to get the number of monthly payments. Up to 600 months (50 years) can be calculated.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="method-label">Repayment plan</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="method-label">
+              <input type="radio" name="method" id="m-annuity" value="annuity" checked><label for="m-annuity">Equal payment (amortized)</label>
+              <input type="radio" name="method" id="m-equal" value="equal"><label for="m-equal">Equal principal</label>
+              <input type="radio" name="method" id="m-bullet" value="bullet"><label for="m-bullet">Interest-only</label>
+            </div>
+            <span class="hint">The result card and the schedule follow the plan you pick. The comparison table calculates all three plans on the same terms.</span>
+          </div>
+          <p class="tool-meta">A general calculator, not the terms of any specific loan product. Closing costs, escrow, mortgage insurance and prepayment penalties are not included. Everything runs in your browser.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="result-label" id="result-title">Monthly payment (first month)</div>
+            <div class="result-main" id="res-main">$0</div>
+            <div class="result-sub" id="res-sub"></div>
+            <dl class="rows">
+              <div><dt>Repayment plan</dt><dd id="res-method-name">—</dd></div>
+              <div><dt>Last payment</dt><dd id="res-last">$0</dd></div>
+              <div><dt>Total interest</dt><dd id="res-interest">$0</dd></div>
+              <div><dt>Total repayment <span class="sub-note">principal + interest</span></dt><dd id="res-total">$0</dd></div>
+              <div><dt>Interest share of total</dt><dd id="res-share">—</dd></div>
+              <div><dt>First-month interest</dt><dd id="res-first-int">$0</dd></div>
+              <div><dt>First-month principal</dt><dd id="res-first-prin">$0</dd></div>
+            </dl>
+            <div class="callout warn" style="margin-top:14px">An estimate for planning. Your actual payment depends on your lender's rate (fixed or adjustable), day-count method, escrow and fees, and any mortgage insurance.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See how long your savings last if a mortgage payment carries into retirement.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="deposit-interest.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">Savings &amp; CD After-Tax Interest Calculator</span>
+              <span class="quick-desc">Compare what your savings earn with what your loan costs before deciding to pay it down early.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="cmp-title">
+        <h2 id="cmp-title">Three repayment plans, side by side</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Repayment plan</th><th class="num">First payment</th><th class="num">Last payment</th><th class="num">Total interest</th><th class="num">Total repayment</th></tr></thead>
+            <tbody id="cmp-body"></tbody>
+          </table>
+        </div>
+        <p>All three plans use the same loan amount, rate and term. The shaded row is the plan selected above. <strong>Equal principal</strong> has the highest first payment but the least interest. <strong>Equal payment (amortized)</strong> keeps every payment the same, which makes budgeting simple. <strong>Interest-only</strong> has the smallest monthly outlay, but the full principal comes due at the end and total interest is the highest.</p>
+      </section>
+
+      <section class="section" aria-labelledby="sched-title">
+        <h2 id="sched-title">Year-by-year and payment-by-payment schedule</h2>
+        <div class="field">
+          <span class="label" id="view-label">Show schedule by</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="view-label">
+            <input type="radio" name="view" id="view-year" value="year" checked><label for="view-year">Year summary</label>
+            <input type="radio" name="view" id="view-month" value="month"><label for="view-month">Every payment</label>
+          </div>
+        </div>
+        <div class="table-wrap" id="schedule-wrap" style="max-height:460px;overflow:auto"></div>
+        <p>The schedule follows the repayment plan selected above. A 30-year loan produces 360 rows, so scroll inside the table. Numbers are rounded to the dollar and totals may differ by a dollar or two.</p>
+      </section>
+
+      <section class="section" aria-labelledby="matrix-title">
+        <h2 id="matrix-title">Monthly payment by loan amount and interest rate (30-year fixed, equal payment)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Loan amount</th><th class="num">5%</th><th class="num">6%</th><th class="num">7%</th><th class="num">8%</th></tr></thead>
+            <tbody>
+              <tr><td>$200,000</td><td class="num">$1,074<br><span class="sub-note">Interest $186,512</span></td><td class="num">$1,199<br><span class="sub-note">Interest $231,676</span></td><td class="num">$1,331<br><span class="sub-note">Interest $279,018</span></td><td class="num">$1,468<br><span class="sub-note">Interest $328,310</span></td></tr>
+              <tr><td>$300,000</td><td class="num">$1,610<br><span class="sub-note">Interest $279,767</span></td><td class="num">$1,799<br><span class="sub-note">Interest $347,515</span></td><td class="num">$1,996<br><span class="sub-note">Interest $418,527</span></td><td class="num">$2,201<br><span class="sub-note">Interest $492,466</span></td></tr>
+              <tr><td>$400,000</td><td class="num">$2,147<br><span class="sub-note">Interest $373,023</span></td><td class="num">$2,398<br><span class="sub-note">Interest $463,353</span></td><td class="num">$2,661<br><span class="sub-note">Interest $558,036</span></td><td class="num">$2,935<br><span class="sub-note">Interest $656,621</span></td></tr>
+              <tr><td>$500,000</td><td class="num">$2,684<br><span class="sub-note">Interest $466,279</span></td><td class="num">$2,998<br><span class="sub-note">Interest $579,191</span></td><td class="num">$3,327<br><span class="sub-note">Interest $697,544</span></td><td class="num">$3,669<br><span class="sub-note">Interest $820,776</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Equal payment (amortized), 30-year fixed rate. A single percentage point makes a large difference: on a $300,000 30-year loan, going from 6% to 7% raises the monthly payment by about $197 and total interest by about $71,012.</p>
+
+        <h3>Term comparison ($300,000 at 6.5%)</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Term</th><th class="num">Monthly payment</th><th class="num">Total interest</th><th class="num">Total repayment</th></tr></thead>
+            <tbody>
+              <tr><td>10 years (120 payments)</td><td class="num">$3,406</td><td class="num">$108,773</td><td class="num">$408,773</td></tr>
+              <tr><td>15 years (180 payments)</td><td class="num">$2,613</td><td class="num">$170,398</td><td class="num">$470,398</td></tr>
+              <tr><td>20 years (240 payments)</td><td class="num">$2,237</td><td class="num">$236,813</td><td class="num">$536,813</td></tr>
+              <tr><td>30 years (360 payments)</td><td class="num">$1,896</td><td class="num">$382,633</td><td class="num">$682,633</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Stretching the term lowers the monthly payment but raises total interest quickly. On this loan, moving from a 15-year to a 30-year term cuts the monthly payment by about $717 but adds roughly $212,235 in interest.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How the payment and total interest are calculated</h2>
+        <h3>① Equal payment (amortized)</h3>
+        <ul>
+          <li><strong>Monthly payment</strong> = Principal × monthly rate ÷ [1 − (1 + monthly rate)<sup>−number of payments</sup>], where monthly rate = annual rate ÷ 12.</li>
+          <li>You pay the same amount every month. Early on, most of each payment is interest; over time more of it goes to principal.</li>
+          <li><strong>Total interest</strong> = monthly payment × number of payments − principal.</li>
+        </ul>
+        <h3>② Equal principal</h3>
+        <ul>
+          <li>Each month you repay the same slice of principal (principal ÷ number of payments); interest is charged on the remaining balance.</li>
+          <li><strong>First payment</strong> = principal ÷ payments + principal × monthly rate. <strong>Last payment</strong> = principal ÷ payments + (principal ÷ payments) × monthly rate.</li>
+          <li>Payments shrink a little every month, and <strong>total interest</strong> = principal × monthly rate × (number of payments + 1) ÷ 2 — the lowest of the three.</li>
+        </ul>
+        <h3>③ Interest-only</h3>
+        <ul>
+          <li>You pay only <strong>interest (principal × monthly rate)</strong> each month, then repay the entire principal with the last payment.</li>
+          <li><strong>Total interest</strong> = principal × monthly rate × number of payments. The monthly outlay is smallest, but total interest is highest.</li>
+        </ul>
+
+        <h3>Example: $300,000 at 6.5% for 30 years (360 payments)</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Repayment plan</th><th class="num">First payment</th><th class="num">Last payment</th><th class="num">Total interest</th><th class="num">Total repayment</th></tr></thead>
+            <tbody>
+              <tr><td>Equal payment (amortized)</td><td class="num">$1,896</td><td class="num">$1,896</td><td class="num">$382,633</td><td class="num">$682,633</td></tr>
+              <tr><td>Equal principal</td><td class="num">$2,458</td><td class="num">$838</td><td class="num">$293,313</td><td class="num">$593,313</td></tr>
+              <tr><td>Interest-only</td><td class="num">$1,625</td><td class="num">$301,625</td><td class="num">$585,000</td><td class="num">$885,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>On the same $300,000 at 6.5% for 30 years, equal principal saves about $89,300 in interest compared with equal payment, but the first payment is about $562 higher. Interest-only keeps the monthly cost at $1,625, yet you owe the full $300,000 on the last day and pay $585,000 in interest — $202,367 more than the amortized loan.</p>
+      </section>
+
+      <section class="section" aria-labelledby="caution-title">
+        <h2 id="caution-title">Before you sign</h2>
+        <ul>
+          <li><strong>Fixed vs adjustable rate:</strong> this calculator assumes one rate for the whole term. An adjustable-rate mortgage (ARM) resets on a schedule and can raise your payment. Test a higher rate too.</li>
+          <li><strong>APR vs note rate:</strong> the APR includes points and fees. The lender quotes both; use the note rate here and remember the APR is usually a little higher.</li>
+          <li><strong>What the payment leaves out:</strong> property taxes, homeowners insurance, mortgage insurance (PMI), HOA dues, and closing costs are usually separate. A lender's "monthly payment" often includes escrow for taxes and insurance.</li>
+          <li><strong>Prepayment:</strong> extra principal payments shorten the term and cut interest. Check your agreement for prepayment penalties and whether extra payments go to principal.</li>
+          <li><strong>Interest-only risk:</strong> if the home value falls or your income drops when the balloon payment comes due, refinancing may be hard to get.</li>
+          <li><strong>Not tax advice:</strong> whether mortgage interest is deductible depends on your situation and current tax rules. Talk to a tax professional.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What is the monthly payment on a $300,000 loan at 6.5% for 30 years?</summary>
+          <div class="faq-body"><p>Under equal payment (amortized) it is $1,896 a month for 360 months, with $382,633 in total interest and $682,633 repaid in all. Equal principal starts at $2,458 and falls to $838, with $293,313 in interest. Interest-only is $1,625 a month until the final payment of $301,625.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Equal payment vs equal principal — which costs less?</summary>
+          <div class="faq-body"><p>Equal principal costs less in total interest because you pay down the balance faster. On $300,000 at 6.5% for 30 years the difference is about $89,300 ($293,313 vs $382,633). Equal payment is easier to budget because the payment never changes. If your income is higher early on, equal principal can be the cheaper choice.</p></div>
+        </details>
+        <details class="faq">
+          <summary>When does an interest-only loan make sense?</summary>
+          <div class="faq-body"><p>Only when you expect a large sum at the end of the term — from a home sale, a bonus or a refinance — and can handle the risk that the payment jumps. Interest-only costs the most: on $300,000 at 6.5% for 30 years, total interest is $585,000, about $202,367 more than the amortized loan, and the full principal is due in the last month.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does the result include taxes, insurance or PMI?</summary>
+          <div class="faq-body"><p>No. This calculator covers principal and interest only. Property taxes, homeowners insurance, mortgage insurance, HOA fees and closing costs are separate. Your lender's monthly statement may combine them in escrow, which is why the amount you actually pay can be higher.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What if my interest rate changes?</summary>
+          <div class="faq-body"><p>This calculator assumes the rate stays the same for the whole term. For an ARM or a new rate, enter the new rate and calculate again. For example, on $300,000 over 30 years (equal payment), raising the rate from 6.5% to 7% lifts the monthly payment from $1,896 to $1,996, about $100 more a month.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What happens if I make extra payments?</summary>
+          <div class="faq-body"><p>Extra payments toward principal are not modeled here. Paying even a little extra each month shortens the term and reduces total interest, often by more than you expect. Check with your lender that the extra amount is applied to principal and whether a prepayment penalty applies.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my information saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated inside your browser and the numbers you enter are never sent to or stored on a server. Refreshing the page resets the inputs.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare your benefit at every claiming age from 62 to 70 and see when waiting pays off.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="compound-interest.html">
+            <span class="card-icon" aria-hidden="true">📈</span>
+            <span class="card-tag">Money · Savings</span>
+            <h3>Compound Interest Calculator</h3>
+            <p>See what a lump sum plus monthly deposits grows to, and how much of it is earnings.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for reference only and are not tax, legal or financial advice. Confirm actual amounts and loan terms with your lender or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US');
+  var METHODS = ['annuity', 'equal', 'bullet'];
+  var NAMES = { annuity: 'Equal payment (amortized)', equal: 'Equal principal', bullet: 'Interest-only' };
+
+  function num(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, ''));
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function rateVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, ''));
+    return isFinite(v) && v > 0 ? Math.min(v, 30) : 0;
+  }
+  function usd(v) { return '$' + nf.format(Math.round(v)); }
+  function pct(v) { return (Math.round(v * 10) / 10).toFixed(1) + '%'; }
+
+  function readInputs() {
+    var P = num('principal');
+    var rate = rateVal('rate');
+    var tval = num('term');
+    var unit = document.querySelector('input[name="unit"]:checked').value;
+    var n = unit === 'year' ? Math.round(tval * 12) : Math.round(tval);
+    if (!isFinite(n) || n < 1) n = 1;
+    if (n > 600) n = 600;
+    var method = document.querySelector('input[name="method"]:checked').value;
+    return { P: P, rate: rate, n: n, method: method };
+  }
+
+  function buildSchedule(P, rate, n, method) {
+    var r = rate / 1200;
+    var rows = [];
+    var bal = P;
+    var fixedPay = 0;
+    if (method === 'annuity') {
+      fixedPay = r === 0 ? P / n : P * r / (1 - Math.pow(1 + r, -n));
+    }
+    for (var m = 1; m <= n; m++) {
+      var interest = bal * r;
+      var principalPart, pay;
+      if (method === 'annuity') {
+        pay = fixedPay;
+        principalPart = pay - interest;
+        if (m === n) { principalPart = bal; pay = principalPart + interest; }
+      } else if (method === 'equal') {
+        principalPart = P / n;
+        if (m === n) principalPart = bal;
+        pay = principalPart + interest;
+      } else {
+        principalPart = m === n ? bal : 0;
+        pay = principalPart + interest;
+      }
+      var newBal = bal - principalPart;
+      if (m === n) newBal = 0;
+      rows.push({ m: m, pay: pay, principal: principalPart, interest: interest, bal: Math.max(0, newBal) });
+      bal = newBal;
+    }
+    var totalInt = 0;
+    for (var i = 0; i < rows.length; i++) { totalInt += rows[i].interest; }
+    var totalPay = P + totalInt;
+    return { rows: rows, first: rows[0], last: rows[rows.length - 1], totalInt: totalInt, totalPay: totalPay };
+  }
+
+  function yearRows(s) {
+    var out = [];
+    var rows = s.rows;
+    for (var i = 0; i < rows.length; i += 12) {
+      var end = Math.min(i + 12, rows.length);
+      var prin = 0, intr = 0, pay = 0;
+      for (var j = i; j < end; j++) { prin += rows[j].principal; intr += rows[j].interest; pay += rows[j].pay; }
+      out.push({ year: Math.floor(i / 12) + 1, principal: prin, interest: intr, pay: pay, bal: rows[end - 1].bal });
+    }
+    return out;
+  }
+
+  function renderSchedule(s, view) {
+    var html = '';
+    if (view === 'year') {
+      html += '<table class="data"><thead><tr><th style="position:sticky;top:0;z-index:1">Year</th><th class="num" style="position:sticky;top:0;z-index:1">Principal paid</th><th class="num" style="position:sticky;top:0;z-index:1">Interest paid</th><th class="num" style="position:sticky;top:0;z-index:1">Total paid</th><th class="num" style="position:sticky;top:0;z-index:1">Balance at year end</th></tr></thead><tbody>';
+      var ys = yearRows(s);
+      for (var i = 0; i < ys.length; i++) {
+        var y = ys[i];
+        html += '<tr><td>Year ' + y.year + '</td><td class="num">' + usd(y.principal) + '</td><td class="num">' + usd(y.interest) + '</td><td class="num">' + usd(y.pay) + '</td><td class="num">' + usd(y.bal) + '</td></tr>';
+      }
+      html += '</tbody></table>';
+    } else {
+      html += '<table class="data"><thead><tr><th style="position:sticky;top:0;z-index:1">Payment #</th><th class="num" style="position:sticky;top:0;z-index:1">Payment</th><th class="num" style="position:sticky;top:0;z-index:1">Principal</th><th class="num" style="position:sticky;top:0;z-index:1">Interest</th><th class="num" style="position:sticky;top:0;z-index:1">Balance left</th></tr></thead><tbody>';
+      for (var m = 0; m < s.rows.length; m++) {
+        var row = s.rows[m];
+        html += '<tr><td>' + row.m + '</td><td class="num">' + usd(row.pay) + '</td><td class="num">' + usd(row.principal) + '</td><td class="num">' + usd(row.interest) + '</td><td class="num">' + usd(row.bal) + '</td></tr>';
+      }
+      html += '</tbody></table>';
+    }
+    $('schedule-wrap').innerHTML = html;
+  }
+
+  function calc() {
+    var inp = readInputs();
+    var view = document.querySelector('input[name="view"]:checked').value;
+    var res = {};
+    for (var k = 0; k < METHODS.length; k++) {
+      res[METHODS[k]] = buildSchedule(inp.P, inp.rate, inp.n, METHODS[k]);
+    }
+    var cur = res[inp.method];
+
+    if (inp.P > 0) {
+      $('res-main').textContent = usd(cur.first.pay);
+      $('res-sub').textContent = NAMES[inp.method] + ' · ' + inp.n + ' payments · ' + inp.rate + '% annual rate';
+      $('res-method-name').textContent = NAMES[inp.method];
+      $('res-last').textContent = usd(cur.last.pay);
+      $('res-interest').textContent = usd(cur.totalInt);
+      $('res-total').textContent = usd(cur.totalPay);
+      $('res-share').textContent = cur.totalPay > 0 ? pct(cur.totalInt / cur.totalPay * 100) : '—';
+      $('res-first-int').textContent = usd(cur.first.interest);
+      $('res-first-prin').textContent = usd(cur.first.principal);
+    } else {
+      $('res-main').textContent = usd(0);
+      $('res-sub').textContent = 'Enter a loan amount';
+      $('res-method-name').textContent = NAMES[inp.method];
+      $('res-last').textContent = usd(0);
+      $('res-interest').textContent = usd(0);
+      $('res-total').textContent = usd(0);
+      $('res-share').textContent = '—';
+      $('res-first-int').textContent = usd(0);
+      $('res-first-prin').textContent = usd(0);
+    }
+
+    var cmp = '';
+    for (var i = 0; i < METHODS.length; i++) {
+      var key = METHODS[i];
+      var s = res[key];
+      var sel = key === inp.method;
+      cmp += '<tr' + (sel ? ' style="background:#eaf0ff;font-weight:700"' : '') + '><td>' + NAMES[key] + '</td>';
+      cmp += '<td class="num">' + usd(s.first.pay) + '</td>';
+      cmp += '<td class="num">' + usd(s.last.pay) + '</td>';
+      cmp += '<td class="num">' + usd(s.totalInt) + '</td>';
+      cmp += '<td class="num">' + usd(s.totalPay) + '</td></tr>';
+    }
+    $('cmp-body').innerHTML = cmp;
+
+    renderSchedule(cur, view);
+  }
+
+  $('principal').addEventListener('input', calc);
+  $('rate').addEventListener('input', calc);
+  $('term').addEventListener('input', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="unit"], input[name="method"], input[name="view"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-principal]'), function (btn) {
+    btn.addEventListener('click', function () { $('principal').value = btn.getAttribute('data-principal'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-rate]'), function (btn) {
+    btn.addEventListener('click', function () { $('rate').value = btn.getAttribute('data-rate'); calc(); });
+  });
+
+  var lastUnit = 'year';
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-term]'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('unit-year').checked = true;
+      lastUnit = 'year';
+      $('term-affix').textContent = 'yrs';
+      $('term').max = 50;
+      $('term').value = btn.getAttribute('data-term');
+      calc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="unit"]'), function (el) {
+    el.addEventListener('change', function () {
+      var unit = document.querySelector('input[name="unit"]:checked').value;
+      var v = parseFloat($('term').value);
+      if (!isFinite(v) || v < 1) v = unit === 'year' ? 30 : 360;
+      if (unit !== lastUnit) {
+        if (lastUnit === 'year' && unit === 'month') v = Math.min(600, Math.round(v * 12));
+        else if (lastUnit === 'month' && unit === 'year') v = Math.max(1, Math.min(50, Math.round(v / 12)));
+        $('term').value = v;
+      }
+      lastUnit = unit;
+      $('term-affix').textContent = unit === 'year' ? 'yrs' : 'months';
+      $('term').max = unit === 'year' ? 50 : 600;
+      calc();
+    });
+  });
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>
