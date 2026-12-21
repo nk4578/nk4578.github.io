@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>シニア健康指標計算機 — 適正体重・BMI・1日のたんぱく質・水分量 | くらしツールハブ</title>
+  <meta name="description" content="性別・年齢・身長・体重・活動量を入れると、適正体重（標準体重）、日本肥満学会基準のBMI判定、サルコペニア予防のための1日のたんぱく質量(g)、1日の水分量(ml・コップ数)を計算します。65歳以上の目標BMI 21.5〜24.9の参考値付き。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/senior-health.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/senior-health.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/senior-health.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/senior-health.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/senior-health.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="シニア健康指標計算機 — 適正体重・BMI・1日のたんぱく質・水分量 | くらしツールハブ">
+  <meta property="og:description" content="適正体重、日本肥満学会基準のBMI判定、1日のたんぱく質量と水分量をまとめて計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/senior-health.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "シニア健康指標計算機",
+  "url": "https://nk4578.github.io/ja/senior-health.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "性別・年齢・身長・体重・活動量を入れると、適正体重（標準体重）、日本肥満学会基準のBMI判定、サルコペニア予防のための1日のたんぱく質量(g)、1日の水分量(ml・コップ数)を計算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › シニア健康指標計算機</nav>
+      <div class="page-head">
+        <h1>シニア健康指標計算機</h1>
+        <p>性別・年齢・身長・体重・活動量の5つを入れるだけで、<strong>身長に合った適正体重（標準体重）</strong>、<strong>日本肥満学会基準のBMI判定</strong>、サルコペニア予防のための<strong>1日のたんぱく質量(g)</strong>、<strong>1日の水分量(ml・コップ数)</strong>をまとめて表示します。65歳以上で変わる目標BMI 21.5〜24.9の参考値と、今日からできる習慣もあわせてご紹介します。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">基本情報の入力</h2>
+          <div class="field">
+            <span class="label" id="sex-label">性別</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="m" checked><label for="sex-m">男性</label>
+              <input type="radio" name="sex" id="sex-f" value="f"><label for="sex-f">女性</label>
+            </div>
+            <span class="hint">たんぱく質・水分の参考基準（食事摂取基準の推奨量など）に反映します。</span>
+          </div>
+          <div class="field">
+            <label for="age">年齢</label>
+            <div class="input-affix"><input type="number" id="age" value="68" min="19" max="100" step="1" inputmode="numeric"><span class="affix">歳</span></div>
+            <div class="chips" role="group" aria-label="年齢のクイック選択">
+              <button type="button" class="chip" data-age="55">55歳</button>
+              <button type="button" class="chip" data-age="65">65歳</button>
+              <button type="button" class="chip" data-age="75">75歳</button>
+              <button type="button" class="chip" data-age="85">85歳</button>
+            </div>
+            <span class="hint">65歳以上はたんぱく質・水分の基準と目標BMIの範囲が変わります。</span>
+          </div>
+          <div class="field">
+            <label for="height">身長</label>
+            <div class="input-affix"><input type="number" id="height" value="165" min="120" max="220" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <div class="chips" role="group" aria-label="身長のクイック選択">
+              <button type="button" class="chip" data-height="155">155cm</button>
+              <button type="button" class="chip" data-height="160">160cm</button>
+              <button type="button" class="chip" data-height="165">165cm</button>
+              <button type="button" class="chip" data-height="170">170cm</button>
+              <button type="button" class="chip" data-height="175">175cm</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="weight">体重</label>
+            <div class="input-affix"><input type="number" id="weight" value="62" min="30" max="200" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <div class="chips" role="group" aria-label="体重のクイック選択">
+              <button type="button" class="chip" data-weight="50">50kg</button>
+              <button type="button" class="chip" data-weight="60">60kg</button>
+              <button type="button" class="chip" data-weight="70">70kg</button>
+              <button type="button" class="chip" data-weight="80">80kg</button>
+            </div>
+            <span class="hint">朝、起床直後に測った体重が一番安定します。</span>
+          </div>
+          <div class="field">
+            <span class="label" id="level-label">活動量</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+              <input type="radio" name="level" id="lvl1" value="lvl1"><label for="lvl1">ほとんど座って過ごす</label>
+              <input type="radio" name="level" id="lvl2" value="lvl2" checked><label for="lvl2">軽い活動</label>
+              <input type="radio" name="level" id="lvl3" value="lvl3"><label for="lvl3">ふつうの活動</label>
+              <input type="radio" name="level" id="lvl4" value="lvl4"><label for="lvl4">活発な活動</label>
+            </div>
+            <span class="hint">ほとんど座って過ごす：外出や運動は少なめ ／ 軽い活動：週1〜2回、20〜30分の散歩 ／ ふつうの活動：週3〜4回、30分の散歩や運動 ／ 活発な活動：ほぼ毎日運動し、筋トレも続けている。</span>
+          </div>
+          <p class="tool-meta">すべての計算はブラウザ内で行われ、入力した内容がサーバーに送信・保存されることはありません。一般的な基準をもとにした目安です。持病がある方・薬を服用中の方は主治医の指示を優先してください。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">普通体重</div>
+            <div class="result-label" id="result-title">BMI（体格指数）</div>
+            <div class="result-main" id="res-bmi">—</div>
+            <div class="result-sub" id="res-bmi-sub">—</div>
+            <dl class="rows">
+              <div><dt>適正体重（標準体重） <span class="sub-note">身長(m)² × 22</span></dt><dd id="res-ideal">—</dd></div>
+              <div><dt>普通体重の範囲 <span class="sub-note">BMI 18.5〜24.9</span></dt><dd id="res-normal">—</dd></div>
+              <div><dt id="target-label">年齢別の目標BMI範囲</dt><dd id="res-target">—</dd></div>
+              <div class="total"><dt>1日のたんぱく質</dt><dd id="res-protein">—</dd></div>
+              <div><dt>1食分の目安 <span class="sub-note">3食で割った量</span></dt><dd id="res-permeal">—</dd></div>
+              <div id="row-rda"><dt>推奨量の参考 <span class="sub-note">2025 食事摂取基準</span></dt><dd id="res-rda">—</dd></div>
+              <div class="total"><dt>1日の水分量</dt><dd id="res-water">—</dd></div>
+              <div><dt>コップ（200ml）で</dt><dd id="res-cups">—</dd></div>
+              <div id="row-kdri"><dt>高齢者の水分目安 <span class="sub-note">厚生労働省</span></dt><dd id="res-kdri">—</dd></div>
+            </dl>
+            <div class="callout good hidden" id="callout-senior">65歳以上は、同じBMIでも筋肉や骨が減り体脂肪が増えていることがあります。体重の数字だけでなく、腹囲や筋肉量もあわせて確認しましょう。</div>
+            <div class="callout warn" style="margin-top:12px">心臓・腎臓の病気で水分制限やたんぱく質制限を受けている場合は、<strong>主治医・管理栄養士の指示がこの計算より優先</strong>です。急な減量も避けましょう。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">睡眠サイクル計算機</span>
+              <span class="quick-desc">睡眠も健康の一部です。90分の睡眠サイクルに合った就寝・起床時刻を確認してみましょう。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="heating-cost.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">暖房費比較計算機</span>
+              <span class="quick-desc">冬の室温は高齢者の低体温・ヒートショック予防に直結します。暖房費を同じ熱量で比べてみましょう。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="bmi-table-title">
+        <h2 id="bmi-table-title">BMIの判定基準（日本肥満学会 肥満症診療ガイドライン2022）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>判定</th><th class="num">BMI (kg/m²)</th></tr></thead>
+            <tbody>
+              <tr><td>低体重（やせ）</td><td class="num">18.5 未満</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>普通体重</td><td class="num">18.5〜25 未満</td></tr>
+              <tr><td>肥満（1度）</td><td class="num">25〜30 未満</td></tr>
+              <tr><td>肥満（2度）</td><td class="num">30〜35 未満</td></tr>
+              <tr><td>肥満（3度）・高度肥満</td><td class="num">35〜40 未満</td></tr>
+              <tr><td>肥満（4度）・高度肥満</td><td class="num">40 以上</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>日本肥満学会はBMI 25以上を肥満、35以上を高度肥満としています。ただし、体格の判定としての「肥満」と、治療の対象となる「肥満症」は区別されています。また、同じBMIでも内臓脂肪の量は異なるため、腹囲（へその高さ）も確認しましょう。日本のメタボリックシンドロームの基準では、腹囲が男性85cm以上・女性90cm以上で内臓脂肪型肥満と判定します。</p>
+
+        <h3>目標とするBMIの範囲（日本人の食事摂取基準 2025年版）</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>年齢</th><th class="num">目標BMI (kg/m²)</th></tr></thead>
+            <tbody>
+              <tr><td>18〜49歳</td><td class="num">18.5〜24.9</td></tr>
+              <tr><td>50〜64歳</td><td class="num">20.0〜24.9</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>65〜74歳</td><td class="num">21.5〜24.9</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>75歳以上</td><td class="num">21.5〜24.9</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>65歳以上では、フレイル（虚弱）の予防と生活習慣病の予防の両方に配慮して、目標BMIの下限が21.5に設定されています。観察研究で総死亡率が最も低かったのは65歳以上でBMI 22.5〜27.4ですが、運動機能の低下なども考慮して、当面の目標は21.5〜24.9とされています。65歳以上はBMIだけで厳格に体重を管理するのではなく、個人の状態に合わせて判断することが大切です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">体重別の1日のたんぱく質・水分量（65歳以上）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>体重</th><th class="num">たんぱく質 <span class="sub-note">1.0〜1.2 g/kg</span></th><th class="num">水分 <span class="sub-note">体重 × 25ml</span></th><th class="num">コップ（200ml）</th></tr></thead>
+            <tbody>
+              <tr><td>50 kg</td><td class="num">50〜60 g</td><td class="num">1,250 ml</td><td class="num">約6.3杯</td></tr>
+              <tr><td>60 kg</td><td class="num">60〜72 g</td><td class="num">1,500 ml</td><td class="num">約7.5杯</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>70 kg</td><td class="num">70〜84 g</td><td class="num">1,750 ml</td><td class="num">約8.8杯</td></tr>
+              <tr><td>80 kg</td><td class="num">80〜96 g</td><td class="num">2,000 ml</td><td class="num">約10杯</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>表には活動量の加算を含んでいません。活動量が「ふつうの活動」以上なら、たんぱく質は体重1kgあたり1.2〜1.5gまで、水分は軽い活動 +200ml・ふつうの活動 +400ml・活発な活動 +600mlを加えます。サルコペニア診療ガイドライン2017（日本サルコペニア・フレイル学会）では、サルコペニアの発症予防に1日あたり適正体重1kg当たり1.0g以上のたんぱく質摂取が推奨されています。日本人の食事摂取基準（2025年版）の推奨量は65歳以上で男性60g・女性50g（18〜64歳は男性65g・女性50g）です。</p>
+
+        <h3>1食分のたんぱく質量の目安（およそ）</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>食品</th><th class="num">1回分</th><th class="num">たんぱく質</th></tr></thead>
+            <tbody>
+              <tr><td>卵</td><td class="num">1個（50g）</td><td class="num">約6 g</td></tr>
+              <tr><td>牛乳</td><td class="num">コップ1杯（200ml）</td><td class="num">約7 g</td></tr>
+              <tr><td>納豆</td><td class="num">1パック（45g）</td><td class="num">約7 g</td></tr>
+              <tr><td>木綿豆腐</td><td class="num">100g</td><td class="num">約7 g</td></tr>
+              <tr><td>無糖ヨーグルト</td><td class="num">100g</td><td class="num">約4 g</td></tr>
+              <tr><td>鶏むね肉（皮なし）</td><td class="num">100g</td><td class="num">約23 g</td></tr>
+              <tr><td>さば・魚</td><td class="num">1切れ（100g）</td><td class="num">約20 g</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>値は日本食品標準成分表を参考にした目安です。高齢者では1食あたり25〜30gを3食に分けて摂るのが筋肉を保つうえで有利です。朝食に卵・牛乳・納豆を足し、昼と夜に魚や肉・豆腐を組み合わせると、1日の目標量に届きやすくなります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">計算のしくみ</h2>
+        <h3>① BMIと適正体重</h3>
+        <ul>
+          <li><strong>BMI</strong> = 体重(kg) ÷ 身長(m)²</li>
+          <li><strong>適正体重（標準体重）</strong> = 身長(m)² × 22（日本で一般的に使われる標準体重の式）</li>
+          <li><strong>普通体重の範囲</strong> = 身長(m)² × 18.5 〜 身長(m)² × 24.9</li>
+          <li><strong>年齢別の目標BMI範囲</strong> = 18〜49歳 18.5〜24.9 ／ 50〜64歳 20.0〜24.9 ／ 65歳以上 21.5〜24.9（日本人の食事摂取基準 2025年版）</li>
+        </ul>
+        <h3>② 1日のたんぱく質</h3>
+        <ul>
+          <li><strong>65歳以上</strong>: 体重1kgあたり1.0〜1.2g。活動量が「ふつうの活動」以上なら1.2〜1.5g。</li>
+          <li><strong>19〜64歳</strong>: 体重1kgあたり0.8〜1.0g。活動量が「ふつうの活動」以上なら1.0〜1.2g。</li>
+          <li>サルコペニア診療ガイドライン2017は、サルコペニアの発症予防に1日あたり適正体重1kg当たり1.0g以上のたんぱく質摂取を推奨しています。</li>
+          <li>日本人の食事摂取基準（2025年版）の推奨量は65歳以上で男性60g・女性50g、目標量は15〜20%エネルギーです。高齢者ではフレイル予防の観点から、目標量の下限が成人より引き上げられています。</li>
+          <li>慢性腎臓病（CKD）でたんぱく質制限を受けている場合は、この計算結果ではなく医師・管理栄養士の指示に従ってください。</li>
+        </ul>
+        <h3>③ 1日の水分量</h3>
+        <ul>
+          <li><strong>65歳以上</strong>: 体重1kgあたり25ml、<strong>19〜64歳</strong>: 体重1kgあたり30ml</li>
+          <li><strong>活動量の加算</strong>: 軽い活動 +200ml、ふつうの活動 +400ml、活発な活動 +600ml</li>
+          <li>厚生労働省の高齢者向け熱中症対策では「1日あたり1.2L（コップ約6杯）を目安に、のどが渇いていなくてもこまめに水分補給」とされています。計算結果が1.2Lを下回る場合は、1.2Lに引き上げて表示します。</li>
+          <li>コップは200mlのコップを基準にしています。汁物・野菜・果物からも水分は摂れますが、ここでは飲み水として補う量の目安を示しています。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="tips-title">
+        <h2 id="tips-title">今日からできる7つの習慣</h2>
+        <ol>
+          <li><strong>たんぱく質は3食に分けて、1食25〜30g。</strong> 朝食を抜きがちな方は、卵・牛乳・納豆・豆腐を先に足しましょう。</li>
+          <li><strong>筋トレを週2〜3回。</strong> いすからの立ち座り、壁を押す腕立て伏せ、かかと上げからで十分です。たんぱく質は筋肉を使ったときによく働きます。</li>
+          <li><strong>のどが渇く前に水を1杯。</strong> 起床時、食事の合間、入浴の前後、就寝前にコップ1杯ずつ飲むと習慣にしやすくなります。</li>
+          <li><strong>65歳以上は無理なダイエットを避ける。</strong> 減量が必要なら週0.25〜0.5kgを目安にゆっくり、たんぱく質と運動を一緒に続けましょう。</li>
+          <li><strong>腹囲も測る。</strong> 内臓脂肪はBMIだけでは分かりません。立ってへその高さで測り、男性85cm以上・女性90cm以上は内臓脂肪型肥満の目安です。</li>
+          <li><strong>体重が自然に減ったら受診。</strong> 6か月で体重の5%以上（60kgなら3kg）が理由なく減ったら、サルコペニアや栄養不足を疑って診察を受けましょう。</li>
+          <li><strong>水・お茶・牛乳でこまめに。</strong> コーヒーやアルコールだけに頼らず、汁物・野菜・果物も水分源として活用しましょう。</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="caution-title">
+        <h2 id="caution-title">こんなときは計算より受診を先に</h2>
+        <ul>
+          <li><strong>慢性腎臓病（特にステージ3〜5）・透析中</strong>: たんぱく質制限が必要な場合があります。この計算結果を当てはめないでください。</li>
+          <li><strong>心不全・肝硬変・むくみ</strong>: 水分制限を受けている場合があります。主治医が決めた1日の量を守ってください。</li>
+          <li><strong>利尿薬・糖尿病の薬・血圧の薬を服用中</strong>: 水分や食事量の大きな変化は主治医に相談してください。</li>
+          <li><strong>急な体重減少・食欲不振・飲み込みにくさ</strong>: 計算機より先に診察を受けてください。</li>
+        </ul>
+        <p class="tool-meta">このページの計算結果は一般的な基準をもとにした参考情報であり、医学的な診断や処方ではありません。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>65歳でBMIが23.5です。肥満ですか？</summary>
+          <div class="faq-body"><p>日本肥満学会の判定では18.5〜25未満は普通体重です。65歳以上の目標BMIは21.5〜24.9ですが、総死亡率が最も低いBMIは22.5〜27.4と報告されており、BMIだけを厳格に下げることは勧められていません。腹囲や筋肉量も確認し、体重を落とす必要があるかは主治医と相談してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>たんぱく質は1日どれくらい摂ればいいですか？</summary>
+          <div class="faq-body"><p>健康な65歳以上の目安は体重1kgあたり1.0〜1.2g（60kgで60〜72g）です。活動量がふつう以上なら1.2〜1.5g（60kgで72〜90g）まで。食事摂取基準（2025年版）の推奨量は65歳以上で男性60g・女性50g、サルコペニア診療ガイドラインでは1日あたり適正体重1kg当たり1.0g以上が推奨されています。1食25〜30gを3食に分けるのがおすすめです。</p></div>
+        </details>
+        <details class="faq">
+          <summary>水は1日どれくらい飲めばいいですか？</summary>
+          <div class="faq-body"><p>計算機は65歳以上で体重1kgあたり25ml（19〜64歳は30ml）に活動量の加算（+200〜600ml）を加えます。62kg・68歳・軽い活動なら1,750ml（コップ約8.8杯）です。厚生労働省の高齢者向けの目安は1日1.2L（コップ約6杯）以上なので、それを下回る場合は1.2Lに引き上げて表示します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>水を飲みすぎてはいけない場合はありますか？</summary>
+          <div class="faq-body"><p>心不全・慢性腎臓病・透析中・利尿薬を服用中の方は、水分制限がある場合があります。計算結果ではなく、主治医が決めた量を守ってください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>慢性腎臓病ですが、このたんぱく質量で大丈夫ですか？</summary>
+          <div class="faq-body"><p>慢性腎臓病（特にステージ3〜5）では、たんぱく質制限が必要な場合があります。この計算結果は使用せず、腎臓内科医や管理栄養士と相談して決めてください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>「65歳以上の目標BMI 21.5〜24.9」はどこから来ていますか？</summary>
+          <div class="faq-body"><p>厚生労働省「日本人の食事摂取基準（2025年版）」の目標とするBMIの範囲です。65歳以上はフレイル予防と生活習慣病予防の両方に配慮して21.5〜24.9と設定されています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した内容は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。すべてブラウザ内で計算され、入力した年齢・身長・体重がサーバーに送信・保存されることはありません。ページを読み込み直すと初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>受給開始年齢ごとの増減率・月額と、損益分岐点を確認しておきましょう。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="large-memo.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">便利ツール · 文章</span>
+            <h3>大きな文字メモ・文字数カウンター</h3>
+            <p>服薬メモや通院の相談事項を、大きな文字の画面に切り替えて読みやすくできます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は一般的な基準をもとにした目安であり、医学的な診断・助言ではありません。持病に合わせた食事・水分量は、主治医や管理栄養士の案内をご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  var LEVEL_WATER = { lvl1: 0, lvl2: 200, lvl3: 400, lvl4: 600 };
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function fmt1(v) { return (Math.round(v * 10) / 10).toFixed(1); }
+  function kg(v) { return fmt1(v) + ' kg'; }
+  function fmtCups(ml) {
+    var c = Math.round(ml / 20) / 10;
+    return '約' + (c % 1 === 0 ? String(c) : c.toFixed(1)) + '杯';
+  }
+  function setText(id, t) { $(id).textContent = t; }
+
+  function classify(bmi) {
+    if (bmi < 18.5) return { name: '低体重（やせ）', cls: 'warn', range: '18.5未満' };
+    if (bmi < 25) return { name: '普通体重', cls: 'ok', range: '18.5〜25未満' };
+    if (bmi < 30) return { name: '肥満（1度）', cls: 'warn', range: '25〜30未満' };
+    if (bmi < 35) return { name: '肥満（2度）', cls: 'bad', range: '30〜35未満' };
+    if (bmi < 40) return { name: '肥満（3度）・高度肥満', cls: 'bad', range: '35〜40未満' };
+    return { name: '肥満（4度）・高度肥満', cls: 'bad', range: '40以上' };
+  }
+
+  function targetRange(age) {
+    if (age < 50) return { lo: 18.5, hi: 24.9, label: '18〜49歳 18.5〜24.9' };
+    if (age < 65) return { lo: 20.0, hi: 24.9, label: '50〜64歳 20.0〜24.9' };
+    return { lo: 21.5, hi: 24.9, label: '65歳以上 21.5〜24.9' };
+  }
+
+  function calc() {
+    var sex = document.querySelector('input[name="sex"]:checked').value;
+    var age = numVal('age');
+    var h = numVal('height');
+    var w = numVal('weight');
+    var lvl = document.querySelector('input[name="level"]:checked').value;
+
+    if (!isFinite(age) || !isFinite(h) || !isFinite(w) || age < 19 || age > 120 || h < 100 || h > 250 || w < 20 || w > 300) {
+      setText('res-bmi', '—');
+      setText('res-bmi-sub', '年齢・身長・体重を確認してください');
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '入力確認';
+      ['res-ideal', 'res-normal', 'res-target', 'res-protein', 'res-permeal', 'res-rda', 'res-water', 'res-cups', 'res-kdri'].forEach(function (id) { setText(id, '—'); });
+      return;
+    }
+
+    var hM = h / 100;
+    var bmi = w / (hM * hM);
+    var c = classify(bmi);
+    setText('res-bmi', fmt1(bmi));
+    setText('res-bmi-sub', '日本肥満学会基準 · ' + c.name + '（' + c.range + '）');
+    var b = $('res-badge');
+    b.className = 'badge ' + c.cls;
+    b.textContent = c.name;
+
+    var ideal = 22 * hM * hM;
+    var lo = 18.5 * hM * hM;
+    var hi = 24.9 * hM * hM;
+    $('res-ideal').innerHTML = kg(ideal);
+
+    var togo;
+    if (bmi < 18.5) togo = '普通体重まで +' + fmt1(lo - w) + ' kg 増量';
+    else if (bmi < 25) togo = '普通体重の範囲内です';
+    else togo = '普通体重まで −' + fmt1(w - hi) + ' kg 減量';
+    $('res-normal').innerHTML = kg(lo) + ' 〜 ' + kg(hi) + '<span class="sub-note">' + togo + '</span>';
+
+    var tg = targetRange(age);
+    $('target-label').textContent = '年齢別の目標BMI範囲（' + tg.label + '）';
+    var tLo = tg.lo * hM * hM;
+    var tHi = tg.hi * hM * hM;
+    var tgo;
+    if (bmi < tg.lo) tgo = '目標範囲まで +' + fmt1(tLo - w) + ' kg 増量';
+    else if (bmi <= tg.hi) tgo = '目標範囲内です';
+    else tgo = '目標範囲まで −' + fmt1(w - tHi) + ' kg 減量';
+    $('res-target').innerHTML = kg(tLo) + ' 〜 ' + kg(tHi) + '<span class="sub-note">' + tgo + '</span>';
+
+    if (age >= 65) {
+      $('row-kdri').classList.remove('hidden');
+      $('callout-senior').classList.remove('hidden');
+      $('res-kdri').innerHTML = '1.2 L<span class="sub-note">コップ約6杯・のどが渇く前にこまめに</span>';
+    } else {
+      $('row-kdri').classList.add('hidden');
+      $('callout-senior').classList.add('hidden');
+    }
+
+    var active = (lvl === 'lvl3' || lvl === 'lvl4');
+    var pLo, pHi;
+    if (age >= 65) { pLo = active ? 1.2 : 1.0; pHi = active ? 1.5 : 1.2; }
+    else { pLo = active ? 1.0 : 0.8; pHi = active ? 1.2 : 1.0; }
+    var gLo = Math.round(w * pLo);
+    var gHi = Math.round(w * pHi);
+    $('res-protein').innerHTML = gLo + '〜' + gHi + ' g<span class="sub-note">体重1kgあたり ' + pLo.toFixed(1) + '〜' + pHi.toFixed(1) + ' g</span>';
+    $('res-permeal').innerHTML = Math.round(gLo / 3) + '〜' + Math.round(gHi / 3) + ' g<span class="sub-note">1食25〜30gが目安</span>';
+
+    if (age >= 65) setText('res-rda', (sex === 'm' ? '60 g' : '50 g') + ' 以上');
+    else setText('res-rda', (sex === 'm' ? '65 g' : '50 g') + ' 以上');
+
+    var perKg = age >= 65 ? 25 : 30;
+    var bonus = LEVEL_WATER[lvl] || 0;
+    var water = w * perKg + bonus;
+    if (age >= 65 && water < 1200) water = 1200;
+    water = Math.round(water / 10) * 10;
+    $('res-water').innerHTML = nf.format(water) + ' ml<span class="sub-note">体重1kgあたり ' + perKg + ' ml' + (bonus ? ' + 活動加算 ' + bonus + ' ml' : '') + '</span>';
+    $('res-cups').innerHTML = fmtCups(water) + '<span class="sub-note">コップ1杯 = 200 ml</span>';
+  }
+
+  ['age', 'height', 'weight'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"], input[name="level"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-age]'), function (btn) {
+    btn.addEventListener('click', function () { $('age').value = btn.getAttribute('data-age'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-height]'), function (btn) {
+    btn.addEventListener('click', function () { $('height').value = btn.getAttribute('data-height'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-weight]'), function (btn) {
+    btn.addEventListener('click', function () { $('weight').value = btn.getAttribute('data-weight'); calc(); });
+  });
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>

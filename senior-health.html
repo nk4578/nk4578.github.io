@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>시니어 건강 지표 계산기 — 적정 체중·BMI·하루 단백질·수분 섭취량 | 생활툴허브</title>
+  <meta name="description" content="성별·나이·키·체중·활동량을 넣으면 적정 체중(BMI 22 기준과 정상 체중 범위), 대한비만학회 기준 BMI 판정, 근감소증 예방을 위한 하루 권장 단백질(g), 하루 권장 수분 섭취량(ml·200ml 컵 수)과 실천 팁을 알려 드립니다. 65세 이상 기준 포함.">
+  <link rel="canonical" href="https://nk4578.github.io/senior-health.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/senior-health.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/senior-health.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/senior-health.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/senior-health.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="시니어 건강 지표 계산기 — 적정 체중·BMI·하루 단백질·수분 | 생활툴허브">
+  <meta property="og:description" content="적정 체중, 대한비만학회 기준 BMI 판정, 하루 권장 단백질과 수분 섭취량을 한 번에 계산합니다.">
+  <meta property="og:url" content="https://nk4578.github.io/senior-health.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "시니어 건강 지표 계산기",
+  "url": "https://nk4578.github.io/senior-health.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "성별·나이·키·체중·활동량을 넣으면 적정 체중(BMI 22 기준), 대한비만학회 기준 BMI 판정, 근감소증 예방을 위한 하루 권장 단백질(g), 하루 권장 수분 섭취량(ml·컵 수)을 계산합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#senior-welfare">시니어·복지</a> › 시니어 건강 지표 계산기</nav>
+      <div class="page-head">
+        <h1>시니어 건강 지표 계산기</h1>
+        <p>성별·나이·키·체중·활동량 다섯 가지만 넣으면 <strong>내 키에 맞는 적정 체중</strong>, <strong>대한비만학회 기준 BMI 판정</strong>, 근감소증 예방을 위한 <strong>하루 권장 단백질(g)</strong>, <strong>하루 권장 수분 섭취량(ml·컵 수)</strong>을 한 번에 보여 드립니다. 65세 이상에게 달라지는 기준과 오늘부터 실천할 수 있는 팁도 함께 안내합니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">기본 정보 입력</h2>
+          <div class="field">
+            <span class="label" id="sex-label">성별</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="m" checked><label for="sex-m">남성</label>
+              <input type="radio" name="sex" id="sex-f" value="f"><label for="sex-f">여성</label>
+            </div>
+            <span class="hint">수분·단백질 참고 기준(남성·여성 구분)에 반영됩니다.</span>
+          </div>
+          <div class="field">
+            <label for="age">나이</label>
+            <div class="input-affix"><input type="number" id="age" value="68" min="19" max="100" step="1" inputmode="numeric"><span class="affix">세</span></div>
+            <div class="chips" role="group" aria-label="나이 빠른 선택">
+              <button type="button" class="chip" data-age="55">55세</button>
+              <button type="button" class="chip" data-age="65">65세</button>
+              <button type="button" class="chip" data-age="75">75세</button>
+              <button type="button" class="chip" data-age="85">85세</button>
+            </div>
+            <span class="hint">65세 이상은 단백질·수분 기준과 참고 BMI 범위가 달라집니다.</span>
+          </div>
+          <div class="field">
+            <label for="height">키</label>
+            <div class="input-affix"><input type="number" id="height" value="165" min="120" max="220" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <div class="chips" role="group" aria-label="키 빠른 선택">
+              <button type="button" class="chip" data-height="155">155cm</button>
+              <button type="button" class="chip" data-height="160">160cm</button>
+              <button type="button" class="chip" data-height="165">165cm</button>
+              <button type="button" class="chip" data-height="170">170cm</button>
+              <button type="button" class="chip" data-height="175">175cm</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="weight">체중</label>
+            <div class="input-affix"><input type="number" id="weight" value="62" min="30" max="200" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <div class="chips" role="group" aria-label="체중 빠른 선택">
+              <button type="button" class="chip" data-weight="50">50kg</button>
+              <button type="button" class="chip" data-weight="60">60kg</button>
+              <button type="button" class="chip" data-weight="70">70kg</button>
+              <button type="button" class="chip" data-weight="80">80kg</button>
+            </div>
+            <span class="hint">아침에 일어나서 잰 체중을 기준으로 하면 가장 일정합니다.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="level-label">활동량</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+              <input type="radio" name="level" id="lvl1" value="lvl1"><label for="lvl1">거의 앉아서 지내요</label>
+              <input type="radio" name="level" id="lvl2" value="lvl2" checked><label for="lvl2">가벼운 활동</label>
+              <input type="radio" name="level" id="lvl3" value="lvl3"><label for="lvl3">보통 활동</label>
+              <input type="radio" name="level" id="lvl4" value="lvl4"><label for="lvl4">활발한 활동</label>
+            </div>
+            <span class="hint">거의 앉아서: 따로 운동은 안 해요 · 가벼운 활동: 주 1~2회 산책 · 보통 활동: 주 3~4회 30분 걷기·운동 · 활발한 활동: 거의 매일 운동하거나 근력운동을 꾸준히 해요.</span>
+          </div>
+          <p class="tool-meta">모든 계산은 브라우저 안에서만 처리되며 입력값은 서버로 저장되지 않습니다. 참고용 추정치이니 질환이 있거나 약을 드신다면 병원·보건소 상담을 우선해 주세요.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">정상</div>
+            <div class="result-label" id="result-title">BMI (체질량지수)</div>
+            <div class="result-main" id="res-bmi">—</div>
+            <div class="result-sub" id="res-bmi-sub">—</div>
+            <dl class="rows">
+              <div><dt>적정 체중 <span class="sub-note">키(m)² × 22</span></dt><dd id="res-ideal">—</dd></div>
+              <div><dt>정상 체중 범위 <span class="sub-note">BMI 18.5~22.9</span></dt><dd id="res-normal">—</dd></div>
+              <div id="row-senior"><dt>65세 이상 참고 범위 <span class="sub-note">BMI 22~27</span></dt><dd id="res-senior">—</dd></div>
+              <div class="total"><dt>하루 권장 단백질</dt><dd id="res-protein">—</dd></div>
+              <div><dt>한 끼 단백질 <span class="sub-note">3끼로 나눈 양</span></dt><dd id="res-permeal">—</dd></div>
+              <div id="row-rda"><dt>권장섭취량 참고 <span class="sub-note">2025 한국인 영양소 섭취기준 · 65세 이상</span></dt><dd id="res-rda">—</dd></div>
+              <div class="total"><dt>하루 권장 수분</dt><dd id="res-water">—</dd></div>
+              <div><dt>200ml 컵으로</dt><dd id="res-cups">—</dd></div>
+              <div id="row-kdri"><dt>액체 수분 기준 <span class="sub-note">2025 한국인 영양소 섭취기준 · 65세 이상</span></dt><dd id="res-kdri">—</dd></div>
+            </dl>
+            <div class="callout good hidden" id="callout-senior">65세 이상은 같은 BMI라도 근육·뼈가 적고 체지방이 많을 수 있습니다. 체중 숫자보다 허리둘레(남 90cm·여 85cm)와 근육량을 함께 보세요.</div>
+            <div class="callout warn" style="margin-top:12px">만성콩팥병·심부전으로 수분이나 단백질 제한을 받고 있다면 <strong>의사·임상영양사의 지시가 이 계산보다 우선</strong>입니다. 급격한 체중 감량도 피하세요.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">수면 주기 계산기</span>
+              <span class="quick-desc">잠드는 시간과 깨는 시간도 건강의 일부입니다. 90분 수면 주기에 맞는 취침·기상 시간을 확인해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="heating-cost.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">난방비 비교 계산기</span>
+              <span class="quick-desc">겨울철 실내 온도는 어르신 한랭질환 예방과 직결됩니다. 도시가스와 전기히터 난방비를 견줘 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="bmi-table-title">
+        <h2 id="bmi-table-title">BMI 판정 기준 (대한비만학회 비만 진료지침 2022)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>분류</th><th class="num">BMI (kg/m²)</th><th>동반 질환 위험 <span class="sub-note">허리둘레 남 &lt;90cm·여 &lt;85cm 기준</span></th></tr></thead>
+            <tbody>
+              <tr><td>저체중</td><td class="num">18.5 미만</td><td>낮음</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>정상</td><td class="num">18.5~22.9</td><td>보통</td></tr>
+              <tr><td>비만전단계</td><td class="num">23~24.9</td><td>약간 높음</td></tr>
+              <tr><td>1단계 비만</td><td class="num">25~29.9</td><td>높음</td></tr>
+              <tr><td>2단계 비만</td><td class="num">30~34.9</td><td>매우 높음</td></tr>
+              <tr><td>3단계 비만</td><td class="num">35 이상</td><td>가장 높음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>대한비만학회는 성인 비만의 기준을 BMI 25 이상으로 보고, 25~29.9를 1단계 비만, 30~34.9를 2단계 비만, 35 이상을 3단계 비만(고도비만)으로 구분합니다. 복부비만은 허리둘레 남자 90cm·여자 85cm 이상입니다. 같은 BMI라도 허리둘레가 굵으면 동반 질환 위험이 한 단계씩 높아집니다.</p>
+        <p><strong>65세 이상은 이 표를 그대로 적용하기 어렵습니다.</strong> 나이가 들면 같은 BMI라도 근육과 뼈가 줄고 체지방이 늘어나기 때문입니다. 국내외 연구에서는 노인의 경우 BMI 22~27 구간에서 사망 위험이 낮게 나타나기도 하고, 오히려 BMI 22 미만의 저체중에서 위험이 커집니다. 그래서 65세 이상은 BMI와 함께 허리둘레와 근육량을 보고, 특별한 이유 없이 체중을 줄이지 않는 것이 중요합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">체중별 하루 단백질·수분 권장량 (65세 이상)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>체중</th><th class="num">하루 단백질 <span class="sub-note">1.0~1.2 g/kg</span></th><th class="num">하루 수분 <span class="sub-note">체중 × 25ml</span></th><th class="num">200ml 컵으로</th></tr></thead>
+            <tbody>
+              <tr><td>50 kg</td><td class="num">50~60 g</td><td class="num">1,250 ml</td><td class="num">6.3잔</td></tr>
+              <tr><td>60 kg</td><td class="num">60~72 g</td><td class="num">1,500 ml</td><td class="num">7.5잔</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>70 kg</td><td class="num">70~84 g</td><td class="num">1,750 ml</td><td class="num">8.8잔</td></tr>
+              <tr><td>80 kg</td><td class="num">80~96 g</td><td class="num">2,000 ml</td><td class="num">10잔</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>표에는 활동량 보정을 넣지 않았습니다. 활동량이 '보통' 이상이면 단백질은 체중 1kg당 1.2~1.5g까지 올려 잡고, 물은 가벼운 활동 +200ml·보통 활동 +400ml·활발한 활동 +600ml를 더합니다. 65세 이상의 권장섭취량(2025 한국인 영양소 섭취기준)은 남자 60g·여자 50g이며, 체중이 적은 분은 이 권장섭취량 이상을 먹는 것이 좋습니다.</p>
+
+        <h3>한 끼 단백질 목표를 채우는 식품 예시 (대략)</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>식품</th><th class="num">1인분</th><th class="num">단백질</th></tr></thead>
+            <tbody>
+              <tr><td>달걀</td><td class="num">1개 (50g)</td><td class="num">약 6 g</td></tr>
+              <tr><td>우유</td><td class="num">한 컵 (200ml)</td><td class="num">약 6 g</td></tr>
+              <tr><td>두부</td><td class="num">100g</td><td class="num">약 8~9 g</td></tr>
+              <tr><td>닭가슴살</td><td class="num">100g</td><td class="num">약 23 g</td></tr>
+              <tr><td>고등어·생선</td><td class="num">한 토막 (100g)</td><td class="num">약 19~20 g</td></tr>
+              <tr><td>쇠고기 등심</td><td class="num">100g</td><td class="num">약 20 g</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>식품 함량은 식품의약품안전처 식품영양성분 DB를 바탕으로 한 대략값입니다. 65세 이상은 한 끼에 25~30g씩 3끼로 나눠 먹는 것이 근육을 지키는 데 유리합니다. 예를 들어 아침에 달걀 1개·우유 한 컵·두부 반 모, 점심에 생선 한 토막, 저녁에 닭가슴살 100g을 먹으면 하루 60g 안팎을 채울 수 있습니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">이렇게 계산합니다</h2>
+        <h3>① BMI와 적정 체중</h3>
+        <ul>
+          <li><strong>BMI</strong> = 체중(kg) ÷ 키(m)²</li>
+          <li><strong>적정 체중</strong> = 키(m)² × 22 (대한비만학회 정상 범위 18.5~22.9의 기준값인 BMI 22로 계산)</li>
+          <li><strong>정상 체중 범위</strong> = 키(m)² × 18.5 ~ 키(m)² × 22.9</li>
+          <li><strong>65세 이상 참고 범위</strong> = 키(m)² × 22 ~ 키(m)² × 27 (노인 연구에서 사망 위험이 낮게 나타난 구간)</li>
+        </ul>
+        <h3>② 하루 권장 단백질</h3>
+        <ul>
+          <li><strong>65세 이상</strong>: 체중 1kg당 1.0~1.2g. 활동량이 '보통' 이상이면 1.2~1.5g까지 올려 잡습니다.</li>
+          <li><strong>19~64세</strong>: 체중 1kg당 0.8~1.0g. 활동량이 '보통' 이상이면 1.0~1.2g.</li>
+          <li>나이가 들면 같은 양을 먹어도 근육을 만드는 효율이 떨어지고 근육량이 자연스럽게 줄어듭니다. 국제 노인단백질 연구그룹(PROT-AGE)은 건강한 노인에게 하루 체중 1kg당 1.0~1.2g을, 꾸준히 운동하는 노인에게는 1.2g 이상을, 급·만성 질환이 있으면 1.2~1.5g을 권합니다.</li>
+          <li>한 끼에 25~30g씩 3끼로 나누는 것이 좋습니다. 2025 한국인 영양소 섭취기준의 65세 이상 권장섭취량은 남자 60g·여자 50g이고, 단백질 목표 비율은 하루 에너지의 15~20%입니다.</li>
+        </ul>
+        <h3>③ 하루 권장 수분</h3>
+        <ul>
+          <li><strong>65세 이상</strong>: 체중 1kg당 25ml, <strong>19~64세</strong>: 체중 1kg당 30ml</li>
+          <li><strong>활동량 보정</strong>: 가벼운 활동 +200ml, 보통 활동 +400ml, 활발한 활동 +600ml</li>
+          <li>2025 한국인 영양소 섭취기준의 액체 수분 충분섭취량은 65~74세 남자 1,000ml·여자 900ml, 75세 이상 남자 1,100ml·여자 1,000ml입니다(국·채소·과일의 수분을 뺀 물·음료·우유 기준). 계산 결과가 이 기준보다 적으면 이 기준 이상으로 올려 보여 드립니다.</li>
+          <li>컵 수는 200ml 종이컵·머그컵 한 컵을 기준으로 한 값입니다.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="tips-title">
+        <h2 id="tips-title">오늘부터 실천하는 7가지 팁</h2>
+        <ol>
+          <li><strong>단백질은 3끼에 나눠서.</strong> 아침을 거르면 하루 단백질이 한 끼에 몰립니다. 달걀·우유·두부처럼 부드러운 단백질을 아침에 먼저 더해 보세요.</li>
+          <li><strong>근력 운동을 주 2~3회.</strong> 단백질만 먹고 움직이지 않으면 근육이 되지 않습니다. 의자에서 일어섰다 앉기, 벽 짚고 팔굽혀펴기, 제자리 걷기부터 시작해 보세요.</li>
+          <li><strong>물은 목이 마르기 전에 한 컵씩.</strong> 일어나자마자, 식사 사이사이, 목욕 전후, 자기 전에 200ml 한 컵. 나이가 들면 갈증을 늦게 느껴서 목이 마를 때쯤엔 이미 부족할 수 있습니다.</li>
+          <li><strong>65세 이상은 무리한 다이어트를 피하세요.</strong> 감량이 꼭 필요하면 주 0.5kg 이내로 천천히, 단백질과 근력 운동을 함께 하세요. 근육까지 빠지면 낙상과 골절 위험이 커집니다.</li>
+          <li><strong>허리둘레를 재 보세요.</strong> BMI가 정상이어도 허리둘레 남자 90cm·여자 85cm 이상이면 복부비만입니다. 배꼽 높이에서 줄자를 수평으로 둘러 재면 됩니다.</li>
+          <li><strong>체중이 저절로 줄면 병원에.</strong> 6개월에 체중의 5% 이상(60kg이면 3kg)이 특별한 이유 없이 빠지면 근감소증·영양 부족·질환을 의심해 진료를 받아 보세요.</li>
+          <li><strong>음료 대신 물·채소·과일로.</strong> 국, 채소, 과일에도 수분이 들어 있습니다. 단, 짜게 먹거나 술·커피만으로 수분을 채우지는 마세요.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="caution-title">
+        <h2 id="caution-title">이럴 때는 계산기보다 진료가 먼저입니다</h2>
+        <ul>
+          <li><strong>만성콩팥병(특히 3~5기)·투석 중</strong>: 단백질 섭취를 제한해야 할 수 있어 이 계산 결과를 적용하면 안 됩니다. 의사·임상영양사와 정하세요.</li>
+          <li><strong>심부전·간경화·부종</strong>: 수분 제한을 받는 경우가 있습니다. 의료진이 정한 하루 허용량을 따르세요.</li>
+          <li><strong>이뇨제·당뇨약·혈압약 복용 중</strong>: 수분·식사량 변화가 약효와 겹칠 수 있으니 주치의에게 알리세요.</li>
+          <li><strong>갑자기 살이 빠지거나, 밥을 잘 못 먹거나, 삼키기 어렵다</strong>: 계산기로 맞추기 전에 진료가 필요합니다.</li>
+        </ul>
+        <p class="tool-meta">이 페이지의 계산 결과는 일반 기준을 바탕으로 한 참고용 정보이며 의학적 진단이나 처방이 아닙니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>65세인데 BMI가 23이면 비만인가요?</summary>
+          <div class="faq-body"><p>대한비만학회 성인 기준으로는 23~24.9가 '비만전단계'입니다. 다만 65세 이상은 BMI 22~27 구간에서 사망 위험이 낮게 나타난 연구가 있고, BMI 22 미만의 저체중에서 위험이 커지므로 무리한 감량은 권하지 않습니다. 허리둘레(남 90cm·여 85cm)와 근육량을 함께 보고, 감량이 필요하면 주 0.5kg 이내로 천천히 하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>단백질은 왜 65세 이상에게 더 필요한가요?</summary>
+          <div class="faq-body"><p>나이가 들면 같은 양의 단백질을 먹어도 근육을 만드는 효율이 떨어지고(동화저항), 근육량이 자연스럽게 줄어듭니다. 국제 노인단백질 연구그룹(PROT-AGE)은 건강한 노인에게 하루 체중 1kg당 1.0~1.2g을 권하고, 꾸준히 운동하는 노인은 1.2g 이상, 급·만성 질환이 있으면 1.2~1.5g을 권합니다. 한 끼 25~30g씩 나눠 먹는 것이 좋습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>하루 물을 얼마나 마셔야 하나요?</summary>
+          <div class="faq-body"><p>계산기는 65세 이상은 체중 1kg당 25ml, 19~64세는 30ml에 활동량 보정(가벼운 활동 +200ml·보통 +400ml·활발 +600ml)을 더해 보여 드립니다. 예를 들어 62kg·68세·가벼운 활동이면 1,750ml(200ml 컵 8.8잔)입니다. 2025 한국인 영양소 섭취기준의 액체 수분 충분섭취량(65세 이상 남 1,000~1,100ml·여 900~1,000ml)은 이보다 적으니 최소 기준으로 보면 됩니다. 국과 채소, 과일의 수분이 빠지고 마시는 물·음료만 센 값입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>물을 많이 마시면 안 되는 경우도 있나요?</summary>
+          <div class="faq-body"><p>네. 심부전·만성콩팥병·투석 중이거나 이뇨제를 쓰는 경우에는 수분 제한을 받을 수 있습니다. 이때는 계산기 결과 대신 의사가 정한 하루 허용량을 따르세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>만성콩팥병이 있는데 단백질을 얼마나 먹어야 하나요?</summary>
+          <div class="faq-body"><p>만성콩팥병(특히 3~5기)은 단백질 섭취를 제한해야 할 수 있어 이 계산기를 적용하지 마세요. 투석 여부와 신장 기능에 따라 목표량이 달라지므로 의사·임상영양사가 정한 양을 따르는 것이 안전합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>65세 이상 참고 범위(BMI 22~27)는 공식 기준인가요?</summary>
+          <div class="faq-body"><p>공식 단일 기준은 아닙니다. 국내 65세 이상 노인 코호트 연구와 국외 메타분석에서 노인은 BMI가 22~27 구간일 때 사망 위험이 낮게 나타난 결과를 참고 범위로 소개한 것입니다. 대한비만학회도 노인 비만은 BMI만이 아니라 허리둘레와 근감소증을 함께 평가하라고 권고합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 정보가 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 모든 계산은 브라우저 안에서 처리되며 입력한 나이·키·체중이 서버로 전송되거나 저장되지 않습니다. 페이지를 새로 고치면 초기값으로 돌아갑니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="basic-pension.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">복지 · 기초연금</span>
+            <h3>기초연금 수급 모의계산기</h3>
+            <p>만 65세 이상 단독·부부 가구의 소득인정액을 계산해 2026년 선정기준액과 비교해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="national-pension.html">
+            <span class="card-icon" aria-hidden="true">📅</span>
+            <span class="card-tag">복지 · 국민연금</span>
+            <h3>국민연금 조기·연기 수령액 계산기</h3>
+            <p>조기 감액(연 6%)·연기 가산(연 7.2%)을 반영해 월 수령액과 손익분기 나이를 비교해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 의학적 진단·조언이 아닙니다. 건강 상태에 따른 식사·수분량은 의사·영양사의 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ko-KR');
+  var LEVEL_WATER = { lvl1: 0, lvl2: 200, lvl3: 400, lvl4: 600 };
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function fmt1(v) { return (Math.round(v * 10) / 10).toFixed(1); }
+  function kg(v) { return fmt1(v) + ' kg'; }
+  function fmtCups(ml) {
+    var c = Math.round(ml / 20) / 10;
+    return (c % 1 === 0 ? String(c) : c.toFixed(1)) + '잔';
+  }
+  function setText(id, t) { $(id).textContent = t; }
+
+  function classify(bmi) {
+    if (bmi < 18.5) return { name: '저체중', cls: 'warn', range: '18.5 미만' };
+    if (bmi < 23) return { name: '정상', cls: 'ok', range: '18.5~22.9' };
+    if (bmi < 25) return { name: '비만전단계', cls: 'warn', range: '23~24.9' };
+    if (bmi < 30) return { name: '1단계 비만', cls: 'bad', range: '25~29.9' };
+    if (bmi < 35) return { name: '2단계 비만', cls: 'bad', range: '30~34.9' };
+    return { name: '3단계 비만', cls: 'bad', range: '35 이상' };
+  }
+
+  function calc() {
+    var sex = document.querySelector('input[name="sex"]:checked').value;
+    var age = numVal('age');
+    var h = numVal('height');
+    var w = numVal('weight');
+    var lvl = document.querySelector('input[name="level"]:checked').value;
+
+    if (!isFinite(age) || !isFinite(h) || !isFinite(w) || age < 19 || age > 120 || h < 100 || h > 250 || w < 20 || w > 300) {
+      setText('res-bmi', '—');
+      setText('res-bmi-sub', '나이·키·체중을 확인해 주세요');
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '입력 확인';
+      ['res-ideal', 'res-normal', 'res-senior', 'res-protein', 'res-permeal', 'res-rda', 'res-water', 'res-cups', 'res-kdri'].forEach(function (id) { setText(id, '—'); });
+      return;
+    }
+
+    var hM = h / 100;
+    var bmi = w / (hM * hM);
+    var c = classify(bmi);
+    setText('res-bmi', fmt1(bmi));
+    setText('res-bmi-sub', '대한비만학회 기준 · ' + c.name + ' (' + c.range + ')');
+    var b = $('res-badge');
+    b.className = 'badge ' + c.cls;
+    b.textContent = c.name;
+
+    var ideal = 22 * hM * hM;
+    var lo = 18.5 * hM * hM;
+    var hi = 22.9 * hM * hM;
+    $('res-ideal').innerHTML = kg(ideal);
+
+    var togo;
+    if (bmi < 18.5) togo = '정상 범위까지 +' + fmt1(lo - w) + ' kg 증량';
+    else if (bmi < 23) togo = '정상 범위 안에 있습니다';
+    else togo = '정상 범위까지 −' + fmt1(w - hi) + ' kg 감량';
+    $('res-normal').innerHTML = kg(lo) + ' ~ ' + kg(hi) + '<span class="sub-note">' + togo + '</span>';
+
+    if (age >= 65) {
+      $('row-senior').classList.remove('hidden');
+      $('callout-senior').classList.remove('hidden');
+      $('res-senior').innerHTML = kg(22 * hM * hM) + ' ~ ' + kg(27 * hM * hM) + '<span class="sub-note">노인 연구에서 사망 위험 낮은 구간</span>';
+    } else {
+      $('row-senior').classList.add('hidden');
+      $('callout-senior').classList.add('hidden');
+    }
+
+    var active = (lvl === 'lvl3' || lvl === 'lvl4');
+    var pLo, pHi;
+    if (age >= 65) { pLo = active ? 1.2 : 1.0; pHi = active ? 1.5 : 1.2; }
+    else { pLo = active ? 1.0 : 0.8; pHi = active ? 1.2 : 1.0; }
+    var gLo = Math.round(w * pLo);
+    var gHi = Math.round(w * pHi);
+    $('res-protein').innerHTML = gLo + '~' + gHi + ' g<span class="sub-note">체중 1kg당 ' + pLo.toFixed(1) + '~' + pHi.toFixed(1) + ' g</span>';
+    $('res-permeal').innerHTML = Math.round(gLo / 3) + '~' + Math.round(gHi / 3) + ' g<span class="sub-note">한 끼 25~30g 목표</span>';
+
+    if (age >= 65) {
+      $('row-rda').classList.remove('hidden');
+      $('row-kdri').classList.remove('hidden');
+      setText('res-rda', (sex === 'm' ? '60 g' : '50 g') + ' 이상');
+      var kdri = sex === 'm' ? (age >= 75 ? 1100 : 1000) : (age >= 75 ? 1000 : 900);
+      setText('res-kdri', nf.format(kdri) + ' ml 이상');
+    } else {
+      $('row-rda').classList.add('hidden');
+      $('row-kdri').classList.add('hidden');
+    }
+
+    var perKg = age >= 65 ? 25 : 30;
+    var bonus = LEVEL_WATER[lvl] || 0;
+    var water = w * perKg + bonus;
+    water = Math.round(water / 10) * 10;
+    $('res-water').innerHTML = nf.format(water) + ' ml<span class="sub-note">체중 1kg당 ' + perKg + ' ml' + (bonus ? ' + 활동 보정 ' + bonus + ' ml' : '') + '</span>';
+    $('res-cups').innerHTML = fmtCups(water) + '<span class="sub-note">컵 1잔 = 200 ml</span>';
+  }
+
+  ['age', 'height', 'weight'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"], input[name="level"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-age]'), function (btn) {
+    btn.addEventListener('click', function () { $('age').value = btn.getAttribute('data-age'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-height]'), function (btn) {
+    btn.addEventListener('click', function () { $('height').value = btn.getAttribute('data-height'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-weight]'), function (btn) {
+    btn.addEventListener('click', function () { $('weight').value = btn.getAttribute('data-weight'); calc(); });
+  });
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>
