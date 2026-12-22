@@ -357,7 +357,7 @@
     setText('res-withheld-row', usd(withheld));
     setText('res-annual', usd(annualBenefit));
     setText('res-paid', usd(paid));
-    setText('res-checks', isFinite(checks) && withheld > 0 ? checks.toFixed(1) + ' checks' : (withheld > 0 ? '—' : '0'));
+    setText('res-checks', withheld === 0 ? '0' : (benefit > 0 ? (withheld > annualBenefit ? 'All 12 checks' : checks.toFixed(1) + ' checks') : '—'));
 
     if (status === 'over') {
       badge.className = 'badge ok';

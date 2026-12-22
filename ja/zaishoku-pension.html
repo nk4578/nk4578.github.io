@@ -412,12 +412,12 @@
     } else {
       badge.className = (stop >= basic) ? 'badge bad' : 'badge warn';
       badge.textContent = (stop >= basic) ? '全額支給停止' : '一部支給停止';
-      setText('res-sub', '合計 ' + yen(total) + ' − 基準額 ' + yen(LIMIT_2026) + ' = 超過 ' + yen(excess) + ' → 半額を支給停止');
-      var html = '合計が基準額を<strong>' + yen(excess) + '</strong>超えるため、（' + yen(total) + ' − ' + yen(LIMIT_2026) + '）÷ 2 ＝ <strong>' + yen(stop) + '</strong>が老齢厚生年金から月額で支給停止されます。';
-      if (stop >= basic) {
-        html += '停止額が基本月額（' + yen(basic) + '）以上になるため、老齢厚生年金は<strong>全額支給停止</strong>です（加給年金額を含む）。';
+      setText('res-sub', '合計 ' + yen(total) + ' − 基準額 ' + yen(LIMIT_2026) + ' = 超過 ' + yen(excess) + ' → 半額（上限は基本月額）を支給停止');
+      var html;
+      if (stopRaw >= basic) {
+        html = '合計が基準額を<strong>' + yen(excess) + '</strong>超えます。（' + yen(total) + ' − ' + yen(LIMIT_2026) + '）÷ 2 ＝ ' + yen(stopRaw) + ' ですが、支給停止は基本月額（' + yen(basic) + '）が上限のため、老齢厚生年金は<strong>全額支給停止</strong>（' + yen(stop) + '）です（加給年金額を含む）。';
       } else {
-        html += '支給される老齢厚生年金は月額で<strong>' + yen(paid) + '</strong>、報酬とあわせた合計は月額<strong>' + yen(net) + '</strong>の目安です。';
+        html = '合計が基準額を<strong>' + yen(excess) + '</strong>超えるため、（' + yen(total) + ' − ' + yen(LIMIT_2026) + '）÷ 2 ＝ <strong>' + yen(stop) + '</strong>が老齢厚生年金から月額で支給停止されます。支給される老齢厚生年金は月額で<strong>' + yen(paid) + '</strong>、報酬とあわせた合計は月額<strong>' + yen(net) + '</strong>の目安です。';
       }
       html += '老齢基礎年金は調整の対象外で全額支給されます。';
       setCallout('warn', html);
