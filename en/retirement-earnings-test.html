@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retirement Earnings &amp; Social Security Withholding Calculator (2026) | LifeToolHub</title>
+  <meta name="description" content="If you work while claiming Social Security before full retirement age, SSA withholds $1 for every $2 of earnings over $24,480 in 2026 ($1 for every $3 over $65,160 in the year you reach FRA). Enter your age status, earnings and monthly benefit to estimate how much is withheld.">
+  <link rel="canonical" href="https://nk4578.github.io/en/retirement-earnings-test.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/retirement-earnings-test.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Retirement Earnings &amp; Social Security Withholding Calculator (2026) | LifeToolHub">
+  <meta property="og:description" content="2026 SSA earnings test: $24,480 limit under FRA ($1 withheld per $2 over), $65,160 in the year you reach FRA ($1 per $3 over), no limit after FRA.">
+  <meta property="og:url" content="https://nk4578.github.io/en/retirement-earnings-test.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Retirement Earnings & Social Security Withholding Calculator (2026)",
+  "url": "https://nk4578.github.io/en/retirement-earnings-test.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate how much of your Social Security benefit SSA withholds in 2026 when you earn income before full retirement age.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money &amp; Retirement</a> › Retirement Earnings &amp; Social Security Withholding Calculator</nav>
+      <div class="page-head">
+        <h1>Retirement Earnings &amp; Social Security Withholding Calculator (2026)</h1>
+        <p>If you work and claim Social Security <strong>before full retirement age (FRA)</strong>, the Social Security Administration withholds part of your benefit when your earnings pass a yearly limit. Enter your <strong>age status</strong>, <strong>2026 earnings</strong> and <strong>monthly benefit</strong> to see the <strong>2026 SSA earnings limits</strong>, the <strong>estimated amount withheld</strong>, and what you are likely to receive.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your details</h2>
+          <div class="field">
+            <span class="label" id="status-label">Your age in 2026</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="status-label">
+              <input type="radio" name="status" id="st-under" value="under" checked><label for="st-under">Under FRA all year</label>
+              <input type="radio" name="status" id="st-fra" value="fra-year"><label for="st-fra">Reaching FRA in 2026</label>
+              <input type="radio" name="status" id="st-over" value="over"><label for="st-over">At or over FRA</label>
+            </div>
+            <span class="hint">FRA (full retirement age) is 67 if you were born in 1960 or later, or 66 and 10 months if you were born in 1959.</span>
+          </div>
+          <div class="field">
+            <label for="earnings" id="earnings-label">Earnings from work in 2026</label>
+            <div class="input-affix"><input type="number" id="earnings" value="30000" min="0" max="2000000" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <div class="chips" role="group" aria-label="Quick earnings choices">
+              <button type="button" class="chip" data-earnings="15000">$15,000</button>
+              <button type="button" class="chip" data-earnings="25000">$25,000</button>
+              <button type="button" class="chip" data-earnings="40000">$40,000</button>
+              <button type="button" class="chip" data-earnings="60000">$60,000</button>
+              <button type="button" class="chip" data-earnings="80000">$80,000</button>
+            </div>
+            <span class="hint" id="earnings-hint">Counts: wages, bonuses, commissions, vacation pay and net self-employment profit. Does not count: Social Security, pensions, annuities, IRA/401(k) withdrawals, or investment income.</span>
+          </div>
+          <div class="field">
+            <label for="benefit">Monthly Social Security benefit</label>
+            <div class="input-affix"><input type="number" id="benefit" value="2000" min="0" max="20000" step="10" inputmode="decimal"><span class="affix">$</span></div>
+            <div class="chips" role="group" aria-label="Quick benefit choices">
+              <button type="button" class="chip" data-benefit="1000">$1,000</button>
+              <button type="button" class="chip" data-benefit="1500">$1,500</button>
+              <button type="button" class="chip" data-benefit="2000">$2,000</button>
+              <button type="button" class="chip" data-benefit="2500">$2,500</button>
+              <button type="button" class="chip" data-benefit="3000">$3,000</button>
+            </div>
+            <span class="hint">Your monthly retirement benefit before withholding, from your SSA statement. Used to estimate how many monthly checks are withheld.</span>
+          </div>
+          <p class="tool-meta">Everything is calculated in your browser and nothing you enter is stored or sent anywhere. Limits: SSA 2026 Cost-of-Living Adjustment fact sheet (2026 earnings test exempt amounts). Estimates only — SSA applies your actual monthly earnings and other rules.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">No withholding</div>
+            <div class="result-label" id="result-title">Estimated benefits withheld in 2026</div>
+            <div class="result-main" id="res-withheld">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Work earnings in 2026</dt><dd id="res-earnings">—</dd></div>
+              <div><dt id="res-limit-label">2026 earnings limit</dt><dd id="res-limit">—</dd></div>
+              <div id="row-excess"><dt>Earnings over the limit</dt><dd id="res-excess">—</dd></div>
+              <div id="row-rate"><dt>Withholding rate</dt><dd id="res-rate">—</dd></div>
+              <div class="total"><dt>Estimated annual withholding</dt><dd id="res-withheld-row">—</dd></div>
+              <div><dt>Annual benefit before withholding <span class="sub-note">monthly × 12</span></dt><dd id="res-annual">—</dd></div>
+              <div><dt>Estimated benefits paid in 2026</dt><dd id="res-paid">—</dd></div>
+              <div><dt>Monthly checks withheld <span class="sub-note">approx.</span></dt><dd id="res-checks">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">This is an estimate, not a tax or a final SSA decision. SSA withholds whole monthly checks and has a special first-year rule for self-employment. Confirm your benefit with the Social Security Administration (1-800-772-1213) or ssa.gov.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Commonly used with this</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See how long your savings last when work income and Social Security are part of the plan.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">Staying healthy is part of working longer — check your BMI, daily protein and water targets.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="limits-title">
+        <h2 id="limits-title">2026 Social Security earnings test limits</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>When you claim</th><th class="num">2026 earnings limit</th><th>What SSA withholds</th><th>Which earnings count</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Under full retirement age all year</td><td class="num">$24,480/yr<br><span class="sub-note">$2,040/mo</span></td><td>$1 for every $2 over the limit</td><td>All 2026 earnings</td></tr>
+              <tr><td>Reaching full retirement age in 2026</td><td class="num">$65,160/yr<br><span class="sub-note">$5,430/mo</span></td><td>$1 for every $3 over the limit</td><td>Only earnings before the month you reach FRA</td></tr>
+              <tr><td>From the month you reach FRA</td><td class="num">No limit</td><td>None</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Amounts are the 2026 retirement earnings test exempt amounts published by the Social Security Administration. For reference, SSA has announced the 2027 limits as $25,560 (under FRA) and $67,920 (year of FRA). From the month you reach full retirement age, you can earn any amount and still receive your full benefit. If you are self-employed, SSA uses your net earnings after business expenses — and your net profit is counted in the month it is earned.</p>
+      </section>
+
+      <section class="section" aria-labelledby="counts-title">
+        <h2 id="counts-title">What counts as earnings — and what doesn't</h2>
+        <ul>
+          <li><strong>Counts toward the limit:</strong> wages from a job, overtime, bonuses, commissions and vacation pay; net profit from self-employment (after business expenses).</li>
+          <li><strong>Does not count:</strong> your Social Security benefit itself, pensions, annuities, IRA or 401(k) withdrawals, investment income (interest, dividends, capital gains), veterans benefits, and other government or military retirement benefits.</li>
+          <li><strong>Work outside the U.S.</strong> follows different rules — check SSA's publication <em>Your Payments While You Are Outside the United States</em>.</li>
+          <li><strong>Earnings are counted by month:</strong> SSA applies the earnings test month by month, not just on your yearly total. This calculator uses your annual figure, so treat the result as a close estimate.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how-title">
+        <h2 id="how-title">How SSA withholds benefits</h2>
+        <ol>
+          <li><strong>Find the excess.</strong> Subtract the applicable 2026 limit from your earnings: under FRA, $24,480; in the year you reach FRA, $65,160 (only earnings before the month you reach FRA count).</li>
+          <li><strong>Apply the withholding rate.</strong> Under FRA: divide the excess by 2 ($1 withheld for every $2 over). In the year you reach FRA: divide by 3 ($1 for every $3 over).</li>
+          <li><strong>SSA withholds whole monthly checks</strong> until the withholding amount is covered. Because checks come in whole months, the actual timing can differ slightly from the annual estimate; any over-withholding is adjusted after SSA reviews your earnings.</li>
+          <li><strong>It is not a permanent loss.</strong> When you reach full retirement age, SSA recalculates your benefit to give you credit for the months benefits were withheld, which permanently increases your monthly benefit.</li>
+        </ol>
+        <h3>SSA examples</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Situation</th><th class="num">Annual earnings</th><th class="num">Over the limit</th><th class="num">Benefits withheld</th></tr></thead>
+            <tbody>
+              <tr><td>Under FRA all year; $800/mo benefit</td><td class="num">$33,400</td><td class="num">$8,920</td><td class="num">$4,460<span class="sub-note">$9,600 − $4,460 = $5,140 paid</span></td></tr>
+              <tr><td>Reaches FRA in August; $66,000 earned before FRA</td><td class="num">$66,000<span class="sub-note">before FRA</span></td><td class="num">$840</td><td class="num">$280<span class="sub-note">full benefit from August</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Our example:</strong> $40,000 in earnings while under FRA is $15,520 over the $24,480 limit, so SSA withholds $7,760. With a $2,000 monthly benefit ($24,000 a year), about $16,240 in benefits would be paid in 2026 and roughly 3.9 monthly checks withheld.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What is full retirement age (FRA)?</summary>
+          <div class="faq-body"><p>FRA depends on your birth year: 67 for people born in 1960 or later, and 66 and 10 months for people born in 1959. The earnings test applies only until the month you reach FRA — after that, there is no limit on how much you can earn.</p></div>
+        </details>
+        <details class="faq">
+          <summary>If I reach FRA during 2026, do I use the $24,480 or $65,160 limit?</summary>
+          <div class="faq-body"><p>The higher $65,160 limit applies, but only to earnings in the months before you reach FRA. For example, if you reach FRA in August 2026 and earn $66,000 from January through July, you are $840 over the limit and SSA withholds $280. Starting in August, you receive your full monthly benefit no matter how much you earn. For a precise check, enter only your earnings before the month you reach FRA.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is the withheld money gone forever?</summary>
+          <div class="faq-body"><p>No. Benefits withheld under the earnings test are not lost. When you reach full retirement age, SSA recalculates your benefit to credit you for the months benefits were withheld, which increases your monthly benefit permanently.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do my pension, IRA withdrawals or dividends count as earnings?</summary>
+          <div class="faq-body"><p>No. Only earnings from work count: wages, bonuses, commissions, vacation pay and net self-employment profit. Pensions, annuities, IRA/401(k) withdrawals, investment income, veterans benefits and other government or military retirement benefits are not counted.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What if my Social Security benefit is smaller than the withholding?</summary>
+          <div class="faq-body"><p>SSA cannot withhold more than the benefits payable. If the excess earnings would require withholding more than your annual benefit, SSA withholds all of your monthly checks for the year; the calculation above shows $0 paid in that case.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my data saved?</summary>
+          <div class="faq-body"><p>No. Everything runs in your browser; nothing you type is sent or stored. Refresh the page and the defaults return.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="unemployment-benefit.html">
+            <span class="card-icon" aria-hidden="true">📋</span>
+            <span class="card-tag">Money · Layoffs</span>
+            <h3>Severance &amp; Unemployment Benefit Estimator</h3>
+            <p>Between jobs? Estimate your 2026 weekly unemployment benefit, how many weeks it lasts and total benefits.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare your monthly benefit at every claiming age from 62 to 70 and see when waiting pays off.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for general information only and are not tax, legal or financial advice. Benefit amounts and withholding are determined by the Social Security Administration — confirm with SSA or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US');
+  var LIMIT_UNDER = 24480;   // SSA 2026 lower exempt amount
+  var LIMIT_FRA_YEAR = 65160; // SSA 2026 higher exempt amount (year of FRA)
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function usd(v) { return '$' + nf.format(Math.round(v)); }
+  function setText(id, t) { $(id).textContent = t; }
+  function getStatus() { return document.querySelector('input[name="status"]:checked').value; }
+
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+
+  function calc() {
+    var status = getStatus();
+    var earnings = numVal('earnings');
+    var benefit = numVal('benefit');
+    var badge = $('res-badge');
+
+    if (!isFinite(earnings) || earnings < 0 || !isFinite(benefit) || benefit < 0) {
+      setText('res-withheld', '—');
+      setText('res-sub', 'Please check your earnings and monthly benefit');
+      badge.className = 'badge warn';
+      badge.textContent = 'Check inputs';
+      ['res-earnings', 'res-limit', 'res-excess', 'res-rate', 'res-withheld-row', 'res-annual', 'res-paid', 'res-checks'].forEach(function (id) { setText(id, '—'); });
+      return;
+    }
+
+    var limit, divisor, rateText, excess, withheld;
+    if (status === 'under') {
+      limit = LIMIT_UNDER; divisor = 2; rateText = '$1 per $2 over';
+      excess = Math.max(0, earnings - limit);
+      withheld = Math.floor(excess / divisor);
+    } else if (status === 'fra-year') {
+      limit = LIMIT_FRA_YEAR; divisor = 3; rateText = '$1 per $3 over';
+      excess = Math.max(0, earnings - limit);
+      withheld = Math.floor(excess / divisor);
+    } else {
+      limit = null; divisor = 0; rateText = '—';
+      excess = 0; withheld = 0;
+    }
+
+    var annualBenefit = benefit * 12;
+    var paid = Math.max(0, annualBenefit - withheld);
+    var checks = benefit > 0 ? withheld / benefit : NaN;
+
+    setText('res-earnings', usd(earnings));
+    setText('res-limit-label', status === 'over' ? '2026 earnings limit (at or over FRA)' : '2026 earnings limit');
+    setText('res-limit', status === 'over' ? 'No limit' : usd(limit));
+    $('row-excess').classList.toggle('hidden', status === 'over');
+    $('row-rate').classList.toggle('hidden', status === 'over');
+    setText('res-excess', status === 'over' ? '—' : usd(excess));
+    setText('res-rate', status === 'over' ? '—' : rateText);
+    setText('res-withheld', usd(withheld));
+    setText('res-withheld-row', usd(withheld));
+    setText('res-annual', usd(annualBenefit));
+    setText('res-paid', usd(paid));
+    setText('res-checks', isFinite(checks) && withheld > 0 ? checks.toFixed(1) + ' checks' : (withheld > 0 ? '—' : '0'));
+
+    if (status === 'over') {
+      badge.className = 'badge ok';
+      badge.textContent = 'No earnings limit';
+      setText('res-sub', 'From the month you reach FRA, you can earn any amount without losing benefits');
+      setCallout('good', 'Starting with the month you reach full retirement age, there is <strong>no limit</strong> on how much you can earn and still receive your full Social Security benefit. Any benefits withheld in earlier years are credited back through a higher monthly benefit once you reach FRA.');
+      return;
+    }
+
+    if (withheld === 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No withholding';
+      setText('res-sub', usd(earnings) + ' is within the ' + usd(limit) + ' 2026 limit → no benefits withheld');
+      setCallout('good', 'Your 2026 earnings of <strong>' + usd(earnings) + '</strong> are at or below the <strong>' + usd(limit) + '</strong> limit' + (status === 'fra-year' ? ' that applies before the month you reach FRA' : '') + '. SSA will not withhold any of your Social Security benefits for 2026.');
+      return;
+    }
+
+    var over = withheld > annualBenefit;
+    badge.className = over ? 'badge bad' : 'badge warn';
+    badge.textContent = over ? 'All benefits withheld' : 'Benefits withheld';
+    setText('res-sub', usd(excess) + ' over the ' + usd(limit) + ' limit → ' + rateText.toLowerCase());
+
+    var html = 'Your earnings are <strong>' + usd(excess) + '</strong> over the 2026 limit of ' + usd(limit) + '. At <strong>' + rateText.toLowerCase() + '</strong>, SSA would withhold <strong>' + usd(withheld) + '</strong> in benefits.';
+    if (over) {
+      html += ' That is more than your annual benefit of ' + usd(annualBenefit) + ', so SSA would withhold all of your monthly checks until the excess is worked off.';
+    } else {
+      html += ' With a ' + usd(benefit) + ' monthly benefit, that is about <strong>' + checks.toFixed(1) + '</strong> monthly checks withheld and roughly <strong>' + usd(paid) + '</strong> paid in 2026.';
+    }
+    html += ' Withheld benefits are not lost: when you reach FRA, SSA recalculates your benefit to credit the months withheld.';
+    setCallout(over ? 'warn' : 'good', html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="status"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  $('earnings').addEventListener('input', calc);
+  $('benefit').addEventListener('input', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-earnings]'), function (btn) {
+    btn.addEventListener('click', function () { $('earnings').value = btn.getAttribute('data-earnings'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-benefit]'), function (btn) {
+    btn.addEventListener('click', function () { $('benefit').value = btn.getAttribute('data-benefit'); calc(); });
+  });
+
+  calc();
+})();
+
+  </script>
+</body>
+</html>

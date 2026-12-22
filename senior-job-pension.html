@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026·2027 노인일자리 소득·연금 감액 체크 계산기 | 생활툴허브</title>
+  <meta name="description" content="노인일자리 유형(공익활동형·역량활용형·민간취업)과 월 소득을 넣으면 기초연금에 반영되는 금액(2026년 기준 116만 원 공제 후 70%)과 국민연금 감액·지급정지 여부를 확인합니다. 2026·2027년 활동비와 2026년 A값 기준 포함.">
+  <link rel="canonical" href="https://nk4578.github.io/senior-job-pension.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/senior-job-pension.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/senior-job-pension.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="2026·2027 노인일자리 소득·연금 감액 체크 계산기 | 생활툴허브">
+  <meta property="og:description" content="공익활동형·역량활용형 활동비는 기초연금 소득에서 제외, 민간취업 근로소득은 116만 원 공제 후 70% 반영. 국민연금 감액·지급정지 여부도 한 번에 확인하세요.">
+  <meta property="og:url" content="https://nk4578.github.io/senior-job-pension.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026·2027 노인일자리 소득·연금 감액 체크 계산기",
+  "url": "https://nk4578.github.io/senior-job-pension.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "노인일자리 유형(공익활동형·역량활용형·민간취업)과 월 소득을 넣으면 기초연금에 반영되는 금액과 국민연금 감액·지급정지 여부를 계산합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#senior-welfare">시니어·복지</a> › 노인일자리 소득·연금 감액 체크 계산기</nav>
+      <div class="page-head">
+        <h1>2026·2027 노인일자리 소득·연금 감액 체크 계산기</h1>
+        <p>공익활동형·역량활용형·민간취업 중 <strong>내 일자리 유형</strong>과 <strong>월 소득</strong>을 고르면, <strong>기초연금 소득평가액에 반영되는 금액</strong>과 <strong>국민연금 감액·지급정지 여부</strong>를 한 번에 보여 드립니다. 2026·2027년 노인일자리 활동비와 2026년 6월 17일 시행 개정 A값 기준을 반영했습니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">일자리 조건 입력</h2>
+          <div class="field">
+            <span class="label" id="job-label">일자리 유형</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="job-label">
+              <input type="radio" name="job" id="job-public" value="public" checked><label for="job-public">공익활동형</label>
+              <input type="radio" name="job" id="job-capable" value="capable"><label for="job-capable">역량활용형</label>
+              <input type="radio" name="job" id="job-private" value="private"><label for="job-private">민간취업·일반 근로</label>
+            </div>
+            <span class="hint">공익활동형: 월 29만 원(월 30시간) · 역량활용형: 2026년 월 63만 4,000원(주휴 포함 76만 1,000원), 2027년 월 64만 2,000원(주휴 포함 최대 77만 원) · 민간취업: 근로계약에 따른 근로소득.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="year-label">적용 연도</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="year-label">
+              <input type="radio" name="year" id="year-2026" value="2026" checked><label for="year-2026">2026년</label>
+              <input type="radio" name="year" id="year-2027" value="2027"><label for="year-2027">2027년</label>
+            </div>
+            <span class="hint">역량활용형 활동비 단가가 연도에 따라 다릅니다. 기초연금 공제액(116만 원)과 국민연금 기준액은 2027년 고시 전이라 2026년 기준으로 계산합니다.</span>
+          </div>
+          <div class="field">
+            <label for="income" id="income-label">월 활동비</label>
+            <div class="input-affix"><input type="number" id="income" value="290000" min="0" max="50000000" step="10000" inputmode="numeric"><span class="affix">원</span></div>
+            <div class="chips" id="chips-public" role="group" aria-label="월 활동비 빠른 선택">
+              <button type="button" class="chip" data-income="290000">29만 원</button>
+            </div>
+            <div class="chips hidden" id="chips-capable" role="group" aria-label="월 활동비 빠른 선택">
+              <button type="button" class="chip" id="chip-cap-base" data-value="634000">기본 634,000원</button>
+              <button type="button" class="chip" id="chip-cap-weekly" data-value="761000">주휴 포함 761,000원</button>
+            </div>
+            <div class="chips hidden" id="chips-private" role="group" aria-label="월 근로소득 빠른 선택">
+              <button type="button" class="chip" data-income="1500000">150만 원</button>
+              <button type="button" class="chip" data-income="2000000">200만 원</button>
+              <button type="button" class="chip" data-income="2500000">250만 원</button>
+              <button type="button" class="chip" data-income="3000000">300만 원</button>
+            </div>
+            <span class="hint" id="income-hint">공익활동형 월 활동비는 2026·2027년 모두 29만 원입니다. 금액은 세전 기준입니다.</span>
+          </div>
+          <div class="field">
+            <label for="pension">국민연금 수령 상태</label>
+            <select id="pension">
+              <option value="old" selected>일반 노령연금 (정상 수령)</option>
+              <option value="early">조기노령연금</option>
+              <option value="none">해당 없음 (국민연금 미수급)</option>
+            </select>
+            <span class="hint">국민연금 감액은 급여 총액이 아니라 근로소득공제·필요경비 공제 후 월평균소득금액으로 판정합니다. 이 계산기는 위에 입력한 월 금액을 그대로 비교한 단순 판정입니다.</span>
+          </div>
+          <p class="tool-meta">모든 계산은 브라우저 안에서만 처리되며 입력값은 서버로 저장되지 않습니다. 기준: 보건복지부·한국노인인력개발원 2026·2027년 노인일자리 안내, 기초연금법, 국민연금공단 2026년 A값(2026년 12월 확인).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">감액 없음</div>
+            <div class="result-label" id="result-title">기초연금 반영액 (월)</div>
+            <div class="result-main" id="res-reflected">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt id="res-income-label">월 활동비</dt><dd id="res-income">—</dd></div>
+              <div class="total"><dt>기초연금 소득평가 반영액</dt><dd id="res-reflected-row">—</dd></div>
+              <div><dt>국민연금 감액 판정 <span class="sub-note" id="res-pension-note">—</span></dt><dd id="res-pension-status">—</dd></div>
+              <div><dt>국민연금 기준액</dt><dd id="res-threshold">—</dd></div>
+              <div><dt id="res-margin-label">기준 대비 여유</dt><dd id="res-margin">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">참고용 추정치입니다. 실제 기초연금 수급·감액과 국민연금 감액·지급정지 여부는 소득·재산·가입기간에 따라 달라질 수 있으니 국민연금공단(1355)·주민센터·복지로에서 최종 확인하세요.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="basic-pension.html">
+            <span class="quick-icon" aria-hidden="true">🧓</span>
+            <span class="quick-text">
+              <span class="quick-name">기초연금 수급 모의계산기</span>
+              <span class="quick-desc">근로소득·재산·부채를 넣어 2026년 선정기준액(단독 247만 원·부부 395만 2,000원)과 비교해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="national-pension.html">
+            <span class="quick-icon" aria-hidden="true">📅</span>
+            <span class="quick-text">
+              <span class="quick-name">국민연금 조기·연기 수령액 계산기</span>
+              <span class="quick-desc">조기 감액(연 6%)·연기 가산(연 7.2%)을 반영한 월 수령액과 2026년 A값 3,193,511원 지급정지 기준을 확인해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="pay-table-title">
+        <h2 id="pay-table-title">2026·2027년 노인일자리 유형별 월 활동비</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>유형</th><th class="num">2026년</th><th class="num">2027년</th><th>기초연금 근로소득 반영</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>공익활동형</td><td class="num">월 290,000원<br><span class="sub-note">월 30시간</span></td><td class="num">월 290,000원<br><span class="sub-note">월 30시간</span></td><td>0원 (제외)</td></tr>
+              <tr><td>역량활용형</td><td class="num">월 634,000원<br><span class="sub-note">주휴 포함 761,000원</span></td><td class="num">월 642,000원<br><span class="sub-note">주휴 포함 최대 770,000원</span></td><td>0원 (제외)</td></tr>
+              <tr><td>민간취업·일반 근로소득</td><td class="num">근로계약에 따름</td><td class="num">근로계약에 따름</td><td>(월 근로소득 − 1,160,000원) × 70%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>금액은 보건복지부·한국노인인력개발원의 2027년 노인일자리 및 사회활동 지원사업 안내와 지자체 모집 공고(2026년 12월 기준)를 참고한 것입니다. 역량활용형 활동비는 2026년 월 63만 4,000원에서 2027년 월 64만 2,000원으로 올랐고, 주휴수당은 별도로 붙어 최대 77만 원이 됩니다. 공익활동형은 65세 이상 기초연금 수급자가 대상이며, 실제 활동비·근무시간·대상은 수행기관과 근로계약에 따라 달라질 수 있습니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="basic-title">
+        <h2 id="basic-title">기초연금 소득평가액에는 이렇게 반영됩니다</h2>
+        <ul>
+          <li><strong>공익활동형·역량활용형</strong>: 활동비는 근로소득이 아닌 활동비로 보아 기초연금 소득평가액의 근로소득에서 제외됩니다. 그래서 이 계산기의 기초연금 반영액은 <strong>0원</strong>입니다.</li>
+          <li><strong>민간취업·일반 근로소득</strong>: 월 근로소득에서 <strong>116만 원을 기본공제</strong>한 뒤, 남은 금액의 <strong>70%</strong>를 소득평가액에 더합니다. 근로소득이 116만 원 이하면 반영액은 0원입니다.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>월 근로소득 (세전)</th><th class="num">116만 원 공제 후</th><th class="num">기초연금 반영액 (70%)</th></tr></thead>
+            <tbody>
+              <tr><td>1,000,000원</td><td class="num">0원</td><td class="num">0원</td></tr>
+              <tr><td>1,500,000원</td><td class="num">340,000원</td><td class="num">238,000원</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>2,000,000원</td><td class="num">840,000원</td><td class="num">588,000원</td></tr>
+              <tr><td>3,000,000원</td><td class="num">1,840,000원</td><td class="num">1,288,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>이 반영액은 기타소득과 재산의 월 소득환산액에 더해져 <strong>소득인정액</strong>이 되고, 2026년 기초연금 선정기준액(단독 247만 원·부부 395만 2,000원)과 비교합니다. 내 소득인정액 전체가 궁금하면 <a href="basic-pension.html">기초연금 수급 모의계산기</a>에서 확인해 보세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="np-title">
+        <h2 id="np-title">국민연금 소득에 따른 감액·지급정지 기준 (2026년)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>국민연금 수령 상태</th><th class="num">기준액 (월평균소득)</th><th>기준을 넘으면</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>일반 노령연금<br><span class="sub-note">정상 수령 후 5년간</span></td><td class="num">5,193,511원<br><span class="sub-note">A값 3,193,511원 + 200만 원</span></td><td>감액 대상 — 초과분에 따라 감액, 국민연금공단 확인</td></tr>
+              <tr><td>조기노령연금</td><td class="num">3,193,511원<br><span class="sub-note">2026년 A값</span></td><td>정상 수령 나이까지 전액 지급정지</td></tr>
+              <tr><td>국민연금 미수급</td><td class="num">—</td><td>해당 없음</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>2026년 6월 17일 시행 개정으로 정상 수령 나이 이후 5년 동안의 소득활동 감액 기준이 <strong>A값 + 200만 원</strong>으로 완화되었습니다. 2026년 A값은 월 3,193,511원이므로 일반 노령연금은 월평균소득 <strong>5,193,511원 미만이면 감액이 없습니다</strong>. 반면 <strong>조기노령연금의 지급정지 기준은 종전처럼 A값(3,193,511원)</strong>이며, 이를 초과하면 정상 수령 나이까지 전액 지급정지됩니다.</p>
+        <p>A값은 직전 3년간 전체 가입자 평균소득월액의 평균으로 매년 바뀝니다. 국민연금 감액은 급여 총액이 아니라 근로소득공제·필요경비 공제 후의 월평균소득금액으로 판정하므로, 이 계산기의 판정은 단순 참고용으로 봐 주세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">이렇게 계산합니다</h2>
+        <ul>
+          <li><strong>기초연금 반영액</strong>: 공익활동형·역량활용형은 0원(활동비 제외). 민간취업·일반 근로소득은 <code>max(0, 월 근로소득 − 1,160,000원) × 70%</code>.</li>
+          <li><strong>일반 노령연금</strong>: 월 소득이 5,193,511원 미만이면 감액 없음, 이상이면 감액 대상 가능으로 안내합니다.</li>
+          <li><strong>조기노령연금</strong>: 월 소득이 3,193,511원을 초과하면 정상 수령 나이까지 전액 지급정지, 이하이면 지급정지에 해당하지 않습니다.</li>
+          <li><strong>국민연금 미수급</strong>: 소득에 따른 연금 감액은 해당 없습니다.</li>
+          <li>세금·건강보험료·기타소득·재산은 반영하지 않은 단순 계산입니다. 2027년 기초연금 공제액과 국민연금 A값은 고시 전이라 2026년 기준을 그대로 적용했습니다.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>공익활동형 활동비도 기초연금 소득으로 잡히나요?</summary>
+          <div class="faq-body"><p>아니요. 공익활동형 활동비는 근로소득이 아닌 활동비로 보아 기초연금 소득평가액의 근로소득에서 제외됩니다. 계산기 반영액은 0원입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>역량활용형은 2026년과 2027년 금액이 왜 다른가요?</summary>
+          <div class="faq-body"><p>역량활용형 활동비는 2026년 월 63만 4,000원에서 2027년 월 64만 2,000원으로 인상됐습니다. 주휴수당은 별도로 붙어 2026년에는 주휴 포함 76만 1,000원, 2027년에는 주휴 포함 최대 77만 원이 됩니다. 실제 금액은 근로계약의 소정근로시간과 주휴 요건에 따라 달라질 수 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>민간취업으로 월 200만 원을 버는데 기초연금에 얼마가 반영되나요?</summary>
+          <div class="faq-body"><p>월 근로소득에서 116만 원을 기본공제한 84만 원의 70%인 <strong>58만 8,000원</strong>이 소득평가액에 반영됩니다. 여기에 기타소득과 재산의 월 소득환산액을 더한 소득인정액이 2026년 선정기준액(단독 247만 원·부부 395만 2,000원) 이하인지로 수급 여부를 판단합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>노인일자리를 하면서 국민연금을 받아도 감액되나요?</summary>
+          <div class="faq-body"><p>공익활동형(월 29만 원)이나 역량활용형(월 64만 원 안팎) 활동비 수준이면 일반 노령연금 기준 5,193,511원과 조기노령연금 기준 3,193,511원에 크게 못 미쳐 감액·지급정지 대상이 아닙니다. 다만 다른 근로·사업소득을 합치면 달라질 수 있으니 국민연금공단(1355)에서 확인하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>2026년 6월 17일 개정으로 무엇이 바뀌었나요?</summary>
+          <div class="faq-body"><p>정상 수령 나이 이후 5년 동안의 소득활동 감액 기준이 A값 + 200만 원으로 완화되어, 2026년에는 월평균소득 5,193,511원 미만이면 감액이 없습니다. 다만 조기노령연금의 지급정지 기준은 종전처럼 A값 3,193,511원입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 소득이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 모든 계산은 브라우저 안에서 처리되며 입력한 금액이 서버로 전송되거나 저장되지 않습니다. 페이지를 새로 고치면 초기값으로 돌아갑니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">건강 · 시니어</span>
+            <h3>시니어 건강 지표 계산기</h3>
+            <p>일을 계속하려면 체력이 먼저입니다. 적정 체중·BMI·하루 단백질·수분 섭취량을 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="unemployment-benefit.html">
+            <span class="card-icon" aria-hidden="true">📋</span>
+            <span class="card-tag">금융 · 실업급여</span>
+            <h3>2026년 실업급여 모의계산기</h3>
+            <p>일자리를 그만두거나 옮길 계획이라면 1일 구직급여액과 소정급여일수를 먼저 확인해 보세요.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="senior-job-pension.html">노인일자리 소득·연금 감액 체크 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 기초연금 수급·국민연금 감액 여부는 국민연금공단·주민센터·복지로의 최종 안내를 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ko-KR');
+  var A_VALUE = 3193511;          // 2026년 A값
+  var OLD_AGE_THRESHOLD = 5193511; // 2026-06-17 개정: A값 + 200만 원
+  var WORK_DEDUCTION = 1160000;   // 기초연금 근로소득 기본공제
+  var WORK_RATE = 0.7;
+  var PUBLIC_PAY = 290000;
+  var CAPABLE = {
+    '2026': { base: 634000, weekly: 761000 },
+    '2027': { base: 642000, weekly: 770000 }
+  };
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function won(v) { return nf.format(Math.round(v)) + '원'; }
+  function setText(id, t) { $(id).textContent = t; }
+  function getRadio(name) { return document.querySelector('input[name="' + name + '"]:checked').value; }
+
+  function job() { return getRadio('job'); }
+  function year() { return getRadio('year'); }
+
+  function updateChips() {
+    var cap = CAPABLE[year()];
+    $('chip-cap-base').textContent = '기본 ' + won(cap.base);
+    $('chip-cap-base').setAttribute('data-value', cap.base);
+    $('chip-cap-weekly').textContent = '주휴 포함 ' + won(cap.weekly);
+    $('chip-cap-weekly').setAttribute('data-value', cap.weekly);
+  }
+
+  function syncJob(resetIncome) {
+    var j = job();
+    var cap = CAPABLE[year()];
+    $('chips-public').classList.toggle('hidden', j !== 'public');
+    $('chips-capable').classList.toggle('hidden', j !== 'capable');
+    $('chips-private').classList.toggle('hidden', j !== 'private');
+
+    if (j === 'public') {
+      $('income-label').textContent = '월 활동비';
+      $('income-hint').textContent = '공익활동형 월 활동비는 2026·2027년 모두 29만 원(월 30시간)입니다.';
+      if (resetIncome) $('income').value = PUBLIC_PAY;
+    } else if (j === 'capable') {
+      $('income-label').textContent = '월 활동비';
+      $('income-hint').textContent = '역량활용형 기본 활동비는 2026년 634,000원, 2027년 642,000원입니다. 주휴수당을 포함하면 2026년 761,000원, 2027년 최대 770,000원입니다.';
+      if (resetIncome) $('income').value = cap.base;
+    } else {
+      $('income-label').textContent = '월 근로소득 (세전)';
+      $('income-hint').textContent = '세전 월급여 기준입니다. 국민연금 감액은 근로소득공제·필요경비 공제 후 월평균소득금액으로 판정하므로, 연금 감액 판정은 입력한 금액을 그대로 비교한 단순 안내입니다.';
+      if (resetIncome) $('income').value = 2000000;
+    }
+    updateChips();
+  }
+
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+
+  function calc() {
+    var j = job();
+    var y = year();
+    var income = numVal('income');
+    var pension = $('pension').value;
+
+    if (!isFinite(income) || income < 0) {
+      setText('res-reflected', '—');
+      setText('res-sub', '월 소득을 확인해 주세요');
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '입력 확인';
+      ['res-income', 'res-reflected-row', 'res-pension-status', 'res-pension-note', 'res-threshold', 'res-margin'].forEach(function (id) { setText(id, '—'); });
+      return;
+    }
+
+    var reflected, reflectedFormula;
+    if (j === 'public' || j === 'capable') {
+      reflected = 0;
+      reflectedFormula = '활동비는 기초연금 근로소득에서 제외';
+      $('res-income-label').textContent = j === 'public' ? '월 활동비 (공익활동형)' : '월 활동비 (역량활용형)';
+    } else {
+      reflected = Math.max(0, income - WORK_DEDUCTION) * WORK_RATE;
+      reflectedFormula = '0.7 × (월 소득 − 116만 원)';
+      $('res-income-label').textContent = '월 근로소득 (세전)';
+    }
+
+    setText('res-reflected', won(reflected));
+    $('res-reflected-row').innerHTML = won(reflected) + '<span class="sub-note">' + reflectedFormula + '</span>';
+    setText('res-income', won(income));
+
+    // 국민연금 감액 판정
+    var statusText, statusCls, npNote, threshold, marginText, marginLabel;
+    if (pension === 'old') {
+      threshold = OLD_AGE_THRESHOLD;
+      if (income < OLD_AGE_THRESHOLD) {
+        statusText = '감액 없음'; statusCls = 'ok';
+        marginLabel = '기준 대비 여유'; marginText = won(OLD_AGE_THRESHOLD - income);
+      } else {
+        statusText = '감액 대상 가능'; statusCls = 'bad';
+        marginLabel = '기준 초과'; marginText = won(income - OLD_AGE_THRESHOLD);
+      }
+      npNote = '일반 노령연금 · 정상 수령 후 5년간 · A값 + 200만 원 기준';
+    } else if (pension === 'early') {
+      threshold = A_VALUE;
+      if (income > A_VALUE) {
+        statusText = '전액 지급정지'; statusCls = 'bad';
+        marginLabel = '기준 초과'; marginText = won(income - A_VALUE);
+      } else {
+        statusText = '지급정지 해당 없음'; statusCls = 'ok';
+        marginLabel = '기준 대비 여유'; marginText = won(A_VALUE - income);
+      }
+      npNote = '조기노령연금 · 정상 수령 나이까지 · 2026년 A값 기준';
+    } else {
+      threshold = null; statusText = '해당 없음'; statusCls = 'ok';
+      npNote = '국민연금 미수급'; marginLabel = '기준 대비 여유'; marginText = '—';
+    }
+
+    setText('res-pension-status', statusText);
+    setText('res-pension-note', npNote);
+    setText('res-threshold', threshold == null ? '—' : won(threshold));
+    setText('res-margin-label', marginLabel);
+    setText('res-margin', marginText);
+
+    // 배지·요약
+    var badge = $('res-badge');
+    if (statusCls === 'bad') {
+      badge.className = 'badge bad';
+      badge.textContent = statusText;
+    } else if (reflected > 0) {
+      badge.className = 'badge warn';
+      badge.textContent = '기초연금 반영';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = '감액 없음';
+    }
+
+    var sub;
+    if (j === 'private') {
+      sub = income <= WORK_DEDUCTION
+        ? '월 근로소득이 116만 원 이하 → 기초연금 반영 0원'
+        : '기초연금 반영 ' + won(reflected) + ' · 0.7 × (월 소득 − 116만 원)';
+    } else {
+      sub = (j === 'public' ? '공익활동형 ' : '역량활용형 ') + '활동비는 기초연금 근로소득에서 제외 → 반영 0원';
+    }
+    sub += ' · 국민연금: ' + statusText;
+    setText('res-sub', sub);
+
+    // 안내 문구
+    var html;
+    if (j === 'public') {
+      html = '공익활동형 활동비(월 29만 원)는 기초연금 근로소득에서 제외되어 소득평가액에 <strong>0원</strong>이 반영됩니다. ';
+    } else if (j === 'capable') {
+      html = '역량활용형 활동비(2026년 월 63만 4,000원·주휴 포함 76만 1,000원, 2027년 월 64만 2,000원·주휴 포함 최대 77만 원)도 기초연금 근로소득에서 제외되어 <strong>0원</strong>이 반영됩니다. ';
+    } else if (income <= WORK_DEDUCTION) {
+      html = '월 근로소득이 116만 원 이하라 기초연금 소득평가액 반영액이 <strong>0원</strong>입니다. ';
+    } else {
+      html = '민간취업 근로소득은 116만 원을 기본공제한 뒤 남은 금액의 70%가 기초연금 소득평가액에 반영됩니다. 입력한 월 소득 ' + won(income) + ' 기준 반영액은 <strong>' + won(reflected) + '</strong>입니다. ';
+    }
+
+    var cls = 'good';
+    if (pension === 'old') {
+      if (income < OLD_AGE_THRESHOLD) {
+        html += '일반 노령연금은 2026년 6월 17일 시행 개정 기준(월평균소득 ' + won(OLD_AGE_THRESHOLD) + ' 미만)에 해당해 <strong>감액이 없습니다</strong>. 이 기준은 정상 수령 후 5년간 적용됩니다.';
+      } else {
+        cls = 'warn';
+        html += '입력한 월 소득이 일반 노령연금 소득활동 감액 기준(' + won(OLD_AGE_THRESHOLD) + ' = A값 + 200만 원) 이상입니다. 초과분에 따라 감액 대상이 될 수 있으니 국민연금공단(1355)에서 실제 감액액을 확인하세요.';
+      }
+    } else if (pension === 'early') {
+      if (income > A_VALUE) {
+        cls = 'warn';
+        html += '조기노령연금은 월평균소득이 2026년 A값 <strong>' + won(A_VALUE) + '</strong>을 초과하면 정상 수령 나이까지 <strong>전액 지급정지</strong>됩니다. 일을 그만두거나 정상 수령 나이에 도달하면 다시 지급됩니다.';
+      } else {
+        html += '조기노령연금 지급정지 기준(2026년 A값 ' + won(A_VALUE) + ') 이하라 <strong>지급정지에 해당하지 않습니다</strong>.';
+      }
+    } else {
+      html += '국민연금을 받지 않고 있어 소득에 따른 연금 감액은 해당 없습니다.';
+    }
+    setCallout(cls, html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="job"]'), function (el) {
+    el.addEventListener('change', function () { syncJob(true); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="year"]'), function (el) {
+    el.addEventListener('change', function () {
+      updateChips();
+      if (job() === 'capable') $('income').value = CAPABLE[year()].base;
+      calc();
+    });
+  });
+  $('income').addEventListener('input', calc);
+  $('pension').addEventListener('change', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-income]'), function (btn) {
+    btn.addEventListener('click', function () { $('income').value = btn.getAttribute('data-income'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#chips-capable .chip[data-value]'), function (btn) {
+    btn.addEventListener('click', function () { $('income').value = btn.getAttribute('data-value'); calc(); });
+  });
+
+  syncJob(false);
+  calc();
+})();
+
+  </script>
+</body>
+</html>
