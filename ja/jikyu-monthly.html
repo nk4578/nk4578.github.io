@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>時給→月収・年収 計算（2026年度 地域別最低賃金対応） | くらしツールハブ</title>
+  <meta name="description" content="時給・1日の所定労働時間・週の勤務日数を入れると、日給・月収・年収の目安を計算します。都道府県別の令和8年度（2026年度）地域別最低賃金（東京1,280円・全国加重平均1,177円）と比較して最低賃金未満かどうかを判定。残業代（25%増し・月60時間超は50%増し）にも対応。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/jikyu-monthly.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/jikyu-monthly.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="時給→月収・年収 計算（2026年度 地域別最低賃金対応） | くらしツールハブ">
+  <meta property="og:description" content="時給・1日の所定労働時間・週の勤務日数から日給・月収・年収を計算し、都道府県別の地域別最低賃金（東京1,280円など）と比較します。残業代は25%増し・月60時間超は50%増し。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/jikyu-monthly.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "時給→月収・年収 計算（2026年度 地域別最低賃金対応）",
+  "url": "https://nk4578.github.io/ja/jikyu-monthly.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "時給・1日の所定労働時間・週の勤務日数から日給・月収・年収を計算し、都道府県別の地域別最低賃金と比較します。残業代（25%増し・月60時間超は50%増し）に対応。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 時給→月収・年収 計算</nav>
+      <div class="page-head">
+        <h1>時給→月収・年収 計算（2026年度 地域別最低賃金対応）</h1>
+        <p><strong>時給</strong>・<strong>1日の所定労働時間</strong>・<strong>週の勤務日数</strong>を入れると、<strong>日給・月収・年収</strong>の目安を計算します。都道府県を選ぶと、令和8年度（2026年度）の<strong>地域別最低賃金</strong>と比べて時給が足りているかを判定。<strong>残業代</strong>（25%増し、月60時間を超える分は50%増し）にも対応しています。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">時給と勤務条件の入力</h2>
+          <div class="field">
+            <label for="pref">都道府県（地域別最低賃金）</label>
+            <select id="pref">
+              <option value="北海道" data-wage="1131">北海道 — 1,131円</option>
+              <option value="青森県" data-wage="1090">青森県 — 1,090円</option>
+              <option value="岩手県" data-wage="1090">岩手県 — 1,090円</option>
+              <option value="宮城県" data-wage="1098">宮城県 — 1,098円</option>
+              <option value="秋田県" data-wage="1090">秋田県 — 1,090円</option>
+              <option value="山形県" data-wage="1092">山形県 — 1,092円</option>
+              <option value="福島県" data-wage="1094">福島県 — 1,094円</option>
+              <option value="茨城県" data-wage="1136">茨城県 — 1,136円</option>
+              <option value="栃木県" data-wage="1125">栃木県 — 1,125円</option>
+              <option value="群馬県" data-wage="1120">群馬県 — 1,120円</option>
+              <option value="埼玉県" data-wage="1196">埼玉県 — 1,196円</option>
+              <option value="千葉県" data-wage="1195">千葉県 — 1,195円</option>
+              <option value="東京都" data-wage="1280" selected>東京都 — 1,280円</option>
+              <option value="神奈川県" data-wage="1279">神奈川県 — 1,279円</option>
+              <option value="新潟県" data-wage="1108">新潟県 — 1,108円</option>
+              <option value="富山県" data-wage="1119">富山県 — 1,119円</option>
+              <option value="石川県" data-wage="1113">石川県 — 1,113円</option>
+              <option value="福井県" data-wage="1112">福井県 — 1,112円</option>
+              <option value="山梨県" data-wage="1113">山梨県 — 1,113円</option>
+              <option value="長野県" data-wage="1117">長野県 — 1,117円</option>
+              <option value="岐阜県" data-wage="1121">岐阜県 — 1,121円</option>
+              <option value="静岡県" data-wage="1154">静岡県 — 1,154円</option>
+              <option value="愛知県" data-wage="1195">愛知県 — 1,195円</option>
+              <option value="三重県" data-wage="1143">三重県 — 1,143円</option>
+              <option value="滋賀県" data-wage="1136">滋賀県 — 1,136円</option>
+              <option value="京都府" data-wage="1180">京都府 — 1,180円</option>
+              <option value="大阪府" data-wage="1231">大阪府 — 1,231円</option>
+              <option value="兵庫県" data-wage="1172">兵庫県 — 1,172円</option>
+              <option value="奈良県" data-wage="1107">奈良県 — 1,107円</option>
+              <option value="和歌山県" data-wage="1101">和歌山県 — 1,101円</option>
+              <option value="鳥取県" data-wage="1090">鳥取県 — 1,090円</option>
+              <option value="島根県" data-wage="1092">島根県 — 1,092円</option>
+              <option value="岡山県" data-wage="1104">岡山県 — 1,104円</option>
+              <option value="広島県" data-wage="1141">広島県 — 1,141円</option>
+              <option value="山口県" data-wage="1101">山口県 — 1,101円</option>
+              <option value="徳島県" data-wage="1103">徳島県 — 1,103円</option>
+              <option value="香川県" data-wage="1092">香川県 — 1,092円</option>
+              <option value="愛媛県" data-wage="1093">愛媛県 — 1,093円</option>
+              <option value="高知県" data-wage="1086">高知県 — 1,086円</option>
+              <option value="福岡県" data-wage="1114">福岡県 — 1,114円</option>
+              <option value="佐賀県" data-wage="1095">佐賀県 — 1,095円</option>
+              <option value="長崎県" data-wage="1087">長崎県 — 1,087円</option>
+              <option value="熊本県" data-wage="1092">熊本県 — 1,092円</option>
+              <option value="大分県" data-wage="1096">大分県 — 1,096円</option>
+              <option value="宮崎県" data-wage="1085">宮崎県 — 1,085円</option>
+              <option value="鹿児島県" data-wage="1090">鹿児島県 — 1,090円</option>
+              <option value="沖縄県" data-wage="1086">沖縄県 — 1,086円</option>
+            </select>
+            <span class="hint">令和8年度（2026年度）の地域別最低賃金（時間額）です。全国加重平均は1,177円、最高は東京都1,280円、最低は宮崎県1,085円。2026年10月1日〜12月2日に順次発効し、すべての都道府県で効力が生じています。</span>
+          </div>
+          <div class="field">
+            <label for="hourly">時給</label>
+            <div class="input-affix"><input type="number" id="hourly" value="1280" min="0" max="100000" step="10" inputmode="numeric"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="時給のクイック選択">
+              <button type="button" class="chip" data-hourly="1280">東京 1,280円</button>
+              <button type="button" class="chip" data-hourly="1231">大阪 1,231円</button>
+              <button type="button" class="chip" data-hourly="1177">全国平均 1,177円</button>
+              <button type="button" class="chip" data-hourly="1100">1,100円</button>
+              <button type="button" class="chip" data-hourly="1500">1,500円</button>
+            </div>
+            <span class="hint">基本給の時給を入れてください。深夜割増・休日割増・通勤手当などは含めず、残業代は下の欄で別に計算します。</span>
+          </div>
+          <div class="field">
+            <label for="daily">1日の所定労働時間</label>
+            <div class="input-affix"><input type="number" id="daily" value="8" min="0" max="24" step="0.5" inputmode="decimal"><span class="affix">時間</span></div>
+            <div class="chips" role="group" aria-label="1日の労働時間のクイック選択">
+              <button type="button" class="chip" data-daily="4">4時間</button>
+              <button type="button" class="chip" data-daily="6">6時間</button>
+              <button type="button" class="chip" data-daily="7.5">7.5時間</button>
+              <button type="button" class="chip" data-daily="8">8時間</button>
+            </div>
+            <span class="hint">休憩時間は含めません（実働時間）。</span>
+          </div>
+          <div class="field">
+            <label for="days">週の勤務日数</label>
+            <div class="input-affix"><input type="number" id="days" value="5" min="0" max="7" step="1" inputmode="numeric"><span class="affix">日</span></div>
+            <div class="chips" role="group" aria-label="週の勤務日数のクイック選択">
+              <button type="button" class="chip" data-days="3">週3日</button>
+              <button type="button" class="chip" data-days="4">週4日</button>
+              <button type="button" class="chip" data-days="5">週5日</button>
+              <button type="button" class="chip" data-days="6">週6日</button>
+            </div>
+            <span class="hint" id="week-note">週の所定労働時間 40時間（月平均 173.8時間）</span>
+          </div>
+          <div class="field">
+            <label for="overtime">残業時間（月・任意）</label>
+            <div class="input-affix"><input type="number" id="overtime" value="0" min="0" max="200" step="1" inputmode="numeric"><span class="affix">時間</span></div>
+            <span class="hint">所定労働時間を超える時間外労働は25%増し（1.25倍）、月60時間を超える分は50%増し（1.5倍）で計算します。深夜（22時〜5時）の25%増し、法定休日労働の35%増しは別途かかるため、この計算機には含めていません。</span>
+          </div>
+          <p class="tool-meta">すべての計算はブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。基準：厚生労働省「令和8年度 地域別最低賃金 全国一覧」（2026年9月3日答申・10月1日〜12月2日発効）、労働基準法第37条（2026年12月確認）。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">最低賃金クリア</div>
+            <div class="result-label" id="result-title">月収（総支給・目安）</div>
+            <div class="result-main" id="res-monthly">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>都道府県</dt><dd id="res-pref">—</dd></div>
+              <div><dt>地域別最低賃金 <span class="sub-note">令和8年度</span></dt><dd id="res-min">—</dd></div>
+              <div><dt>入力した時給</dt><dd id="res-hourly">—</dd></div>
+              <div><dt>最低賃金との差</dt><dd id="res-diff">—</dd></div>
+              <div><dt>1日の所定労働時間</dt><dd id="res-daily-hours">—</dd></div>
+              <div><dt>週の勤務日数</dt><dd id="res-days">—</dd></div>
+              <div><dt>週の所定労働時間</dt><dd id="res-week-hours">—</dd></div>
+              <div><dt>月平均所定労働時間</dt><dd id="res-month-hours">—</dd></div>
+              <div><dt>日給</dt><dd id="res-daily-pay">—</dd></div>
+              <div><dt>週給</dt><dd id="res-weekly-pay">—</dd></div>
+              <div><dt>基本給（月）</dt><dd id="res-base">—</dd></div>
+              <div><dt>残業代（月）<span class="sub-note" id="res-ot-rate">25%増し</span></dt><dd id="res-overtime">—</dd></div>
+              <div class="total"><dt>月収合計（総支給）</dt><dd id="res-monthly-row">—</dd></div>
+              <div><dt>年収（12か月）</dt><dd id="res-annual">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">参考値です。実際の賃金・社会保険料・税金は勤務先や働き方で変わります。時給が地域別最低賃金を下回る場合は、都道府県労働局や労働基準監督署にご相談ください。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="zaishoku-pension.html">
+            <span class="quick-icon" aria-hidden="true">💼</span>
+            <span class="quick-text">
+              <span class="quick-name">シルバー・再就職の収入と在職老齢年金 減額チェッカー</span>
+              <span class="quick-desc">再就職したときの月の報酬と老齢厚生年金の合計から、在職老齢年金の支給停止額を確認できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="unemployment-benefit.html">
+            <span class="quick-icon" aria-hidden="true">📋</span>
+            <span class="quick-text">
+              <span class="quick-name">失業保険（雇用保険・基本手当）受給額シミュレーター</span>
+              <span class="quick-desc">離職前の月収から、基本手当日額と受給総額の目安を計算できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="main-pref-title">
+        <h2 id="main-pref-title">2026年度（令和8年度）地域別最低賃金 — 主要都道府県</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>都道府県</th><th class="num">時間額</th><th class="num">前年度</th><th class="num">引上げ</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>東京都</td><td class="num">1,280円</td><td class="num">1,226円</td><td class="num">+54円 (4.4%)</td></tr>
+              <tr><td>神奈川県</td><td class="num">1,279円</td><td class="num">1,225円</td><td class="num">+54円 (4.4%)</td></tr>
+              <tr><td>大阪府</td><td class="num">1,231円</td><td class="num">1,177円</td><td class="num">+54円 (4.6%)</td></tr>
+              <tr><td>埼玉県</td><td class="num">1,196円</td><td class="num">1,141円</td><td class="num">+55円 (4.8%)</td></tr>
+              <tr><td>千葉県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">+55円 (4.8%)</td></tr>
+              <tr><td>愛知県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">+55円 (4.8%)</td></tr>
+              <tr><td>京都府</td><td class="num">1,180円</td><td class="num">1,122円</td><td class="num">+58円 (5.2%)</td></tr>
+              <tr><td>兵庫県</td><td class="num">1,172円</td><td class="num">1,116円</td><td class="num">+56円 (5.0%)</td></tr>
+              <tr><td>静岡県</td><td class="num">1,154円</td><td class="num">1,097円</td><td class="num">+57円 (5.2%)</td></tr>
+              <tr><td>広島県</td><td class="num">1,141円</td><td class="num">1,085円</td><td class="num">+56円 (5.2%)</td></tr>
+              <tr><td>北海道</td><td class="num">1,131円</td><td class="num">1,075円</td><td class="num">+56円 (5.2%)</td></tr>
+              <tr><td>福岡県</td><td class="num">1,114円</td><td class="num">1,057円</td><td class="num">+57円 (5.4%)</td></tr>
+              <tr><td>宮崎県（全国最低）</td><td class="num">1,085円</td><td class="num">1,023円</td><td class="num">+62円 (6.1%)</td></tr>
+              <tr style="background:#f1f4fa;font-weight:700"><td>全国加重平均</td><td class="num">1,177円</td><td class="num">1,121円</td><td class="num">+56円 (5.0%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>令和8年度の地域別最低賃金は47都道府県すべてで引き上げられ（54〜65円）、全国加重平均は前年度から56円増の<strong>1,177円</strong>（5.0%増）になりました。東京都は1,226円から<strong>1,280円</strong>（+54円）、大阪府は1,231円です。発効日は2026年10月1日から12月2日まで順次分かれており、2026年12月時点ですべての都道府県で新しい金額が効力を持っています。</p>
+      </section>
+
+      <section class="section" aria-labelledby="all-pref-title">
+        <h2 id="all-pref-title">全都道府県の地域別最低賃金（令和8年度）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>都道府県</th><th class="num">最低賃金（時間額）</th><th class="num">前年度</th><th class="num">引上げ</th><th class="num">発効日</th></tr></thead>
+            <tbody>
+              <tr><td>北海道</td><td class="num">1,131円</td><td class="num">1,075円</td><td class="num">+56円 (5.2%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>青森県</td><td class="num">1,090円</td><td class="num">1,029円</td><td class="num">+61円 (5.9%)</td><td class="num">2026年10月29日</td></tr>
+              <tr><td>岩手県</td><td class="num">1,090円</td><td class="num">1,031円</td><td class="num">+59円 (5.7%)</td><td class="num">2026年12月1日</td></tr>
+              <tr><td>宮城県</td><td class="num">1,098円</td><td class="num">1,038円</td><td class="num">+60円 (5.8%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>秋田県</td><td class="num">1,090円</td><td class="num">1,031円</td><td class="num">+59円 (5.7%)</td><td class="num">2026年10月14日</td></tr>
+              <tr><td>山形県</td><td class="num">1,092円</td><td class="num">1,032円</td><td class="num">+60円 (5.8%)</td><td class="num">2026年10月30日</td></tr>
+              <tr><td>福島県</td><td class="num">1,094円</td><td class="num">1,033円</td><td class="num">+61円 (5.9%)</td><td class="num">2026年10月16日</td></tr>
+              <tr><td>茨城県</td><td class="num">1,136円</td><td class="num">1,074円</td><td class="num">+62円 (5.8%)</td><td class="num">2026年10月18日</td></tr>
+              <tr><td>栃木県</td><td class="num">1,125円</td><td class="num">1,068円</td><td class="num">+57円 (5.3%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>群馬県</td><td class="num">1,120円</td><td class="num">1,063円</td><td class="num">+57円 (5.4%)</td><td class="num">2026年10月3日</td></tr>
+              <tr><td>埼玉県</td><td class="num">1,196円</td><td class="num">1,141円</td><td class="num">+55円 (4.8%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>千葉県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">+55円 (4.8%)</td><td class="num">2026年10月1日</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>東京都</td><td class="num">1,280円</td><td class="num">1,226円</td><td class="num">+54円 (4.4%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>神奈川県</td><td class="num">1,279円</td><td class="num">1,225円</td><td class="num">+54円 (4.4%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>新潟県</td><td class="num">1,108円</td><td class="num">1,050円</td><td class="num">+58円 (5.5%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>富山県</td><td class="num">1,119円</td><td class="num">1,062円</td><td class="num">+57円 (5.4%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>石川県</td><td class="num">1,113円</td><td class="num">1,054円</td><td class="num">+59円 (5.6%)</td><td class="num">2026年10月3日</td></tr>
+              <tr><td>福井県</td><td class="num">1,112円</td><td class="num">1,053円</td><td class="num">+59円 (5.6%)</td><td class="num">2026年10月4日</td></tr>
+              <tr><td>山梨県</td><td class="num">1,113円</td><td class="num">1,052円</td><td class="num">+61円 (5.8%)</td><td class="num">2026年11月1日</td></tr>
+              <tr><td>長野県</td><td class="num">1,117円</td><td class="num">1,061円</td><td class="num">+56円 (5.3%)</td><td class="num">2026年10月2日</td></tr>
+              <tr><td>岐阜県</td><td class="num">1,121円</td><td class="num">1,065円</td><td class="num">+56円 (5.3%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>静岡県</td><td class="num">1,154円</td><td class="num">1,097円</td><td class="num">+57円 (5.2%)</td><td class="num">2026年10月15日</td></tr>
+              <tr><td>愛知県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">+55円 (4.8%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>三重県</td><td class="num">1,143円</td><td class="num">1,087円</td><td class="num">+56円 (5.2%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>滋賀県</td><td class="num">1,136円</td><td class="num">1,080円</td><td class="num">+56円 (5.2%)</td><td class="num">2026年10月3日</td></tr>
+              <tr><td>京都府</td><td class="num">1,180円</td><td class="num">1,122円</td><td class="num">+58円 (5.2%)</td><td class="num">2026年11月16日</td></tr>
+              <tr><td>大阪府</td><td class="num">1,231円</td><td class="num">1,177円</td><td class="num">+54円 (4.6%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>兵庫県</td><td class="num">1,172円</td><td class="num">1,116円</td><td class="num">+56円 (5.0%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>奈良県</td><td class="num">1,107円</td><td class="num">1,051円</td><td class="num">+56円 (5.3%)</td><td class="num">2026年10月4日</td></tr>
+              <tr><td>和歌山県</td><td class="num">1,101円</td><td class="num">1,045円</td><td class="num">+56円 (5.4%)</td><td class="num">2026年10月3日</td></tr>
+              <tr><td>鳥取県</td><td class="num">1,090円</td><td class="num">1,030円</td><td class="num">+60円 (5.8%)</td><td class="num">2026年10月3日</td></tr>
+              <tr><td>島根県</td><td class="num">1,092円</td><td class="num">1,033円</td><td class="num">+59円 (5.7%)</td><td class="num">2026年10月10日</td></tr>
+              <tr><td>岡山県</td><td class="num">1,104円</td><td class="num">1,047円</td><td class="num">+57円 (5.4%)</td><td class="num">2026年10月2日</td></tr>
+              <tr><td>広島県</td><td class="num">1,141円</td><td class="num">1,085円</td><td class="num">+56円 (5.2%)</td><td class="num">2026年10月11日</td></tr>
+              <tr><td>山口県</td><td class="num">1,101円</td><td class="num">1,043円</td><td class="num">+58円 (5.6%)</td><td class="num">2026年10月8日</td></tr>
+              <tr><td>徳島県</td><td class="num">1,103円</td><td class="num">1,046円</td><td class="num">+57円 (5.4%)</td><td class="num">2026年11月1日</td></tr>
+              <tr><td>香川県</td><td class="num">1,092円</td><td class="num">1,036円</td><td class="num">+56円 (5.4%)</td><td class="num">2026年10月1日</td></tr>
+              <tr><td>愛媛県</td><td class="num">1,093円</td><td class="num">1,033円</td><td class="num">+60円 (5.8%)</td><td class="num">2026年11月1日</td></tr>
+              <tr><td>高知県</td><td class="num">1,086円</td><td class="num">1,023円</td><td class="num">+63円 (6.2%)</td><td class="num">2026年10月29日</td></tr>
+              <tr><td>福岡県</td><td class="num">1,114円</td><td class="num">1,057円</td><td class="num">+57円 (5.4%)</td><td class="num">2026年10月4日</td></tr>
+              <tr><td>佐賀県</td><td class="num">1,095円</td><td class="num">1,030円</td><td class="num">+65円 (6.3%)</td><td class="num">2026年11月15日</td></tr>
+              <tr><td>長崎県</td><td class="num">1,087円</td><td class="num">1,031円</td><td class="num">+56円 (5.4%)</td><td class="num">2026年11月2日</td></tr>
+              <tr><td>熊本県</td><td class="num">1,092円</td><td class="num">1,034円</td><td class="num">+58円 (5.6%)</td><td class="num">2026年12月1日</td></tr>
+              <tr><td>大分県</td><td class="num">1,096円</td><td class="num">1,035円</td><td class="num">+61円 (5.9%)</td><td class="num">2026年11月1日</td></tr>
+              <tr><td>宮崎県</td><td class="num">1,085円</td><td class="num">1,023円</td><td class="num">+62円 (6.1%)</td><td class="num">2026年10月24日</td></tr>
+              <tr><td>鹿児島県</td><td class="num">1,090円</td><td class="num">1,026円</td><td class="num">+64円 (6.2%)</td><td class="num">2026年10月25日</td></tr>
+              <tr><td>沖縄県</td><td class="num">1,086円</td><td class="num">1,023円</td><td class="num">+63円 (6.2%)</td><td class="num">2026年12月2日</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>厚生労働省「令和8年度 地域別最低賃金 全国一覧」による時間額です。地域別最低賃金は産業や職種にかかわりなく、都道府県内の事業場で働くすべての労働者に適用されます。特定の産業には、地域別最低賃金より高い「特定最低賃金」が定められている場合があり、両方が適用されるときは高い方の金額になります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">時給から日給・月収・年収を出す計算方法</h2>
+        <ul>
+          <li><strong>日給</strong> = 時給 × 1日の所定労働時間</li>
+          <li><strong>週給</strong> = 日給 × 週の勤務日数（= 時給 × 週の所定労働時間）</li>
+          <li><strong>月平均所定労働時間</strong> = 週の所定労働時間 × 365日 ÷ 7日 ÷ 12か月（1か月平均 約4.345週）</li>
+          <li><strong>基本給（月）</strong> = 時給 × 月平均所定労働時間</li>
+          <li><strong>残業代（月）</strong> = 時給 × 1.25 × 時間外労働時間（月60時間を超える部分は時給 × 1.5）</li>
+          <li><strong>月収</strong> = 基本給 + 残業代、<strong>年収</strong> = 月収 × 12か月</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>例：時給1,280円・1日8時間・週5日</th><th class="num">金額</th></tr></thead>
+            <tbody>
+              <tr><td>週の所定労働時間</td><td class="num">40時間</td></tr>
+              <tr><td>月平均所定労働時間</td><td class="num">173.8時間</td></tr>
+              <tr><td>日給</td><td class="num">10,240円</td></tr>
+              <tr><td>週給</td><td class="num">51,200円</td></tr>
+              <tr><td>基本給（月）</td><td class="num">222,476円</td></tr>
+              <tr><td>残業代（月10時間・25%増し）</td><td class="num">16,000円</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>月収（残業10時間を含む）</td><td class="num">238,476円</td></tr>
+              <tr><td>年収（12か月）</td><td class="num">2,861,712円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>残業代の時給換算は、時給1,280円なら1.25倍で<strong>1,600円</strong>です。実際の給与は月の日数や所定休日の数で変わるため、この表は1か月平均4.345週として計算した目安です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="premium-title">
+        <h2 id="premium-title">残業・深夜・休日の割増率（労働基準法第37条）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>区分</th><th class="num">割増率</th><th>条件</th></tr></thead>
+            <tbody>
+              <tr><td>時間外労働</td><td class="num">25%増し以上</td><td>法定労働時間（1日8時間・週40時間）を超えた時間。月60時間を超える部分は50%増し以上</td></tr>
+              <tr><td>深夜労働</td><td class="num">25%増し以上</td><td>午後10時〜午前5時の時間。時間外労働と重なると25%＋25%＝50%増し以上</td></tr>
+              <tr><td>法定休日労働</td><td class="num">35%増し以上</td><td>週に1日以上の法定休日に働いた場合</td></tr>
+              <tr><td>法定内残業</td><td class="num">割増義務なし</td><td>所定労働時間を超えるが法定労働時間内の時間。就業規則で定める場合はその率</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>月60時間を超える時間外労働の50%増し以上の割増は、2023年4月から中小企業にも適用されています。この計算機は、入力した残業時間をすべて法定時間外労働として扱い、月60時間までを1.25倍、超えた部分を1.5倍で計算しています。法定内残業や深夜・休日労働は別に確認してください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="below-min-title">
+        <h2 id="below-min-title">時給が最低賃金を下回っていたら</h2>
+        <ul>
+          <li>地域別最低賃金は、パートタイマー・アルバイト・臨時・嘱託など、雇用形態や呼び方に関係なく<strong>すべての労働者</strong>に適用されます（最低賃金法第9条）。</li>
+          <li>地域別最低賃金を下回る賃金を支払った使用者には罰則があります（<strong>50万円以下の罰金</strong>、最低賃金法第40条）。</li>
+          <li>地域別最低賃金と特定最低賃金の両方が適用されるときは、高い方の金額が適用されます。</li>
+          <li>最低賃金未満の賃金しか提示されていない、あるいは支払われていない場合は、勤務地の都道府県労働局や労働基準監督署に相談できます。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">この計算機の計算式と前提</h2>
+        <ul>
+          <li><strong>週の所定労働時間</strong> = 1日の所定労働時間 × 週の勤務日数。</li>
+          <li><strong>月平均所定労働時間</strong> = 週の所定労働時間 × 365 ÷ 7 ÷ 12。1か月平均の週数（約4.345週）を使っています。</li>
+          <li><strong>基本給（月）</strong> = 時給 × 月平均所定労働時間（円未満は四捨五入）。</li>
+          <li><strong>残業代（月）</strong> = 時給 × 1.25 × min(残業時間, 60) + 時給 × 1.5 × max(0, 残業時間 − 60)。</li>
+          <li><strong>最低賃金判定</strong> = 選んだ都道府県の令和8年度地域別最低賃金（時間額）と入力した時給を比較。</li>
+          <li>所得税・住民税・社会保険料・深夜割増・休日割増・通勤手当などは含まない、総支給額の目安です。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>月収はどうやって計算していますか？</summary>
+          <div class="faq-body"><p>時給 × 1日の所定労働時間 × 週の勤務日数 × 365 ÷ 7 ÷ 12 で月の基本給を出しています。1か月平均の週数を約4.345週としているため、実際の月の日数や所定休日の数で金額は多少変わります。日給・週給もあわせて表示しています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>残業代はいくらになりますか？</summary>
+          <div class="faq-body"><p>時間外労働は25%増し（1.25倍）、月60時間を超える部分は50%増し（1.5倍）です。時給1,280円なら1.25倍で1時間あたり1,600円、月10時間なら16,000円です。深夜（午後10時〜午前5時）はさらに25%、法定休日労働は35%増しが別途かかります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>2026年度の東京都の最低賃金はいくらですか？</summary>
+          <div class="faq-body"><p>東京都の令和8年度地域別最低賃金（時間額）は<strong>1,280円</strong>です。前年度の1,226円から54円（4.4%）引き上げられ、2026年10月1日に発効しました。全国加重平均は1,177円、最も低い宮崎県は1,085円です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>最低賃金はパートやアルバイトにも適用されますか？</summary>
+          <div class="faq-body"><p>はい。地域別最低賃金は、産業や職種にかかわりなく、都道府県内の事業場で働くすべての労働者（パートタイマー、アルバイト、臨時、嘱託などを含む）に適用されます。週の勤務時間が短いからといって最低賃金を下回る時給は認められません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>表示される月収は手取り額ですか？</summary>
+          <div class="faq-body"><p>いいえ。所得税・住民税・社会保険料などを差し引く前の<strong>総支給額</strong>の目安です。勤務先の条件によっては週20時間以上などで社会保険に加入し、手取り額が変わる場合があります。手取りは勤務先や給与明細でご確認ください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した時給は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">関連ツール</h2>
+        <div class="grid">
+          <a class="card" href="zaishoku-pension.html">
+            <span class="card-icon" aria-hidden="true">💼</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>シルバー・再就職の収入と在職老齢年金 減額チェッカー（2026年対応）</h3>
+            <p>再就職したときの月の報酬と老齢厚生年金の基本月額から、在職老齢年金の支給停止額を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="unemployment-benefit.html">
+            <span class="card-icon" aria-hidden="true">📋</span>
+            <span class="card-tag">お金 · 雇用保険</span>
+            <h3>失業保険（雇用保険・基本手当）受給額シミュレーター</h3>
+            <p>離職前の月収・年齢・被保険者期間から、基本手当日額と受給総額の目安を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は公表されている制度をもとにした目安であり、法的効力はありません。実際の賃金・最低賃金の適用は、都道府県労働局・労働基準監督署などの公式案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+function computeJikyu(hourly, dailyHours, weeklyDays, overtimeHours, prefWage) {
+  var WEEKS_PER_MONTH = 365 / 7 / 12;
+  var OT_RATE = 1.25;
+  var OT_RATE_OVER60 = 1.5;
+  var valid = isFinite(hourly) && isFinite(dailyHours) && isFinite(weeklyDays) &&
+    isFinite(overtimeHours) && isFinite(prefWage) &&
+    hourly >= 0 && dailyHours > 0 && weeklyDays > 0 && overtimeHours >= 0 && dailyHours <= 24 && weeklyDays <= 7;
+  var weeklyHours = dailyHours * weeklyDays;
+  var monthlyHours = weeklyHours * WEEKS_PER_MONTH;
+  var dailyPay = Math.round(hourly * dailyHours);
+  var weeklyPay = Math.round(hourly * weeklyHours);
+  var monthlyBase = Math.round(hourly * monthlyHours);
+  var otUnder60 = Math.min(overtimeHours, 60);
+  var otOver60 = Math.max(0, overtimeHours - 60);
+  var overtimePay = Math.round(hourly * OT_RATE * otUnder60 + hourly * OT_RATE_OVER60 * otOver60);
+  var monthlyTotal = monthlyBase + overtimePay;
+  var annualTotal = monthlyTotal * 12;
+  var diff = hourly - prefWage;
+  return {
+    valid: valid, hourly: hourly, dailyHours: dailyHours, weeklyDays: weeklyDays,
+    overtimeHours: overtimeHours, prefWage: prefWage,
+    weeklyHours: weeklyHours, monthlyHours: monthlyHours,
+    dailyPay: dailyPay, weeklyPay: weeklyPay, monthlyBase: monthlyBase,
+    overtimePay: overtimePay, monthlyTotal: monthlyTotal, annualTotal: annualTotal,
+    belowMin: hourly < prefWage, diff: diff,
+    otUnitRate: hourly * OT_RATE, otUnitRateOver60: hourly * OT_RATE_OVER60
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+  var WEEKS_PER_MONTH = 365 / 7 / 12;
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function yen(v) { return nf.format(Math.round(v)) + '円'; }
+  function fmtHours(v) {
+    var r = Math.round(v * 10) / 10;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(1);
+  }
+  function signedYen(v) {
+    if (Math.abs(v) < 0.5) return '同額';
+    return (v > 0 ? '+' : '−') + nf.format(Math.abs(Math.round(v))) + '円';
+  }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function prefWage() {
+    var opt = $('pref').options[$('pref').selectedIndex];
+    return parseFloat(opt.getAttribute('data-wage'));
+  }
+  function prefName() {
+    return $('pref').options[$('pref').selectedIndex].value;
+  }
+
+  function updateWeekNote() {
+    var d = numVal('daily'), n = numVal('days');
+    if (!isFinite(d) || !isFinite(n) || d <= 0 || n <= 0) { setText('week-note', '1日の労働時間と週の勤務日数を入力してください。'); return; }
+    var w = d * n;
+    setText('week-note', '週の所定労働時間 ' + fmtHours(w) + '時間（月平均 ' + fmtHours(w * WEEKS_PER_MONTH) + '時間）' + (w > 40 ? ' · 週40時間を超える分は時間外労働です' : ''));
+  }
+
+  function calc() {
+    var hourly = numVal('hourly');
+    var daily = numVal('daily');
+    var days = numVal('days');
+    var ot = numVal('overtime');
+    var pw = prefWage();
+    var r = computeJikyu(hourly, daily, days, ot, pw);
+    updateWeekNote();
+
+    setText('res-pref', prefName());
+    setText('res-min', yen(pw));
+    setText('res-ot-rate', ot > 60
+      ? '25%増し（月60時間超は50%増し）'
+      : '25%増し（1時間 ' + yen(hourly * 1.25) + '）');
+
+    if (!r.valid) {
+      ['res-monthly', 'res-sub', 'res-hourly', 'res-diff', 'res-daily-hours', 'res-days', 'res-week-hours', 'res-month-hours', 'res-daily-pay', 'res-weekly-pay', 'res-base', 'res-overtime', 'res-monthly-row', 'res-annual'].forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '入力確認';
+      setCallout('warn', '時給（0円以上）・1日の所定労働時間（24時間以内）・週の勤務日数（7日以内）・残業時間（0時間以上）を確認してください。');
+      return;
+    }
+
+    setText('res-hourly', yen(r.hourly));
+    setText('res-diff', signedYen(r.diff));
+    setText('res-daily-hours', fmtHours(r.dailyHours) + '時間');
+    setText('res-days', fmtHours(r.weeklyDays) + '日');
+    setText('res-week-hours', fmtHours(r.weeklyHours) + '時間');
+    setText('res-month-hours', fmtHours(r.monthlyHours) + '時間');
+    setText('res-daily-pay', yen(r.dailyPay));
+    setText('res-weekly-pay', yen(r.weeklyPay));
+    setText('res-base', yen(r.monthlyBase));
+    setText('res-overtime', r.overtimeHours > 0 ? yen(r.overtimePay) : '0円');
+    setText('res-monthly', yen(r.monthlyTotal));
+    setText('res-monthly-row', yen(r.monthlyTotal));
+    setText('res-annual', yen(r.annualTotal));
+    setText('res-sub', '時給 ' + yen(r.hourly) + ' × 月 ' + fmtHours(r.monthlyHours) + '時間' + (r.overtimeHours > 0 ? ' ＋ 残業 ' + fmtHours(r.overtimeHours) + '時間' : '') + ' = ' + yen(r.monthlyTotal));
+
+    var badge = $('res-badge');
+    var html, cls;
+    var pref = prefName();
+    if (r.belowMin) {
+      badge.className = 'badge bad';
+      badge.textContent = '最低賃金未満';
+      cls = 'warn';
+      html = pref + 'の令和8年度地域別最低賃金（時間額）は <strong>' + yen(r.prefWage) + '</strong> です。入力した時給 ' + yen(r.hourly) + ' は <strong>' + yen(-r.diff) + ' 下回っています</strong>。地域別最低賃金はパート・アルバイトを含むすべての労働者に適用され、下回る賃金を支払った使用者には罰則（50万円以下の罰金）があります。勤務地の都道府県労働局・労働基準監督署にご相談ください。';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = (r.diff === 0) ? '最低賃金ちょうど' : '最低賃金クリア';
+      cls = 'good';
+      html = '入力した時給 ' + yen(r.hourly) + ' は ' + pref + 'の地域別最低賃金 ' + yen(r.prefWage) + ' を' + (r.diff === 0 ? 'ちょうど満たしています' : ' <strong>' + yen(r.diff) + ' 上回っています</strong>') + '。1日 ' + fmtHours(r.dailyHours) + '時間・週 ' + fmtHours(r.weeklyDays) + '日なら月収は <strong>' + yen(r.monthlyTotal) + '</strong>、年収は <strong>' + yen(r.annualTotal) + '</strong> の目安です。' + (r.weeklyDays * r.dailyHours < 15 ? '週の所定労働時間が20時間未満の場合は、雇用保険や社会保険の加入条件に当てはまらないことがあります。' : '');
+    }
+    if (r.weeklyHours > 40) {
+      html += ' 週の所定労働時間が40時間を超えています。40時間を超える部分は法定時間外労働として25%増し以上の割増が必要です。';
+    }
+    if (r.overtimeHours > 0) {
+      html += ' 残業 ' + fmtHours(r.overtimeHours) + '時間は、25%増し（1時間 ' + yen(r.otUnitRate) + '）' + (r.overtimeHours > 60 ? '、月60時間を超える部分は50%増し（1時間 ' + yen(r.otUnitRateOver60) + '）' : '') + 'で残業代 <strong>' + yen(r.overtimePay) + '</strong> を加えています。';
+    }
+    html += ' 金額は所得税・住民税・社会保険料を差し引く前の総支給額の目安です。';
+    setCallout(cls, html);
+  }
+
+  var prevPrefWage = prefWage();
+  $('pref').addEventListener('change', function () {
+    var newWage = prefWage();
+    if (numVal('hourly') === prevPrefWage) $('hourly').value = newWage;
+    prevPrefWage = newWage;
+    calc();
+  });
+  $('hourly').addEventListener('input', calc);
+  $('daily').addEventListener('input', calc);
+  $('days').addEventListener('input', calc);
+  $('overtime').addEventListener('input', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-hourly]'), function (btn) {
+    btn.addEventListener('click', function () { $('hourly').value = btn.getAttribute('data-hourly'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-daily]'), function (btn) {
+    btn.addEventListener('click', function () { $('daily').value = btn.getAttribute('data-daily'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-days]'), function (btn) {
+    btn.addEventListener('click', function () { $('days').value = btn.getAttribute('data-days'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
