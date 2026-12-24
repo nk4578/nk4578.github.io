@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>退職金・退職所得の税金 計算（令和8年分） | くらしツールハブ</title>
+  <meta name="description" content="勤続年数と退職金額を入れると、退職所得控除額（20年以下40万円×年、20年超800万円＋70万円×超過年数、障害退職は100万円加算）と課税退職所得金額を計算し、所得税（復興特別所得税2.1%込み）と住民税10%を差し引いた手取りの目安を表示します。勤続5年以下の短期退職手当等（300万円超は2分の1課税なし）にも自動対応。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/taishokukin.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/taishokukin.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="退職金・退職所得の税金 計算（令和8年分） | くらしツールハブ">
+  <meta property="og:description" content="勤続年数と退職金額から退職所得控除・課税退職所得金額・所得税（復興特別所得税込み）・住民税10%を計算し、手取りの目安を表示します。短期退職手当等にも自動対応。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/taishokukin.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "退職金・退職所得の税金 計算（令和8年分）",
+  "url": "https://nk4578.github.io/ja/taishokukin.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "勤続年数と退職金額から退職所得控除額・課税退職所得金額を計算し、所得税（復興特別所得税込み）と住民税10%を差し引いた手取りの目安を計算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 退職金・退職所得の税金 計算</nav>
+      <div class="page-head">
+        <h1>退職金・退職所得の税金 計算（令和8年分）</h1>
+        <p><strong>勤続年数</strong>と<strong>退職金額</strong>を入れると、<strong>退職所得控除額</strong>と<strong>課税退職所得金額</strong>を計算し、<strong>所得税</strong>（復興特別所得税 2.1% 込み）と<strong>住民税 10%</strong>を差し引いた<strong>手取りの目安</strong>を表示します。勤続5年以下の<strong>短期退職手当等</strong>（退職所得控除後の残額が300万円を超える部分は2分の1課税なし）にも自動で切り替わります。障害退職の100万円加算にも対応。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">勤続年数と退職金額の入力</h2>
+          <div class="field">
+            <label for="tenure">勤続年数（年）</label>
+            <div class="input-affix"><input type="number" id="tenure" value="10" min="0.01" max="60" step="0.1" inputmode="decimal"><span class="affix">年</span></div>
+            <div class="chips" role="group" aria-label="勤続年数の早見入力">
+              <button type="button" class="chip" data-tenure="3">3年</button>
+              <button type="button" class="chip" data-tenure="5">5年</button>
+              <button type="button" class="chip" data-tenure="10">10年</button>
+              <button type="button" class="chip" data-tenure="20">20年</button>
+              <button type="button" class="chip" data-tenure="30">30年</button>
+            </div>
+            <span class="hint" id="short-note">1年に満たない端数は1年に切り上げて計算します（例: 10年2か月 → 11年）。</span>
+          </div>
+          <div class="field">
+            <label for="amount">退職金額（退職手当等の収入金額・税込）</label>
+            <div class="input-affix"><input type="number" id="amount" value="10000000" min="0" step="100000" inputmode="numeric"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="退職金額の早見入力">
+              <button type="button" class="chip" data-amount="5000000">500万円</button>
+              <button type="button" class="chip" data-amount="10000000">1,000万円</button>
+              <button type="button" class="chip" data-amount="20000000">2,000万円</button>
+              <button type="button" class="chip" data-amount="30000000">3,000万円</button>
+            </div>
+            <span class="hint">会社から支給される退職金（退職手当・功労金などを含む）の額面です。iDeCo・企業型DCの一時金を別に受け取る場合は、その金額も含めて計算します（退職所得控除は重複期間を調整）。</span>
+          </div>
+          <div class="field">
+            <span class="label" id="disabled-label">障害退職（障害者になったことに直接の原因で退職）</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="disabled-label">
+              <input type="radio" name="disabled" id="disabled-no" value="0" checked><label for="disabled-no">いいえ（一般退職）</label>
+              <input type="radio" name="disabled" id="disabled-yes" value="1"><label for="disabled-yes">はい（障害退職）</label>
+            </div>
+            <span class="hint">障害退職の場合、退職所得控除額に <strong>100万円</strong> が加算されます（所得税法第30条第6項）。</span>
+          </div>
+          <div class="field">
+            <span class="label">退職所得の区分（自動判定）</span>
+            <div class="hint" id="category-note">勤続年数5年以下は「短期退職手当等」になります。</div>
+          </div>
+          <p class="tool-meta">計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。基準: 所得税法第30条・第89条、所得税法施行令第69条、国税庁 No.1420・No.2732・No.2740（令和8年分・令和8年4月1日現在法令等）、令和8年度税制改正（防衛特別所得税・復興特別所得税）。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">課税あり</div>
+            <div class="result-label" id="res-main-label">手取り目安（所得税・復興特別所得税・住民税を差し引いた額）</div>
+            <div class="result-main" id="res-net">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>勤続年数 <span class="sub-note">1年未満の端数は切上げ</span></dt><dd id="res-years">—</dd></div>
+              <div><dt>退職所得の区分</dt><dd id="res-category">—</dd></div>
+              <div><dt>退職所得控除額</dt><dd id="res-deduction">—</dd></div>
+              <div><dt>退職金額 − 退職所得控除額</dt><dd id="res-remainder">—</dd></div>
+              <div><dt>課税退職所得金額 <span class="sub-note">1,000円未満切捨て</span></dt><dd id="res-taxable">—</dd></div>
+              <div><dt>税率・控除額</dt><dd id="res-rate">—</dd></div>
+              <div><dt>所得税</dt><dd id="res-income-tax">—</dd></div>
+              <div><dt>復興特別所得税（2.1%）</dt><dd id="res-recon">—</dd></div>
+              <div><dt>所得税＋復興特別所得税 <span class="sub-note">× 1.021</span></dt><dd id="res-national">—</dd></div>
+              <div><dt>住民税（10%）</dt><dd id="res-resident">—</dd></div>
+              <div><dt>税金合計</dt><dd id="res-tax-total">—</dd></div>
+              <div class="total"><dt>手取り目安</dt><dd id="res-net-row">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">目安の計算です。実際の源泉徴収税額は勤務先・退職年金事務の計算と円未満の端数処理で数円異なることがあります。役員（特定役員退職手当等）は勤続年数5年以下だと2分の1課税が適用されません。退職所得の受給に関する申告書を提出しないと、退職金の20.42%が源泉徴収されます。確定申告・退職金の受給時は国税庁や税理士、勤務先の案内をご確認ください。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="jikyu-monthly.html">
+            <span class="quick-icon" aria-hidden="true">⏱️</span>
+            <span class="quick-text">
+              <span class="quick-name">時給→月収・年収 計算（2026年度 地域別最低賃金対応）</span>
+              <span class="quick-desc">退職前の給与や、再就職後の時給から月収・年収を計算して確かめてみましょう。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="unemployment-benefit.html">
+            <span class="quick-icon" aria-hidden="true">📋</span>
+            <span class="quick-text">
+              <span class="quick-name">失業保険（雇用保険・基本手当）受給額シミュレーター</span>
+              <span class="quick-desc">退職後の基本手当日額・所定給付日数・受給総額の目安を確認できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="deduction-title">
+        <h2 id="deduction-title">退職所得控除額の計算（令和8年分）</h2>
+        <p>退職金には、勤続年数に応じて<strong>退職所得控除額</strong>が使えます（所得税法第30条・所得税法施行令第69条）。勤続年数に1年未満の端数があるときは、その端数を<strong>1年に切り上げ</strong>ます（10年2か月 → 11年）。控除額が80万円未満のときは80万円、障害者になったことが直接の原因で退職した<strong>障害退職</strong>の場合は100万円が加算されます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>勤続年数（A）</th><th>退職所得控除額（一般退職）</th><th>障害退職の場合</th></tr></thead>
+            <tbody>
+              <tr><td>20年以下</td><td>40万円 × A（最低 80万円）</td><td>左の額 ＋ 100万円</td></tr>
+              <tr><td>20年を超える場合</td><td>800万円 ＋ 70万円 × (A − 20年)</td><td>左の額 ＋ 100万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>勤続年数</th><th class="num">2年以下</th><th class="num">3年</th><th class="num">5年</th><th class="num">10年</th><th class="num">20年</th><th class="num">30年</th><th class="num">40年</th></tr></thead>
+            <tbody>
+              <tr><td>一般退職の控除額</td><td class="num">80万円</td><td class="num">120万円</td><td class="num">200万円</td><td class="num">400万円</td><td class="num">800万円</td><td class="num">1,500万円</td><td class="num">2,200万円</td></tr>
+              <tr><td>障害退職の控除額</td><td class="num">180万円</td><td class="num">220万円</td><td class="num">300万円</td><td class="num">500万円</td><td class="num">900万円</td><td class="num">1,600万円</td><td class="num">2,300万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="taxable-title">
+        <h2 id="taxable-title">課税退職所得金額 — 一般退職と短期退職手当等</h2>
+        <ul>
+          <li><strong>一般退職手当等</strong>: (退職金額 − 退職所得控除額) × <strong>1/2</strong>（所得税法第30条第4項）。</li>
+          <li><strong>短期退職手当等</strong>（役員等以外で勤続年数が<strong>5年以下</strong>）: 退職金額 − 退職所得控除額が <strong>300万円以下</strong>のときは × 1/2。300万円を超えるときは <strong>150万円 ＋ (退職金額 − 300万円 − 退職所得控除額)</strong> で、300万円を超える部分は2分の1課税がありません（令和4年1月1日以後の退職手当等に適用）。</li>
+          <li><strong>特定役員退職手当等</strong>（役員等としての勤続年数が5年以下）: 2分の1課税はなく、(退職金額 − 退職所得控除額) がそのまま課税退職所得金額です。この計算機は役員区分に対応していないため、役員の方は注意してください。</li>
+          <li>課税退職所得金額に <strong>1,000円未満の端数</strong>があるときは切り捨てます（国税庁 No.2732）。</li>
+        </ul>
+        <p>例: 使用人として4年2か月勤務（勤続年数5年）で退職金800万円の場合、退職所得控除額は40万円 × 5年 ＝ 200万円、退職金 − 控除 ＝ 600万円（300万円超）なので、課税退職所得金額 ＝ 150万円 ＋ (800万円 − 300万円 − 200万円) ＝ <strong>450万円</strong>です（国税庁 No.2740 の例と同じ）。</p>
+      </section>
+
+      <section class="section" aria-labelledby="rate-title">
+        <h2 id="rate-title">所得税・復興特別所得税・住民税</h2>
+        <p>課税退職所得金額に、下の速算表の税率を掛けて控除額を引いたものが<strong>所得税</strong>です。これに復興特別所得税 2.1% を上乗せした合計 <strong>× 1.021</strong>（1円未満切捨て）が源泉徴収される所得税等になります（令和8年分）。さらに<strong>住民税 10%</strong>（道府県民税4%・市町村民税6%）が別に課税されます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>課税退職所得金額</th><th class="num">税率</th><th class="num">控除額</th></tr></thead>
+            <tbody>
+              <tr><td>1,000円 〜 1,949,000円</td><td class="num">5%</td><td class="num">0円</td></tr>
+              <tr><td>1,950,000円 〜 3,299,000円</td><td class="num">10%</td><td class="num">97,500円</td></tr>
+              <tr><td>3,300,000円 〜 6,949,000円</td><td class="num">20%</td><td class="num">427,500円</td></tr>
+              <tr><td>6,950,000円 〜 8,999,000円</td><td class="num">23%</td><td class="num">636,000円</td></tr>
+              <tr><td>9,000,000円 〜 17,999,000円</td><td class="num">33%</td><td class="num">1,536,000円</td></tr>
+              <tr><td>18,000,000円 〜 39,999,000円</td><td class="num">40%</td><td class="num">2,796,000円</td></tr>
+              <tr><td>40,000,000円 以上</td><td class="num">45%</td><td class="num">4,796,000円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>出典: 国税庁「退職所得の源泉徴収税額の速算表（令和8年分）」。令和8年度税制改正で、令和9年分（2027年分）からは所得税額の1%の<strong>防衛特別所得税</strong>が創設され、復興特別所得税は1.1%に下がりますが、<strong>合計2.1%</strong>で源泉徴収税額の計算は変わりません（国税庁 Q&amp;A）。したがって、この計算機の × 1.021 は令和9年分以降も同じです。</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">退職金別・手取りの計算例（令和8年分・一般退職）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>退職金額</th><th class="num">勤続年数</th><th class="num">退職所得控除額</th><th class="num">課税退職所得金額</th><th class="num">所得税＋復興</th><th class="num">住民税10%</th><th class="num">手取り目安</th></tr></thead>
+            <tbody>
+              <tr><td>800万円</td><td class="num">10年2か月（11年）</td><td class="num">440万円</td><td class="num">180万円</td><td class="num">91,890円</td><td class="num">180,000円</td><td class="num">7,728,110円</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>1,000万円</td><td class="num">10年</td><td class="num">400万円</td><td class="num">300万円</td><td class="num">206,752円</td><td class="num">300,000円</td><td class="num">9,493,248円</td></tr>
+              <tr><td>800万円</td><td class="num">4年2か月（5年・短期）</td><td class="num">200万円</td><td class="num">450万円</td><td class="num">482,422円</td><td class="num">450,000円</td><td class="num">7,067,578円</td></tr>
+              <tr><td>2,000万円</td><td class="num">20年</td><td class="num">800万円</td><td class="num">600万円</td><td class="num">788,722円</td><td class="num">600,000円</td><td class="num">18,611,278円</td></tr>
+              <tr><td>3,000万円</td><td class="num">30年</td><td class="num">1,500万円</td><td class="num">750万円</td><td class="num">1,111,869円</td><td class="num">750,000円</td><td class="num">28,138,131円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>いずれも障害退職ではない一般退職の例です。800万円・10年2か月は国税庁 No.2732 の具体例（勤続11年・控除440万円・課税退職所得180万円・所得税等91,890円）と同じ計算です。退職金が退職所得控除額以下なら税金は0円です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="declare-title">
+        <h2 id="declare-title">「退職所得の受給に関する申告書」を忘れずに</h2>
+        <ul>
+          <li>勤務先に<strong>「退職所得の受給に関する申告書」</strong>を提出していれば、上の計算のように退職所得控除を反映した税額が源泉徴収されます。</li>
+          <li>提出していない場合は、退職手当等の支給額に <strong>20.42%</strong> を掛けた額が源泉徴収されます（1円未満切捨て）。この場合、自分で確定申告をして差額を精算します（国税庁 No.2732）。</li>
+          <li>退職金を<strong>確定拠出年金（iDeCo・企業型DC）の一時金</strong>として受け取る場合も退職所得になりますが、勤続期間の重複に応じて退職所得控除額を調整します。</li>
+          <li>勤続年数の計算では、同じ会社に再入社した期間や、退職給与規程に基づき通算される前職期間を含むこともあります。源泉徴収票の勤続年数を確認してください。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">この計算機の計算式と前提</h2>
+        <ul>
+          <li><strong>勤続年数（切上げ後）</strong> = max(1, ⌈入力した勤続年数⌉)。1年に満たない端数は1年に切り上げます。</li>
+          <li><strong>退職所得控除額</strong> = 20年以下: 40万円 × 年数、20年超: 800万円 ＋ 70万円 × (年数 − 20)。最低80万円。障害退職は ＋100万円。</li>
+          <li><strong>課税退職所得金額</strong> = 一般退職: (退職金額 − 控除額) × 1/2。勤続5年以下の短期退職手当等は、控除後の残額が300万円以下なら × 1/2、300万円超なら 150万円 ＋ (残額 − 300万円)。1,000円未満切捨て。</li>
+          <li><strong>所得税</strong> = 課税退職所得金額 × 税率 − 控除額（速算表）。</li>
+          <li><strong>復興特別所得税</strong> = 所得税 × 2.1% 相当。所得税＋復興特別所得税 = ⌊所得税 × 1.021⌋（1円未満切捨て）。</li>
+          <li><strong>住民税</strong> = 課税退職所得金額 × 10%（道府県民税4%＋市町村民税6%）。</li>
+          <li><strong>手取り目安</strong> = 退職金額 − 所得税＋復興特別所得税 − 住民税。</li>
+          <li>社会保険料・勤務先独自の上乗せ退職金・役員区分・重複期間の控除調整は反映していません。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>退職金はいくらまで税金がかかりませんか？</summary>
+          <div class="faq-body"><p>退職金 − 退職所得控除額 が0以下なら課税退職所得は0円で、税金はかかりません。勤続年数20年以下なら退職所得控除額は「40万円 × 勤続年数」ですので、勤続10年なら400万円、20年なら800万円までが控除対象の目安です（20年を超えると800万円＋70万円×超過年数）。実際には控除後の残額の2分の1が課税退職所得になります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>勤続年数5年以下の「短期退職手当等」とは何ですか？</summary>
+          <div class="faq-body"><p>役員等以外の使用人としての勤続年数が5年以下で退職する場合の退職金です（役員としての期間がある場合はその期間も含めて判定）。退職所得控除後の残額が300万円を超える部分は、2分の1課税が適用されなくなります（令和4年1月1日以後の支払）。たとえば勤続5年・退職金800万円なら課税退職所得金額は450万円です。勤続年数が1年未満の端数がある場合は切り上げて判定します（4年2か月→5年）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>障害退職とはどんな場合ですか？</summary>
+          <div class="faq-body"><p>障害者になったことに直接の原因で退職したと認められる一定の場合（退職者が障害者になったことに直接起因して退職した場合や、障害者である人が退職した場合など）です（所得税法第30条第6項第3号）。この場合、退職所得控除額に100万円が加算されます。障害者手帳の有無だけでは決まらず、勤務先・税務署に確認が必要なこともあります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>住民税はなぜ別にかかるのですか？</summary>
+          <div class="faq-body"><p>退職所得は所得税（国税）だけでなく、住民税（地方税）もかかります。退職所得分の住民税は標準税率10%（道府県民税4%・市町村民税6%）で、勤務先が退職金を支払うときに特別徴収します。この計算機は所得税・復興特別所得税と住民税10%を別々に表示しています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>申告書を出し忘れたらどうなりますか？</summary>
+          <div class="faq-body"><p>「退職所得の受給に関する申告書」を提出していないと、退職金の支給額に20.42%を掛けた税額が源泉徴収されます。その後、退職者本人が確定申告をして、通常の計算（退職所得控除・2分の1課税）との差額を精算します。退職金を受け取る前に勤務先へ申告書を提出するのが確実です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>2027年（令和9年）分は計算が変わりますか？</summary>
+          <div class="faq-body"><p>令和8年度税制改正で、令和9年1月1日以後の所得から防衛特別所得税（所得税額の1%）が創設され、復興特別所得税は2.1%から1.1%に引き下げられます。合計は2.1%のままなので、この計算機の「× 1.021」の計算は変わりません。退職所得の源泉徴収税額の速算表も令和8年分・令和9年分で同じです（国税庁 Q&amp;A）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">関連ツール</h2>
+        <div class="grid">
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">お金 · 老後資金</span>
+            <h3>老後資金 取り崩しシミュレーター</h3>
+            <p>退職金や貯蓄が何歳で尽きるかを、毎月の生活費・年金見込額・物価上昇率から計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>60〜75歳の受給開始年齢ごとの増減率・月額と、65歳受給との損益分岐点を確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールをひとつにまとめた無料サイトです。計算はすべてブラウザ内で行われ、サーバーには送信されません。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算（令和8年分）</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は公表されている制度をもとにした目安であり、法的効力はありません。実際の退職金・源泉徴収税額は勤務先発行の退職所得の源泉徴収票や国税庁・税理士の案内でご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+function __tkTaxRate(taxable) {
+  var TABLE = [
+    [1949000, 0.05, 5, 0],
+    [3299000, 0.10, 10, 97500],
+    [6949000, 0.20, 20, 427500],
+    [8999000, 0.23, 23, 636000],
+    [17999000, 0.33, 33, 1536000],
+    [39999000, 0.40, 40, 2796000],
+    [Infinity, 0.45, 45, 4796000]
+  ];
+  for (var i = 0; i < TABLE.length; i++) {
+    if (taxable <= TABLE[i][0]) return { rate: TABLE[i][1], pct: TABLE[i][2], cut: TABLE[i][3] };
+  }
+  return { rate: 0.45, pct: 45, cut: 4796000 };
+}
+function computeTaishokukin(tenureInput, amount, disabled) {
+  var valid = isFinite(tenureInput) && tenureInput > 0 && isFinite(amount) && amount >= 0;
+  if (!valid) return { valid: false };
+  // 勤続年数: 1年未満の端数は切り上げ (所令69②)
+  var years = Math.max(1, Math.ceil(tenureInput - 1e-9));
+  var deduction = years <= 20 ? 400000 * years : 8000000 + 700000 * (years - 20);
+  deduction = Math.max(deduction, 800000);
+  if (disabled) deduction += 1000000;
+  var shortTerm = years <= 5;
+  var remainder = amount - deduction;
+  var taxableRaw = 0;
+  if (remainder > 0) {
+    if (shortTerm && remainder > 3000000) taxableRaw = 1500000 + (remainder - 3000000);
+    else taxableRaw = remainder / 2;
+  }
+  // 課税退職所得金額: 1,000円未満切捨て (国税庁 No.2732 注1)
+  var taxable = Math.max(0, Math.floor(taxableRaw / 1000) * 1000);
+  var rt = __tkTaxRate(taxable);
+  var incomeTax = taxable > 0 ? Math.max(0, Math.floor((taxable * rt.pct - rt.cut * 100) / 100)) : 0;
+  // 復興特別所得税 2.1%: 所得税 × 21 ÷ 1000 (1円未満切捨て)
+  var recon = Math.floor(incomeTax * 21 / 1000);
+  var national = incomeTax + recon;
+  var resident = Math.floor(taxable * 0.10);
+  var taxTotal = national + resident;
+  var net = amount - taxTotal;
+  return {
+    valid: true, years: years, deduction: deduction, shortTerm: shortTerm,
+    remainder: remainder, taxable: taxable, rate: taxable > 0 ? rt.rate : 0, cut: taxable > 0 ? rt.cut : 0,
+    incomeTax: incomeTax, recon: recon, national: national, resident: resident,
+    taxTotal: taxTotal, net: net,
+    effectiveRate: amount > 0 ? taxTotal / amount * 100 : 0
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+
+  function numVal(id) {
+    var v = parseFloat(String($(id).value).replace(/[^0-9.]/g, ''));
+    return isFinite(v) ? v : NaN;
+  }
+  function yen(v) { return nf.format(Math.round(v)) + '円'; }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function pct(v) {
+    var r = Math.round(v * 100) / 100;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+  }
+  function isDisabled() {
+    var el = document.querySelector('input[name="disabled"]:checked');
+    return !!el && el.value === '1';
+  }
+
+  function updateNotes() {
+    var t = numVal('tenure');
+    if (!isFinite(t) || t <= 0) {
+      setText('short-note', '勤続年数を入力してください（1年未満の端数は切り上げ）。');
+      setText('category-note', '勤続年数を入れると区分を自動判定します。');
+      return;
+    }
+    var years = Math.max(1, Math.ceil(t - 1e-9));
+    setText('short-note', '入力 ' + t + '年 → 切上げ後 ' + years + '年（1年に満たない端数は1年に切上げ）。' + (years <= 5 ? '勤続5年以下のため短期退職手当等です。' : '一般退職手当等として計算します。'));
+    setText('category-note', years <= 5
+      ? '勤続年数 ' + years + '年（5年以下）→ 短期退職手当等。退職所得控除後の残額が300万円を超える部分は2分の1課税なし。'
+      : '勤続年数 ' + years + '年（5年超）→ 一般退職手当等。控除後の残額の2分の1が課税退職所得金額。');
+  }
+
+  function calc() {
+    updateNotes();
+    var t = numVal('tenure');
+    var amount = numVal('amount');
+    var disabled = isDisabled();
+    var r = computeTaishokukin(t, amount, disabled);
+
+    var ids = ['res-net', 'res-sub', 'res-years', 'res-category', 'res-deduction', 'res-remainder',
+      'res-taxable', 'res-rate', 'res-income-tax', 'res-recon', 'res-national', 'res-resident',
+      'res-tax-total', 'res-net-row'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '入力確認';
+      setCallout('warn', '勤続年数は0より大きい年数、退職金額は0円以上の数字で入力してください。');
+      return;
+    }
+
+    setText('res-net', yen(r.net));
+    setText('res-net-row', yen(r.net));
+    setText('res-sub', '退職金 ' + yen(amount) + ' − 所得税等 ' + yen(r.national) + ' − 住民税 ' + yen(r.resident) + ' = ' + yen(r.net));
+    setText('res-years', r.years + '年');
+    setText('res-category', r.shortTerm ? '短期退職手当等（勤続5年以下）' : '一般退職手当等');
+    setText('res-deduction', yen(r.deduction) + (disabled ? '（障害退職 +100万円）' : ''));
+    setText('res-remainder', yen(Math.max(0, r.remainder)));
+    setText('res-taxable', yen(r.taxable));
+    setText('res-rate', r.taxable > 0 ? pct(r.rate * 100) + '% − ' + yen(r.cut) : '非課税（0円）');
+    setText('res-income-tax', yen(r.incomeTax));
+    setText('res-recon', yen(r.recon));
+    setText('res-national', yen(r.national));
+    setText('res-resident', yen(r.resident));
+    setText('res-tax-total', yen(r.taxTotal));
+
+    var badge = $('res-badge');
+    var html, cls;
+    if (r.taxable <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = '非課税（税金0円）';
+      cls = 'good';
+      html = '退職金額 ' + yen(amount) + ' は退職所得控除額 <strong>' + yen(r.deduction) + '</strong> 以下なので、課税退職所得金額は0円・税金はかかりません。勤続年数' + r.years + '年（' + (r.shortTerm ? '短期退職手当等' : '一般退職手当等') + (disabled ? '・障害退職' : '') + '）の場合の控除額です。手取りは退職金額の全額 ' + yen(r.net) + ' が目安です。';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = r.shortTerm ? '短期退職手当等で計算' : '課税あり';
+      cls = 'good';
+      html = '勤続年数 ' + r.years + '年（' + (r.shortTerm ? '短期退職手当等' : '一般退職手当等') + (disabled ? '・障害退職' : '') + '）→ 退職所得控除額 <strong>' + yen(r.deduction) + '</strong>。控除後の残額 ' + yen(r.remainder) + ' に' + (r.shortTerm ? '短期退職手当等の計算（300万円超の部分は2分の1課税なし）' : '2分の1課税') + 'を適用し、課税退職所得金額は <strong>' + yen(r.taxable) + '</strong> です。所得税 ' + yen(r.incomeTax) + ' × 1.021 = ' + yen(r.national) + '（復興特別所得税 ' + yen(r.recon) + '）、住民税10% ' + yen(r.resident) + ' を合わせた税金 ' + yen(r.taxTotal) + '（実効税率 ' + pct(r.effectiveRate) + '%）を引くと、手取り目安は <strong>' + yen(r.net) + '</strong> です。';
+    }
+    if (r.shortTerm && r.remainder > 3000000) {
+      html += ' 勤続5年以下のため、控除後の残額のうち300万円を超える部分は2分の1課税がありません（国税庁 No.2740）。';
+    } else if (r.shortTerm) {
+      html += ' 勤続5年以下ですが、控除後の残額が300万円以下なので2分の1課税が適用されます。';
+    }
+    html += ' 「退職所得の受給に関する申告書」を勤務先に提出していないと、退職金の20.42%が源泉徴収されるので注意してください。';
+    setCallout(cls, html);
+  }
+
+  $('tenure').addEventListener('input', calc);
+  $('amount').addEventListener('input', calc);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="disabled"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-tenure]'), function (btn) {
+    btn.addEventListener('click', function () { $('tenure').value = btn.getAttribute('data-tenure'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-amount]'), function (btn) {
+    btn.addEventListener('click', function () { $('amount').value = btn.getAttribute('data-amount'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>

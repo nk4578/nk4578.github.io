@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Severance Pay &amp; Final Paycheck Estimator (US) | LifeToolHub</title>
+  <meta name="description" content="Enter years of service, weeks of pay per year, weekly gross pay, unused PTO days and a withholding rate to estimate severance pay, PTO payout, gross total, tax withholding and net take-home. Notes on the FLSA (severance pay is not federally mandated), state final-paycheck rules and the IRS 22% supplemental wage withholding rate.">
+  <link rel="canonical" href="https://nk4578.github.io/en/severance-pay.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/severance-pay.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Severance Pay &amp; Final Paycheck Estimator (US) | LifeToolHub">
+  <meta property="og:description" content="Estimate severance pay, unused PTO payout, gross total, 22% supplemental withholding and net take-home — with FLSA and state-law notes.">
+  <meta property="og:url" content="https://nk4578.github.io/en/severance-pay.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Severance Pay & Final Paycheck Estimator (US)",
+  "url": "https://nk4578.github.io/en/severance-pay.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate severance pay, unused PTO payout, gross total, estimated tax withholding and net take-home from years of service, weeks of pay per year and weekly gross pay.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money &amp; Retirement</a> › Severance Pay &amp; Final Paycheck Estimator</nav>
+      <div class="page-head">
+        <h1>Severance Pay &amp; Final Paycheck Estimator (US)</h1>
+        <p>Enter your <strong>years of service</strong>, <strong>weeks of pay per year</strong> and <strong>weekly gross pay</strong> to estimate your <strong>severance pay</strong>, <strong>unused PTO payout</strong>, gross total, tax withholding and take-home. Unused PTO days and the withholding rate can be changed. <strong>Under the federal FLSA, severance pay is not federally mandated</strong> — it depends on your company's policy or contract, and final paycheck timing varies by state.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your pay details</h2>
+          <div class="field">
+            <label for="years">Years of service</label>
+            <div class="input-affix"><input type="number" id="years" value="5" min="0" max="60" step="0.25" inputmode="decimal"><span class="affix">years</span></div>
+            <div class="chips" role="group" aria-label="Quick years of service">
+              <button type="button" class="chip" data-years="1">1 yr</button>
+              <button type="button" class="chip" data-years="3">3 yrs</button>
+              <button type="button" class="chip" data-years="5">5 yrs</button>
+              <button type="button" class="chip" data-years="10">10 yrs</button>
+              <button type="button" class="chip" data-years="20">20 yrs</button>
+            </div>
+            <span class="hint">Full and partial years of continuous service, e.g. 7.5 for 7 years 6 months.</span>
+          </div>
+          <div class="field">
+            <label for="weeks-per-year">Weeks of pay per year of service</label>
+            <div class="input-affix"><input type="number" id="weeks-per-year" value="2" min="0" max="52" step="0.5" inputmode="decimal"><span class="affix">weeks</span></div>
+            <div class="chips" role="group" aria-label="Quick weeks per year">
+              <button type="button" class="chip" data-weeks="1">1 week / year</button>
+              <button type="button" class="chip" data-weeks="2">2 weeks / year</button>
+              <button type="button" class="chip" data-weeks="3">3 weeks / year</button>
+              <button type="button" class="chip" data-weeks="4">4 weeks / year</button>
+            </div>
+            <span class="hint">Common policies pay 1–2 weeks of pay per year of service; some pay a fixed number of weeks. Use your employer's written policy or offer letter.</span>
+          </div>
+          <div class="field">
+            <label for="weekly-gross">Weekly gross pay</label>
+            <div class="input-affix"><input type="number" id="weekly-gross" value="1200" min="0" max="50000" step="10" inputmode="decimal"><span class="affix">$ / week</span></div>
+            <span class="hint">Your regular weekly pay before taxes (hourly wage × hours per week, or salary ÷ 52). Overtime and bonuses are usually not part of the severance base.</span>
+          </div>
+          <div class="field">
+            <label for="pto-days">Unused PTO days to pay out (optional)</label>
+            <div class="input-affix"><input type="number" id="pto-days" value="5" min="0" max="365" step="0.5" inputmode="decimal"><span class="affix">days</span></div>
+            <span class="hint">Accrued vacation/PTO you will be paid for at your regular rate. We value one PTO day at weekly gross pay ÷ 5 (a 5-day workweek). Not every state requires PTO payout — check your state and employee handbook.</span>
+          </div>
+          <div class="field">
+            <label for="tax-rate">Estimated tax withholding rate</label>
+            <div class="input-affix"><input type="number" id="tax-rate" value="22" min="0" max="100" step="0.5" inputmode="decimal"><span class="affix">%</span></div>
+            <div class="chips" role="group" aria-label="Quick withholding rates">
+              <button type="button" class="chip" data-rate="0">0%</button>
+              <button type="button" class="chip" data-rate="22">22% flat</button>
+              <button type="button" class="chip" data-rate="24">24%</button>
+              <button type="button" class="chip" data-rate="32">32%</button>
+            </div>
+            <span class="hint">22% is the IRS optional flat withholding rate for supplemental wages (severance and bonuses) up to $1 million in 2026. Your actual federal + state burden may be higher or lower. State income tax and FICA (Social Security/Medicare) are not included here.</span>
+          </div>
+          <p class="tool-meta">Everything runs in your browser — nothing you enter is sent or stored on a server. References: Fair Labor Standards Act (FLSA) — no federal severance mandate; IRS Publication 15, section 7 (supplemental wages: 22% optional flat rate, 37% over $1,000,000); state labor departments for final paycheck timing and PTO payout (checked December 2026).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">Estimate ready</div>
+            <div class="result-label">Estimated net take-home (after withholding)</div>
+            <div class="result-main" id="res-net">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Years of service</dt><dd id="res-years">—</dd></div>
+              <div><dt>Weeks of pay per year</dt><dd id="res-weeks-per-year">—</dd></div>
+              <div><dt>Weekly gross pay</dt><dd id="res-weekly-gross">—</dd></div>
+              <div><dt>Hourly equivalent <span class="sub-note">weekly ÷ 40</span></dt><dd id="res-hourly">—</dd></div>
+              <div><dt>Daily pay <span class="sub-note">weekly ÷ 5</span></dt><dd id="res-daily">—</dd></div>
+              <div><dt>Estimated severance pay <span class="sub-note">years × weeks × weekly pay</span></dt><dd id="res-severance">—</dd></div>
+              <div><dt>Unused PTO days</dt><dd id="res-pto-days">—</dd></div>
+              <div><dt>PTO payout <span class="sub-note">days × daily pay</span></dt><dd id="res-pto">—</dd></div>
+              <div class="total"><dt>Gross total</dt><dd id="res-gross">—</dd></div>
+              <div><dt>Estimated withholding rate</dt><dd id="res-rate">—</dd></div>
+              <div><dt>Estimated tax withholding</dt><dd id="res-withholding">—</dd></div>
+              <div class="total"><dt>Estimated net total</dt><dd id="res-net-row">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">Under US FLSA, severance pay is NOT federally mandated — it depends on company policy, an employment contract or a collective bargaining agreement. Final paycheck timing varies by state (for example, California requires the final check at termination; many states allow the next regular payday). Severance is generally subject to Social Security and Medicare (FICA) taxes, and state income tax is not included in this estimate. This is an estimate only, not legal, tax or payroll advice.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="unemployment-benefit.html">
+            <span class="quick-icon" aria-hidden="true">📋</span>
+            <span class="quick-text">
+              <span class="quick-name">Severance &amp; Unemployment Benefit Estimator</span>
+              <span class="quick-desc">See what weekly unemployment benefit your state would pay after a layoff, and for how many weeks.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="hourly-to-salary.html">
+            <span class="quick-icon" aria-hidden="true">⏱️</span>
+            <span class="quick-text">
+              <span class="quick-name">Hourly to Annual Salary + Overtime Calculator</span>
+              <span class="quick-desc">Check the weekly gross pay you enter here against your hourly wage and hours per week.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="law-title">
+        <h2 id="law-title">Is severance pay required by law?</h2>
+        <ul>
+          <li><strong>No federal mandate.</strong> Under the Fair Labor Standards Act (FLSA), severance pay is <strong>not federally required</strong>. Whether you get it and how much depends on your company's severance policy, an employment contract, a collective bargaining agreement or a negotiated separation agreement.</li>
+          <li><strong>WARN Act (large layoffs).</strong> Employers with 100+ employees generally must give 60 days' written notice before a mass layoff or plant closing. A WARN violation does not itself require severance, but it can create a claim for back pay and benefits.</li>
+          <li><strong>Final paycheck timing varies by state.</strong> Some states require the final check on the last day (e.g., California), while many allow it by the next regular payday. Final pay may have to include accrued vacation and other earned wages depending on state law.</li>
+          <li><strong>Unused PTO payout</strong> is required on separation in some states (for example California, Colorado and Illinois, with conditions) and is not required by federal law. Check your employee handbook and your state labor department.</li>
+          <li><strong>Severance pay is taxable wages.</strong> It is generally subject to Social Security, Medicare and FUTA taxes, and to federal income tax withholding as supplemental wages.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">How severance pay is calculated</h2>
+        <ol>
+          <li><strong>Estimated severance pay</strong> = years of service × weeks of pay per year × weekly gross pay.</li>
+          <li><strong>Daily pay</strong> = weekly gross pay ÷ 5 (5-day workweek). <strong>Hourly equivalent</strong> = weekly gross pay ÷ 40.</li>
+          <li><strong>PTO payout</strong> = unused PTO days × daily pay (if your employer or state requires payout).</li>
+          <li><strong>Gross total</strong> = estimated severance pay + PTO payout.</li>
+          <li><strong>Estimated tax withholding</strong> = gross total × withholding rate. <strong>Estimated net total</strong> = gross total − withholding.</li>
+        </ol>
+        <p>Many companies use a formula such as <strong>1 or 2 weeks of pay per year of service</strong>, sometimes with a minimum (e.g., 2 weeks) and a cap (e.g., 26 weeks), and some pay a flat number of weeks regardless of tenure. If your policy uses a cap or only a fixed number of weeks, enter the effective "weeks per year" (total weeks ÷ years of service) or adjust years accordingly.</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">Estimated severance by years of service — 2 weeks per year at $1,200/week</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Years of service</th><th class="num">Weeks of pay</th><th class="num">Severance pay</th><th class="num">+ 5 PTO days</th><th class="num">Gross total</th><th class="num">Net at 22%</th></tr></thead>
+            <tbody>
+              <tr><td>1 year</td><td class="num">2</td><td class="num">$2,400</td><td class="num">$1,200</td><td class="num">$3,600</td><td class="num">$2,808</td></tr>
+              <tr><td>3 years</td><td class="num">6</td><td class="num">$7,200</td><td class="num">$1,200</td><td class="num">$8,400</td><td class="num">$6,552</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>5 years</td><td class="num">10</td><td class="num">$12,000</td><td class="num">$1,200</td><td class="num">$13,200</td><td class="num">$10,296</td></tr>
+              <tr><td>10 years</td><td class="num">20</td><td class="num">$24,000</td><td class="num">$1,200</td><td class="num">$25,200</td><td class="num">$19,656</td></tr>
+              <tr><td>20 years</td><td class="num">40</td><td class="num">$48,000</td><td class="num">$1,200</td><td class="num">$49,200</td><td class="num">$38,376</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Assumes a 5-day workweek (daily pay $240) and no state income tax. Your actual net depends on your W-4, state tax and FICA.</p>
+      </section>
+
+      <section class="section" aria-labelledby="withholding-title">
+        <h2 id="withholding-title">How severance is taxed — the 22% supplemental rate</h2>
+        <ul>
+          <li>Severance pay and bonus pay are <strong>supplemental wages</strong>. When paid separately from regular wages, employers may withhold federal income tax at a flat <strong>22%</strong> (up to $1 million per employee per calendar year); the excess over $1 million is withheld at 37% (IRS Publication 15, 2026).</li>
+          <li>Alternatively, an employer may use the <strong>aggregate method</strong> — adding the payment to regular wages and withholding as if it were a single paycheck. That can withhold more or less than 22%. The 22% rate is a withholding rule, not your final tax bracket.</li>
+          <li>This estimate uses the withholding rate you enter. It does not include state income tax, local tax, Social Security (6.2%) or Medicare (1.45%).</li>
+          <li>If your total income for the year is lower, you may get some federal withholding back when you file your tax return; if it is higher, you may owe more.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Does my employer have to pay severance?</summary>
+          <div class="faq-body"><p>Not under federal law. The FLSA does not require severance pay. You may be entitled to it if your employer has a written severance policy, your employment contract or a collective bargaining agreement provides it, or you negotiate it in a separation agreement. Some states have their own notice or layoff rules (for example, the federal WARN Act for large layoffs, and state mini-WARN laws).</p></div>
+        </details>
+        <details class="faq">
+          <summary>When must I get my final paycheck?</summary>
+          <div class="faq-body"><p>It depends on your state. California, for example, requires the final paycheck at the time of termination (within 72 hours if you quit without notice); many other states allow payment by the next regular payday. Check your state labor department or a local legal aid office for your state's rule.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do I get paid for unused vacation (PTO)?</summary>
+          <div class="faq-body"><p>There is no federal requirement. Some states require payout of accrued vacation on separation (California, Colorado, Illinois and others, with conditions), while other states leave it to company policy. If your handbook promises payout, that policy may be enforceable. Enter your unused PTO days above to estimate the payout at your regular daily rate.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is severance taxed at 22%?</summary>
+          <div class="faq-body"><p>Employers may withhold a flat 22% federal rate on supplemental wages (severance and bonuses) paid separately from regular wages, up to $1 million in a calendar year (37% over $1 million). Some employers use the aggregate method instead. The 22% is only withholding — your actual tax is based on your total income when you file. State income tax and FICA (Social Security 6.2% and Medicare 1.45%) are additional.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I collect unemployment if I get severance?</summary>
+          <div class="faq-body"><p>Possibly. In most states severance is not disqualifying by itself, but it may delay benefits or reduce the weekly amount depending on your state's rules and how the payment is allocated. Apply as soon as you are unemployed and report the severance. Use our <a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a> to see what your state might pay.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are my inputs saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and nothing is sent to or stored on a server. Reloading the page resets the inputs to their defaults.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">Retirement · Drawdown</span>
+            <h3>Retirement Drawdown Calculator</h3>
+            <p>Enter your savings, monthly spending, expected return and Social Security to see the age your money runs out.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See what your retirement account could be worth — and how much of it your employer paid in.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for general information only and are not tax, legal or financial advice. Severance pay is not required by federal law; actual pay, final paycheck timing and taxes depend on your employer, state and individual situation — confirm with your employer, your state labor office or a qualified professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+function computeSeveranceUS(years, weeksPerYear, weeklyGross, ptoDays, taxRatePct) {
+  var valid = isFinite(years) && years >= 0 && isFinite(weeksPerYear) && weeksPerYear >= 0 &&
+    isFinite(weeklyGross) && weeklyGross >= 0 && isFinite(ptoDays) && ptoDays >= 0 &&
+    isFinite(taxRatePct) && taxRatePct >= 0 && taxRatePct <= 100;
+  if (!valid) return { valid: false };
+  function cents(v) { return Math.round(v * 100) / 100; }
+  var hourly = weeklyGross / 40;
+  var daily = weeklyGross / 5;
+  var severance = cents(years * weeksPerYear * weeklyGross);
+  var pto = cents(ptoDays * daily);
+  var gross = cents(severance + pto);
+  var withholding = cents(gross * taxRatePct / 100);
+  var net = cents(gross - withholding);
+  var weeksOfPay = cents(years * weeksPerYear);
+  return {
+    valid: true, years: years, weeksPerYear: weeksPerYear, weeklyGross: weeklyGross,
+    hourly: hourly, daily: daily, severance: severance, ptoDays: ptoDays, pto: pto,
+    gross: gross, taxRatePct: taxRatePct, withholding: withholding, net: net,
+    weeksOfPay: weeksOfPay,
+    effectiveRate: gross > 0 ? withholding / gross * 100 : 0
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var nf = new Intl.NumberFormat('en-US');
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function money(v) { return usd.format(v); }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function fmtNum(v) {
+    var r = Math.round(v * 100) / 100;
+    return nf.format(r);
+  }
+
+  function calc() {
+    var years = numVal('years');
+    var weeks = numVal('weeks-per-year');
+    var weekly = numVal('weekly-gross');
+    var ptoDays = numVal('pto-days');
+    var rate = numVal('tax-rate');
+    var r = computeSeveranceUS(years, weeks, weekly, ptoDays, rate);
+
+    var ids = ['res-net', 'res-sub', 'res-years', 'res-weeks-per-year', 'res-weekly-gross',
+      'res-hourly', 'res-daily', 'res-severance', 'res-pto-days', 'res-pto', 'res-gross',
+      'res-rate', 'res-withholding', 'res-net-row'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = 'Check inputs';
+      setCallout('warn', 'Enter years of service (0 or more), weeks of pay per year (0 or more), weekly gross pay (0 or more), unused PTO days (0 or more) and a withholding rate between 0% and 100%.');
+      return;
+    }
+
+    setText('res-net', money(r.net));
+    setText('res-net-row', money(r.net));
+    setText('res-sub', 'Gross ' + money(r.gross) + ' − withholding ' + money(r.withholding) + ' = ' + money(r.net));
+    setText('res-years', fmtNum(r.years) + (r.years === 1 ? ' year' : ' years'));
+    setText('res-weeks-per-year', fmtNum(r.weeksPerYear) + (r.weeksPerYear === 1 ? ' week' : ' weeks') + ' (' + fmtNum(r.weeksOfPay) + ' weeks total)');
+    setText('res-weekly-gross', money(r.weeklyGross));
+    setText('res-hourly', money(r.hourly) + ' / hr');
+    setText('res-daily', money(r.daily) + ' / day');
+    setText('res-severance', money(r.severance));
+    setText('res-pto-days', fmtNum(r.ptoDays) + (r.ptoDays === 1 ? ' day' : ' days'));
+    setText('res-pto', money(r.pto));
+    setText('res-gross', money(r.gross));
+    setText('res-rate', fmtNum(r.taxRatePct) + '%');
+    setText('res-withholding', money(r.withholding));
+
+    var badge = $('res-badge');
+    var html, cls;
+    if (r.gross <= 0) {
+      badge.className = 'badge warn';
+      badge.textContent = 'No payout entered';
+      cls = 'warn';
+      html = 'Severance pay and PTO payout are both $0 at these inputs. Enter your years of service, weeks of pay per year and weekly gross pay — or check your employee handbook to see whether severance applies. <strong>Under the US FLSA, severance pay is not federally mandated.</strong>';
+    } else if (r.severance <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'PTO payout only';
+      cls = 'warn';
+      html = 'No severance pay at these inputs (years × weeks per year = 0 weeks); the amount shown is the unused PTO payout. <strong>Under the US FLSA, severance pay is not federally mandated</strong> — it depends on your company policy or contract. Final paycheck timing varies by state.';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = 'Estimate ready';
+      cls = 'good';
+      html = r.years + ' year' + (r.years === 1 ? '' : 's') + ' × ' + fmtNum(r.weeksPerYear) + ' week' + (r.weeksPerYear === 1 ? '' : 's') + ' per year × ' + money(r.weeklyGross) + ' = estimated severance pay <strong>' + money(r.severance) + '</strong>. Add ' + fmtNum(r.ptoDays) + ' unused PTO day' + (r.ptoDays === 1 ? '' : 's') + ' (' + money(r.pto) + ') for a gross total of <strong>' + money(r.gross) + '</strong>. At a ' + fmtNum(r.taxRatePct) + '% withholding rate, about ' + money(r.withholding) + ' is withheld, leaving an estimated net of <strong>' + money(r.net) + '</strong>. This does not include state income tax or FICA (Social Security 6.2% + Medicare 1.45%).';
+    }
+    if (r.years < 1 && r.years > 0) {
+      html += ' Many company severance plans require at least 1 year of service — check your policy.';
+    }
+    if (r.taxRatePct === 22) {
+      html += ' 22% is the IRS optional flat withholding rate for supplemental wages up to $1 million in 2026; it is withholding, not your final tax rate.';
+    }
+    setCallout(cls, html);
+  }
+
+  ['years', 'weeks-per-year', 'weekly-gross', 'pto-days', 'tax-rate'].forEach(function (id) {
+    $(id).addEventListener('input', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-years]'), function (btn) {
+    btn.addEventListener('click', function () { $('years').value = btn.getAttribute('data-years'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-weeks]'), function (btn) {
+    btn.addEventListener('click', function () { $('weeks-per-year').value = btn.getAttribute('data-weeks'); calc(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-rate]'), function (btn) {
+    btn.addEventListener('click', function () { $('tax-rate').value = btn.getAttribute('data-rate'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
