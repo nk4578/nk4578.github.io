@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>US Gift Tax Calculator (2026) | LifeToolHub</title>
+  <meta name="description" content="Enter a gift amount for 2026 to see how much is covered by the $19,000 annual exclusion per recipient (doubled to $38,000 with gift splitting), how much counts against the $15,000,000 lifetime exemption, whether Form 709 is required (due April 15) and any federal gift tax at the 40% top rate. Notes on 2027 amounts ($20,000 and $15,480,000).">
+  <link rel="canonical" href="https://nk4578.github.io/en/gift-tax.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/gift-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="US Gift Tax Calculator (2026) | LifeToolHub">
+  <meta property="og:description" content="See the $19,000 annual exclusion, lifetime exemption used, Form 709 filing requirement and estimated gift tax for a 2026 gift.">
+  <meta property="og:url" content="https://nk4578.github.io/en/gift-tax.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "US Gift Tax Calculator (2026)",
+  "url": "https://nk4578.github.io/en/gift-tax.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate federal gift tax for a 2026 gift using the $19,000 annual exclusion, gift splitting, the $15,000,000 lifetime exemption and the 40% top rate, with Form 709 filing guidance.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money &amp; Retirement</a> › US Gift Tax Calculator</nav>
+      <div class="page-head">
+        <h1>US Gift Tax Calculator (2026)</h1>
+        <p>Enter the <strong>value of a gift to one person</strong> for 2026 to see how much is covered by the <strong>$19,000 annual exclusion</strong> per recipient (IRS Rev. Proc. 2025-32), how much counts against the <strong>$15,000,000 lifetime exemption</strong>, whether you must file <strong>Form 709</strong> (due April 15 of the following year) and any federal gift tax at the <strong>40% top rate</strong>. Check <strong>gift splitting</strong> if you and your spouse elect to split the gift — the annual exclusion and lifetime exemption are doubled. Most gifts above the annual exclusion still owe <strong>$0</strong> in tax because they simply use part of the lifetime exemption.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your gift details</h2>
+          <div class="field">
+            <label for="gift-amount">Gift value to one recipient (2026)</label>
+            <div class="input-affix"><input type="number" id="gift-amount" value="50000" min="0" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <div class="chips" role="group" aria-label="Quick gift amounts">
+              <button type="button" class="chip" data-gift="19000">$19,000</button>
+              <button type="button" class="chip" data-gift="38000">$38,000</button>
+              <button type="button" class="chip" data-gift="50000">$50,000</button>
+              <button type="button" class="chip" data-gift="100000">$100,000</button>
+              <button type="button" class="chip" data-gift="1000000">$1,000,000</button>
+            </div>
+            <span class="hint">The fair market value of what you give this person during the calendar year. The annual exclusion is <strong>per recipient, per year</strong>; use the total of all gifts to the same person this year.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="split-label">Gift splitting with your spouse (Form 709 consent)</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="split-label">
+              <input type="radio" name="split" id="split-no" value="0" checked><label for="split-no">No — I am the only donor</label>
+              <input type="radio" name="split" id="split-yes" value="1"><label for="split-yes">Yes — married couple splits the gift</label>
+            </div>
+            <span class="hint">If spouses consent to split a gift to a third party, each is treated as giving half. That doubles the annual exclusion to <strong>$38,000</strong> per recipient and lets both use their <strong>$15,000,000</strong> lifetime exemption ($30,000,000 combined). Both spouses must file Form 709, and you cannot split a gift to your spouse.</span>
+          </div>
+          <div class="field">
+            <label for="lifetime-used">Lifetime exemption already used (optional, per person)</label>
+            <div class="input-affix"><input type="number" id="lifetime-used" value="0" min="0" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Total taxable gifts (above the annual exclusions) you reported on earlier Forms 709. That amount reduces your lifetime exemption dollar for dollar. When splitting, enter the amount used by one spouse and it is doubled along with the exemption. If you have never filed a taxable gift, enter 0.</span>
+          </div>
+          <p class="tool-meta">Everything runs in your browser — nothing you enter is sent or stored on a server. References: IRS Rev. Proc. 2025-32 (2026 annual exclusion $19,000; basic exclusion amount $15,000,000), IRS Rev. Proc. 2026-35 / IR-2026-133 (2027: $20,000 and $15,480,000), 2026 Instructions for Form 709, IRC §2503(b), §2513 (gift splitting), §2523 (marital deduction), §2505 (unified credit), §2001(c) (40% top rate) (checked December 2026).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">No federal gift tax</div>
+            <div class="result-label" id="res-main-label">Estimated federal gift tax (2026)</div>
+            <div class="result-main" id="res-tax">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Gift value</dt><dd id="res-gift">—</dd></div>
+              <div><dt>Annual exclusion <span class="sub-note" id="res-annual-note">$19,000 per recipient</span></dt><dd id="res-annual">—</dd></div>
+              <div><dt>Covered by annual exclusion</dt><dd id="res-covered">—</dd></div>
+              <div><dt>Gift above the annual exclusion <span class="sub-note">reported on Form 709</span></dt><dd id="res-excess">—</dd></div>
+              <div><dt>Lifetime exemption <span class="sub-note" id="res-exemption-note">$15,000,000 per donor</span></dt><dd id="res-exemption">—</dd></div>
+              <div><dt>Already used</dt><dd id="res-used">—</dd></div>
+              <div><dt>Remaining lifetime exemption</dt><dd id="res-remaining">—</dd></div>
+              <div><dt>Lifetime exemption used by this gift</dt><dd id="res-exemption-used">—</dd></div>
+              <div><dt>Taxable gift above lifetime exemption</dt><dd id="res-taxable">—</dd></div>
+              <div><dt>Estimated federal gift tax <span class="sub-note">40% top rate</span></dt><dd id="res-tax-row">—</dd></div>
+              <div><dt>Form 709 required?</dt><dd id="res-709">—</dd></div>
+              <div><dt>Filing deadline <span class="sub-note">for 2026 gifts</span></dt><dd id="res-due">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">General estimate only, not tax or legal advice. This calculator applies the 2026 federal annual exclusion and lifetime exemption to gifts to one U.S. citizen/resident recipient. It does not cover gifts to a non-citizen spouse (separate $194,000 annual exclusion for 2026), gifts to nonresident recipients, gifts of future interests in trust (no annual exclusion), the unlimited marital deduction and charitable deduction, GST tax, state gift tax (Connecticut is the only state with one), or prior-year gifts to other recipients. Confirm anything important with the IRS instructions for Form 709 or a qualified tax professional.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See how long your savings last if you give part of them away now.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="401k-ira-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🏦</span>
+            <span class="quick-text">
+              <span class="quick-name">401(k) &amp; Employer Match Calculator</span>
+              <span class="quick-desc">Check what your retirement accounts could be worth — and what stays in your estate.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="rules-title">
+        <h2 id="rules-title">How federal gift tax works in 2026</h2>
+        <ul>
+          <li><strong>Annual exclusion — $19,000 per recipient (2026).</strong> You can give up to $19,000 to each person during the calendar year without using any lifetime exemption or filing Form 709. Unused exclusion does not carry over to next year. For 2027 the amount rises to <strong>$20,000</strong> per recipient (Rev. Proc. 2026-35).</li>
+          <li><strong>Gift splitting doubles it.</strong> If you and your spouse are married at year-end and consent to split gifts to a third party, each spouse is treated as giving half — so the annual exclusion becomes <strong>$38,000</strong> per recipient in 2026 and the lifetime exemption is effectively <strong>$30,000,000</strong> for the couple. Both spouses file Form 709 and attach the consent (IRC §2513).</li>
+          <li><strong>Lifetime exemption — $15,000,000 per person (2026).</strong> Gifts above the annual exclusion are "taxable gifts" that are reported and applied against your basic exclusion amount (IRC §2010(c)(3), amended by the 2025 law, P.L. 119-21). For 2027 it is <strong>$15,480,000</strong> (Rev. Proc. 2026-35). Most families never pay gift tax; the excess simply reduces the exemption left for future gifts and the estate.</li>
+          <li><strong>Top rate — 40%.</strong> Federal gift tax uses the unified rate schedule (same as estate tax). The top marginal rate of 40% applies to cumulative taxable gifts above $1 million, and it is the marginal rate once the $15,000,000 exemption is used up.</li>
+          <li><strong>Form 709 is due April 15 of the following year.</strong> For gifts made in 2026, Form 709 is due <strong>April 15, 2027</strong> (you can request an extension to October 15 using Form 4868 or Form 8892). You must generally file if you gave any one person more than $19,000 in 2026 (or more than $38,000 for a split gift), even if no tax is due.</li>
+          <li><strong>No tax on gifts to your spouse or to charity.</strong> Gifts to a U.S.-citizen spouse qualify for the unlimited marital deduction; gifts to qualified charities qualify for the charitable deduction. Gifts to a non-citizen spouse get a larger annual exclusion ($194,000 for 2026, $201,000 for 2027).</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">2026 and 2027 gift tax numbers at a glance</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Item</th><th class="num">2026</th><th class="num">2027</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Annual exclusion per recipient</td><td class="num">$19,000</td><td class="num">$20,000</td></tr>
+              <tr><td>Annual exclusion, split gift (2 spouses)</td><td class="num">$38,000</td><td class="num">$40,000</td></tr>
+              <tr><td>Annual exclusion, non-citizen spouse</td><td class="num">$194,000</td><td class="num">$201,000</td></tr>
+              <tr><td>Basic exclusion amount (lifetime gift &amp; estate)</td><td class="num">$15,000,000</td><td class="num">$15,480,000</td></tr>
+              <tr><td>Top federal gift tax rate</td><td class="num">40%</td><td class="num">40%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>2026 figures: IRS Rev. Proc. 2025-32. 2027 figures: IRS Rev. Proc. 2026-35 and news release IR-2026-133 (Nov. 5, 2026). The basic exclusion amount and annual exclusion are adjusted for inflation each year.</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">Worked examples (2026, one recipient)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Gift</th><th class="num">Annual exclusion</th><th class="num">Above exclusion</th><th class="num">Gift tax</th><th class="num">Form 709</th></tr></thead>
+            <tbody>
+              <tr><td>$19,000 from one donor</td><td class="num">$19,000</td><td class="num">$0</td><td class="num">$0</td><td class="num">Not required</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>$38,000 split with spouse</td><td class="num">$38,000</td><td class="num">$0</td><td class="num">$0</td><td class="num">Not required</td></tr>
+              <tr><td>$50,000 from one donor</td><td class="num">$19,000</td><td class="num">$31,000</td><td class="num">$0</td><td class="num">Required (uses lifetime exemption)</td></tr>
+              <tr><td>$100,000 split with spouse</td><td class="num">$38,000</td><td class="num">$62,000</td><td class="num">$0</td><td class="num">Required (both spouses)</td></tr>
+              <tr><td>$15,020,000 from one donor <span class="sub-note">with $0 used before</span></td><td class="num">$19,000</td><td class="num">$15,001,000</td><td class="num">$400</td><td class="num">Required</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The last row shows how the lifetime exemption works: $15,001,000 above the annual exclusion uses all $15,000,000 of exemption and leaves $1,000 taxable, taxed at the 40% marginal rate ($400).</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How this calculator works</h2>
+        <ul>
+          <li><strong>Annual exclusion</strong> = $19,000 × 2 if gift splitting is elected, otherwise $19,000.</li>
+          <li><strong>Covered by annual exclusion</strong> = min(gift value, annual exclusion).</li>
+          <li><strong>Gift above the annual exclusion</strong> = gift value − covered amount. This is the taxable gift reported on Form 709.</li>
+          <li><strong>Lifetime exemption</strong> = $15,000,000 × 2 if splitting, otherwise $15,000,000; <strong>remaining</strong> = max(0, exemption − already used × (2 if splitting)).</li>
+          <li><strong>Taxable gift above lifetime exemption</strong> = max(0, gift above the annual exclusion − remaining lifetime exemption).</li>
+          <li><strong>Estimated federal gift tax</strong> = taxable gift × 40%. With the unified credit for a $15,000,000 exclusion, the tax on cumulative gifts equals 40% of the excess over $15,000,000, so the top marginal rate applies.</li>
+          <li><strong>Form 709</strong> is required whenever the gift exceeds the annual exclusion. Deadline: April 15 of the following year.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Do I owe gift tax on a $50,000 gift?</summary>
+          <div class="faq-body"><p>Not federal tax, in most cases. In 2026 the first $19,000 is covered by the annual exclusion; the remaining $31,000 is a taxable gift that uses part of your $15,000,000 lifetime exemption and must be reported on Form 709 (due April 15, 2027). Your gift tax is $0. You only owe federal gift tax once cumulative taxable gifts exceed your lifetime exemption.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is gift splitting and how much does it save?</summary>
+          <div class="faq-body"><p>If you and your spouse consent, gifts to a third party can be treated as made half by each of you. For 2026 that raises the annual exclusion to $38,000 per recipient and makes both spouses' $15,000,000 exemptions available ($30,000,000 combined). Both spouses must file Form 709 for the year, and a gift to your spouse cannot be split. Spouses must be married at the end of the calendar year.</p></div>
+        </details>
+        <details class="faq">
+          <summary>When is Form 709 due, and what happens if I miss it?</summary>
+          <div class="faq-body"><p>Form 709 for gifts made in 2026 is due April 15, 2027. An extension to October 15, 2027 can be requested using Form 4868 or Form 8892. Filing late can lead to penalties, and not filing can prevent the statute of limitations from running on the gift. Filing the form does not itself create a tax if your lifetime exemption covers the gift.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does the annual exclusion go up in 2027?</summary>
+          <div class="faq-body"><p>Yes. The IRS announced on November 5, 2026 (Rev. Proc. 2026-35) that for calendar year 2027 the annual exclusion rises to <strong>$20,000</strong> per recipient and the basic exclusion amount rises to <strong>$15,480,000</strong>. A gift completed in December 2026 uses the 2026 amounts; a gift completed in January 2027 uses the 2027 amounts.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are there gifts that do not count at all?</summary>
+          <div class="faq-body"><p>Gifts to a U.S.-citizen spouse qualify for the unlimited marital deduction. Gifts to qualified charities qualify for the charitable deduction. Direct payments of tuition to a school or medical expenses to a provider (under IRC §2503(e)) are not taxable gifts either. Gifts of future interests, such as many trust gifts where the beneficiary cannot use the property yet, do not qualify for the annual exclusion.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is there a state gift tax?</summary>
+          <div class="faq-body"><p>Connecticut is the only state that imposes its own gift tax. Other states do not tax gifts, although other state rules may apply at death. This calculator covers federal gift tax only.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are my inputs saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and nothing is sent to or stored on a server. Reloading the page resets the inputs to their defaults.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">Retirement · Drawdown</span>
+            <h3>Retirement Drawdown Calculator</h3>
+            <p>Enter your savings, monthly spending, expected return and Social Security to see the age your money runs out.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See what your retirement account could be worth — and how much of it your employer paid in.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for general information only and are not tax, legal or financial advice. Federal gift tax rules and inflation-adjusted amounts change by year, and your situation may involve deductions or elections this calculator does not cover — confirm with the IRS Form 709 instructions or a qualified tax professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var GIFT_TAX_US = {
+  year: 2026,
+  annualExclusion: 19000,
+  lifetimeExemption: 15000000,
+  topRate: 0.40
+};
+function computeGiftTaxUS(giftValue, split, lifetimeUsed) {
+  var valid = isFinite(giftValue) && giftValue >= 0 && isFinite(lifetimeUsed) && lifetimeUsed >= 0;
+  if (!valid) return { valid: false };
+  function dollars(v) { return Math.round(v * 100) / 100; }
+  var factor = split ? 2 : 1;
+  var annual = GIFT_TAX_US.annualExclusion * factor;
+  var covered = Math.min(giftValue, annual);
+  var excess = dollars(giftValue - covered);
+  var exemption = GIFT_TAX_US.lifetimeExemption * factor;
+  var usedCombined = lifetimeUsed * factor;
+  var remaining = Math.max(0, exemption - usedCombined);
+  var exemptionUsed = Math.min(excess, remaining);
+  var taxable = dollars(excess - exemptionUsed);
+  var tax = Math.round(taxable * GIFT_TAX_US.topRate * 100) / 100;
+  var remainingAfter = dollars(remaining - exemptionUsed);
+  return {
+    valid: true,
+    giftValue: giftValue,
+    split: !!split,
+    factor: factor,
+    annual: annual,
+    covered: covered,
+    excess: excess,
+    exemption: exemption,
+    usedCombined: usedCombined,
+    remaining: remaining,
+    exemptionUsed: exemptionUsed,
+    taxable: taxable,
+    tax: tax,
+    remainingAfter: remainingAfter,
+    filingRequired: excess > 0,
+    dueDate: 'April 15, 2027'
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 2 });
+  var usd2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function money(v) { return (Math.round(v * 100) % 100 === 0) ? usd.format(v) : usd2.format(v); }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function splitChecked() {
+    var el = document.querySelector('input[name="split"]:checked');
+    return !!el && el.value === '1';
+  }
+
+  function calc() {
+    var split = splitChecked();
+    var r = computeGiftTaxUS(numVal('gift-amount'), split, numVal('lifetime-used'));
+
+    var ids = ['res-tax', 'res-sub', 'res-gift', 'res-annual', 'res-covered', 'res-excess', 'res-exemption',
+      'res-used', 'res-remaining', 'res-exemption-used', 'res-taxable', 'res-tax-row', 'res-709', 'res-due'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = 'Check inputs';
+      setCallout('warn', 'Enter a gift value of $0 or more and a lifetime exemption already used of $0 or more.');
+      return;
+    }
+
+    setText('res-gift', money(r.giftValue));
+    setText('res-annual', money(r.annual) + (r.split ? ' ($19,000 × 2)' : ' per recipient'));
+    setText('res-annual-note', r.split ? '$19,000 per spouse, split gift' : '$19,000 per recipient (2026)');
+    setText('res-covered', money(r.covered));
+    setText('res-excess', money(r.excess));
+    setText('res-exemption', money(r.exemption));
+    setText('res-exemption-note', r.split ? '$15,000,000 × 2 (both spouses)' : '$15,000,000 per donor (2026)');
+    setText('res-used', money(r.usedCombined));
+    setText('res-remaining', money(r.remaining));
+    setText('res-exemption-used', money(r.exemptionUsed));
+    setText('res-taxable', money(r.taxable));
+    setText('res-tax', money(r.tax));
+    setText('res-tax-row', money(r.tax));
+    setText('res-709', r.filingRequired ? 'Yes — file Form 709' : 'Not required');
+    setText('res-due', r.filingRequired ? r.dueDate : '—');
+
+    var badge = $('res-badge');
+    var html, cls;
+    if (r.giftValue <= r.annual) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No Form 709 needed';
+      cls = 'good';
+      setText('res-sub', 'Gift ' + money(r.giftValue) + ' is within the ' + money(r.annual) + ' annual exclusion' + (r.split ? ' for a split gift' : '') + ' — taxable gift $0, gift tax $0.');
+      html = 'Your gift of <strong>' + money(r.giftValue) + '</strong> is fully covered by the 2026 annual exclusion of <strong>' + money(r.annual) + '</strong>' + (r.split ? ' for a gift split between spouses' : ' per recipient') + '. No taxable gift, no Form 709 and <strong>$0</strong> federal gift tax. The exclusion is per recipient per year and does not carry over.';
+      if (r.split && r.giftValue > GIFT_TAX_US.annualExclusion) {
+        html += ' Without splitting, only $19,000 would be excluded and ' + money(r.giftValue - GIFT_TAX_US.annualExclusion) + ' would be reported on Form 709 (still $0 tax if lifetime exemption covers it).';
+      }
+    } else if (r.taxable <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'Form 709 required — $0 tax';
+      cls = 'good';
+      setText('res-sub', 'Gift ' + money(r.giftValue) + ' − annual exclusion ' + money(r.annual) + ' = ' + money(r.excess) + ' taxable gift → covered by lifetime exemption → gift tax $0.');
+      html = 'The first <strong>' + money(r.annual) + '</strong> is covered by the 2026 annual exclusion. The remaining <strong>' + money(r.excess) + '</strong> is a taxable gift that uses part of your lifetime exemption (' + money(r.exemption) + (r.split ? ' for both spouses' : ' per donor') + '). You must file <strong>Form 709 by April 15, 2027</strong>, but the estimated federal gift tax is <strong>$0</strong>. After this gift, ' + money(r.remainingAfter) + ' of lifetime exemption remains.';
+      if (r.split) html += ' Both spouses must file Form 709 and consent to split the gift (it cannot be a gift to your spouse).';
+      if (r.giftValue > 19000 && !r.split) html += ' A single donor can give $19,000 to this recipient in 2026 without filing; the exclusion rises to $20,000 in 2027.';
+    } else {
+      badge.className = 'badge warn';
+      badge.textContent = 'Estimated gift tax due';
+      cls = 'warn';
+      setText('res-sub', 'Gift ' + money(r.giftValue) + ' − annual exclusion ' + money(r.annual) + ' = ' + money(r.excess) + ' − lifetime exemption ' + money(r.remaining) + ' = taxable ' + money(r.taxable) + ' × 40% = ' + money(r.tax) + '.');
+      html = 'After the ' + money(r.annual) + ' annual exclusion, <strong>' + money(r.excess) + '</strong> counts as a taxable gift. ' + money(r.exemptionUsed) + ' is covered by your remaining lifetime exemption, leaving <strong>' + money(r.taxable) + '</strong> taxable. At the 40% top marginal rate, the estimated federal gift tax is <strong>' + money(r.tax) + '</strong>. File Form 709 by <strong>April 15, 2027</strong>. The tax is due with the return unless you request an extension.';
+      if (r.usedCombined > 0) html += ' This assumes ' + money(r.usedCombined) + ' of lifetime exemption was already used by earlier taxable gifts.';
+    }
+    setCallout(cls, html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="split"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['gift-amount', 'lifetime-used'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-gift]'), function (btn) {
+    btn.addEventListener('click', function () { $('gift-amount').value = btn.getAttribute('data-gift'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>

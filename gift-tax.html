@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>증여세 계산기 (2026) | 생활툴허브</title>
+  <meta name="description" content="증여자 관계(배우자 6억·직계존속 성인 5천만·미성년 2천만·직계비속 5천만·기타친족 1천만)와 이번 증여액, 10년 내 사용한 공제액, 혼인·출산 추가공제 1억을 넣으면 과세표준(50만 원 미만 비과세)과 누진세율 10~50%, 기한 내 신고세액공제 3%를 반영한 최종 납부예상액과 신고기한(증여일이 속한 달 말일부터 3개월)을 계산합니다.">
+  <link rel="canonical" href="https://nk4578.github.io/gift-tax.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/gift-tax.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/gift-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="증여세 계산기 (2026) | 생활툴허브">
+  <meta property="og:description" content="증여자 관계별 공제한도와 혼인·출산 추가공제 1억을 반영해 증여세 과세표준·산출세액·신고세액공제 3%·최종 납부예상액과 신고기한을 계산하세요.">
+  <meta property="og:url" content="https://nk4578.github.io/gift-tax.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "증여세 계산기 (2026)",
+  "url": "https://nk4578.github.io/gift-tax.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "증여자 관계별 증여재산 공제(배우자 6억, 직계존속·직계비속 5천만, 미성년 2천만, 기타친족 1천만), 혼인·출산 추가공제 1억, 10년 내 사용 공제액을 반영해 증여세 과세표준·산출세액·신고세액공제 3%·납부예상액과 신고기한을 계산합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#tax-finance">세금·금융</a> › 증여세 계산기</nav>
+      <div class="page-head">
+        <h1>증여세 계산기 (2026)</h1>
+        <p><strong>누구에게서 얼마를 받았는지</strong> 고르고 <strong>이번 증여액</strong>을 넣으면, 증여재산 공제(배우자 6억·직계존속 성인 5천만·미성년 2천만·직계비속 5천만·기타친족 1천만)와 <strong>혼인·출산 추가공제 1억</strong>, 10년 내 이미 사용한 공제액을 반영해 <strong>과세표준</strong>(50만 원 미만은 비과세)과 <strong>누진세율 10~50%</strong>에 따른 <strong>산출세액</strong>, 기한 내 신고 시 <strong>신고세액공제 3%</strong>를 뺀 <strong>최종 납부예상액</strong>을 보여 드립니다. 증여일을 넣으면 <strong>신고기한(증여일이 속한 달 말일부터 3개월)</strong>도 자동으로 계산합니다.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">증여 조건 입력</h2>
+          <div class="field">
+            <span class="label" id="relation-label">누구에게서 증여받았나요? (증여자 관계)</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="relation-label">
+              <input type="radio" name="relation" id="rel-spouse" value="spouse"><label for="rel-spouse">배우자 (6억)</label>
+              <input type="radio" name="relation" id="rel-parent-adult" value="parent-adult" checked><label for="rel-parent-adult">직계존속 · 성인 (5천만)</label>
+              <input type="radio" name="relation" id="rel-parent-minor" value="parent-minor"><label for="rel-parent-minor">직계존속 · 미성년 (2천만)</label>
+              <input type="radio" name="relation" id="rel-child" value="child"><label for="rel-child">직계비속 (5천만)</label>
+              <input type="radio" name="relation" id="rel-other" value="other"><label for="rel-other">기타친족 (1천만)</label>
+            </div>
+            <span class="hint">직계존속은 부모·조부모, 직계비속은 자녀·손자녀입니다. 기타친족은 4촌 이내 혈족·3촌 이내 인척입니다. 공제한도는 <strong>같은 증여자로부터 받은 증여를 10년 동안 합산</strong>합니다.</span>
+          </div>
+          <div class="field">
+            <span class="label" id="marriage-label">혼인·출산 추가공제 1억 원 (직계존속에게서만)</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="marriage-label">
+              <input type="radio" name="marriage" id="marriage-no" value="0" checked><label for="marriage-no">해당 없음</label>
+              <input type="radio" name="marriage" id="marriage-yes" value="1"><label for="marriage-yes">혼인일·자녀 출생일 전후 2년 내 증여</label>
+            </div>
+            <span class="hint">직계존속으로부터 혼인신고일 전후 2년 이내 또는 자녀의 출생·입양일부터 2년 이내에 증여받으면 <strong>1억 원</strong>을 공제한도와 별도로 더 공제합니다(상속세및증여세법 제53조의2). 혼인과 출산, 여러 직계존속을 합쳐 <strong>평생 1억 원</strong>까지입니다.</span>
+          </div>
+          <div class="field">
+            <label for="gift-amount">이번 증여액</label>
+            <div class="input-affix"><input type="number" id="gift-amount" value="100000000" min="0" step="1000000" inputmode="numeric"><span class="affix">원</span></div>
+            <div class="chips" role="group" aria-label="증여액 빠른 선택">
+              <button type="button" class="chip" data-gift="50000000">5천만</button>
+              <button type="button" class="chip" data-gift="100000000">1억</button>
+              <button type="button" class="chip" data-gift="200000000">2억</button>
+              <button type="button" class="chip" data-gift="300000000">3억</button>
+              <button type="button" class="chip" data-gift="500000000">5억</button>
+            </div>
+            <span class="hint">이번에 증여받는 재산의 시가(부동산은 시가·보충적 평가액, 현금은 금액)입니다. 시가를 알 수 없으면 기준시가로 평가합니다.</span>
+          </div>
+          <div class="field">
+            <label for="used-deduction">10년 내 이미 사용한 공제액 (선택)</label>
+            <div class="input-affix"><input type="number" id="used-deduction" value="0" min="0" step="1000000" inputmode="numeric"><span class="affix">원</span></div>
+            <span class="hint">최근 10년 안에 <strong>같은 증여자</strong>에게서 받은 증여로 이미 공제받은 금액입니다. 공제한도에서 이 금액을 먼저 빼고 남은 한도만 이번 증여에 적용합니다. 첫 증여라면 0을 넣으세요. (혼인·출산 공제로 받은 금액은 이 10년 합산에서 빠집니다.)</span>
+          </div>
+          <div class="field">
+            <label for="gift-date">증여일 (선택)</label>
+            <input type="date" id="gift-date" value="2026-12-25" style="width:100%;min-height:48px;padding:12px 13px;border:1.5px solid #cfd6e4;border-radius:10px;font:inherit;background:#fff;color:inherit;box-sizing:border-box">
+            <span class="hint" id="due-note">증여일이 속한 달의 말일부터 3개월 이내에 신고·납부해야 합니다(제68조·제70조).</span>
+          </div>
+          <p class="tool-meta">모든 계산은 브라우저 안에서만 처리되며 입력값은 서버로 저장되지 않습니다. 기준: 상속세및증여세법 제53조(증여재산 공제)·제53조의2(혼인·출산 증여재산 공제)·제55조(과세표준 및 과세최저한 50만 원)·제56조·제26조(세율)·제68조(신고기한)·제69조(신고세액공제 3%) (2026년 12월 확인).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">과세 대상</div>
+            <div class="result-label" id="res-main-label">최종 납부예상액 (기한 내 신고 시 신고세액공제 3% 반영)</div>
+            <div class="result-main" id="res-final">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>이번 증여액</dt><dd id="res-gift">—</dd></div>
+              <div><dt>관계별 공제한도 <span class="sub-note" id="res-limit-note">10년 합산</span></dt><dd id="res-limit">—</dd></div>
+              <div><dt>10년 내 이미 사용한 공제액</dt><dd id="res-used">—</dd></div>
+              <div><dt>남은 기본 공제한도</dt><dd id="res-remaining">—</dd></div>
+              <div><dt>혼인·출산 추가공제 <span class="sub-note">평생 1억 한도</span></dt><dd id="res-marriage">—</dd></div>
+              <div><dt>이번 증여에 적용된 공제액</dt><dd id="res-deduction">—</dd></div>
+              <div><dt>과세표준 <span class="sub-note">증여액 − 공제액</span></dt><dd id="res-taxbase">—</dd></div>
+              <div><dt>적용 세율</dt><dd id="res-rate">—</dd></div>
+              <div><dt>산출세액</dt><dd id="res-calc-tax">—</dd></div>
+              <div><dt>신고세액공제 (3%) <span class="sub-note">기한 내 신고 시</span></dt><dd id="res-credit">—</dd></div>
+              <div class="total"><dt>최종 납부예상액</dt><dd id="res-final-row">—</dd></div>
+              <div><dt>신고기한 <span class="sub-note">증여일이 속한 달 말일 + 3개월</span></dt><dd id="res-due">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">참고용 추정치입니다. 실제 증여세는 그 밖의 공제·감정평가 수수료, 10년 내 같은 증여자에게서 받은 증여의 합산(1천만 원 이상)과 납부세액공제, 비거주자 여부, 창업자금·가업승계 특례, 연부연납 등에 따라 달라질 수 있습니다. 신고기한을 넘기면 신고세액공제 3%를 받지 못하고 무신고·납부지연 가산세가 붙습니다. 국세청(126) 또는 세무사에게 확인해 주세요.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="salary.html">
+            <span class="quick-icon" aria-hidden="true">💵</span>
+            <span class="quick-text">
+              <span class="quick-name">2027년 연봉·월급 실수령액 계산기</span>
+              <span class="quick-desc">증여할 돈을 마련할 때 세전 연봉에서 세금·4대보험료를 뺀 월 실수령액을 확인해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">노후자금 소진 나이 계산기</span>
+              <span class="quick-desc">노후자금을 자녀에게 미리 증여하면 남는 자금이 몇 살에 바닥나는지 비교해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="deduction-title">
+        <h2 id="deduction-title">증여재산 공제 — 관계별 한도와 10년 합산</h2>
+        <p>증여세는 증여받은 재산에서 <strong>관계별 증여재산 공제</strong>를 뺀 금액(과세표준)에 세율을 매깁니다(상속세및증여세법 제53조·제55조). 공제는 <strong>같은 증여자로부터 받은 증여를 10년 동안 합산</strong>하므로, 이미 한도를 쓴 만큼 이번 공제한도가 줄어듭니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>증여자 (수증자 기준)</th><th class="num">공제한도</th><th>합산 기간</th></tr></thead>
+            <tbody>
+              <tr><td>배우자</td><td class="num">6억 원</td><td>10년 합산</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>직계존속 (성인 수증자)</td><td class="num">5천만 원</td><td>10년 합산 (증여자의 배우자 포함)</td></tr>
+              <tr><td>직계존속 (미성년 수증자)</td><td class="num">2천만 원</td><td>10년 합산 (증여자의 배우자 포함)</td></tr>
+              <tr><td>직계비속 (자녀·손자녀)</td><td class="num">5천만 원</td><td>10년 합산</td></tr>
+              <tr><td>기타친족 (4촌 이내 혈족·3촌 이내 인척)</td><td class="num">1천만 원</td><td>10년 합산</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>혼인·출산 추가공제 1억 원</strong>: 직계존속으로부터 혼인신고일 전후 2년 이내 또는 자녀의 출생·입양일부터 2년 이내에 증여받으면 위 공제와 <strong>별도로</strong> 1억 원을 더 공제합니다(제53조의2). 혼인과 출산, 여러 직계존속을 합쳐 평생 1억 원까지이고, 10년 합산(제53조)과는 별개로 계산합니다.</li>
+          <li><strong>10년 내 합산</strong>: 같은 증여자에게서 받은 증여재산가액의 합계가 10년 안에 1천만 원 이상이면 이전 증여를 과세가액에 합산해 신고해야 합니다(제47조). 이 계산기는 입력한 <strong>이미 사용한 공제액</strong>만 한도에서 빼고, 이전 증여 재산의 합산과 납부세액공제(제58조)는 반영하지 않았습니다.</li>
+          <li><strong>수증자가 거주자일 때</strong> 공제가 적용됩니다. 비거주자는 원칙적으로 증여재산 공제를 받지 못합니다.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="rate-title">
+        <h2 id="rate-title">증여세율 5단계 (2026년)</h2>
+        <p>산출세액 = 과세표준 × 세율 − 누진공제액입니다(제56조·제26조). 과세표준이 <strong>50만 원 미만</strong>이면 증여세를 부과하지 않습니다(제55조 제2항).</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>과세표준</th><th class="num">세율</th><th class="num">누진공제</th></tr></thead>
+            <tbody>
+              <tr><td>1억 원 이하</td><td class="num">10%</td><td class="num">0원</td></tr>
+              <tr><td>1억 원 초과 5억 원 이하</td><td class="num">20%</td><td class="num">1,000만 원</td></tr>
+              <tr><td>5억 원 초과 10억 원 이하</td><td class="num">30%</td><td class="num">6,000만 원</td></tr>
+              <tr><td>10억 원 초과 30억 원 이하</td><td class="num">40%</td><td class="num">1억 6,000만 원</td></tr>
+              <tr><td>30억 원 초과</td><td class="num">50%</td><td class="num">4억 6,000만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예를 들어 직계존속에게서 3억 원을 받으면 공제 5천만 원을 뺀 과세표준 2억 5천만 원에 세율 20%를 적용하고 누진공제 1,000만 원을 빼 <strong>산출세액 4,000만 원</strong>이 됩니다. 기한 내에 신고하면 산출세액의 <strong>3%</strong>인 120만 원을 신고세액공제로 빼 <strong>3,880만 원</strong>을 냅니다(제69조).</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">증여액별 증여세 예시 — 첫 증여, 기한 내 신고 기준</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>증여 상황</th><th class="num">증여액</th><th class="num">공제</th><th class="num">과세표준</th><th class="num">산출세액</th><th class="num">신고세액공제 후</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>직계존속 → 성인 자녀</td><td class="num">1억 원</td><td class="num">5,000만 원</td><td class="num">5,000만 원</td><td class="num">500만 원</td><td class="num">485만 원</td></tr>
+              <tr><td>직계존속 → 성인 자녀</td><td class="num">2억 원</td><td class="num">5,000만 원</td><td class="num">1억 5,000만 원</td><td class="num">2,000만 원</td><td class="num">1,940만 원</td></tr>
+              <tr><td>직계존속 → 성인 자녀</td><td class="num">3억 원</td><td class="num">5,000만 원</td><td class="num">2억 5,000만 원</td><td class="num">4,000만 원</td><td class="num">3,880만 원</td></tr>
+              <tr><td>직계존속 → 성인 자녀</td><td class="num">5억 원</td><td class="num">5,000만 원</td><td class="num">4억 5,000만 원</td><td class="num">8,000만 원</td><td class="num">7,760만 원</td></tr>
+              <tr><td>혼인·출산 공제 적용 (직계존속 → 자녀)</td><td class="num">2억 원</td><td class="num">1억 5,000만 원</td><td class="num">5,000만 원</td><td class="num">500만 원</td><td class="num">485만 원</td></tr>
+              <tr><td>배우자 → 배우자</td><td class="num">6억 원</td><td class="num">6억 원</td><td class="num">0원</td><td class="num">0원</td><td class="num">0원</td></tr>
+              <tr><td>배우자 → 배우자</td><td class="num">10억 원</td><td class="num">6억 원</td><td class="num">4억 원</td><td class="num">7,000만 원</td><td class="num">6,790만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>위 표는 10년 내 다른 증여로 사용한 공제액이 없고, 그 밖의 특례·감정평가 수수료가 없는 경우의 예시입니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="due-title">
+        <h2 id="due-title">신고기한과 신고세액공제 3%</h2>
+        <ul>
+          <li><strong>신고기한</strong>: 증여받은 날이 속하는 달의 말일부터 <strong>3개월 이내</strong>에 신고하고 납부해야 합니다(제68조·제70조). 예를 들어 12월 25일에 증여받으면 12월 말일(12월 31일)부터 3개월인 <strong>이듬해 3월 31일</strong>까지입니다. 기한이 토요일·일요일·공휴일이면 다음 영업일까지입니다.</li>
+          <li><strong>신고세액공제 3%</strong>: 과세표준을 신고기한까지 신고하면 산출세액(공제세액 등을 차감한 금액)의 <strong>3%</strong>를 공제합니다(제69조). 기한을 넘기면 이 공제를 받지 못합니다.</li>
+          <li><strong>신고하지 않으면</strong>: 무신고가산세와 납부지연가산세가 붙습니다. 납부할 세액이 2천만 원을 넘으면 연부연납(분할 납부)을 신청할 수 있습니다(제71조).</li>
+          <li><strong>신고 대상</strong>: 증여세 과세대상이 되는 경우에는 금액과 관계없이 신고해야 합니다. 공제한도 이내라 세금이 0원이면 신고의무가 없습니다.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="term-title">
+        <h2 id="term-title">증여세, 알아 두면 좋은 기준</h2>
+        <ul>
+          <li><strong>과세최저한</strong>: 과세표준이 50만 원 미만이면 증여세를 부과하지 않습니다(제55조 제2항).</li>
+          <li><strong>10년 내 합산</strong>: 같은 증여자에게서 받은 증여는 10년 동안 합산합니다. 배우자·직계존속·직계비속·기타친족 모두 10년 기준입니다.</li>
+          <li><strong>특례세율</strong>: 창업자금은 10%, 가업승계용 중소기업 주식 등은 30억 원 한도 내에서 10%(초과분 20%)의 특례세율이 있습니다(조세특례제한법 제30조의5·제30조의6). 이 계산기는 반영하지 않았습니다.</li>
+          <li><strong>세대생략 증여</strong>: 자녀를 건너뛰고 손자녀에게 증여하면 증여세 산출세액에 30%(수증자가 미성년이면 40%)를 할증합니다(제57조). 이 계산기는 반영하지 않았습니다.</li>
+          <li><strong>연부연납</strong>: 납부할 세액이 2천만 원을 초과하면 연부연납(분할 납부)을 신청할 수 있습니다(제71조). 기간과 담보 제공 요건은 관할 세무서에서 확인하세요.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">이렇게 계산합니다</h2>
+        <ul>
+          <li><strong>남은 기본 공제한도</strong> = max(0, 관계별 공제한도 − 10년 내 이미 사용한 공제액).</li>
+          <li><strong>혼인·출산 추가공제</strong> = 직계존속에게서 받았고 해당을 선택한 경우에만 1억 원.</li>
+          <li><strong>이번 증여에 적용된 공제액</strong> = min(이번 증여액, 남은 기본 공제한도 + 혼인·출산 추가공제).</li>
+          <li><strong>과세표준</strong> = 이번 증여액 − 적용 공제액. 과세표준이 50만 원 미만이면 세금 0원.</li>
+          <li><strong>산출세액</strong> = 과세표준 × 세율 − 누진공제액 (5단계 누진세율, 원 미만 버림).</li>
+          <li><strong>신고세액공제</strong> = 산출세액 × 3% (기한 내 신고 기준, 원 미만 버림).</li>
+          <li><strong>최종 납부예상액</strong> = 산출세액 − 신고세액공제.</li>
+          <li><strong>신고기한</strong> = 증여일이 속한 달의 말일 + 3개월 (그 달에 해당 날짜가 없으면 그 달 말일).</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>성인 자녀에게 1억 원을 증여하면 세금은 얼마인가요?</summary>
+          <div class="faq-body"><p>직계존속에게서 받는 증여는 10년 합산 5천만 원을 공제하므로 과세표준은 5천만 원이고, 세율 10%로 산출세액은 500만 원입니다. 기한 내 신고하면 신고세액공제 3%(15만 원)를 빼 <strong>485만 원</strong>을 냅니다. 10년 안에 이미 공제를 받았으면 남은 한도만 적용되어 세금이 늘어납니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>결혼·출산 공제 1억 원은 어떻게 받나요?</summary>
+          <div class="faq-body"><p>직계존속으로부터 혼인신고일 전후 2년 이내 또는 자녀의 출생·입양일부터 2년 이내에 증여받으면, 직계존속 공제(5천만 원)와 별도로 1억 원을 더 공제합니다(제53조의2). 예를 들어 결혼한 자녀에게 2억 원을 증여하면 공제 1억 5천만 원으로 과세표준이 5천만 원이 되어 세금이 485만 원(신고세액공제 후)으로 줄어듭니다. 혼인과 출산을 합쳐 평생 1억 원까지이고, 부모와 조부모 등 직계존속 모두 합산합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>배우자에게 6억 원까지는 세금이 없나요?</summary>
+          <div class="faq-body"><p>네. 배우자로부터 받은 증여는 10년 합산 6억 원까지 공제하므로 6억 원 이하는 증여세가 0원입니다. 다만 10년 안에 이미 받은 증여가 있으면 공제한도가 줄어들고, 배우자 공제는 증여세 신고를 해야 적용됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>10년 전에 받은 증여도 합산되나요?</summary>
+          <div class="faq-body"><p>아니요. 증여세는 <strong>증여일부터 10년</strong> 이내에 같은 증여자에게서 받은 증여만 합산합니다. 10년이 지난 증여는 공제 재사용과 과세가액 합산에서 모두 빠집니다. 다만 사망 전 증여는 상속세 과세 대상 기간이 따로 있으니 상속이 예정되어 있다면 세무사의 안내를 받으세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>과세표준이 50만 원 미만이면 신고해야 하나요?</summary>
+          <div class="faq-body"><p>과세표준이 50만 원 미만이면 증여세를 부과하지 않으므로(제55조 제2항) 신고의무가 없습니다. 예를 들어 기타친족에게서 1,040만 원을 받으면 공제 1천만 원을 뺀 과세표준이 40만 원이라 세금이 0원입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>신고기한을 놓치면 어떻게 되나요?</summary>
+          <div class="faq-body"><p>기한 내 신고에 대한 신고세액공제 3%를 받지 못하고, 무신고가산세와 납부지연가산세가 붙습니다. 아직 신고하지 않았다면 지체 없이 기한 후 신고를 해서 가산세를 줄이세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>여러 명에게 증여하면 공제가 따로인가요?</summary>
+          <div class="faq-body"><p>증여세는 증여자마다·수증자마다 각각 계산합니다. 아버지와 어머니가 같은 자녀에게 각각 5천만 원을 증여하면, 각자 공제 5천만 원이 적용되어 세금이 0원이 될 수 있습니다. 다만 직계존속은 배우자를 포함해 합산하고, 혼인·출산 공제는 직계존속 모두 합쳐 1억 원까지입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 금액은 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 모든 계산은 브라우저 안에서 처리되며 입력값이 서버로 전송되거나 저장되지 않습니다. 페이지를 새로 고치면 초기값으로 돌아갑니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="salary.html">
+            <span class="card-icon" aria-hidden="true">💵</span>
+            <span class="card-tag">세금 · 급여</span>
+            <h3>2027년 연봉·월급 실수령액 계산기</h3>
+            <p>비과세 식대와 부양가족 수를 넣으면 4대보험료, 근로소득세, 지방소득세를 뺀 월 실수령액을 실시간으로 보여 드립니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">금융 · 노후자금</span>
+            <h3>노후자금 소진 나이 계산기</h3>
+            <p>현재 나이·은퇴 나이·노후자금·월 생활비·수익률·국민연금을 넣으면 자금이 몇 살에 바닥나는지 계산합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="hourly-wage.html">시급·주휴수당·월급 계산기</a></li>
+            <li><a href="severance-pay.html">퇴직금·퇴직소득세 계산기</a></li>
+            <li><a href="gift-tax.html">증여세 계산기</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="senior-job-pension.html">노인일자리 소득·연금 감액 체크 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 법적 효력이 없습니다. 실제 증여세는 재산 평가, 그 밖의 공제와 특례, 신고 내용에 따라 달라질 수 있으니 국세청(126) 또는 세무사에게 확인해 주세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var GIFT_LIMITS = {
+  'spouse': { name: '배우자', limit: 600000000 },
+  'parent-adult': { name: '직계존속(성인)', limit: 50000000 },
+  'parent-minor': { name: '직계존속(미성년)', limit: 20000000 },
+  'child': { name: '직계비속', limit: 50000000 },
+  'other': { name: '기타친족', limit: 10000000 }
+};
+var GIFT_MARRIAGE = 100000000;
+var GIFT_BRACKETS = [
+  [100000000, 0.10, 0],
+  [500000000, 0.20, 10000000],
+  [1000000000, 0.30, 60000000],
+  [3000000000, 0.40, 160000000],
+  [Infinity, 0.50, 460000000]
+];
+function __giftRate(taxBase) {
+  for (var i = 0; i < GIFT_BRACKETS.length; i++) {
+    if (taxBase <= GIFT_BRACKETS[i][0]) return { rate: GIFT_BRACKETS[i][1], cut: GIFT_BRACKETS[i][2] };
+  }
+  return { rate: 0.50, cut: 460000000 };
+}
+function __giftParseDate(s) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '').trim());
+  if (!m) return null;
+  var y = +m[1], mo = +m[2], d = +m[3];
+  var dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+  return dt;
+}
+function __giftFilingDue(dateStr) {
+  var d = __giftParseDate(dateStr);
+  if (!d) return null;
+  // 증여일이 속한 달의 말일 + 3개월 (해당 날짜가 없으면 그 달 말일)
+  var monthEnd = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0));
+  var targetMonth = monthEnd.getUTCMonth() + 3;
+  var targetYear = monthEnd.getUTCFullYear() + Math.floor(targetMonth / 12);
+  targetMonth = ((targetMonth % 12) + 12) % 12;
+  var lastDay = new Date(Date.UTC(targetYear, targetMonth + 1, 0)).getUTCDate();
+  var due = new Date(Date.UTC(targetYear, targetMonth, lastDay));
+  return due.getUTCFullYear() + '-' + ('0' + (due.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + due.getUTCDate()).slice(-2);
+}
+function computeGiftTax(relation, giftAmount, usedDeduction, marriage, giftDate) {
+  var rel = GIFT_LIMITS[relation];
+  var valid = !!rel && isFinite(giftAmount) && giftAmount >= 0 &&
+    isFinite(usedDeduction) && usedDeduction >= 0 && (giftDate === '' || giftDate == null || __giftParseDate(giftDate) !== null);
+  if (!valid) return { valid: false };
+
+  var isLinealElder = relation === 'parent-adult' || relation === 'parent-minor';
+  var limit = rel.limit;
+  var used = usedDeduction;
+  var remaining = Math.max(0, limit - used);
+  var marriageDeduction = (marriage && isLinealElder) ? GIFT_MARRIAGE : 0;
+  var marriageIgnored = !!marriage && !isLinealElder;
+  var availableTotal = remaining + marriageDeduction;
+  var deductionApplied = Math.min(giftAmount, availableTotal);
+  var taxBase = giftAmount - deductionApplied;
+  var exemptMin = taxBase < 500000; // 제55조 제2항: 과세표준 50만 원 미만은 부과하지 않음
+
+  var rate = 0, cut = 0, calcTax = 0, credit = 0, finalTax = 0;
+  if (!exemptMin && taxBase > 0) {
+    var r = __giftRate(taxBase);
+    rate = r.rate; cut = r.cut;
+    calcTax = Math.max(0, Math.floor(taxBase * rate - cut));
+    credit = Math.floor(calcTax * 0.03); // 제69조 신고세액공제 3%
+    finalTax = calcTax - credit;
+  }
+  return {
+    valid: true,
+    relation: relation,
+    relationName: rel.name,
+    limit: limit,
+    used: used,
+    remaining: remaining,
+    isLinealElder: isLinealElder,
+    marriageRequested: !!marriage,
+    marriageDeduction: marriageDeduction,
+    marriageIgnored: marriageIgnored,
+    availableTotal: availableTotal,
+    deductionApplied: deductionApplied,
+    giftAmount: giftAmount,
+    taxBase: taxBase,
+    exemptMin: exemptMin,
+    rate: rate,
+    cut: cut,
+    calcTax: calcTax,
+    credit: credit,
+    finalTax: finalTax,
+    dueDate: __giftFilingDue(giftDate)
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ko-KR');
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function won(v) { return nf.format(Math.round(v)) + '원'; }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function pct(v) {
+    var r = Math.round(v * 100) / 100;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+  }
+  function relationValue() {
+    var el = document.querySelector('input[name="relation"]:checked');
+    return el ? el.value : '';
+  }
+  function marriageChecked() {
+    var el = document.querySelector('input[name="marriage"]:checked');
+    return !!el && el.value === '1';
+  }
+  function fmtDateK(text) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text || '');
+    if (!m) return text;
+    return m[1] + '년 ' + (+m[2]) + '월 ' + (+m[3]) + '일';
+  }
+
+  function updateDueNote() {
+    var due = __giftFilingDue($('gift-date').value);
+    if (!due) {
+      setText('due-note', '증여일을 선택하면 신고기한(증여일이 속한 달 말일부터 3개월)을 계산합니다.');
+      return;
+    }
+    setText('due-note', '신고기한은 ' + fmtDateK(due) + '까지입니다(증여일이 속한 달 말일부터 3개월, 토·일·공휴일이면 다음 영업일).');
+  }
+
+  function calc() {
+    updateDueNote();
+    var relation = relationValue();
+    var r = computeGiftTax(relation, numVal('gift-amount'), numVal('used-deduction'), marriageChecked(), $('gift-date').value);
+
+    var ids = ['res-final', 'res-sub', 'res-gift', 'res-limit', 'res-used', 'res-remaining', 'res-marriage',
+      'res-deduction', 'res-taxbase', 'res-rate', 'res-calc-tax', 'res-credit', 'res-final-row', 'res-due'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '입력 확인';
+      setCallout('warn', '이번 증여액과 10년 내 사용한 공제액은 0 이상의 숫자로 입력해 주세요. 증여일은 날짜를 비우거나 올바른 날짜를 선택하세요.');
+      return;
+    }
+
+    setText('res-gift', won(r.giftAmount));
+    setText('res-limit', won(r.limit));
+    setText('res-limit-note', r.relationName + ' · 10년 합산');
+    setText('res-used', won(r.used));
+    setText('res-remaining', won(r.remaining));
+    setText('res-marriage', r.marriageDeduction > 0 ? '+ ' + won(r.marriageDeduction) : (r.marriageIgnored ? '0원 (직계존속 증여만 해당)' : '0원'));
+    setText('res-deduction', won(r.deductionApplied));
+    setText('res-taxbase', won(r.taxBase));
+    setText('res-rate', (r.rate > 0) ? pct(r.rate * 100) + '% (누진공제 ' + won(r.cut) + ')' : '해당 없음');
+    setText('res-calc-tax', won(r.calcTax));
+    setText('res-credit', (r.calcTax > 0) ? '− ' + won(r.credit) : '0원');
+    setText('res-final', won(r.finalTax));
+    setText('res-final-row', won(r.finalTax));
+    setText('res-due', r.dueDate ? fmtDateK(r.dueDate) : '증여일 미입력');
+
+    var badge = $('res-badge');
+    var html, cls;
+    if (r.taxBase <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = '비과세 (세금 0원)';
+      cls = 'good';
+      setText('res-main-label', '최종 납부예상액 (기한 내 신고 시 신고세액공제 3% 반영)');
+      setText('res-sub', '증여액 ' + won(r.giftAmount) + ' 전액이 공제한도 안에 들어 증여세가 0원입니다.');
+      html = '증여액 ' + won(r.giftAmount) + '이 관계별 공제한도 <strong>' + won(r.limit) + '</strong>' + (r.marriageDeduction > 0 ? '와 혼인·출산 추가공제 <strong>' + won(r.marriageDeduction) + '</strong>' : '') + ' 안에 있어 과세표준이 0원이고 증여세는 <strong>0원</strong>입니다.' + (r.used > 0 ? ' 10년 내 이미 사용한 공제액 ' + won(r.used) + '을 빼고 남은 한도 ' + won(r.remaining) + ' 기준입니다.' : '');
+      if (r.dueDate) html += ' 신고기한은 <strong>' + fmtDateK(r.dueDate) + '</strong>까지입니다.';
+    } else if (r.exemptMin) {
+      badge.className = 'badge ok';
+      badge.textContent = '비과세 (과세표준 50만 원 미만)';
+      cls = 'good';
+      setText('res-main-label', '최종 납부예상액 (과세표준 50만 원 미만이라 부과하지 않음)');
+      setText('res-sub', '증여액 ' + won(r.giftAmount) + ' − 공제 ' + won(r.deductionApplied) + ' = 과세표준 ' + won(r.taxBase) + ' (50만 원 미만)');
+      html = '과세표준이 <strong>' + won(r.taxBase) + '</strong>으로 50만 원 미만이라 상속세및증여세법 제55조 제2항에 따라 증여세를 부과하지 않습니다. 증여세는 <strong>0원</strong>입니다.';
+      if (r.dueDate) html += ' 신고기한은 <strong>' + fmtDateK(r.dueDate) + '</strong>까지입니다.';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = '과세 대상';
+      cls = 'good';
+      setText('res-main-label', '최종 납부예상액 (기한 내 신고 시 신고세액공제 3% 반영)');
+      setText('res-sub', '증여액 ' + won(r.giftAmount) + ' − 공제 ' + won(r.deductionApplied) + ' = 과세표준 ' + won(r.taxBase) + ' → 산출세액 ' + won(r.calcTax) + ' − 신고세액공제 ' + won(r.credit) + ' = ' + won(r.finalTax));
+      html = '증여액 ' + won(r.giftAmount) + '에서 공제 ' + won(r.deductionApplied) + '을 빼면 과세표준은 <strong>' + won(r.taxBase) + '</strong>입니다. 세율 ' + pct(r.rate * 100) + '%(누진공제 ' + won(r.cut) + ')를 적용한 산출세액은 ' + won(r.calcTax) + '이고, 기한 내에 신고하면 신고세액공제 3%(' + won(r.credit) + ')를 빼 <strong>' + won(r.finalTax) + '</strong>을 냅니다.';
+      if (r.dueDate) html += ' 신고기한은 증여일이 속한 달 말일부터 3개월인 <strong>' + fmtDateK(r.dueDate) + '</strong>까지입니다.';
+    }
+    if (r.used > r.limit) {
+      html += ' 이미 사용한 공제액(' + won(r.used) + ')이 공제한도(' + won(r.limit) + ')를 넘어 이번에는 기본 공제를 받지 못했습니다.';
+    }
+    if (r.marriageIgnored) {
+      html += ' 혼인·출산 추가공제는 직계존속에게서 증여받은 경우에만 적용되어 이번 계산에서는 0원으로 처리했습니다.';
+    }
+    if (r.deductionApplied < r.giftAmount && r.deductionApplied === r.availableTotal && r.availableTotal > 0) {
+      html += ' 이번 증여에 적용된 공제액은 남은 한도 전액(' + won(r.availableTotal) + ')입니다.';
+    }
+    setCallout(cls, html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="relation"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="marriage"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['gift-amount', 'used-deduction'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  ['gift-date'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-gift]'), function (btn) {
+    btn.addEventListener('click', function () { $('gift-amount').value = btn.getAttribute('data-gift'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
