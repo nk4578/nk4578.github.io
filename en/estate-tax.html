@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>US Federal Estate Tax Calculator (2026) | LifeToolHub</title>
+  <meta name="description" content="Enter a gross estate for a 2026 or 2027 date of death to see taxable estate after debts, administration expenses, marital and charitable deductions, plus adjusted taxable gifts, the Unified Rate Schedule (18%–40%) and the applicable credit (2026: $15,000,000 exclusion / $5,945,800 credit; 2027: $15,480,000 / $6,137,800). Includes the Form 706 filing threshold, the 9-month deadline (+6-month extension) and portability (DSUE) notes.">
+  <link rel="canonical" href="https://nk4578.github.io/en/estate-tax.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/estate-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="US Federal Estate Tax Calculator (2026) | LifeToolHub">
+  <meta property="og:description" content="Estimate federal estate tax for a 2026 or 2027 estate: $15,000,000 / $15,480,000 basic exclusion, $5,945,800 / $6,137,800 applicable credit, Unified Rate Schedule 18%–40%, Form 706 threshold and deadline.">
+  <meta property="og:url" content="https://nk4578.github.io/en/estate-tax.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "US Federal Estate Tax Calculator (2026)",
+  "url": "https://nk4578.github.io/en/estate-tax.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate federal estate tax for a 2026 or 2027 estate using the basic exclusion amount ($15,000,000 or $15,480,000), the applicable credit, the Unified Rate Schedule (18%–40%), deductions, adjusted taxable gifts, the Form 706 filing threshold and the 9-month filing deadline.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money &amp; Retirement</a> › US Federal Estate Tax Calculator</nav>
+      <div class="page-head">
+        <h1>US Federal Estate Tax Calculator (2026)</h1>
+        <p>Enter the <strong>gross estate</strong>, debts and administration expenses, and any <strong>marital or charitable deductions</strong> to see the <strong>taxable estate</strong>. Adding <strong>adjusted taxable gifts</strong> gives the amount taxed under the <strong>Unified Rate Schedule (18%–40%)</strong>; subtracting the <strong>applicable credit</strong> leaves the estimated <strong>federal estate tax</strong>. For 2026 the basic exclusion amount is <strong>$15,000,000</strong> (applicable credit <strong>$5,945,800</strong>) and for 2027 it is <strong>$15,480,000</strong> (credit <strong>$6,137,800</strong>). The calculator also shows the <strong>Form 706 filing threshold</strong>, the <strong>9-month deadline</strong> (plus a 6-month extension) and notes on <strong>portability (DSUE)</strong>.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Estate details</h2>
+
+          <div class="field">
+            <span class="label" id="year-label">Year of death (tax year)</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="year-label">
+              <input type="radio" name="year" id="year-2026" value="2026" checked><label for="year-2026">2026 — $15,000,000 exclusion</label>
+              <input type="radio" name="year" id="year-2027" value="2027"><label for="year-2027">2027 — $15,480,000 exclusion</label>
+            </div>
+            <span class="hint">The year the decedent died sets the <strong>basic exclusion amount</strong> and the <strong>applicable credit</strong>. 2026 amounts are from the 2026 Instructions for Form 706; 2027 amounts are from IRS Rev. Proc. 2026-35 (IR-2026-133, Nov. 5, 2026).</span>
+          </div>
+
+          <div class="field">
+            <label for="gross">Gross estate ($)</label>
+            <div class="input-affix"><input type="number" id="gross" value="20000000" min="0" step="100000" inputmode="decimal"><span class="affix">$</span></div>
+            <div class="chips" role="group" aria-label="Quick gross estate amounts">
+              <button type="button" class="chip" data-gross="10000000">$10M</button>
+              <button type="button" class="chip" data-gross="15000000">$15M</button>
+              <button type="button" class="chip" data-gross="20000000">$20M</button>
+              <button type="button" class="chip" data-gross="25000000">$25M</button>
+              <button type="button" class="chip" data-gross="30000000">$30M</button>
+            </div>
+            <span class="hint">Fair market value of everything the decedent owned or controlled at death — real estate, investments, retirement accounts, life insurance proceeds, business interests, and certain gifts made within 3 years of death (IRC §2035).</span>
+          </div>
+
+          <div class="field">
+            <label for="debts">Debts, mortgages &amp; administration expenses ($)</label>
+            <div class="input-affix"><input type="number" id="debts" value="0" min="0" step="10000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Funeral expenses, debts of the decedent, mortgages, unpaid taxes and estate administration expenses (IRC §2053). Subtract them before the marital and charitable deductions.</span>
+          </div>
+
+          <div class="field">
+            <label for="marital">Marital deduction ($)</label>
+            <div class="input-affix"><input type="number" id="marital" value="0" min="0" step="100000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Value of property that passes from the decedent to a surviving spouse in a qualifying form (outright, or a qualifying trust). <strong>Unlimited</strong> for a U.S. citizen spouse (IRC §2056); for a non-citizen spouse, only specific arrangements such as a QDOT qualify.</span>
+          </div>
+
+          <div class="field">
+            <label for="charity">Charitable deduction ($)</label>
+            <div class="input-affix"><input type="number" id="charity" value="0" min="0" step="100000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Value of property left to qualifying charitable organizations (IRC §2055). This calculator applies deductions by simple subtraction; for estates leaving a charitable <em>remainder</em> interest, the deduction is figured differently (Form 706 Schedule O).</span>
+          </div>
+
+          <div class="field">
+            <label for="atg">Adjusted taxable gifts ($) — optional</label>
+            <div class="input-affix"><input type="number" id="atg" value="0" min="0" step="10000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Total taxable gifts made after 1976 that are <strong>not</strong> included in the gross estate (gifts above the annual exclusion and beyond the lifetime exemption used). They are added to the taxable estate to figure the tentative tax under the unified rate schedule, so the estate climbs back into higher brackets.</span>
+          </div>
+
+          <div class="field">
+            <label for="gift-paid">Gift tax already paid on those gifts ($) — optional</label>
+            <div class="input-affix"><input type="number" id="gift-paid" value="0" min="0" step="10000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Federal gift tax actually paid on the adjusted taxable gifts (Form 709), if any. It is subtracted from the tentative tax before the applicable credit. Most estates enter 0 because taxable gifts usually use the lifetime exclusion rather than generate tax.</span>
+          </div>
+
+          <div class="field">
+            <label for="death-date">Date of death (optional)</label>
+            <input type="date" id="death-date" value="2026-12-26" style="width:100%;min-height:48px;padding:12px 13px;border:1.5px solid #cfd6e4;border-radius:10px;font:inherit;background:#fff;color:inherit;box-sizing:border-box">
+            <span class="hint" id="due-note">Form 706 is due <strong>9 months</strong> after the date of death (IRC §6075). A 6-month extension can be requested on Form 4768 (IRC §6161).</span>
+          </div>
+
+          <p class="tool-meta">Everything runs in your browser — nothing you enter is sent or stored on a server. References: 2026 Instructions for Form 706 (rev. 07/2026) — Table A Unified Rate Schedule, basic exclusion amount $15,000,000, basic credit $5,945,800; IRS Rev. Proc. 2026-35 / IR-2026-133 (2027 basic exclusion $15,480,000; annual gift exclusion $20,000, up from $19,000 for 2026); One Big Beautiful Bill Act, P.L. 119-21 (July 4, 2025); IRC §2001(c), §2010, §2031–§2058, §2505, §6075, §6161 (checked December 2026).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">Taxable estate</div>
+            <div class="result-label" id="res-main-label">Estimated federal estate tax</div>
+            <div class="result-main" id="res-tax">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Gross estate</dt><dd id="res-gross">—</dd></div>
+              <div><dt>Debts, mortgages &amp; administration expenses</dt><dd id="res-debts">—</dd></div>
+              <div><dt>Marital deduction</dt><dd id="res-marital">—</dd></div>
+              <div><dt>Charitable deduction</dt><dd id="res-charity">—</dd></div>
+              <div><dt>Taxable estate <span class="sub-note">gross − deductions</span></dt><dd id="res-taxable-estate">—</dd></div>
+              <div><dt>Adjusted taxable gifts <span class="sub-note">gifts not in the estate</span></dt><dd id="res-atg">—</dd></div>
+              <div><dt>Tentative tax base <span class="sub-note">taxable estate + adjusted taxable gifts</span></dt><dd id="res-base">—</dd></div>
+              <div><dt>Tentative tax <span class="sub-note">Unified Rate Schedule, 18%–40%</span></dt><dd id="res-tentative">—</dd></div>
+              <div><dt>Gift tax already paid</dt><dd id="res-gift-paid">—</dd></div>
+              <div><dt>Applicable credit <span class="sub-note">basic exclusion amount</span></dt><dd id="res-credit">—</dd></div>
+              <div class="total"><dt>Estimated federal estate tax</dt><dd id="res-tax-row">—</dd></div>
+              <div><dt>Marginal rate / effective rate</dt><dd id="res-rate">—</dd></div>
+              <div><dt>Basic exclusion amount <span class="sub-note" id="res-year-note">—</span></dt><dd id="res-exclusion">—</dd></div>
+              <div><dt>Unused basic exclusion <span class="sub-note">before any DSUE portability</span></dt><dd id="res-remaining">—</dd></div>
+              <div><dt>Form 706 filing threshold <span class="sub-note">gross estate exceeds exclusion</span></dt><dd id="res-threshold">—</dd></div>
+              <div><dt>Form 706 due date <span class="sub-note">9 months after death</span></dt><dd id="res-due">—</dd></div>
+              <div><dt>Extended due date <span class="sub-note">+6 months (Form 4768)</span></dt><dd id="res-ext-due">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">This is a general estimate, not tax or legal advice. A real Form 706 involves valuation dates (alternate valuation, special-use valuation), adjusted taxable gifts and gift-splitting computations, GST tax, credits for state death taxes, prior transfers and foreign death taxes, and deduction limits this calculator does not model. Confirm with the Instructions for Form 706, IRS Publication 559, or a qualified estate planning professional.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Commonly used calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="gift-tax.html">
+            <span class="quick-icon" aria-hidden="true">🎁</span>
+            <span class="quick-text">
+              <span class="quick-name">US Gift Tax Calculator (2026)</span>
+              <span class="quick-desc">See the $19,000 annual exclusion, lifetime exemption used, Form 709 filing and any gift tax for a 2026 gift.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See the age your savings run out from your balance, monthly spending, return and Social Security.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="flow-title">
+        <h2 id="flow-title">How the federal estate tax is figured (Form 706, Part II)</h2>
+        <ol>
+          <li><strong>Gross estate</strong> — fair market value of all property owned or controlled at death (IRC §2031–§2046), including certain life insurance and gifts within 3 years of death.</li>
+          <li><strong>Subtract deductions</strong> — funeral and administration expenses, debts and mortgages (§2053), the <strong>marital deduction</strong> (§2056) and the <strong>charitable deduction</strong> (§2055). The result is the <strong>taxable estate</strong>.</li>
+          <li><strong>Add adjusted taxable gifts</strong> — taxable gifts made after 1976 that are not part of the gross estate.</li>
+          <li><strong>Apply the Unified Rate Schedule</strong> (Table A: 18% up to $10,000 rising to 40% over $1,000,000) to that total to get the <strong>tentative tax</strong>.</li>
+          <li><strong>Subtract gift tax paid</strong> on those gifts, then subtract the <strong>applicable credit</strong> — the tax on the basic exclusion amount (<strong>$5,945,800</strong> for 2026; <strong>$6,137,800</strong> for 2027; $15,480,000 at 40% plus $345,800).</li>
+          <li><strong>The balance is the federal estate tax</strong> before other credits (state death taxes, prior transfers, foreign death taxes).</li>
+        </ol>
+        <p>Most estates owe <strong>$0</strong>: the estate only starts paying tax once the taxable estate plus adjusted taxable gifts exceeds the exclusion amount — $15,000,000 for deaths in 2026 and $15,480,000 for deaths in 2027 (per person; a married couple can effectively shield $30,000,000 / $30,960,000 with portability).</p>
+      </section>
+
+      <section class="section" aria-labelledby="figures-title">
+        <h2 id="figures-title">2026 vs. 2027 federal estate &amp; gift tax figures</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Item</th><th class="num">2026</th><th class="num">2027</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Basic exclusion amount (estate &amp; gift)</td><td class="num">$15,000,000</td><td class="num">$15,480,000</td><td>Form 706 instructions (07/2026); Rev. Proc. 2026-35</td></tr>
+              <tr><td>Applicable credit (tax on the exclusion)</td><td class="num">$5,945,800</td><td class="num">$6,137,800</td><td>Table A on the exclusion amount</td></tr>
+              <tr><td>GST exemption</td><td class="num">$15,000,000</td><td class="num">$15,480,000</td><td>IRC §2631(c)</td></tr>
+              <tr><td>Gift tax annual exclusion (per donee)</td><td class="num">$19,000</td><td class="num">$20,000</td><td>Rev. Proc. 2025-32; Rev. Proc. 2026-35</td></tr>
+              <tr><td>Annual exclusion, non-citizen spouse</td><td class="num">$194,000</td><td class="num">$201,000</td><td>IRC §2523(i)</td></tr>
+              <tr><td>Top estate &amp; gift tax rate</td><td class="num" colspan="2">40%</td><td>IRC §2001(c)</td></tr>
+              <tr><td>Form 706 due</td><td class="num" colspan="2">9 months after death (+6-month extension on Form 4768)</td><td>IRC §6075, §6161</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The $15,000,000 exclusion for 2026 comes from the One Big Beautiful Bill Act (P.L. 119-21, July 4, 2025), which set the basic exclusion amount at $15 million for 2026 and indexes it for inflation in later years — so the 2027 amount rose to $15,480,000. Under the prior law (TCJA), the doubled exclusion was scheduled to be cut roughly in half after 2025; the 2025 law replaced that scheduled sunset with the $15 million amount.</p>
+      </section>
+
+      <section class="section" aria-labelledby="rate-title">
+        <h2 id="rate-title">Table A — Unified Rate Schedule</h2>
+        <p>The same rate table applies to lifetime taxable gifts (Form 709) and to the estate (Form 706). Tax = the amount in column C plus the rate in column D on the amount over the column A threshold.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">Taxable amount over</th><th class="num">Not over</th><th class="num">Tax on lower amount</th><th class="num">Rate on excess</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$0</td><td class="num">$10,000</td><td class="num">$0</td><td class="num">18%</td></tr>
+              <tr><td class="num">10,000</td><td class="num">20,000</td><td class="num">1,800</td><td class="num">20%</td></tr>
+              <tr><td class="num">20,000</td><td class="num">40,000</td><td class="num">3,800</td><td class="num">22%</td></tr>
+              <tr><td class="num">40,000</td><td class="num">60,000</td><td class="num">8,200</td><td class="num">24%</td></tr>
+              <tr><td class="num">60,000</td><td class="num">80,000</td><td class="num">13,000</td><td class="num">26%</td></tr>
+              <tr><td class="num">80,000</td><td class="num">100,000</td><td class="num">18,200</td><td class="num">28%</td></tr>
+              <tr><td class="num">100,000</td><td class="num">150,000</td><td class="num">23,800</td><td class="num">30%</td></tr>
+              <tr><td class="num">150,000</td><td class="num">250,000</td><td class="num">38,800</td><td class="num">32%</td></tr>
+              <tr><td class="num">250,000</td><td class="num">500,000</td><td class="num">70,800</td><td class="num">34%</td></tr>
+              <tr><td class="num">500,000</td><td class="num">750,000</td><td class="num">155,800</td><td class="num">37%</td></tr>
+              <tr><td class="num">750,000</td><td class="num">1,000,000</td><td class="num">248,300</td><td class="num">39%</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td class="num">1,000,000</td><td class="num">—</td><td class="num">345,800</td><td class="num">40%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Example: a $20,000,000 taxable estate in 2026 gets a tentative tax of $345,800 + 40% × ($20,000,000 − $1,000,000) = <strong>$7,945,800</strong>. Subtracting the $5,945,800 applicable credit leaves <strong>$2,000,000</strong> of federal estate tax. For a 2027 death the same $20,000,000 estate owes <strong>$1,808,000</strong> because the credit rises to $6,137,800.</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">Estate tax examples — single person, no deductions, adjusted taxable gifts $0</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">Taxable estate</th><th class="num">2026 tax</th><th class="num">2027 tax</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$10,000,000</td><td class="num">$0</td><td class="num">$0</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td class="num">$15,000,000</td><td class="num">$0</td><td class="num">$0</td></tr>
+              <tr><td class="num">$20,000,000</td><td class="num">$2,000,000</td><td class="num">$1,808,000</td></tr>
+              <tr><td class="num">$25,000,000</td><td class="num">$4,000,000</td><td class="num">$3,808,000</td></tr>
+              <tr><td class="num">$30,000,000</td><td class="num">$6,000,000</td><td class="num">$5,808,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Every dollar above the exclusion is taxed at a 40% marginal rate once the estate is over $1 million. A $1,000,000 charitable bequest from a $25,000,000 estate lowers the taxable estate to $24,000,000 and the 2026 tax to $3,600,000 — a dollar-for-dollar reduction at this level.</p>
+      </section>
+
+      <section class="section" aria-labelledby="filing-title">
+        <h2 id="filing-title">Form 706: who files, deadline, extension and portability</h2>
+        <ul>
+          <li><strong>Filing threshold</strong>: an executor must file Form 706 when the <strong>gross estate</strong> (before deductions) exceeds the basic exclusion amount — <strong>$15,000,000</strong> for deaths in 2026 and <strong>$15,480,000</strong> for 2027. A return may also be needed to make the portability election or to report gifts, even when no tax is due.</li>
+          <li><strong>Deadline</strong>: <strong>9 months</strong> after the date of death (IRC §6075). The executor can request a <strong>6-month extension</strong> on <strong>Form 4768</strong> (IRC §6161), which must be filed before the 9-month due date; an extension to file does not extend the time to pay.</li>
+          <li><strong>Portability (DSUE)</strong>: a surviving spouse's applicable exclusion amount can include the <strong>deceased spousal unused exclusion (DSUE)</strong> amount if the predeceased spouse's executor makes the election on a <strong>timely filed Form 706</strong> — even when no tax is due. That is why many estates under the threshold still file. Under IRS Rev. Proc. 2022-32, a late portability election may still be available (simplified method) if Form 706 is filed within 5 years of death. The DSUE is not added automatically by this calculator.</li>
+          <li><strong>State estate tax</strong>: some states impose their own estate tax with much lower thresholds. State death taxes are not modeled here.</li>
+          <li><strong>Generation-skipping transfer (GST) tax</strong>: transfers to grandchildren or more remote generations (or certain trusts) can trigger a separate GST tax at 40% unless the GST exemption ($15,000,000 in 2026; $15,480,000 in 2027) is allocated on Form 706 Schedule R.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How this calculator works</h2>
+        <ul>
+          <li><strong>Taxable estate</strong> = max(0, gross estate − debts/administration − marital deduction − charitable deduction).</li>
+          <li><strong>Tentative tax base</strong> = taxable estate + adjusted taxable gifts.</li>
+          <li><strong>Tentative tax</strong> = Table A base amount + rate × (tentative tax base − bracket threshold), rounded down to the dollar.</li>
+          <li><strong>Applicable credit</strong> = tax on the basic exclusion amount: $5,945,800 (2026, $15,000,000) or $6,137,800 (2027, $15,480,000).</li>
+          <li><strong>Estimated federal estate tax</strong> = max(0, tentative tax − gift tax already paid − applicable credit).</li>
+          <li><strong>Form 706 threshold</strong> = gross estate &gt; basic exclusion amount.</li>
+          <li><strong>Due date</strong> = date of death + 9 months; <strong>extended due date</strong> = +15 months (Form 4768).</li>
+          <li><strong>Effective rate</strong> = estimated tax ÷ gross estate.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How much can I leave free of federal estate tax in 2026?</summary>
+          <div class="faq-body"><p>Up to <strong>$15,000,000</strong> per person for deaths in 2026 (basic exclusion amount). For deaths in 2027 the exclusion is <strong>$15,480,000</strong>. In practice that means an estate's taxable amount — after debts, administration expenses, marital and charitable deductions, and adding back adjusted taxable gifts — must exceed the exclusion before any federal estate tax is owed. A married couple can combine their exclusions ($30,000,000 in 2026; $30,960,000 in 2027) if the survivor elects portability on Form 706.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the applicable credit and why does it matter?</summary>
+          <div class="faq-body"><p>The applicable credit is the tax figured on the basic exclusion amount using the Unified Rate Schedule. For 2026 it is <strong>$5,945,800</strong> (tax on $15,000,000); for 2027 it is <strong>$6,137,800</strong> (tax on $15,480,000). The estate tax is the tentative tax on the taxable estate plus adjusted taxable gifts, minus any gift tax paid, minus this credit. So an estate only pays tax on the excess over the exclusion — at a 40% marginal rate once the estate is over $1 million.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is a $20 million estate taxed on the whole amount?</summary>
+          <div class="faq-body"><p>No. Only the amount above the exclusion is taxed. In 2026 a $20,000,000 taxable estate gives a tentative tax of $7,945,800; subtracting the $5,945,800 applicable credit leaves <strong>$2,000,000</strong> — the excess $5,000,000 × 40%. In 2027 the same estate owes <strong>$1,808,000</strong> ($6,137,800 credit). With a $5,000,000 passing to a U.S. citizen spouse as a marital deduction, the 2026 taxable estate would drop to $15,000,000 and the tax to $0.</p></div>
+        </details>
+        <details class="faq">
+          <summary>When must Form 706 be filed?</summary>
+          <div class="faq-body"><p>Within <strong>9 months</strong> after the date of death (IRC §6075). The executor can request a <strong>6-month extension</strong> by filing <strong>Form 4768</strong> before the due date (IRC §6161). Filing an extension does not extend the time to pay; interest and late-payment penalties may apply to tax not paid by the due date.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is portability (DSUE)?</summary>
+          <div class="faq-body"><p>Portability lets a surviving spouse use the unused exclusion of a deceased spouse (<strong>deceased spousal unused exclusion</strong>, DSUE). To get it, the deceased spouse's executor must make the election on a <strong>timely filed Form 706</strong>, even if no tax is due. Under IRS Rev. Proc. 2022-32, a late election may be available through the simplified method if Form 706 is filed within 5 years of death. This calculator does not add DSUE — it only shows the basic exclusion remaining; enter the DSUE separately when planning.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do lifetime gifts affect the estate tax?</summary>
+          <div class="faq-body"><p>Gifts are excluded from the estate if they were within the annual exclusion ($19,000 per recipient in 2026; $20,000 in 2027) or used part of the lifetime exemption. <strong>Taxable gifts</strong> made after 1976 — and gifts within 3 years of death under §2035, or certain retained-interest gifts — are brought back as <strong>adjusted taxable gifts</strong>. They do not pay estate tax again (gift tax paid is credited), but they push the tax computation into higher brackets. Use the gift tax calculator to see the annual exclusion and lifetime exemption used by a gift.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does the estate tax apply to my whole estate, including my home and 401(k)?</summary>
+          <div class="faq-body"><p>The gross estate includes the fair market value of all assets — real estate, bank and brokerage accounts, retirement accounts, business interests, and life insurance proceeds on policies you owned. Retirement accounts like 401(k)s and IRAs are counted at their gross value (income tax is not deducted). The marital deduction is generally unlimited for property passing to a U.S. citizen spouse; a charitable bequest also reduces the taxable estate dollar for dollar.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my input stored anywhere?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser. Nothing you type is sent to or saved on a server, and reloading the page resets the values.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="gift-tax.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">Money · Gift Tax</span>
+            <h3>US Gift Tax Calculator (2026)</h3>
+            <p>Enter a gift value to see the $19,000 annual exclusion, the $15,000,000 lifetime exemption used, the Form 709 filing requirement and any federal gift tax at 40%.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">Retirement · Drawdown</span>
+            <h3>Retirement Drawdown Calculator</h3>
+            <p>Enter your savings, monthly spending, expected return and Social Security to see the age your money runs out.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See what your retirement account could be worth — and how much of it your employer paid in.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for general information only and are not tax, legal or financial advice. Federal estate tax rules and inflation-adjusted amounts change by year, and your situation may involve deductions or elections this calculator does not cover — confirm with the Instructions for Form 706 or a qualified tax professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var ESTATE_YEARS = {
+  2026: { bea: 15000000, credit: 5945800, annualGift: 19000 },
+  2027: { bea: 15480000, credit: 6137800, annualGift: 20000 }
+};
+var ESTATE_BRACKETS = [
+  { over: 0, base: 0, rate: 0.18 },
+  { over: 10000, base: 1800, rate: 0.20 },
+  { over: 20000, base: 3800, rate: 0.22 },
+  { over: 40000, base: 8200, rate: 0.24 },
+  { over: 60000, base: 13000, rate: 0.26 },
+  { over: 80000, base: 18200, rate: 0.28 },
+  { over: 100000, base: 23800, rate: 0.30 },
+  { over: 150000, base: 38800, rate: 0.32 },
+  { over: 250000, base: 70800, rate: 0.34 },
+  { over: 500000, base: 155800, rate: 0.37 },
+  { over: 750000, base: 248300, rate: 0.39 },
+  { over: 1000000, base: 345800, rate: 0.40 }
+];
+function __estateBracket(amount) {
+  var b = ESTATE_BRACKETS[0];
+  for (var i = 0; i < ESTATE_BRACKETS.length; i++) {
+    if (amount > ESTATE_BRACKETS[i].over) b = ESTATE_BRACKETS[i];
+  }
+  return b;
+}
+function __estateUnifiedTax(amount) {
+  if (!(amount > 0)) return 0;
+  var b = __estateBracket(amount);
+  return Math.max(0, Math.floor(b.base + b.rate * (amount - b.over)));
+}
+function __estateParseDate(s) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '').trim());
+  if (!m) return null;
+  var y = +m[1], mo = +m[2], d = +m[3];
+  var dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+  return dt;
+}
+function __estateAddMonths(dateStr, months) {
+  var d = __estateParseDate(dateStr);
+  if (!d) return null;
+  var targetMonth = d.getUTCMonth() + months;
+  var targetYear = d.getUTCFullYear() + Math.floor(targetMonth / 12);
+  targetMonth = ((targetMonth % 12) + 12) % 12;
+  var lastDay = new Date(Date.UTC(targetYear, targetMonth + 1, 0)).getUTCDate();
+  var day = Math.min(d.getUTCDate(), lastDay);
+  var due = new Date(Date.UTC(targetYear, targetMonth, day));
+  return due.getUTCFullYear() + '-' + ('0' + (due.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + due.getUTCDate()).slice(-2);
+}
+function computeEstateTaxUS(o) {
+  o = o || {};
+  var yearNum = Number(o.year);
+  var y = ESTATE_YEARS[yearNum];
+  var gross = Number(o.gross), debts = Number(o.debts), marital = Number(o.marital), charity = Number(o.charity);
+  var atg = Number(o.atg), giftPaid = Number(o.giftPaid);
+  var valid = !!y &&
+    isFinite(gross) && gross >= 0 && isFinite(debts) && debts >= 0 &&
+    isFinite(marital) && marital >= 0 && isFinite(charity) && charity >= 0 &&
+    isFinite(atg) && atg >= 0 && isFinite(giftPaid) && giftPaid >= 0 &&
+    (o.deathDate === '' || o.deathDate == null || __estateParseDate(o.deathDate) !== null);
+  if (!valid) return { valid: false };
+
+  var taxableEstate = Math.max(0, gross - debts - marital - charity);
+  var base = taxableEstate + atg;
+  var tentative = __estateUnifiedTax(base);
+  var giftPaidApplied = Math.min(giftPaid, tentative);
+  var netTentative = tentative - giftPaidApplied;
+  var credit = y.credit;
+  var taxDue = Math.max(0, netTentative - credit);
+  var bracket = __estateBracket(base);
+  var marginalRate = base > 0 ? bracket.rate : 0;
+  var remainingExclusion = Math.max(0, y.bea - base);
+  var filingRequired = gross > y.bea;
+  var deductionsCapped = (debts + marital + charity) > gross;
+
+  return {
+    valid: true,
+    year: yearNum,
+    bea: y.bea,
+    credit: credit,
+    annualGift: y.annualGift,
+    gross: gross,
+    debts: debts,
+    marital: marital,
+    charity: charity,
+    deductionsCapped: deductionsCapped,
+    taxableEstate: taxableEstate,
+    atg: atg,
+    base: base,
+    tentative: tentative,
+    giftPaidApplied: giftPaidApplied,
+    netTentative: netTentative,
+    taxDue: taxDue,
+    bracketOver: bracket.over,
+    marginalRate: marginalRate,
+    effectiveRate: gross > 0 ? (taxDue / gross) * 100 : 0,
+    remainingExclusion: remainingExclusion,
+    filingRequired: filingRequired,
+    dueDate: __estateAddMonths(o.deathDate, 9),
+    extendedDueDate: __estateAddMonths(o.deathDate, 15)
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function usd(v) { return nf.format(Math.round(v)); }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function pct(v) {
+    var r = Math.round(v * 100) / 100;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+  }
+  function yearValue() {
+    var el = document.querySelector('input[name="year"]:checked');
+    return el ? el.value : '2026';
+  }
+  function fmtDate(text) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text || '');
+    if (!m) return text;
+    var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return months[(+m[2]) - 1] + ' ' + (+m[3]) + ', ' + m[1];
+  }
+
+  function updateDueNote() {
+    var d = $('death-date').value;
+    var due = __estateAddMonths(d, 9);
+    var ext = __estateAddMonths(d, 15);
+    if (!due) {
+      setText('due-note', 'Form 706 is due 9 months after the date of death (IRC §6075). A 6-month extension can be requested on Form 4768 (IRC §6161).');
+      return;
+    }
+    setText('due-note', 'Form 706 due ' + fmtDate(due) + ' · with the 6-month extension (Form 4768): ' + fmtDate(ext) + '.');
+  }
+
+  function calc() {
+    updateDueNote();
+    var r = computeEstateTaxUS({
+      year: yearValue(),
+      gross: numVal('gross'),
+      debts: numVal('debts'),
+      marital: numVal('marital'),
+      charity: numVal('charity'),
+      atg: numVal('atg'),
+      giftPaid: numVal('gift-paid'),
+      deathDate: $('death-date').value
+    });
+    var ids = ['res-tax', 'res-sub', 'res-gross', 'res-debts', 'res-marital', 'res-charity', 'res-taxable-estate',
+      'res-atg', 'res-base', 'res-tentative', 'res-gift-paid', 'res-credit', 'res-tax-row', 'res-rate',
+      'res-exclusion', 'res-remaining', 'res-threshold', 'res-due', 'res-ext-due'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = 'Check inputs';
+      setCallout('warn', 'Enter gross estate, deductions, adjusted taxable gifts and gift tax paid as numbers of $0 or more, and choose a valid date of death (or leave it blank).');
+      return;
+    }
+
+    setText('res-gross', usd(r.gross));
+    setText('res-debts', usd(r.debts));
+    setText('res-marital', usd(r.marital));
+    setText('res-charity', usd(r.charity));
+    setText('res-taxable-estate', usd(r.taxableEstate));
+    setText('res-atg', usd(r.atg));
+    setText('res-base', usd(r.base));
+    setText('res-tentative', usd(r.tentative));
+    setText('res-gift-paid', r.giftPaidApplied > 0 ? '− ' + usd(r.giftPaidApplied) : '$0');
+    setText('res-credit', '− ' + usd(r.credit) + ' (tax on ' + usd(r.bea) + ')');
+    setText('res-tax', usd(r.taxDue));
+    setText('res-tax-row', usd(r.taxDue));
+    setText('res-rate', r.taxDue > 0 ? pct(r.marginalRate * 100) + '% marginal · ' + pct(r.effectiveRate) + '% of gross estate' : '—');
+    setText('res-exclusion', usd(r.bea));
+    setText('res-year-note', r.year + ' basic exclusion amount');
+    setText('res-remaining', usd(r.remainingExclusion));
+    setText('res-threshold', usd(r.bea) + ' → ' + (r.filingRequired ? 'Form 706 required (gross estate exceeds exclusion)' : 'Form 706 not required on the gross estate test'));
+    setText('res-due', r.dueDate ? fmtDate(r.dueDate) : 'Date of death not entered');
+    setText('res-ext-due', r.extendedDueDate ? fmtDate(r.extendedDueDate) : 'Date of death not entered');
+
+    var badge = $('res-badge');
+    var html, cls = 'good';
+    if (r.gross <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No estate';
+      setText('res-main-label', 'Estimated federal estate tax');
+      setText('res-sub', 'Gross estate $0');
+      html = 'Enter a gross estate to estimate federal estate tax.';
+      if (r.dueDate) html += ' For a death on the entered date, Form 706 would be due <strong>' + fmtDate(r.dueDate) + '</strong>.';
+    } else if (r.taxDue <= 0 && r.base <= r.bea) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No federal estate tax';
+      setText('res-main-label', 'Estimated federal estate tax');
+      setText('res-sub', 'Tentative tax ' + usd(r.tentative) + ' − applicable credit ' + usd(r.credit) + ' → $0 (taxable estate + adjusted taxable gifts ' + usd(r.base) + ' ≤ ' + usd(r.bea) + ' exclusion)');
+      html = 'The taxable estate plus adjusted taxable gifts (' + usd(r.base) + ') is within the <strong>' + r.year + ' basic exclusion amount of ' + usd(r.bea) + '</strong>. The tentative tax of ' + usd(r.tentative) + ' is fully offset by the applicable credit of ' + usd(r.credit) + ', so the estimated federal estate tax is <strong>$0</strong>.';
+      html += ' The gross estate is ' + (r.filingRequired ? '<strong>above</strong>' : '<strong>not above</strong>') + ' the ' + usd(r.bea) + ' Form 706 filing threshold' + (r.filingRequired ? ' — a return is required even with no tax due, and it is also the way to elect portability (DSUE) for a surviving spouse.' : '; no Form 706 is required unless you want to make the portability (DSUE) election or report gifts.') ;
+      html += ' Unused basic exclusion: ' + usd(r.remainingExclusion) + ' (before any DSUE portability).';
+      if (r.dueDate) html += ' Form 706 would be due <strong>' + fmtDate(r.dueDate) + '</strong> (9 months), with a 6-month extension available on Form 4768 (' + fmtDate(r.extendedDueDate) + ').';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = 'Taxable estate';
+      setText('res-main-label', 'Estimated federal estate tax');
+      setText('res-sub', (r.atg > 0 ? 'Taxable estate ' + usd(r.taxableEstate) + ' + adjusted taxable gifts ' + usd(r.atg) + ' = ' + usd(r.base) : 'Taxable estate ' + usd(r.taxableEstate)) +
+        ' → tentative tax ' + usd(r.tentative) + (r.giftPaidApplied > 0 ? ' − gift tax paid ' + usd(r.giftPaidApplied) : '') + ' − credit ' + usd(r.credit) + ' = ' + usd(r.taxDue));
+      html = 'Gross estate ' + usd(r.gross) + ' minus ' + usd(r.debts + r.marital + r.charity) + ' of deductions gives a <strong>taxable estate of ' + usd(r.taxableEstate) + '</strong>.';
+      if (r.atg > 0) html += ' Adding adjusted taxable gifts of ' + usd(r.atg) + ' gives a tentative tax base of <strong>' + usd(r.base) + '</strong>.';
+      html += ' The Unified Rate Schedule (40% over $1,000,000, base $345,800) produces a tentative tax of ' + usd(r.tentative) + '.';
+      if (r.giftPaidApplied > 0) html += ' After subtracting gift tax already paid (' + usd(r.giftPaidApplied) + ')';
+      else html += ' Subtracting';
+      html += ' the ' + r.year + ' applicable credit of ' + usd(r.credit) + ', the estimated <strong>federal estate tax is ' + usd(r.taxDue) + '</strong> — a marginal rate of ' + pct(r.marginalRate * 100) + '% and ' + pct(r.effectiveRate) + '% of the gross estate.';
+      if (r.remainingExclusion > 0) html += ' Unused basic exclusion: ' + usd(r.remainingExclusion) + '.';
+      html += ' The gross estate is ' + (r.filingRequired ? 'above' : 'not above') + ' the ' + usd(r.bea) + ' Form 706 filing threshold, so a return is ' + (r.filingRequired ? '<strong>required</strong>' : 'not required on that test') + '.';
+      if (r.dueDate) html += ' Form 706 is due <strong>' + fmtDate(r.dueDate) + '</strong> (9 months after death; extended to ' + fmtDate(r.extendedDueDate) + ' with Form 4768).';
+    }
+    if (r.deductionsCapped) {
+      html += ' Deductions exceeded the gross estate and were limited to $' + r.gross.toLocaleString('en-US') + ' (taxable estate $0).';
+    }
+    if (r.year === 2027) {
+      html += ' 2027 amounts are from IRS Rev. Proc. 2026-35 (basic exclusion $15,480,000; annual gift exclusion $20,000).';
+    }
+    setCallout(cls, html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="year"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['gross', 'debts', 'marital', 'charity', 'atg', 'gift-paid'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  ['death-date'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-gross]'), function (btn) {
+    btn.addEventListener('click', function () { $('gross').value = btn.getAttribute('data-gross'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>

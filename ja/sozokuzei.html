@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>相続税 計算（令和8年分） | くらしツールハブ</title>
+  <meta name="description" content="相続財産の額と債務・葬式費用、相続人の構成（配偶者+子／子のみ／配偶者+直系尊属／配偶者+兄弟姉妹）を入れると、基礎控除（3,000万円＋600万円×法定相続人の数）と課税遺産総額を計算し、法定相続分であん分した金額に国税庁 No.4155 の速算表（10〜55%）を当てはめて相続税の総額を算出。各人の按分と配偶者の税額軽減（1億6,000万円または法定相続分相当額）、申告期限（10か月）も表示します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/sozokuzei.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sozokuzei.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="相続税 計算（令和8年分） | くらしツールハブ">
+  <meta property="og:description" content="基礎控除（3,000万円＋600万円×法定相続人の数）と課税遺産総額、法定相続分あん分・速算表（10〜55%）による相続税の総額、配偶者の税額軽減、申告期限10か月を計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/sozokuzei.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "相続税 計算（令和8年分）",
+  "url": "https://nk4578.github.io/ja/sozokuzei.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "相続財産と債務から課税価格の合計額を求め、基礎控除（3,000万円＋600万円×法定相続人の数）と課税遺産総額、法定相続分あん分による速算表（国税庁 No.4155）で相続税の総額を計算し、各人の按分と配偶者の税額軽減を表示します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 相続税 計算（令和8年分）</nav>
+      <div class="page-head">
+        <h1>相続税 計算（令和8年分）</h1>
+        <p><strong>相続財産の額</strong>と<strong>債務・葬式費用</strong>、<strong>相続人の構成</strong>を選ぶと、<strong>基礎控除（3,000万円 ＋ 600万円 × 法定相続人の数）</strong>を差し引いた<strong>課税遺産総額</strong>を求め、民法の法定相続分であん分した金額に国税庁 No.4155 の<strong>速算表（10〜55%）</strong>を当てはめて<strong>相続税の総額</strong>を計算します。さらに<strong>各人の按分</strong>と<strong>配偶者の税額軽減</strong>（1億6,000万円 または 法定相続分相当額まで）を参考表示し、相続開始日を入れると<strong>申告期限（死亡したことを知った日の翌日から10か月以内）</strong>も計算します。</p>
+        <p style="font-size:.9rem;color:#475569">令和8年4月1日現在法令等（国税庁 No.4152・No.4155・No.4158・No.4205）に基づく試算です。令和8年中に相続が開始した場合に適用される税率・基礎控除です。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">相続の条件を入力</h2>
+
+          <div class="field">
+            <label for="estate">相続財産の額（債務・葬式費用を引く前）</label>
+            <div class="input-affix"><input type="number" id="estate" value="100000000" min="0" step="1000000" inputmode="numeric"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="相続財産の額の早見入力">
+              <button type="button" class="chip" data-estate="50000000">5,000万円</button>
+              <button type="button" class="chip" data-estate="100000000">1億円</button>
+              <button type="button" class="chip" data-estate="200000000">2億円</button>
+              <button type="button" class="chip" data-estate="300000000">3億円</button>
+              <button type="button" class="chip" data-estate="500000000">5億円</button>
+            </div>
+            <span class="hint">相続や遺贈で取得した財産（宅地・建物・預貯金・有価証券・生命保険金など）の相続開始日現在の価額です。小規模宅地等の特例などを使う場合は、特例を適用した後の金額を入れてください。</span>
+          </div>
+
+          <div class="field">
+            <label for="debts">債務・葬式費用</label>
+            <div class="input-affix"><input type="number" id="debts" value="0" min="0" step="1000000" inputmode="numeric"><span class="affix">円</span></div>
+            <span class="hint">借入金などの債務、未払の税金・医療費などの公租公課、葬式費用です。非課税財産（死亡保険金の一定額など）がある場合は、相続財産の額からあらかじめ差し引いて入力してください。</span>
+          </div>
+
+          <div class="field">
+            <span class="label" id="family-label">相続人の構成</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="family-label">
+              <input type="radio" name="family" id="fam-spouse-children" value="spouse-children" checked><label for="fam-spouse-children">配偶者 + 子</label>
+              <input type="radio" name="family" id="fam-children" value="children"><label for="fam-children">子のみ</label>
+              <input type="radio" name="family" id="fam-spouse-parents" value="spouse-parents"><label for="fam-spouse-parents">配偶者 + 直系尊属（父母）</label>
+              <input type="radio" name="family" id="fam-spouse-siblings" value="spouse-siblings"><label for="fam-spouse-siblings">配偶者 + 兄弟姉妹</label>
+              <input type="radio" name="family" id="fam-spouse-only" value="spouse-only"><label for="fam-spouse-only">配偶者のみ</label>
+            </div>
+            <span class="hint">法定相続人の数と法定相続分（民法第900条）は、この構成で決まります。法定相続人の数は、相続放棄をした人がいても放棄がなかったものとして数えます（国税庁 No.4152）。</span>
+          </div>
+
+          <div class="field">
+            <label for="children">子の人数</label>
+            <input type="number" id="children" value="2" min="1" max="20" step="1" inputmode="numeric" style="width:100%">
+            <span class="hint">「配偶者 + 子」「子のみ」の場合に使います。法定相続人に含める養子の数は、実子がいるときは1人まで、実子がいないときは2人までです（国税庁 No.4155 注3）。</span>
+          </div>
+
+          <div class="field">
+            <label for="other-count">直系尊属（父母）・兄弟姉妹の人数</label>
+            <input type="number" id="other-count" value="1" min="1" max="20" step="1" inputmode="numeric" style="width:100%">
+            <span class="hint">「配偶者 + 直系尊属（父母）」「配偶者 + 兄弟姉妹」の場合に使います。直系尊属は父母の2人、兄弟姉妹は人数分が法定相続人になります。</span>
+          </div>
+
+          <div class="field">
+            <label for="spouse-acq">配偶者が取得した財産の額（任意・空欄なら法定相続分）</label>
+            <div class="input-affix"><input type="number" id="spouse-acq" value="" min="0" step="1000000" inputmode="numeric" placeholder="空欄なら法定相続分"><span class="affix">円</span></div>
+            <span class="hint">債務などを差し引いた後の相続財産のうち、遺産分割や遺贈で配偶者が実際に取得する財産額です。<strong>配偶者の税額軽減</strong>（1億6,000万円 または 法定相続分相当額まで）の計算に使います。空欄なら法定相続分どおり取得したものとして計算します。</span>
+          </div>
+
+          <div class="field">
+            <label for="death-date">相続開始日（任意）</label>
+            <input type="date" id="death-date" value="2026-12-26" style="width:100%;min-height:48px;padding:12px 13px;border:1.5px solid #cfd6e4;border-radius:10px;font:inherit;background:#fff;color:inherit;box-sizing:border-box">
+            <span class="hint" id="due-note">相続税の申告は、被相続人が死亡したことを知った日の翌日から10か月以内です（国税庁 No.4205）。</span>
+          </div>
+
+          <p class="tool-meta">計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。基準: 相続税法第15条・第16条・第19条の2・第33条、国税庁 No.4152「相続税の計算」・No.4155「相続税の税率」・No.4158「配偶者の税額の軽減」・No.4205「相続税の申告と納税」（令和8年4月1日現在法令等）、民法第900条。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">課税あり</div>
+            <div class="result-label" id="res-main-label">相続税の総額（配偶者の税額軽減前）</div>
+            <div class="result-main" id="res-total-tax">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>相続財産の額</dt><dd id="res-property">—</dd></div>
+              <div><dt>債務・葬式費用</dt><dd id="res-debts">—</dd></div>
+              <div><dt>課税価格の合計額</dt><dd id="res-total">—</dd></div>
+              <div><dt>法定相続人の数</dt><dd id="res-heirs">—</dd></div>
+              <div><dt>基礎控除 <span class="sub-note">3,000万円＋600万円×人数</span></dt><dd id="res-basic">—</dd></div>
+              <div><dt>課税遺産総額</dt><dd id="res-taxable-estate">—</dd></div>
+              <div><dt>配偶者（法定相続分）<span class="sub-note">取得金額 → 税額</span></dt><dd id="res-spouse-share">—</dd></div>
+              <div><dt id="res-heir-label">その他の相続人（1人あたり）<span class="sub-note">取得金額 → 税額</span></dt><dd id="res-heir-share">—</dd></div>
+              <div class="total"><dt>相続税の総額</dt><dd id="res-total-tax-row">—</dd></div>
+              <div><dt>配偶者の税額（按分）</dt><dd id="res-spouse-alloc">—</dd></div>
+              <div><dt>配偶者の税額軽減 <span class="sub-note">1億6,000万円 or 法定相続分</span></dt><dd id="res-spouse-relief">—</dd></div>
+              <div><dt>配偶者の納付税額</dt><dd id="res-spouse-pay">—</dd></div>
+              <div><dt>配偶者以外の納付税額</dt><dd id="res-others-pay">—</dd></div>
+              <div><dt>軽減後の納付税額合計 <span class="sub-note">目安</span></dt><dd id="res-after-relief">—</dd></div>
+              <div><dt>申告期限 <span class="sub-note">死亡したことを知った日の翌日から10か月</span></dt><dd id="res-due">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">目安の計算です。実際の相続税は、財産の評価額、非課税財産、相続開始前3年以内の贈与の加算（令和8年12月31日以前の相続開始分）、相続時精算課税、小規模宅地等の特例、各種の税額控除、相続人以外の者が取得した場合の2割加算、養子の数の制限などによって変わります。申告の要否や税額は、税務署または税理士にご確認ください。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 よく使われている計算機</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="zoyozei.html">
+            <span class="quick-icon" aria-hidden="true">🎁</span>
+            <span class="quick-text">
+              <span class="quick-name">贈与税 計算（暦年課税・令和8年分）</span>
+              <span class="quick-desc">生前に財産を贈るときの贈与税を、基礎控除110万円と国税庁 No.4408 の速算表で計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">老後資金 取り崩しシミュレーター</span>
+              <span class="quick-desc">老後資金が何歳で尽きるかを、毎月の生活費・年金・利回りから計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="flow-title">
+        <h2 id="flow-title">相続税の計算の流れ（国税庁 No.4152）</h2>
+        <p>相続税は、財産を実際に取得した金額に直接税率を掛けるものではありません。まず<strong>課税価格の合計額</strong>から<strong>基礎控除</strong>を引き、残りの<strong>課税遺産総額</strong>を民法の法定相続分であん分した金額に速算表の税率を当てはめて<strong>相続税の総額</strong>を計算します。その総額を実際の取得割合に応じて按分し、税額控除を差し引いた額が各人の納付税額になります。</p>
+        <ul>
+          <li><strong>① 課税価格の合計額</strong> = 相続・遺贈などで取得した財産の価額 − 債務・葬式費用・非課税財産など。</li>
+          <li><strong>② 基礎控除</strong> = <strong>3,000万円 ＋ 600万円 × 法定相続人の数</strong>。</li>
+          <li><strong>③ 課税遺産総額</strong> = 課税価格の合計額 − 基礎控除額（0以下なら相続税はかかりません）。</li>
+          <li><strong>④ 法定相続分に応ずる取得金額</strong> = 課税遺産総額 × 各法定相続人の法定相続分（<strong>千円未満切捨て</strong>）。</li>
+          <li><strong>⑤ 各人の算出税額</strong> = 取得金額 × 税率 − 控除額（No.4155 の速算表）。合計が<strong>相続税の総額</strong>です。</li>
+          <li><strong>⑥ 各人の税額</strong> = 相続税の総額 × 各人の課税価格 ÷ 課税価格の合計額。</li>
+          <li><strong>⑦ 税額控除</strong> = 配偶者の税額軽減など各種の税額控除を差し引きます（相続人以外の者＝孫などが取得した場合は、控除前に2割加算）。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="basic-title">
+        <h2 id="basic-title">基礎控除額と法定相続人の数</h2>
+        <p>基礎控除額は <strong>3,000万円 ＋ 600万円 × 法定相続人の数</strong> です。法定相続人の数は、相続放棄をした人がいても放棄がなかったものとして数えます。養子がいる場合、法定相続人に含める養子の数は<strong>実子がいるときは1人まで、実子がいないときは2人まで</strong>です。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>法定相続人の数</th><th class="num">基礎控除額</th><th>例</th></tr></thead>
+            <tbody>
+              <tr><td>1人</td><td class="num">3,600万円</td><td>配偶者のみ</td></tr>
+              <tr><td>2人</td><td class="num">4,200万円</td><td>配偶者 + 子1人、子2人</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>3人</td><td class="num">4,800万円</td><td>配偶者 + 子2人</td></tr>
+              <tr><td>4人</td><td class="num">5,400万円</td><td>配偶者 + 子3人</td></tr>
+              <tr><td>5人</td><td class="num">6,000万円</td><td>配偶者 + 子4人</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="rate-title">
+        <h2 id="rate-title">相続税の速算表（国税庁 No.4155・令和8年4月1日現在）</h2>
+        <p>税率は<strong>法定相続分に応ずる取得金額</strong>（課税遺産総額を法定相続分であん分した金額）に適用します。法定相続人ごとに計算して合計したものが相続税の総額です。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>法定相続分に応ずる取得金額</th><th class="num">税率</th><th class="num">控除額</th></tr></thead>
+            <tbody>
+              <tr><td>1,000万円以下</td><td class="num">10%</td><td class="num">—</td></tr>
+              <tr><td>1,000万円超 3,000万円以下</td><td class="num">15%</td><td class="num">50万円</td></tr>
+              <tr><td>3,000万円超 5,000万円以下</td><td class="num">20%</td><td class="num">200万円</td></tr>
+              <tr><td>5,000万円超 1億円以下</td><td class="num">30%</td><td class="num">700万円</td></tr>
+              <tr><td>1億円超 2億円以下</td><td class="num">40%</td><td class="num">1,700万円</td></tr>
+              <tr><td>2億円超 3億円以下</td><td class="num">45%</td><td class="num">2,700万円</td></tr>
+              <tr><td>3億円超 6億円以下</td><td class="num">50%</td><td class="num">4,200万円</td></tr>
+              <tr><td>6億円超</td><td class="num">55%</td><td class="num">7,200万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="share-title">
+        <h2 id="share-title">法定相続分の割合（民法第900条）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>相続人の構成</th><th>法定相続分</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>配偶者 + 子</td><td>配偶者 1/2、子 1/2（子の人数で均分）</td></tr>
+              <tr><td>子のみ</td><td>子の人数で均分</td></tr>
+              <tr><td>配偶者 + 直系尊属（父母）</td><td>配偶者 2/3、直系尊属 1/3</td></tr>
+              <tr><td>配偶者 + 兄弟姉妹</td><td>配偶者 3/4、兄弟姉妹 1/4</td></tr>
+              <tr><td>配偶者のみ</td><td>配偶者 100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>相続税の総額は法定相続分どおりに分けたと仮定して計算し、その総額を<strong>実際に取得した財産の割合</strong>で各人に按分します。遺産分割の割合が法定相続分と違っても、総額は変わりません。</p>
+      </section>
+
+      <section class="section" aria-labelledby="spouse-title">
+        <h2 id="spouse-title">配偶者の税額の軽減（国税庁 No.4158）</h2>
+        <p>被相続人の配偶者が実際に取得した財産の額が、次のどちらか<strong>多い金額</strong>までは配偶者に相続税がかかりません。</p>
+        <ul>
+          <li><strong>1億6,000万円</strong></li>
+          <li><strong>配偶者の法定相続分相当額</strong>（課税価格の合計額 × 配偶者の法定相続分）</li>
+        </ul>
+        <p>この軽減は、<strong>相続税の申告期限までに遺産分割などで実際に取得した財産</strong>を基に計算します。申告期限までに分割されていない財産は対象になりません（「申告期限後3年以内の分割見込書」を添付して申告期限から3年以内に分割した場合などは対象になります）。</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">相続税の計算例（債務などなし）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>相続財産と相続人</th><th class="num">基礎控除</th><th class="num">課税遺産総額</th><th class="num">相続税の総額</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>1億円・配偶者 + 子2人</td><td class="num">4,800万円</td><td class="num">5,200万円</td><td class="num">630万円</td></tr>
+              <tr><td>2億円・配偶者 + 子2人</td><td class="num">4,800万円</td><td class="num">1億5,200万円</td><td class="num">2,700万円</td></tr>
+              <tr><td>5,000万円・配偶者 + 子2人</td><td class="num">4,800万円</td><td class="num">200万円</td><td class="num">20万円</td></tr>
+              <tr><td>1億円・子2人のみ</td><td class="num">4,200万円</td><td class="num">5,800万円</td><td class="num">770万円</td></tr>
+              <tr><td>1億円・配偶者 + 直系尊属1人</td><td class="num">4,200万円</td><td class="num">5,800万円</td><td class="num">813万3,150円</td></tr>
+              <tr><td>1億円・配偶者のみ</td><td class="num">3,600万円</td><td class="num">6,400万円</td><td class="num">1,220万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>たとえば 1億円を配偶者と子2人で相続する場合、基礎控除は 4,800万円、課税遺産総額は 5,200万円です。法定相続分であん分すると配偶者 2,600万円（15% − 50万円 = <strong>340万円</strong>）、子は1人 1,300万円（15% − 50万円 = <strong>145万円</strong>×2人）となり、相続税の総額は <strong>630万円</strong>です。配偶者が法定相続分どおり取得すれば配偶者の税額軽減で配偶者の税額は0円になり、子が按分した税額を負担します。</p>
+      </section>
+
+      <section class="section" aria-labelledby="due-title">
+        <h2 id="due-title">申告期限と納税（国税庁 No.4205）</h2>
+        <ul>
+          <li><strong>申告期限</strong>: 被相続人が死亡したことを知った日（通常は死亡した日）の翌日から<strong>10か月以内</strong>です。例: 1月6日に死亡した場合はその年の11月6日。期限が土曜日・日曜日・祝日などに当たるときは、これらの日の翌日が期限とみなされます。</li>
+          <li><strong>申告が必要な場合</strong>: 取得した財産の価額の合計額（債務などを控除し、加算対象の贈与財産を加算）が<strong>遺産に係る基礎控除額を超える場合</strong>です。基礎控除の範囲内なら申告も納税も不要です。</li>
+          <li><strong>納付</strong>: 相続税は申告期限までに納めます。金銭で一度に納めるのが原則ですが、<strong>延納</strong>（何年かに分けて金銭で納める）と<strong>物納</strong>（相続した財産そのもので納める）の制度があり、申告書の提出期限までに税務署へ申請して許可を受ける必要があります。</li>
+          <li><strong>加算税・延滞税</strong>: 期限までに申告しない場合や、少なく申告した場合には、本来の税金のほかに加算税や延滞税がかかることがあります。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">この計算機の計算方法</h2>
+        <ul>
+          <li><strong>課税価格の合計額</strong> = max(0, 相続財産の額 − 債務・葬式費用)（千円未満切捨て）。</li>
+          <li><strong>法定相続人の数</strong> = 配偶者 + 子 → 1 + 子の人数、子のみ → 子の人数、配偶者 + 直系尊属 → 1 + 直系尊属の人数、配偶者 + 兄弟姉妹 → 1 + 兄弟姉妹の人数、配偶者のみ → 1。</li>
+          <li><strong>基礎控除</strong> = 3,000万円 + 600万円 × 法定相続人の数。</li>
+          <li><strong>課税遺産総額</strong> = max(0, 課税価格の合計額 − 基礎控除)（千円未満切捨て）。</li>
+          <li><strong>法定相続分に応ずる取得金額</strong> = 課税遺産総額 × 各人の法定相続分（千円未満切捨て）。<strong>算出税額</strong> = 取得金額 × 税率 − 控除額（1円未満切捨て）。</li>
+          <li><strong>相続税の総額</strong> = 各法定相続人の算出税額の合計。</li>
+          <li><strong>配偶者の税額（按分）</strong> = 相続税の総額 × 配偶者の取得額 ÷ 課税価格の合計額（空欄なら法定相続分相当額で計算）。</li>
+          <li><strong>配偶者の税額軽減</strong> = 相続税の総額 × min(配偶者の取得額, max(1億6,000万円, 配偶者の法定相続分相当額)) ÷ 課税価格の合計額。</li>
+          <li><strong>申告期限</strong> = 相続開始日の10か月後の応当日（その月にない日は月末）。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>1億円を配偶者と子2人で相続すると相続税はいくらですか？</summary>
+          <div class="faq-body"><p>法定相続人が3人なので基礎控除は 3,000万円 + 600万円 × 3 = <strong>4,800万円</strong>、課税遺産総額は 5,200万円です。法定相続分（配偶者 1/2、子 1/4ずつ）であん分すると、配偶者 2,600万円 → 340万円、子 1,300万円ずつ → 145万円ずつで、<strong>相続税の総額は 630万円</strong>です。配偶者が法定相続分どおり取得すると配偶者の税額軽減で配偶者の税額は0円になり、子が按分した税額を納めます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>基礎控除はいくらですか？</summary>
+          <div class="faq-body"><p>基礎控除額は <strong>3,000万円 + 600万円 × 法定相続人の数</strong> です。配偶者と子2人なら 4,800万円、子2人だけなら 4,200万円、配偶者のみなら 3,600万円です。相続放棄をした人がいても、その放棄がなかったものとして数えます。養子は、実子がいるときは1人まで、実子がいないときは2人まで法定相続人に含めます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>配偶者の税額軽減はどのくらい受けられますか？</summary>
+          <div class="faq-body"><p>配偶者が取得した財産が <strong>1億6,000万円</strong> または <strong>配偶者の法定相続分相当額</strong> のどちらか多い金額までは、配偶者に相続税がかかりません（国税庁 No.4158）。たとえば相続財産1億円・配偶者+子2人なら、法定相続分相当額は5,000万円なので1億6,000万円までが非課税枠となり、配偶者は相続税を負担しません。実際に取得した財産が基準を超える場合は、超える部分に税額がかかります。申告期限までに分割されていない財産は対象にならない点に注意してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>遺産を法定相続分どおりに分けなくてもいいですか？</summary>
+          <div class="faq-body"><p>分け方は自由ですが、相続税の<strong>総額</strong>は法定相続分どおりに分けたと仮定して計算します。その総額を、実際に取得した財産の割合で各人に按分するため、取得割合が多い人は税額も多くなります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>孫が相続すると税額は変わりますか？</summary>
+          <div class="faq-body"><p>相続人以外の者（孫など）が財産を取得すると、その人の税額に<strong>2割加算</strong>されます。ただし、子が先に死亡していてその子の子（孫）が代襲相続する場合は、2割加算の対象になりません。この計算機は2割加算を反映していません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>申告期限はいつまでですか？</summary>
+          <div class="faq-body"><p>被相続人が死亡したことを知った日（通常は死亡した日）の<strong>翌日から10か月以内</strong>です（国税庁 No.4205）。たとえば1月6日に死亡した場合はその年の11月6日が期限です。期限が土曜日・日曜日・祝日に当たるときは、その翌日が期限とみなされます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>相続開始前にもらった贈与は関係しますか？</summary>
+          <div class="faq-body"><p>被相続人から相続開始前<strong>3年以内</strong>（令和8年12月31日以前の相続開始分）に暦年課税の贈与で取得した財産は、相続税の課税価格に加算されます。相続時精算課税を選択した財産も加算の対象です。この計算機ではこれらの加算を扱っていないため、該当する場合は税務署または税理士にご確認ください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="zoyozei.html">
+            <span class="card-icon" aria-hidden="true">🎁</span>
+            <span class="card-tag">税金 · 贈与税</span>
+            <h3>贈与税 計算（暦年課税・令和8年分）</h3>
+            <p>1年間に贈与を受けた金額と区分から基礎控除110万円を引き、国税庁 No.4408 の速算表で贈与税額を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="taishokukin.html">
+            <span class="card-icon" aria-hidden="true">🧾</span>
+            <span class="card-tag">お金 · 退職金・税金</span>
+            <h3>退職金・退職所得の税金 計算（令和8年分）</h3>
+            <p>勤続年数と退職金額から退職所得控除額・課税退職所得金額・所得税・住民税を計算して手取りの目安を表示します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">お金 · 老後資金</span>
+            <h3>老後資金 取り崩しシミュレーター</h3>
+            <p>現在の年齢・退職年齢・老後資金・毎月の生活費・想定利回り・年金見込額から、老後資金が何歳で尽きるかを計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールを一か所にまとめた無料サイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金 税引後利息シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算（令和8年分）</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税・令和8年分）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は公表されている制度をもとにした目安であり、法的効力はありません。実際の相続税額・申告の要否は財産の評価額や個別の事情で変わりますので、国税庁の案内や税務署・税理士にご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var SOZOKU_BASIC_BASE = 30000000;
+var SOZOKU_BASIC_PER_HEIR = 6000000;
+var SOZOKU_SPOUSE_EXEMPT = 160000000;
+var SOZOKU_BRACKETS = [
+  [10000000, 0.10, 0],
+  [30000000, 0.15, 500000],
+  [50000000, 0.20, 2000000],
+  [100000000, 0.30, 7000000],
+  [200000000, 0.40, 17000000],
+  [300000000, 0.45, 27000000],
+  [600000000, 0.50, 42000000],
+  [Infinity, 0.55, 72000000]
+];
+function __sozokuRate(amount) {
+  for (var i = 0; i < SOZOKU_BRACKETS.length; i++) {
+    if (amount <= SOZOKU_BRACKETS[i][0]) return { rate: SOZOKU_BRACKETS[i][1], cut: SOZOKU_BRACKETS[i][2] };
+  }
+  return { rate: 0.55, cut: 72000000 };
+}
+function __sozokuTaxOn(amount) {
+  if (!(amount > 0)) return 0;
+  var r = __sozokuRate(amount);
+  return Math.max(0, Math.floor(amount * r.rate - r.cut));
+}
+function __sozokuFloor1000(v) {
+  if (!(v > 0)) return 0;
+  return Math.floor(v / 1000) * 1000;
+}
+function __sozokuParseDate(s) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || '').trim());
+  if (!m) return null;
+  var y = +m[1], mo = +m[2], d = +m[3];
+  var dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+  return dt;
+}
+function __sozokuFilingDue(dateStr) {
+  var d = __sozokuParseDate(dateStr);
+  if (!d) return null;
+  // 死亡したことを知った日の翌日から10か月以内（応当日。その月にない日は月末）
+  var targetMonth = d.getUTCMonth() + 10;
+  var targetYear = d.getUTCFullYear() + Math.floor(targetMonth / 12);
+  targetMonth = ((targetMonth % 12) + 12) % 12;
+  var lastDay = new Date(Date.UTC(targetYear, targetMonth + 1, 0)).getUTCDate();
+  var day = Math.min(d.getUTCDate(), lastDay);
+  var due = new Date(Date.UTC(targetYear, targetMonth, day));
+  return due.getUTCFullYear() + '-' + ('0' + (due.getUTCMonth() + 1)).slice(-2) + '-' + ('0' + due.getUTCDate()).slice(-2);
+}
+function __sozokuComposition(family, children, otherCount) {
+  // returns { hasSpouse, heirs, spouseShare, group, groupCount, groupShare }
+  var c = children, k = otherCount;
+  if (family === 'spouse-children') {
+    return { hasSpouse: true, heirs: 1 + c, spouseShare: 0.5, group: 'child', groupCount: c, groupShare: 0.5 / c };
+  }
+  if (family === 'children') {
+    return { hasSpouse: false, heirs: c, spouseShare: 0, group: 'child', groupCount: c, groupShare: 1 / c };
+  }
+  if (family === 'spouse-parents') {
+    return { hasSpouse: true, heirs: 1 + k, spouseShare: 2 / 3, group: 'parent', groupCount: k, groupShare: (1 / 3) / k };
+  }
+  if (family === 'spouse-siblings') {
+    return { hasSpouse: true, heirs: 1 + k, spouseShare: 0.75, group: 'sibling', groupCount: k, groupShare: 0.25 / k };
+  }
+  if (family === 'spouse-only') {
+    return { hasSpouse: true, heirs: 1, spouseShare: 1, group: null, groupCount: 0, groupShare: 0 };
+  }
+  return null;
+}
+function computeSozokuzei(o) {
+  o = o || {};
+  var estate = o.estate, debts = o.debts;
+  var family = o.family || 'spouse-children';
+  var children = o.children, otherCount = o.otherCount;
+  var spouseAcqBlank = (o.spouseAcq === '' || o.spouseAcq == null || (typeof o.spouseAcq === 'number' && isNaN(o.spouseAcq)));
+  var spouseAcqInput = spouseAcqBlank ? 0 : o.spouseAcq;
+  var comp = __sozokuComposition(family, children, otherCount);
+
+  var valid = isFinite(estate) && estate >= 0 && isFinite(debts) && debts >= 0 &&
+    isFinite(children) && children >= 1 && children <= 20 && Math.floor(children) === children &&
+    isFinite(otherCount) && otherCount >= 1 && otherCount <= 20 && Math.floor(otherCount) === otherCount &&
+    comp !== null &&
+    (spouseAcqBlank || (isFinite(spouseAcqInput) && spouseAcqInput >= 0)) &&
+    (o.deathDate === '' || o.deathDate == null || __sozokuParseDate(o.deathDate) !== null);
+  if (!valid) return { valid: false };
+
+  var total = __sozokuFloor1000(Math.max(0, estate - debts));
+  var heirs = comp.heirs;
+  var basic = SOZOKU_BASIC_BASE + SOZOKU_BASIC_PER_HEIR * heirs;
+  var taxableEstate = __sozokuFloor1000(Math.max(0, total - basic));
+
+  var spouseShareAmount = 0, spouseTax = 0;
+  var groupAmountEach = 0, groupTaxEach = 0, groupTaxTotal = 0;
+  if (comp.group === null) {
+    if (comp.hasSpouse) {
+      spouseShareAmount = taxableEstate;
+      spouseTax = __sozokuTaxOn(spouseShareAmount);
+    }
+  } else {
+    if (comp.hasSpouse) {
+      spouseShareAmount = __sozokuFloor1000(taxableEstate * comp.spouseShare);
+      spouseTax = __sozokuTaxOn(spouseShareAmount);
+    }
+    groupAmountEach = __sozokuFloor1000(taxableEstate * comp.groupShare);
+    groupTaxEach = __sozokuTaxOn(groupAmountEach);
+    groupTaxTotal = groupTaxEach * comp.groupCount;
+  }
+  var totalTax = spouseTax + groupTaxTotal;
+
+  var hasSpouse = comp.hasSpouse;
+  var spouseLegalAmount = hasSpouse ? __sozokuFloor1000(total * comp.spouseShare) : 0;
+  var spouseAcq = 0, spouseAlloc = 0, reliefCap = 0, relief = 0, spousePay = 0, othersPay = 0, afterRelief = 0;
+  if (total > 0 && totalTax > 0) {
+    if (hasSpouse) {
+      spouseAcq = spouseAcqBlank ? spouseLegalAmount : Math.min(spouseAcqInput, total);
+      spouseAlloc = Math.floor(totalTax * spouseAcq / total);
+      reliefCap = Math.max(SOZOKU_SPOUSE_EXEMPT, spouseLegalAmount);
+      relief = Math.min(spouseAlloc, Math.floor(totalTax * Math.min(spouseAcq, reliefCap) / total));
+      spousePay = spouseAlloc - relief;
+      othersPay = totalTax - spouseAlloc;
+      afterRelief = spousePay + othersPay;
+    } else {
+      othersPay = totalTax;
+      afterRelief = totalTax;
+    }
+  }
+
+  return {
+    valid: true,
+    estate: estate,
+    debts: debts,
+    total: total,
+    family: family,
+    hasSpouse: hasSpouse,
+    heirs: heirs,
+    basic: basic,
+    taxableEstate: taxableEstate,
+    spouseShareFrac: comp.spouseShare,
+    spouseShareAmount: spouseShareAmount,
+    spouseTax: spouseTax,
+    group: comp.group,
+    groupCount: comp.groupCount,
+    groupShareFrac: comp.groupShare,
+    groupAmountEach: groupAmountEach,
+    groupTaxEach: groupTaxEach,
+    groupTaxTotal: groupTaxTotal,
+    totalTax: totalTax,
+    spouseLegalAmount: spouseLegalAmount,
+    spouseAcq: spouseAcq,
+    spouseAcqBlank: spouseAcqBlank,
+    spouseAlloc: spouseAlloc,
+    reliefCap: reliefCap,
+    relief: relief,
+    spousePay: spousePay,
+    othersPay: othersPay,
+    afterRelief: afterRelief,
+    exempt: taxableEstate <= 0,
+    dueDate: __sozokuFilingDue(o.deathDate)
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function yen(v) { return nf.format(Math.round(v)) + '円'; }
+  function man(v) {
+    // 1万円単位で読みやすい表記（整数なら「万円」）
+    var m = v / 10000;
+    return nf.format(m) + '万円';
+  }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function pct(v) {
+    var r = Math.round(v * 100) / 100;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+  }
+  function familyValue() {
+    var el = document.querySelector('input[name="family"]:checked');
+    return el ? el.value : 'spouse-children';
+  }
+  function fmtDateJ(text) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text || '');
+    if (!m) return text;
+    return m[1] + '年' + (+m[2]) + '月' + (+m[3]) + '日';
+  }
+  function shareText(frac) {
+    if (frac === 0.5) return '1/2';
+    if (frac === 2 / 3) return '2/3';
+    if (frac === 0.75) return '3/4';
+    if (frac === 1) return '100%';
+    return pct(frac * 100) + '%';
+  }
+  function groupLabel(g) {
+    if (g === 'child') return '子';
+    if (g === 'parent') return '直系尊属';
+    if (g === 'sibling') return '兄弟姉妹';
+    return 'その他の相続人';
+  }
+
+  function updateDueNote() {
+    var due = __sozokuFilingDue($('death-date').value);
+    if (!due) {
+      setText('due-note', '相続開始日を選ぶと申告期限（死亡したことを知った日の翌日から10か月以内）を計算します。');
+      return;
+    }
+    setText('due-note', '申告期限は ' + fmtDateJ(due) + ' までです（死亡したことを知った日の翌日から10か月以内、土日祝日なら翌日）。');
+  }
+
+  function calc() {
+    updateDueNote();
+    var r = computeSozokuzei({
+      estate: numVal('estate'),
+      debts: numVal('debts'),
+      family: familyValue(),
+      children: numVal('children'),
+      otherCount: numVal('other-count'),
+      spouseAcq: numVal('spouse-acq'),
+      deathDate: $('death-date').value
+    });
+    var ids = ['res-total-tax', 'res-sub', 'res-property', 'res-debts', 'res-total', 'res-heirs', 'res-basic',
+      'res-taxable-estate', 'res-spouse-share', 'res-heir-share', 'res-total-tax-row', 'res-spouse-alloc',
+      'res-spouse-relief', 'res-spouse-pay', 'res-others-pay', 'res-after-relief', 'res-due'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '入力確認';
+      setCallout('warn', '相続財産の額・債務・配偶者の取得額は0以上の数字で、子の人数・直系尊属や兄弟姉妹の人数は1〜20の整数で入力してください。相続開始日は空欄にするか正しい日付を選んでください。');
+      return;
+    }
+
+    setText('res-property', yen(r.estate));
+    setText('res-debts', yen(r.debts));
+    setText('res-total', yen(r.total));
+    setText('res-heirs', r.heirs + '人');
+    setText('res-basic', yen(r.basic) + '（3,000万円 + 600万円 × ' + r.heirs + '人）');
+    setText('res-taxable-estate', yen(r.taxableEstate));
+
+    if (r.hasSpouse) {
+      setText('res-spouse-share', '法定相続分 ' + shareText(r.spouseShareFrac) + '：' + yen(r.spouseShareAmount) + ' → ' + yen(r.spouseTax));
+    } else {
+      setText('res-spouse-share', '—（配偶者なし）');
+    }
+    if (r.group) {
+      $('res-heir-label').innerHTML = groupLabel(r.group) + '（1人あたり）<span class="sub-note">取得金額 → 税額</span>';
+      setText('res-heir-share', '法定相続分 ' + shareText(r.groupShareFrac) + '：' + yen(r.groupAmountEach) + ' → ' + yen(r.groupTaxEach) + '（' + r.groupCount + '人合計 ' + yen(r.groupTaxTotal) + '）');
+    } else {
+      $('res-heir-label').innerHTML = 'その他の相続人<span class="sub-note">取得金額 → 税額</span>';
+      setText('res-heir-share', '—');
+    }
+    setText('res-total-tax', r.exempt ? '0円' : yen(r.totalTax));
+    setText('res-total-tax-row', r.exempt ? '0円' : yen(r.totalTax));
+    setText('res-spouse-alloc', r.hasSpouse ? yen(r.spouseAlloc) : '—');
+    setText('res-spouse-relief', r.hasSpouse ? (r.relief > 0 ? '− ' + yen(r.relief) : '0円') : '—');
+    setText('res-spouse-pay', r.hasSpouse ? yen(r.spousePay) : '—');
+    setText('res-others-pay', r.group ? yen(r.othersPay) : (r.hasSpouse ? '0円' : '—'));
+    setText('res-after-relief', r.exempt ? '0円' : yen(r.afterRelief));
+    setText('res-due', r.dueDate ? fmtDateJ(r.dueDate) : '相続開始日 未入力');
+
+    var badge = $('res-badge');
+    var html;
+    if (r.total <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = '課税価格なし（0円）';
+      setText('res-main-label', '相続税の総額');
+      setText('res-sub', '相続財産 ' + yen(r.estate) + ' − 債務・葬式費用 ' + yen(r.debts) + ' = 課税価格 0円');
+      html = '相続財産から債務・葬式費用を引くと0円になるため、相続税は<strong>0円</strong>です。';
+      if (r.dueDate) html += ' 申告期限は <strong>' + fmtDateJ(r.dueDate) + '</strong> までです。';
+    } else if (r.exempt) {
+      badge.className = 'badge ok';
+      badge.textContent = '基礎控除の範囲内（0円）';
+      setText('res-main-label', '相続税の総額');
+      setText('res-sub', '課税価格の合計額 ' + yen(r.total) + ' − 基礎控除 ' + yen(r.basic) + '（' + r.heirs + '人）＝ 0円');
+      html = '課税価格の合計額 ' + yen(r.total) + ' が基礎控除額 <strong>' + yen(r.basic) + '</strong>（3,000万円 + 600万円 × 法定相続人 ' + r.heirs + '人）を超えていないため、相続税は<strong>0円</strong>です。相続税の申告も不要です。';
+      if (r.dueDate) html += ' 参考として、申告期限は <strong>' + fmtDateJ(r.dueDate) + '</strong> です。';
+    } else {
+      badge.className = 'badge ok';
+      badge.textContent = (r.hasSpouse && r.afterRelief <= 0) ? '配偶者の税額軽減で0円' : '課税あり';
+      setText('res-main-label', '相続税の総額（配偶者の税額軽減前）');
+      setText('res-sub', '課税価格 ' + yen(r.total) + ' − 基礎控除 ' + yen(r.basic) + ' = 課税遺産総額 ' + yen(r.taxableEstate) +
+        ' → 相続税の総額 ' + yen(r.totalTax) + (r.hasSpouse ? '（配偶者の税額軽減後 ' + yen(r.afterRelief) + '）' : ''));
+      html = '課税価格の合計額 ' + yen(r.total) + ' から基礎控除 ' + yen(r.basic) + '（3,000万円 + 600万円 × ' + r.heirs + '人）を引くと、課税遺産総額は <strong>' + yen(r.taxableEstate) + '</strong> です。';
+      if (r.hasSpouse) {
+        html += ' 法定相続分であん分すると、配偶者 ' + shareText(r.spouseShareFrac) + '（' + yen(r.spouseShareAmount) + ' → ' + yen(r.spouseTax) + '）';
+        if (r.group) html += '、' + groupLabel(r.group) + ' ' + shareText(r.groupShareFrac) + 'ずつ（1人 ' + yen(r.groupAmountEach) + ' → ' + yen(r.groupTaxEach) + ' × ' + r.groupCount + '人）';
+        html += ' となり、相続税の総額は <strong>' + yen(r.totalTax) + '</strong> です。';
+      } else {
+        html += ' 子 ' + shareText(r.groupShareFrac) + 'ずつ（1人 ' + yen(r.groupAmountEach) + ' → ' + yen(r.groupTaxEach) + ' × ' + r.groupCount + '人）を合計した相続税の総額は <strong>' + yen(r.totalTax) + '</strong> です。';
+      }
+      if (r.hasSpouse) {
+        html += ' 配偶者が取得した財産額 ' + yen(r.spouseAcq) + (r.spouseAcqBlank ? '（法定相続分）' : '') + ' に応じた税額は ' + yen(r.spouseAlloc) + '、配偶者の税額軽減（1億6,000万円 または 法定相続分相当額 ' + yen(r.spouseLegalAmount) + ' の多い方まで）で ' + yen(r.relief) + ' が差し引かれ、配偶者の納付税額は <strong>' + yen(r.spousePay) + '</strong>、軽減後の納付税額合計は <strong>' + yen(r.afterRelief) + '</strong> です。';
+        if (r.spouseAcq > r.reliefCap) {
+          html += ' 配偶者が取得した財産が軽減の上限（' + yen(r.reliefCap) + '）を超えるため、超える部分には配偶者の税額がかかります。';
+        }
+      }
+      if (r.dueDate) html += ' 申告期限は相続開始日から10か月後の <strong>' + fmtDateJ(r.dueDate) + '</strong> までです。期限内に申告しないと加算税・延滞税がかかることがあります。';
+    }
+    setCallout('good', html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="family"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['estate', 'debts', 'children', 'other-count', 'spouse-acq'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  ['death-date'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-estate]'), function (btn) {
+    btn.addEventListener('click', function () { $('estate').value = btn.getAttribute('data-estate'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
