@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>公的年金等の税金 計算（令和8年分） | くらしツールハブ</title>
+  <meta name="description" content="公的年金等の収入金額（年額）と年齢（65歳以上・65歳未満）、その他の所得を入れると、令和8年分の公的年金等控除と雑所得を求め、基礎控除（令和8年分 104万円・67万円・62万円…）、所得税の速算表（5〜45%）、復興特別所得税2.1%（1円未満切捨て）による所得税額と、住民税所得割の目安（基礎控除43万円・10%）を計算します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/nenkin-zei.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/nenkin-zei.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="公的年金等の税金 計算（令和8年分） | くらしツールハブ">
+  <meta property="og:description" content="公的年金等の収入金額から令和8年分の公的年金等控除と雑所得、基礎控除、所得税の速算表、復興特別所得税2.1%を計算し、住民税所得割の目安まで表示します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/nenkin-zei.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "公的年金等の税金 計算（令和8年分）",
+  "url": "https://nk4578.github.io/ja/nenkin-zei.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "公的年金等の収入金額と年齢（65歳以上・未満）から、令和8年分の公的年金等控除・雑所得・基礎控除・課税所得を計算し、所得税の速算表と復興特別所得税2.1%による税額、住民税所得割の目安（基礎控除43万円・10%）を表示します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#money">お金</a> › 公的年金等の税金 計算（令和8年分）</nav>
+      <div class="page-head">
+        <h1>公的年金等の税金 計算（令和8年分）</h1>
+        <p><strong>公的年金等の収入金額（年額）</strong>と<strong>年齢（65歳以上・65歳未満）</strong>を入れると、<strong>令和8年分の公的年金等控除</strong>を差し引いた<strong>雑所得</strong>を求め、<strong>基礎控除</strong>（令和8年分 104万円・67万円・62万円…）、<strong>所得税の速算表</strong>（5〜45%）、<strong>復興特別所得税 2.1%</strong>（1円未満切捨て）による<strong>所得税額</strong>を計算します。あわせて<strong>住民税所得割の目安</strong>（基礎控除43万円・10%）と、所得税・住民税を差し引いた<strong>手取りの目安</strong>も表示します。</p>
+        <p style="font-size:.9rem;color:#475569">令和8年4月1日現在法令等（国税庁 No.1600「公的年金等の課税関係」・No.1199「基礎控除」・No.2260「所得税の税率」）に基づく試算です。令和8年分の公的年金等控除額（65歳以上 最低110万円）と基礎控除額を反映しています。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">年金の条件を入力</h2>
+
+          <div class="field">
+            <label for="pension">公的年金等の収入金額（年額・控除前）</label>
+            <div class="input-affix"><input type="number" id="pension" value="2400000" min="0" step="10000" inputmode="numeric"><span class="affix">円</span></div>
+            <div class="chips" role="group" aria-label="公的年金等の収入金額の早見入力">
+              <button type="button" class="chip" data-pension="1200000">120万円</button>
+              <button type="button" class="chip" data-pension="1800000">180万円</button>
+              <button type="button" class="chip" data-pension="2400000">240万円</button>
+              <button type="button" class="chip" data-pension="3000000">300万円</button>
+              <button type="button" class="chip" data-pension="3500000">350万円</button>
+              <button type="button" class="chip" data-pension="4500000">450万円</button>
+            </div>
+            <span class="hint">公的年金等の源泉徴収票の「支払金額」など、控除を差し引く前の年額です。国民年金・厚生年金・共済年金などの公的年金等が対象で、老齢・退職を原因とするものが含まれます。</span>
+          </div>
+
+          <div class="field">
+            <span class="label" id="age65-label">年齢の区分（その年の12月31日時点の年齢）</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="age65-label">
+              <input type="radio" name="age65" id="age65-yes" value="1" checked><label for="age65-yes">65歳以上</label>
+              <input type="radio" name="age65" id="age65-no" value="0"><label for="age65-no">65歳未満</label>
+            </div>
+            <span class="hint">65歳以上は公的年金等控除の最低額が<strong>110万円</strong>（65歳未満は60万円）になり、控除の計算式も変わります。</span>
+          </div>
+
+          <div class="field">
+            <label for="other-income">その他の所得（公的年金等以外・円）</label>
+            <div class="input-affix"><input type="number" id="other-income" value="0" min="0" step="10000" inputmode="numeric"><span class="affix">円</span></div>
+            <span class="hint">給与・不動産・株式の配当など、公的年金等以外の所得の合計です。ない場合は0のままにしてください。<strong>その他の所得が1,000万円を超えると公的年金等控除額が減り</strong>（1,000万円超2,000万円以下は10万円、2,000万円超は20万円減）、合計所得金額に応じて<strong>基礎控除</strong>も段階的に下がります。</span>
+          </div>
+
+          <p class="tool-meta">計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。基準: 所得税法第35条（公的年金等控除）、租税特別措置法第41条の15の3（令和8年分の公的年金等控除）、復興財確法第28条（復興特別所得税 2.1%）、地方税法（住民税 基礎控除43万円・所得割10%）、国税庁 No.1600・No.1199・No.2260（令和8年4月1日現在法令等）。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">課税あり</div>
+            <div class="result-label" id="res-main-label">所得税＋復興特別所得税（年額）</div>
+            <div class="result-main" id="res-total-tax">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>公的年金等の収入金額</dt><dd id="res-pension">—</dd></div>
+              <div><dt>公的年金等控除額 <span class="sub-note">令和8年分</span></dt><dd id="res-deduction">—</dd></div>
+              <div><dt>雑所得 <span class="sub-note">収入 − 控除</span></dt><dd id="res-zatsu">—</dd></div>
+              <div><dt>その他の所得</dt><dd id="res-other">—</dd></div>
+              <div><dt>合計所得金額</dt><dd id="res-total">—</dd></div>
+              <div><dt>基礎控除 <span class="sub-note">令和8年分</span></dt><dd id="res-basic">—</dd></div>
+              <div><dt>課税所得金額 <span class="sub-note">1,000円未満切捨て</span></dt><dd id="res-taxable">—</dd></div>
+              <div><dt>適用税率</dt><dd id="res-rate">—</dd></div>
+              <div><dt>所得税 <span class="sub-note">速算表 5〜45%</span></dt><dd id="res-income-tax">—</dd></div>
+              <div><dt>復興特別所得税 <span class="sub-note">2.1%・1円未満切捨て</span></dt><dd id="res-fukko">—</dd></div>
+              <div class="total"><dt>所得税＋復興特別所得税</dt><dd id="res-national-total">—</dd></div>
+              <div><dt>住民税 課税標準 <span class="sub-note">合計所得 − 基礎控除43万円</span></dt><dd id="res-jumin-base">—</dd></div>
+              <div><dt>住民税所得割の目安 <span class="sub-note">10%</span></dt><dd id="res-jumin">—</dd></div>
+              <div><dt>手取りの目安 <span class="sub-note">収入 − 所得税等 − 住民税所得割</span></dt><dd id="res-net">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">目安の計算です。実際の税額は、社会保険料控除・生命保険料控除・医療費控除などの各種所得控除、配当控除・住宅ローン控除などの税額控除、住民税の均等割・森林環境税、国民健康保険料などによって変わります。確定申告の要否や税額は、税務署または税理士にご確認ください。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 よく使われている計算機</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="pension-age.html">
+            <span class="quick-icon" aria-hidden="true">🧓</span>
+            <span class="quick-text">
+              <span class="quick-name">老齢年金 繰上げ・繰下げ受給シミュレーター</span>
+              <span class="quick-desc">繰上げ・繰下げで年金の受給額が変わったら税金も変わります。受給額を計算したら、その金額で税金を試算してみましょう。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">老後資金 取り崩しシミュレーター</span>
+              <span class="quick-desc">老後資金が何歳で尽きるかを、毎月の生活費・年金・利回りから計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="flow-title">
+        <h2 id="flow-title">公的年金等の税金の計算の流れ（国税庁 No.1600）</h2>
+        <p>公的年金等は、給与のように「収入金額そのまま」に課税されるのではなく、<strong>公的年金等控除</strong>を差し引いた<strong>雑所得</strong>に課税されます。雑所得から<strong>基礎控除</strong>などを引いた<strong>課税所得金額</strong>に速算表の税率を当てはめて<strong>所得税</strong>を計算し、これに<strong>復興特別所得税（2.1%）</strong>を加えます。住民税は別に<strong>所得割10%</strong>がかかります。</p>
+        <ol>
+          <li><strong>公的年金等の収入金額</strong> − <strong>公的年金等控除額</strong>（令和8年分・年齢区分と収入額で変わる） = <strong>雑所得</strong>。</li>
+          <li><strong>雑所得 ＋ その他の所得</strong> = <strong>合計所得金額</strong>。</li>
+          <li><strong>合計所得金額 − 基礎控除</strong>（令和8年分・合計所得金額で段階的に変わる） = <strong>課税所得金額</strong>（1,000円未満切捨て）。</li>
+          <li><strong>課税所得金額 × 税率 − 控除額</strong>（速算表 5〜45%） = <strong>所得税</strong>（1円未満切捨て）。</li>
+          <li><strong>所得税 × 2.1%</strong> = <strong>復興特別所得税</strong>（1円未満切捨て）。所得税と合わせて納めます。</li>
+          <li>住民税: <strong>(合計所得金額 − 43万円) × 10%</strong> が<strong>所得割の目安</strong>です（均等割・森林環境税は別）。</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="deduction-title">
+        <h2 id="deduction-title">公的年金等控除額（令和8年分）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>公的年金等の収入金額</th><th>65歳以上の控除額</th><th>65歳未満の控除額</th></tr></thead>
+            <tbody>
+              <tr><td>130万円以下</td><td>110万円</td><td>60万円</td></tr>
+              <tr><td>130万円超 330万円以下</td><td>110万円</td><td>収入金額 × 25% ＋ 27.5万円</td></tr>
+              <tr><td>330万円超 410万円以下</td><td>収入金額 × 25% ＋ 27.5万円</td><td>収入金額 × 25% ＋ 27.5万円</td></tr>
+              <tr><td>410万円超 770万円以下</td><td>収入金額 × 15% ＋ 68.5万円</td><td>収入金額 × 15% ＋ 68.5万円</td></tr>
+              <tr><td>770万円超 1,000万円以下</td><td>収入金額 × 5% ＋ 145.5万円</td><td>収入金額 × 5% ＋ 145.5万円</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>1,000万円超</td><td>195.5万円</td><td>195.5万円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li>65歳以上か65歳未満かは、その年の12月31日時点の年齢で判定します。</li>
+          <li>公的年金等以外の所得が1,000万円を超える年は、上の控除額から<strong>10万円（1,000万円超2,000万円以下）</strong>または<strong>20万円（2,000万円超）</strong>が差し引かれます。65歳以上で収入330万円以下なら110万円→100万円→90万円、65歳未満で収入130万円以下なら60万円→50万円→40万円です。</li>
+          <li>例: 65歳以上・収入350万円 → 350万円 × 25% ＋ 27.5万円 = <strong>115万円</strong>（国税庁 No.1600 の計算例と同じ）。雑所得は 350万円 − 115万円 = <strong>235万円</strong>です。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="basic-title">
+        <h2 id="basic-title">基礎控除額（令和8年分・国税庁 No.1199）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>合計所得金額</th><th class="num">基礎控除額</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>489万円以下</td><td class="num">104万円</td></tr>
+              <tr><td>489万円超 655万円以下</td><td class="num">67万円</td></tr>
+              <tr><td>655万円超 2,350万円以下</td><td class="num">62万円</td></tr>
+              <tr><td>2,350万円超 2,400万円以下</td><td class="num">48万円</td></tr>
+              <tr><td>2,400万円超 2,450万円以下</td><td class="num">32万円</td></tr>
+              <tr><td>2,450万円超 2,500万円以下</td><td class="num">16万円</td></tr>
+              <tr><td>2,500万円超</td><td class="num">0円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>年金収入の大部分は合計所得金額が489万円以下になるため、<strong>基礎控除104万円</strong>が使われます。</p>
+      </section>
+
+      <section class="section" aria-labelledby="rate-title">
+        <h2 id="rate-title">所得税の速算表（国税庁 No.2260）と復興特別所得税</h2>
+        <p>課税所得金額（1,000円未満切捨て）に、下の税率を掛けて控除額を引きます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>課税所得金額</th><th class="num">税率</th><th class="num">控除額</th></tr></thead>
+            <tbody>
+              <tr><td>1,949,000円以下</td><td class="num">5%</td><td class="num">0円</td></tr>
+              <tr><td>1,949,000円超 3,299,000円以下</td><td class="num">10%</td><td class="num">97,500円</td></tr>
+              <tr><td>3,299,000円超 6,949,000円以下</td><td class="num">20%</td><td class="num">427,500円</td></tr>
+              <tr><td>6,949,000円超 8,999,000円以下</td><td class="num">23%</td><td class="num">636,000円</td></tr>
+              <tr><td>8,999,000円超 17,999,000円以下</td><td class="num">33%</td><td class="num">1,536,000円</td></tr>
+              <tr><td>17,999,000円超 39,999,000円以下</td><td class="num">40%</td><td class="num">2,796,000円</td></tr>
+              <tr><td>39,999,000円超</td><td class="num">45%</td><td class="num">4,796,000円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>復興特別所得税</strong> = 所得税額 × 2.1%（1円未満切捨て）。所得税とあわせて源泉徴収・納付します。</li>
+          <li><strong>住民税所得割</strong> = (合計所得金額 − 基礎控除43万円) を1,000円未満切捨てた金額 × 10%。ここでは所得割のみの目安で、均等割（年額）・森林環境税は含みません。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">計算例（令和8年分・その他の所得なし）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>年齢</th><th class="num">公的年金等の収入</th><th class="num">控除額</th><th class="num">雑所得</th><th class="num">課税所得</th><th class="num">所得税＋復興</th><th class="num">住民税所得割の目安</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>65歳以上</td><td class="num">240万円</td><td class="num">110万円</td><td class="num">130万円</td><td class="num">26万円</td><td class="num">13,273円</td><td class="num">87,000円</td></tr>
+              <tr><td>65歳以上</td><td class="num">350万円</td><td class="num">115万円</td><td class="num">235万円</td><td class="num">131万円</td><td class="num">66,875円</td><td class="num">192,000円</td></tr>
+              <tr><td>65歳未満</td><td class="num">300万円</td><td class="num">102.5万円</td><td class="num">197.5万円</td><td class="num">93.5万円</td><td class="num">47,731円</td><td class="num">154,500円</td></tr>
+              <tr><td>65歳以上</td><td class="num">200万円</td><td class="num">110万円</td><td class="num">90万円</td><td class="num">0円</td><td class="num">0円</td><td class="num">47,000円</td></tr>
+              <tr><td>65歳以上</td><td class="num">450万円</td><td class="num">136万円</td><td class="num">314万円</td><td class="num">210万円</td><td class="num">114,862円</td><td class="num">271,000円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>たとえば65歳以上で年金収入が240万円なら、控除110万円 → 雑所得130万円 → 基礎控除104万円 → 課税所得26万円 → 所得税 26万円 × 5% = 13,000円、復興特別所得税 13,000円 × 2.1% = 273円、合計 <strong>13,273円</strong>。住民税所得割は (130万円 − 43万円) × 10% = <strong>87,000円</strong>が目安です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">この計算機で計算している式</h2>
+        <ul>
+          <li><strong>公的年金等控除額</strong> = 令和8年分の控除表（65歳以上・65歳未満、収入金額の区分ごと）。その他の所得が1,000万円超なら減額。</li>
+          <li><strong>雑所得</strong> = max(0, 公的年金等の収入金額 − 公的年金等控除額)。</li>
+          <li><strong>合計所得金額</strong> = 雑所得 ＋ その他の所得。</li>
+          <li><strong>基礎控除額</strong> = 合計所得金額に応じた令和8年分の区分（104万円〜0円）。</li>
+          <li><strong>課税所得金額</strong> = max(0, 合計所得金額 − 基礎控除額) を1,000円未満切捨て。</li>
+          <li><strong>所得税</strong> = 課税所得金額 × 税率 − 控除額（速算表、1円未満切捨て）。</li>
+          <li><strong>復興特別所得税</strong> = 所得税 × 2.1%（1円未満切捨て）。</li>
+          <li><strong>住民税所得割の目安</strong> = max(0, 合計所得金額 − 43万円) を1,000円未満切捨て × 10%。</li>
+          <li><strong>手取りの目安</strong> = 公的年金等の収入金額 − 所得税・復興特別所得税 − 住民税所得割。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>65歳以上で年金収入が240万円のとき、税金はいくらですか？</summary>
+          <div class="faq-body"><p>公的年金等控除 110万円 → 雑所得 130万円 → 基礎控除 104万円 → 課税所得 26万円。所得税は 26万円 × 5% = 13,000円、復興特別所得税は 273円で、合計 <strong>13,273円</strong>です。住民税所得割の目安は (130万円 − 43万円) × 10% = <strong>87,000円</strong>です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>年金収入が200万円なら、所得税はかかりませんか？</summary>
+          <div class="faq-body"><p>65歳以上の場合、控除110万円を引いた雑所得は90万円で、基礎控除104万円を下回るため<strong>所得税は0円</strong>です。ただし住民税は基礎控除43万円なので、所得割の目安は (90万円 − 43万円) × 10% = <strong>47,000円</strong>かかります（均等割は別）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>公的年金等控除は65歳を境にどう変わりますか？</summary>
+          <div class="faq-body"><p>令和8年分では、<strong>65歳以上</strong>は収入330万円以下で<strong>110万円</strong>、<strong>65歳未満</strong>は収入130万円以下で<strong>60万円</strong>です。収入が330万円を超えるあたりからは、両方とも「収入 × 25% ＋ 27.5万円」などの同じ式になります。詳しくは上の控除表をご覧ください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>基礎控除はいくらですか？</summary>
+          <div class="faq-body"><p>令和8年分は、合計所得金額が<strong>489万円以下なら104万円</strong>です。489万円超655万円以下は67万円、655万円超2,350万円以下は62万円で、合計所得が増えるほど下がり、2,500万円を超えると0円になります（国税庁 No.1199）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>復興特別所得税とは何ですか？</summary>
+          <div class="faq-body"><p>復興特別所得税は、所得税額に<strong>2.1%</strong>を掛けた金額です（1円未満切捨て）。年金の源泉徴収でも所得税とあわせて差し引かれます。この計算機では所得税と復興特別所得税を別々に表示し、合計額を大きく表示しています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>年金のほかに所得がある場合はどうなりますか？</summary>
+          <div class="faq-body"><p>「その他の所得」に合計額を入れてください。雑所得と合わせた合計所得金額で基礎控除が下がり、課税所得が増えます。その他の所得が1,000万円を超える年は、公的年金等控除額も10万円（2,000万円超は20万円）減ります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>この計算に含まれていないものはありますか？</summary>
+          <div class="faq-body"><p>社会保険料控除（国民健康保険料・後期高齢者医療保険料など）・生命保険料控除・医療費控除・地震保険料控除などの所得控除、配当控除・住宅ローン控除などの税額控除、住民税の均等割・森林環境税は含みません。これらがあると実際の税金は少なくなることが多いため、目安としてご利用ください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した金額は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力した金額がサーバーに送信・保存されることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて使いたいツール</h2>
+        <div class="grid">
+          <a class="card" href="pension-age.html">
+            <span class="card-icon" aria-hidden="true">🧓</span>
+            <span class="card-tag">年金 · 老後</span>
+            <h3>老齢年金 繰上げ・繰下げ受給シミュレーター</h3>
+            <p>生年月日と年金見込額から、繰上げ・繰下げをしたときの受給額と損益分岐年齢を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">お金 · 老後資金</span>
+            <h3>老後資金 取り崩しシミュレーター</h3>
+            <p>現在の年齢・退職年齢・老後資金・毎月の生活費・想定利回り・年金見込額から、老後資金が何歳で尽きるかを計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="taishokukin.html">
+            <span class="card-icon" aria-hidden="true">🧾</span>
+            <span class="card-tag">お金 · 退職金・税金</span>
+            <h3>退職金・退職所得の税金 計算（令和8年分）</h3>
+            <p>勤続年数と退職金額から退職所得控除額と所得税・住民税を計算し、手取りの目安を表示します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールを一か所にまとめた無料サイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金 税引後利息シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算（令和8年分）</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税・令和8年分）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は公表されている制度をもとにした目安であり、法的効力はありません。実際の税額は各種控除や個別の事情で変わりますので、国税庁の案内や税務署・税理士にご確認ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var NENKIN_BASIC_JUMIN = 430000;
+var NENKIN_BASIC_LOW = 1040000;
+var NENKIN_FUKKO_RATE_PCT = 21; // 2.1% = 21/1000
+var NENKIN_BRACKETS = [
+  [1949000, 5, 0],
+  [3299000, 10, 97500],
+  [6949000, 20, 427500],
+  [8999000, 23, 636000],
+  [17999000, 33, 1536000],
+  [39999000, 40, 2796000],
+  [Infinity, 45, 4796000]
+];
+function __nenkinDeduction(income, age65, otherIncome) {
+  var base;
+  if (age65) {
+    if (income <= 3300000) base = 1100000;
+    else if (income <= 4100000) base = income * 0.25 + 275000;
+    else if (income <= 7700000) base = income * 0.15 + 685000;
+    else if (income <= 10000000) base = income * 0.05 + 1455000;
+    else base = 1955000;
+  } else {
+    if (income <= 1300000) base = 600000;
+    else if (income <= 4100000) base = income * 0.25 + 275000;
+    else if (income <= 7700000) base = income * 0.15 + 685000;
+    else if (income <= 10000000) base = income * 0.05 + 1455000;
+    else base = 1955000;
+  }
+  if (otherIncome > 10000000) {
+    var tierAdj = (otherIncome <= 20000000) ? 100000 : 200000;
+    if (age65 && income <= 3300000) {
+      base = (otherIncome <= 20000000) ? 1000000 : 900000;
+    } else if (!age65 && income <= 1300000) {
+      base = (otherIncome <= 20000000) ? 500000 : 400000;
+    } else {
+      base = base - tierAdj;
+    }
+  }
+  return Math.max(0, base);
+}
+function __nenkinBasicDeduction(total) {
+  if (total <= 4890000) return 1040000;
+  if (total <= 6550000) return 670000;
+  if (total <= 23500000) return 620000;
+  if (total <= 24000000) return 480000;
+  if (total <= 24500000) return 320000;
+  if (total <= 25000000) return 160000;
+  return 0;
+}
+function __nenkinBracket(taxable) {
+  for (var i = 0; i < NENKIN_BRACKETS.length; i++) {
+    if (taxable <= NENKIN_BRACKETS[i][0]) return { pct: NENKIN_BRACKETS[i][1], cut: NENKIN_BRACKETS[i][2] };
+  }
+  return { pct: 45, cut: 4796000 };
+}
+function computeNenkinZei(o) {
+  o = o || {};
+  var pension = Number(o.pension), otherIncome = Number(o.otherIncome), age65 = !!o.age65;
+  var valid = isFinite(pension) && pension >= 0 && isFinite(otherIncome) && otherIncome >= 0;
+  if (!valid) return { valid: false };
+
+  var ded = __nenkinDeduction(pension, age65, otherIncome);
+  var zatsu = Math.max(0, pension - ded);
+  var total = zatsu + otherIncome;
+  var basic = __nenkinBasicDeduction(total);
+  var taxableRaw = Math.max(0, total - basic);
+  var taxable = Math.floor(taxableRaw / 1000) * 1000;
+
+  var pct = 0, cut = 0, incomeTax = 0;
+  if (taxable > 0) {
+    var br = __nenkinBracket(taxable);
+    pct = br.pct; cut = br.cut;
+    incomeTax = Math.max(0, Math.floor(taxable * pct / 100) - cut);
+  }
+  var fukko = Math.floor(incomeTax * NENKIN_FUKKO_RATE_PCT / 1000);
+  var nationalTotal = incomeTax + fukko;
+
+  var juminBase = Math.floor(Math.max(0, total - NENKIN_BASIC_JUMIN) / 1000) * 1000;
+  var jumin = Math.floor(juminBase / 10);
+
+  return {
+    valid: true,
+    pension: pension,
+    age65: age65,
+    otherIncome: otherIncome,
+    ded: ded,
+    zatsu: zatsu,
+    total: total,
+    basic: basic,
+    taxable: taxable,
+    pct: pct,
+    cut: cut,
+    incomeTax: incomeTax,
+    fukko: fukko,
+    nationalTotal: nationalTotal,
+    juminBase: juminBase,
+    jumin: jumin,
+    net: pension - nationalTotal - jumin
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('ja-JP');
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function yen(v) { return nf.format(Math.round(v)) + '円'; }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function age65Value() {
+    var el = document.querySelector('input[name="age65"]:checked');
+    return el ? el.value === '1' : true;
+  }
+
+  function calc() {
+    var r = computeNenkinZei({
+      pension: numVal('pension'),
+      age65: age65Value(),
+      otherIncome: numVal('other-income')
+    });
+    var ids = ['res-pension', 'res-deduction', 'res-zatsu', 'res-other', 'res-total', 'res-basic', 'res-taxable',
+      'res-rate', 'res-income-tax', 'res-fukko', 'res-national-total', 'res-jumin-base', 'res-jumin', 'res-net'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      setText('res-total-tax', '—');
+      setText('res-sub', '金額を入力してください。');
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = '入力確認';
+      setCallout('warn', '公的年金等の収入金額とその他の所得は、0以上の数字で入力してください。');
+      return;
+    }
+
+    setText('res-pension', yen(r.pension));
+    setText('res-deduction', yen(r.ded));
+    setText('res-zatsu', yen(r.zatsu));
+    setText('res-other', yen(r.otherIncome));
+    setText('res-total', yen(r.total));
+    setText('res-basic', yen(r.basic));
+    setText('res-taxable', yen(r.taxable));
+    setText('res-rate', r.pct > 0 ? r.pct + '%' : '—');
+    setText('res-income-tax', yen(r.incomeTax));
+    setText('res-fukko', yen(r.fukko));
+    setText('res-national-total', yen(r.nationalTotal));
+    setText('res-jumin-base', yen(r.juminBase));
+    setText('res-jumin', yen(r.jumin));
+    setText('res-net', yen(r.net));
+    setText('res-total-tax', yen(r.nationalTotal));
+
+    var badge = $('res-badge');
+    var html;
+
+    if (r.pension <= 0 && r.otherIncome <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = '収入なし';
+      setText('res-sub', '公的年金等の収入金額 0円');
+      html = '公的年金等の収入金額を入力すると、公的年金等控除と雑所得、所得税・復興特別所得税・住民税所得割の目安を計算します。';
+      setCallout('good', html);
+      return;
+    }
+
+    setText('res-sub', '控除 ' + yen(r.ded) + ' → 雑所得 ' + yen(r.zatsu) + ' → 基礎控除 ' + yen(r.basic) +
+      ' → 課税所得 ' + yen(r.taxable) + ' → 所得税 ' + yen(r.incomeTax) + ' ＋ 復興特別所得税 ' + yen(r.fukko));
+
+    if (r.nationalTotal <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = '所得税 0円';
+      if (r.jumin > 0) {
+        html = '公的年金等の収入 ' + yen(r.pension) + ' から公的年金等控除 ' + yen(r.ded) + ' を引いた雑所得は <strong>' + yen(r.zatsu) + '</strong> です。' +
+          (r.otherIncome > 0 ? 'その他の所得 ' + yen(r.otherIncome) + ' を合わせた合計所得金額 ' + yen(r.total) + ' は、' : '合計所得金額は ') +
+          '基礎控除 <strong>' + yen(r.basic) + '</strong> を下回るため、<strong>所得税は0円</strong>です。' +
+          '住民税は基礎控除43万円なので、所得割の目安は (' + yen(r.total) + ' − 430,000円) × 10% = <strong>' + yen(r.jumin) + '</strong> かかります（均等割・森林環境税は別）。';
+      } else {
+        html = '合計所得金額 ' + yen(r.total) + ' が基礎控除 <strong>' + yen(r.basic) + '</strong> 以下で、<strong>所得税も住民税所得割も0円</strong>です。';
+      }
+      setCallout('good', html);
+      return;
+    }
+
+    badge.className = 'badge ok';
+    badge.textContent = '課税あり';
+    html = '公的年金等の収入 ' + yen(r.pension) + ' − 公的年金等控除 ' + yen(r.ded) + ' = 雑所得 <strong>' + yen(r.zatsu) + '</strong>' +
+      (r.otherIncome > 0 ? '、その他の所得 ' + yen(r.otherIncome) + ' を合わせた合計所得金額は ' + yen(r.total) : '') +
+      '。基礎控除 ' + yen(r.basic) + '（令和8年分）を引いた課税所得は <strong>' + yen(r.taxable) + '</strong>（1,000円未満切捨て）です。' +
+      '速算表の税率 ' + r.pct + '%（控除額 ' + yen(r.cut) + '）で 所得税 <strong>' + yen(r.incomeTax) + '</strong>、復興特別所得税 2.1% で <strong>' + yen(r.fukko) + '</strong>、合計 <strong>' + yen(r.nationalTotal) + '</strong> です。' +
+      '住民税所得割の目安は (' + yen(r.total) + ' − 430,000円) × 10% = <strong>' + yen(r.jumin) + '</strong>（均等割・森林環境税は別）。' +
+      '所得税等と住民税所得割を差し引いた手取りの目安は ' + yen(r.net) + ' です。';
+    setCallout('good', html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="age65"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['pension', 'other-income'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-pension]'), function (btn) {
+    btn.addEventListener('click', function () { $('pension').value = btn.getAttribute('data-pension'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retirement Income Tax Calculator (2026) | LifeToolHub</title>
+  <meta name="description" content="Enter 2026 Social Security benefits and other retirement income to see the taxable portion of Social Security (IRS Pub 915 Worksheet 1, up to 85%), AGI, the 2026 standard deduction ($16,100 Single / $32,200 MFJ, plus $2,050 / $1,650 for age 65+), the enhanced senior deduction ($6,000 per person age 65+, phased out at 6% of MAGI over $75,000 Single / $150,000 MFJ), and the estimated federal income tax under the 2026 Single and MFJ income tax brackets (10%–37%).">
+  <link rel="canonical" href="https://nk4578.github.io/en/retirement-tax.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/retirement-tax.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Retirement Income Tax Calculator (2026) | LifeToolHub">
+  <meta property="og:description" content="See how much of your Social Security is taxable, your AGI, the 2026 standard deduction and $6,000 senior deduction, and your estimated 2026 federal income tax (Single or married filing jointly).">
+  <meta property="og:url" content="https://nk4578.github.io/en/retirement-tax.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Retirement Income Tax Calculator (2026)",
+  "url": "https://nk4578.github.io/en/retirement-tax.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Estimate 2026 federal income tax on Social Security and other retirement income: taxable Social Security (IRS Pub 915 Worksheet 1), AGI, standard deduction with the age 65+ addition, the $6,000 enhanced senior deduction with its 6% phase-out, and 2026 Single / MFJ tax brackets.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#money">Money &amp; Retirement</a> › Retirement Income Tax Calculator</nav>
+      <div class="page-head">
+        <h1>Retirement Income Tax Calculator (2026)</h1>
+        <p>Enter your <strong>Social Security benefits</strong>, <strong>other retirement income</strong> (pension, IRA or 401(k) withdrawals, interest, dividends) and <strong>age 65+ status</strong> to see how much of your Social Security is taxable under the <strong>IRS Pub 915 Worksheet 1</strong> (0% up to your base amount, then 50% and 85% tiers, capped at 85%). The calculator then works through your <strong>adjusted gross income (AGI)</strong>, the <strong>2026 standard deduction</strong> (<strong>$16,100</strong> Single / <strong>$32,200</strong> married filing jointly, plus <strong>$2,050</strong> for a Single filer age 65+ or <strong>$1,650</strong> per spouse 65+), the <strong>enhanced senior deduction</strong> (<strong>$6,000</strong> per person age 65+, reduced by <strong>6%</strong> of MAGI over <strong>$75,000</strong> Single / <strong>$150,000</strong> MFJ), and the <strong>2026 federal income tax brackets</strong> (10%–37%, Single or MFJ).</p>
+        <p style="font-size:.9rem;color:#475569">General estimate for 2026 (checked December 2026). Amounts: IRS Rev. Proc. 2025-32 (2026 standard deduction and brackets), IRS Pub 915 (2026) Worksheet 1, IRS 2026 Schedule 1-A Part V (enhanced senior deduction), IRS Tax Tip 2026-89.</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Your 2026 retirement income</h2>
+
+          <div class="field">
+            <span class="label" id="status-label">Filing status</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="status-label">
+              <input type="radio" name="status" id="status-single" value="single" checked><label for="status-single">Single</label>
+              <input type="radio" name="status" id="status-mfj" value="mfj"><label for="status-mfj">Married filing jointly</label>
+            </div>
+            <span class="hint">This calculator covers <strong>Single</strong> and <strong>married filing jointly (MFJ)</strong>. Head of household and married filing separately use different brackets — see the notes below.</span>
+          </div>
+
+          <div class="field">
+            <label for="ss">Social Security benefits (annual, gross) ($)</label>
+            <div class="input-affix"><input type="number" id="ss" value="30000" min="0" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <div class="chips" role="group" aria-label="Quick Social Security amounts">
+              <button type="button" class="chip" data-ss="15000">$15,000</button>
+              <button type="button" class="chip" data-ss="20000">$20,000</button>
+              <button type="button" class="chip" data-ss="30000">$30,000</button>
+              <button type="button" class="chip" data-ss="40000">$40,000</button>
+              <button type="button" class="chip" data-ss="50000">$50,000</button>
+            </div>
+            <span class="hint">Total Social Security benefits for the year (Form SSA-1099, box 5), before any withholding. Married couples who file jointly enter the <strong>combined</strong> benefits of both spouses.</span>
+          </div>
+
+          <div class="field">
+            <label for="other">Other income ($)</label>
+            <div class="input-affix"><input type="number" id="other" value="20000" min="0" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Pensions, annuity payments, IRA and 401(k) withdrawals, wages, interest, dividends, capital gains and other taxable income. Do <strong>not</strong> include tax-exempt municipal bond interest here — enter it in the next field.</span>
+          </div>
+
+          <div class="field">
+            <label for="tax-exempt">Tax-exempt interest ($) — optional</label>
+            <div class="input-affix"><input type="number" id="tax-exempt" value="0" min="0" step="1000" inputmode="decimal"><span class="affix">$</span></div>
+            <span class="hint">Tax-exempt interest (for example, municipal bond interest, Form 1040 line 2a). It is <strong>not</strong> in AGI, but it is added to provisional income when figuring how much of your Social Security is taxable (Pub 915 Worksheet 1, line 2).</span>
+          </div>
+
+          <div class="field">
+            <span class="label" id="age65-label">How many of you are age 65 or older?</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="age65-label">
+              <input type="radio" name="age65" id="age65-0" value="0"><label for="age65-0">None</label>
+              <input type="radio" name="age65" id="age65-1" value="1" checked><label for="age65-1">One</label>
+              <input type="radio" name="age65" id="age65-2" value="2"><label for="age65-2">Both (MFJ)</label>
+            </div>
+            <span class="hint">Each person age 65+ adds <strong>$2,050</strong> to the standard deduction (Single) or <strong>$1,650</strong> per spouse (MFJ), and gets a <strong>$6,000</strong> enhanced senior deduction. A Single filer can only count one person; "Both" is only for married filing jointly.</span>
+          </div>
+
+          <p class="tool-meta">Everything runs in your browser — nothing you enter is sent or stored on a server. References: IRS Rev. Proc. 2025-32 (2026 standard deduction $16,100 / $32,200; additional deduction for age 65+ $2,050 / $1,650; 2026 tax brackets); IRS Publication 915 (2026), Worksheet 1 — taxable Social Security benefits; IRS 2026 Schedule 1-A (Form 1040), Part V, lines 37–43 (enhanced deduction for seniors: $6,000 per eligible individual, reduced by 6% of MAGI over $75,000 Single / $150,000 MFJ); IRS Tax Tip 2026-89; IRS Pub 6142; IRC §86 (taxable Social Security benefits) and §63 (standard deduction) (checked December 2026).</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">Estimated federal tax</div>
+            <div class="result-label" id="res-main-label">Estimated 2026 federal income tax</div>
+            <div class="result-main" id="res-tax">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Provisional income <span class="sub-note">other income + tax-exempt interest + 50% of Social Security</span></dt><dd id="res-prov">—</dd></div>
+              <div><dt>Taxable Social Security <span class="sub-note">Pub 915 Worksheet 1, up to 85%</span></dt><dd id="res-taxable-ss">—</dd></div>
+              <div><dt>Adjusted gross income (AGI)</dt><dd id="res-agi">—</dd></div>
+              <div><dt>Standard deduction <span class="sub-note">2026 base + age 65+ addition</span></dt><dd id="res-sd">—</dd></div>
+              <div><dt>Enhanced senior deduction <span class="sub-note">$6,000 each, less 6% of MAGI over the threshold</span></dt><dd id="res-senior">—</dd></div>
+              <div><dt>Taxable income</dt><dd id="res-taxable-income">—</dd></div>
+              <div><dt>Marginal bracket</dt><dd id="res-marginal">—</dd></div>
+              <div class="total"><dt>Estimated federal income tax</dt><dd id="res-tax-row">—</dd></div>
+              <div><dt>Effective rate <span class="sub-note">tax ÷ (Social Security + other income)</span></dt><dd id="res-effective">—</dd></div>
+              <div><dt>After-tax income <span class="sub-note">Social Security + other income − tax</span></dt><dd id="res-net">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout warn" style="margin-top:12px">This is a general estimate, not tax advice. It does not include state income tax, credits (Earned Income Tax Credit, Child Tax Credit, Credit for the Elderly or the Disabled, Saver's Credit), itemized deductions, the preferential rates for qualified dividends and long-term capital gains, required minimum distributions, Medicare IRMAA surcharges or the ACA premium tax credit. Other MAGI add-backs (such as the foreign earned income exclusion or tax-exempt interest from private activity bonds) can reduce the senior deduction further. Confirm with IRS Publication 915, the Form 1040 instructions, or a tax professional.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Commonly used calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="social-security-age.html">
+            <span class="quick-icon" aria-hidden="true">🗓️</span>
+            <span class="quick-text">
+              <span class="quick-name">Social Security Claiming Age Estimator</span>
+              <span class="quick-desc">Claiming at 62, at full retirement age or at 70 changes your monthly benefit — and how much of it is taxable. Check your claiming age first.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="retirement-drawdown.html">
+            <span class="quick-icon" aria-hidden="true">⏳</span>
+            <span class="quick-text">
+              <span class="quick-name">Retirement Drawdown Calculator</span>
+              <span class="quick-desc">See the age your savings run out from your balance, monthly spending, return and Social Security.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="flow-title">
+        <h2 id="flow-title">How the 2026 retirement income tax is figured — step by step</h2>
+        <ol>
+          <li><strong>Provisional income</strong> = other income + tax-exempt interest + <strong>50%</strong> of Social Security benefits.</li>
+          <li><strong>Taxable Social Security</strong> — use the Pub 915 Worksheet 1 thresholds: base amount <strong>$25,000</strong> (Single) / <strong>$32,000</strong> (MFJ); the 50% tier runs for the next <strong>$9,000</strong> (Single) / <strong>$12,000</strong> (MFJ); above that, <strong>85%</strong> of the excess is added; the result is capped at <strong>85% of your Social Security benefits</strong>. (Details in the table below.)</li>
+          <li><strong>Adjusted gross income (AGI)</strong> = other income + taxable Social Security. Tax-exempt interest is not included in AGI.</li>
+          <li><strong>Standard deduction (2026)</strong> = <strong>$16,100</strong> Single / <strong>$32,200</strong> MFJ, plus <strong>$2,050</strong> for a Single filer age 65+ or <strong>$1,650</strong> per spouse age 65+ for MFJ.</li>
+          <li><strong>Enhanced senior deduction</strong> = <strong>$6,000</strong> per eligible individual age 65+, minus <strong>6%</strong> of MAGI above <strong>$75,000</strong> (Single) / <strong>$150,000</strong> (MFJ). It never goes below $0 and is applied once per eligible individual. This calculator uses AGI as MAGI and assumes no other add-backs.</li>
+          <li><strong>Taxable income</strong> = max($0, AGI − standard deduction − enhanced senior deduction).</li>
+          <li><strong>Estimated federal income tax</strong> = 2026 bracket rate applied to taxable income (Single or MFJ brackets below).</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="ss-title">
+        <h2 id="ss-title">How much of your Social Security is taxable? (Pub 915 Worksheet 1)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Step (Pub 915 Worksheet 1)</th><th>Single</th><th>Married filing jointly</th></tr></thead>
+            <tbody>
+              <tr><td>Base amount (line 8, threshold)</td><td>$25,000</td><td>$32,000</td></tr>
+              <tr><td>Second tier width (line 11)</td><td>$9,000</td><td>$12,000</td></tr>
+              <tr><td>Second threshold (base + width)</td><td>$34,000</td><td>$44,000</td></tr>
+              <tr><td>First tier: 50% of provisional income over the base amount (up to the width)</td><td>50%</td><td>50%</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Second tier: 85% of provisional income over base + width</td><td>85%</td><td>85%</td></tr>
+              <tr><td>Maximum taxable portion</td><td>85% of benefits</td><td>85% of benefits</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Provisional income</strong> (line 3) = other income (line 1) + tax-exempt interest (line 2) + <strong>50% of Social Security benefits</strong>. If it is at or below the base amount, <strong>none</strong> of your benefits are taxable.</li>
+          <li>Above the base amount, line 10 = provisional income − base. Line 13 = the smaller of line 10 and the tier width (line 11). Line 15 = 50% of line 13 (also limited to 50% of benefits). Line 12 = line 10 − line 11 (not below $0), and line 16 = 85% of line 12.</li>
+          <li>Taxable Social Security = line 15 + line 16, but no more than <strong>85% of your benefits</strong>.</li>
+          <li>Example: Single, age 70, Social Security $30,000 and other income $20,000 → provisional income $35,000 → taxable Social Security <strong>$5,350</strong> (50% × $9,000 + 85% × $1,000).</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="sd-title">
+        <h2 id="sd-title">2026 standard deduction and the enhanced senior deduction</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Item (2026)</th><th class="num">Single</th><th class="num">Married filing jointly</th></tr></thead>
+            <tbody>
+              <tr><td>Base standard deduction</td><td class="num">$16,100</td><td class="num">$32,200</td></tr>
+              <tr><td>Additional deduction, age 65 or older</td><td class="num">$2,050</td><td class="num">$1,650 per spouse</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Enhanced senior deduction (per eligible individual age 65+)</td><td class="num">$6,000</td><td class="num">$6,000 each</td></tr>
+              <tr><td>Phase-out threshold (MAGI)</td><td class="num">$75,000</td><td class="num">$150,000</td></tr>
+              <tr><td>Phase-out rate on MAGI above the threshold</td><td class="num">6%</td><td class="num">6%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The <strong>enhanced senior deduction</strong> is $6,000 per eligible individual age 65 or older. It is reduced by <strong>6% of MAGI over $75,000 (Single) or $150,000 (MFJ)</strong>, so for a Single filer it phases out completely at $175,000 of MAGI and for a married couple at $250,000 (per spouse: $6,000 ÷ 6% = $100,000 above the threshold). Example: Single, age 72, AGI $117,000 → $6,000 − 6% × ($117,000 − $75,000) = <strong>$3,480</strong>.</p>
+      </section>
+
+      <section class="section" aria-labelledby="bracket-title">
+        <h2 id="bracket-title">2026 federal income tax brackets (Rev. Proc. 2025-32)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">Rate</th><th class="num">Single — taxable income over</th><th class="num">Married filing jointly — taxable income over</th></tr></thead>
+            <tbody>
+              <tr><td class="num">10%</td><td class="num">$0</td><td class="num">$0</td></tr>
+              <tr><td class="num">12%</td><td class="num">$12,400</td><td class="num">$24,800</td></tr>
+              <tr><td class="num">22%</td><td class="num">$50,400</td><td class="num">$100,800</td></tr>
+              <tr><td class="num">24%</td><td class="num">$105,700</td><td class="num">$211,400</td></tr>
+              <tr><td class="num">32%</td><td class="num">$201,775</td><td class="num">$403,550</td></tr>
+              <tr><td class="num">35%</td><td class="num">$256,225</td><td class="num">$512,450</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td class="num">37%</td><td class="num">$640,600</td><td class="num">$768,700</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Example (Single, $95,370 taxable income): $5,800 + 22% × ($95,370 − $50,400) = $15,693.40 → <strong>$15,693</strong>. The calculator rounds the final tax to the nearest dollar.</p>
+      </section>
+
+      <section class="section" aria-labelledby="example-title">
+        <h2 id="example-title">Examples (2026, no other deductions or credits)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Filing status · 65+</th><th class="num">Social Security</th><th class="num">Other income</th><th class="num">Taxable SS</th><th class="num">AGI</th><th class="num">Taxable income</th><th class="num">Federal tax</th></tr></thead>
+            <tbody>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Single · 1</td><td class="num">$30,000</td><td class="num">$20,000</td><td class="num">$5,350</td><td class="num">$25,350</td><td class="num">$1,200</td><td class="num">$120</td></tr>
+              <tr><td>MFJ · 2</td><td class="num">$40,000</td><td class="num">$60,000</td><td class="num">$34,000</td><td class="num">$94,000</td><td class="num">$46,500</td><td class="num">$5,084</td></tr>
+              <tr><td>Single · 1</td><td class="num">$20,000</td><td class="num">$100,000</td><td class="num">$17,000</td><td class="num">$117,000</td><td class="num">$95,370</td><td class="num">$15,693</td></tr>
+              <tr><td>Single · 1</td><td class="num">$30,000</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td></tr>
+              <tr><td>MFJ · 2</td><td class="num">$40,000</td><td class="num">$150,000</td><td class="num">$34,000</td><td class="num">$184,000</td><td class="num">$140,580</td><td class="num">$20,352</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Example 1 in detail: provisional income $35,000 → taxable Social Security $5,350 → AGI $25,350 → standard deduction $18,150 ($16,100 + $2,050) → enhanced senior deduction $6,000 → taxable income <strong>$1,200</strong> → 10% bracket → <strong>$120</strong>. Example 4 shows that Social Security by itself, with no other income, is not taxable: provisional income is $15,000, below the $25,000 base amount.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how">
+        <h2 id="how">How this calculator computes the numbers</h2>
+        <ul>
+          <li><strong>Provisional income</strong> = other income + tax-exempt interest + 0.5 × Social Security.</li>
+          <li><strong>Taxable Social Security</strong> (from the base amount B and tier width W: Single B = $25,000, W = $9,000; MFJ B = $32,000, W = $12,000): if provisional ≤ B → $0. Otherwise: x = provisional − B; first tier = 0.5 × min(x, W), limited to 0.5 × benefits; second tier = 0.85 × max(0, x − W); taxable = min(first + second, 0.85 × benefits).</li>
+          <li><strong>AGI</strong> = other income + taxable Social Security.</li>
+          <li><strong>Standard deduction</strong> = $16,100 (Single) / $32,200 (MFJ) + ($2,050 Single, or $1,650 × number 65+ for MFJ).</li>
+          <li><strong>Enhanced senior deduction</strong> = number of individuals 65+ × max($0, $6,000 − 6% × max($0, AGI − $75,000 Single / $150,000 MFJ)).</li>
+          <li><strong>Taxable income</strong> = max($0, AGI − standard deduction − enhanced senior deduction).</li>
+          <li><strong>Federal income tax</strong> = bracket base tax + rate × (taxable income − bracket threshold), rounded to the nearest dollar.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How much of my Social Security is taxable?</summary>
+          <div class="faq-body"><p>It depends on your <strong>provisional income</strong> (other income + tax-exempt interest + 50% of Social Security). For a Single filer: up to $25,000 → 0% is taxable; between $25,000 and $34,000 → up to 50% of benefits; above $34,000 → up to 85%. For married filing jointly the thresholds are $32,000 and $44,000. The taxable portion can never exceed <strong>85%</strong> of your benefits.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the $6,000 enhanced senior deduction for 2026?</summary>
+          <div class="faq-body"><p>It is a deduction of up to <strong>$6,000 per eligible individual age 65 or older</strong>, claimed on IRS Schedule 1-A (Form 1040), Part V. It is reduced by <strong>6% of MAGI over $75,000</strong> (Single) or <strong>$150,000</strong> (MFJ). It is a deduction — it reduces taxable income, not a credit — and it cannot push taxable income below zero.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the standard deduction for a retiree age 65+ in 2026?</summary>
+          <div class="faq-body"><p>The 2026 base standard deduction is <strong>$16,100</strong> for Single and <strong>$32,200</strong> for married filing jointly. Being age 65 or older adds <strong>$2,050</strong> for a Single filer, or <strong>$1,650 per spouse</strong> for MFJ — so a married couple where both are 65+ gets $32,200 + $3,300 = $35,500.</p></div>
+        </details>
+        <details class="faq">
+          <summary>If Social Security is my only income, do I owe federal tax?</summary>
+          <div class="faq-body"><p>Usually not. With no other income, provisional income is half of your benefits. For Single filers, half of Social Security stays under the $25,000 base amount until benefits exceed $50,000. Even when a small part is taxable, the larger standard deduction and the senior deduction often reduce taxable income to $0 — as in Example 4 (Social Security $30,000, no other income → <strong>$0</strong> tax).</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are my municipal bond interest and IRA withdrawals included?</summary>
+          <div class="faq-body"><p>Yes, both affect the calculation in different ways. Tax-exempt interest is <strong>not</strong> in AGI but is added to provisional income to figure how much Social Security is taxable. Traditional IRA and 401(k) withdrawals are taxable income and belong in "Other income" — they raise AGI and can make more of your benefits taxable. Qualified Roth IRA withdrawals are not included.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does this calculator include state tax, credits or capital gains rates?</summary>
+          <div class="faq-body"><p>No. It estimates <strong>federal</strong> income tax only, using ordinary-income brackets. State income tax, credits, itemized deductions, the lower rates for qualified dividends and long-term capital gains, RMDs and Medicare IRMAA are not included. Please confirm with IRS Publication 915 or a tax professional.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What if only one spouse is 65 or older?</summary>
+          <div class="faq-body"><p>Choose <strong>One</strong> under "How many of you are age 65 or older?". The model then adds $1,650 to the standard deduction (not $2,050) and allows <strong>one</strong> $6,000 enhanced senior deduction.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are my inputs saved?</summary>
+          <div class="faq-body"><p>No. Everything is calculated inside your browser and nothing you enter is sent to or stored on a server. Reloading the page resets the defaults.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="social-security-age.html">
+            <span class="card-icon" aria-hidden="true">🗓️</span>
+            <span class="card-tag">Retirement · Social Security</span>
+            <h3>Social Security Claiming Age Estimator</h3>
+            <p>Compare claiming at 62, at full retirement age or at 70 and see how the choice changes your monthly and lifetime benefits.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="retirement-drawdown.html">
+            <span class="card-icon" aria-hidden="true">⏳</span>
+            <span class="card-tag">Retirement · Drawdown</span>
+            <h3>Retirement Drawdown Calculator</h3>
+            <p>Enter your savings, monthly spending, expected return and Social Security to see the age your money runs out.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="401k-ira-calculator.html">
+            <span class="card-icon" aria-hidden="true">🏦</span>
+            <span class="card-tag">Retirement · 401(k)</span>
+            <h3>401(k) &amp; Employer Match Calculator</h3>
+            <p>See what your retirement account could be worth — and how much of it your employer paid in.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are estimates for general information only and are not tax, legal or financial advice. Federal tax rules and inflation-adjusted amounts change by year, and your situation may involve deductions, credits or elections this calculator does not cover — confirm with IRS Publication 915, the Form 1040 instructions or a qualified tax professional.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var RET_SS_BASE = { single: 25000, mfj: 32000 };
+var RET_SS_TIER = { single: 9000, mfj: 12000 };
+var RET_SD_BASE = { single: 16100, mfj: 32200 };
+var RET_SD_AGED = { single: 2050, mfj: 1650 };
+var RET_SENIOR_AMOUNT = 6000;
+var RET_SENIOR_RATE = 0.06;
+var RET_SENIOR_THRESHOLD = { single: 75000, mfj: 150000 };
+var RET_BRACKETS = {
+  single: [
+    [12400, 0.10, 0, 0],
+    [50400, 0.12, 1240, 12400],
+    [105700, 0.22, 5800, 50400],
+    [201775, 0.24, 17966, 105700],
+    [256225, 0.32, 41024, 201775],
+    [640600, 0.35, 58448, 256225],
+    [Infinity, 0.37, 192979.25, 640600]
+  ],
+  mfj: [
+    [24800, 0.10, 0, 0],
+    [100800, 0.12, 2480, 24800],
+    [211400, 0.22, 11600, 100800],
+    [403550, 0.24, 35932, 211400],
+    [512450, 0.32, 82048, 403550],
+    [768700, 0.35, 116896, 512450],
+    [Infinity, 0.37, 206583.50, 768700]
+  ]
+};
+function __retTaxableSS(ss, other, taxExempt, status) {
+  var base = RET_SS_BASE[status];
+  var width = RET_SS_TIER[status];
+  var prov = other + taxExempt + 0.5 * ss;
+  if (prov <= base) return { prov: prov, taxable: 0 };
+  var l10 = prov - base;
+  var l12 = Math.max(0, l10 - width);
+  var l13 = Math.min(l10, width);
+  var l14 = 0.5 * l13;
+  var l15 = Math.min(0.5 * ss, l14);
+  var l16 = 0.85 * l12;
+  var l17 = l15 + l16;
+  var l18 = 0.85 * ss;
+  return { prov: prov, taxable: Math.min(l17, l18) };
+}
+function __retBracket(status, taxable) {
+  var list = RET_BRACKETS[status];
+  for (var i = 0; i < list.length; i++) {
+    if (taxable <= list[i][0]) return { rate: list[i][1], baseTax: list[i][2], threshold: list[i][3] };
+  }
+  var last = list[list.length - 1];
+  return { rate: last[1], baseTax: last[2], threshold: last[3] };
+}
+function computeRetirementTax(o) {
+  o = o || {};
+  var status = o.status === 'mfj' ? 'mfj' : (o.status === 'single' ? 'single' : null);
+  var ss = Number(o.ss), other = Number(o.other), taxExempt = Number(o.taxExempt);
+  var qualifiers = Number(o.qualifiers);
+  var valid = !!status &&
+    isFinite(ss) && ss >= 0 && isFinite(other) && other >= 0 && isFinite(taxExempt) && taxExempt >= 0 &&
+    isFinite(qualifiers) && Math.floor(qualifiers) === qualifiers && qualifiers >= 0 && qualifiers <= 2 &&
+    (status === 'mfj' || qualifiers <= 1);
+  if (!valid) return { valid: false };
+
+  var tss = __retTaxableSS(ss, other, taxExempt, status);
+  var agi = other + tss.taxable;
+  var sdBase = RET_SD_BASE[status];
+  var addAge = (status === 'mfj') ? RET_SD_AGED.mfj * qualifiers : (qualifiers > 0 ? RET_SD_AGED.single : 0);
+  var sd = sdBase + addAge;
+  var excess = Math.max(0, agi - RET_SENIOR_THRESHOLD[status]);
+  var seniorEach = Math.max(0, RET_SENIOR_AMOUNT - RET_SENIOR_RATE * excess);
+  var senior = seniorEach * qualifiers;
+  var taxableIncome = Math.max(0, agi - sd - senior);
+
+  var br = __retBracket(status, taxableIncome);
+  var taxExact = (taxableIncome > 0) ? br.baseTax + br.rate * (taxableIncome - br.threshold) : 0;
+  var tax = Math.round(taxExact);
+  var totalIncome = ss + other;
+  var effective = totalIncome > 0 ? (tax / totalIncome) * 100 : 0;
+
+  return {
+    valid: true,
+    status: status,
+    ss: ss,
+    other: other,
+    taxExempt: taxExempt,
+    qualifiers: qualifiers,
+    prov: tss.prov,
+    taxableSS: tss.taxable,
+    agi: agi,
+    sdBase: sdBase,
+    addAge: addAge,
+    sd: sd,
+    excess: excess,
+    seniorEach: seniorEach,
+    senior: senior,
+    taxableIncome: taxableIncome,
+    marginalRate: taxableIncome > 0 ? br.rate : 0,
+    taxExact: taxExact,
+    tax: tax,
+    totalIncome: totalIncome,
+    effective: effective,
+    net: totalIncome - tax,
+    ssTaxablePct: ss > 0 ? (tss.taxable / ss) * 100 : 0
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  function numVal(id) {
+    var raw = String($(id).value).replace(/[^0-9.]/g, '');
+    if (raw === '') return NaN;
+    var v = parseFloat(raw);
+    return isFinite(v) ? v : NaN;
+  }
+  function usd(v) { return nf.format(Math.round(v)); }
+  function setText(id, t) { $(id).textContent = t; }
+  function setCallout(cls, html) {
+    var el = $('res-callout');
+    el.className = 'callout' + (cls ? ' ' + cls : '');
+    el.innerHTML = html;
+  }
+  function pct(v) {
+    var r = Math.round(v * 100) / 100;
+    return (Math.abs(r - Math.round(r)) < 1e-9) ? String(Math.round(r)) : r.toFixed(2);
+  }
+  function radioVal(name, fallback) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : fallback;
+  }
+
+  function calc() {
+    var r = computeRetirementTax({
+      status: radioVal('status', 'single'),
+      ss: numVal('ss'),
+      other: numVal('other'),
+      taxExempt: numVal('tax-exempt'),
+      qualifiers: Number(radioVal('age65', '1'))
+    });
+    var ids = ['res-prov', 'res-taxable-ss', 'res-agi', 'res-sd', 'res-senior', 'res-taxable-income',
+      'res-marginal', 'res-tax-row', 'res-effective', 'res-net'];
+
+    if (!r.valid) {
+      ids.forEach(function (id) { setText(id, '—'); });
+      setText('res-tax', '—');
+      setText('res-sub', 'Check your inputs.');
+      $('res-badge').className = 'badge warn';
+      $('res-badge').textContent = 'Check inputs';
+      setCallout('warn', 'Enter Social Security benefits, other income and tax-exempt interest as amounts of $0 or more, and choose 1 or 0 people age 65 or older for Single (or 0–2 for married filing jointly).');
+      return;
+    }
+
+    setText('res-prov', usd(r.prov));
+    setText('res-taxable-ss', usd(r.taxableSS));
+    setText('res-agi', usd(r.agi));
+    setText('res-sd', usd(r.sd));
+    setText('res-senior', usd(r.senior));
+    setText('res-taxable-income', usd(r.taxableIncome));
+    setText('res-marginal', r.marginalRate > 0 ? pct(r.marginalRate * 100) + '%' : '—');
+    setText('res-tax', usd(r.tax));
+    setText('res-tax-row', usd(r.tax));
+    setText('res-effective', r.tax > 0 ? pct(r.effective) + '%' : '0%');
+    setText('res-net', usd(r.net));
+
+    var badge = $('res-badge');
+    var html;
+
+    if (r.totalIncome <= 0 && r.taxExempt <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No income entered';
+      setText('res-sub', 'Enter Social Security or other income to estimate your 2026 federal income tax.');
+      setCallout('good', 'Enter your <strong>Social Security benefits</strong> and <strong>other retirement income</strong> to see the taxable portion of Social Security, your AGI, the 2026 standard deduction, the enhanced senior deduction and the estimated federal income tax.');
+      return;
+    }
+
+    setText('res-sub', 'Taxable Social Security ' + usd(r.taxableSS) + ' → AGI ' + usd(r.agi) +
+      ' − standard deduction ' + usd(r.sd) + ' − senior deduction ' + usd(r.senior) +
+      ' = taxable income ' + usd(r.taxableIncome) + ' → tax ' + usd(r.tax));
+
+    if (r.tax <= 0) {
+      badge.className = 'badge ok';
+      badge.textContent = 'No federal income tax';
+      html = 'Your provisional income is ' + usd(r.prov) + '. Under the Pub 915 Worksheet 1 thresholds (' + (r.status === 'mfj' ? '$32,000 / $44,000 for married filing jointly' : '$25,000 / $34,000 for Single') + '), the taxable portion of your Social Security is <strong>' + usd(r.taxableSS) + '</strong> and your AGI is <strong>' + usd(r.agi) + '</strong>. ';
+      if (r.agi <= 0) {
+        html += 'With no other income, the standard deduction (' + usd(r.sd) + ') and the enhanced senior deduction (' + usd(r.senior) + ') cover your income, so the estimated federal income tax is <strong>$0</strong>.';
+      } else {
+        html += 'After the standard deduction ' + usd(r.sd) + ' and the enhanced senior deduction ' + usd(r.senior) + ', taxable income is ' + usd(r.taxableIncome) + ' or less, so the estimated federal income tax is <strong>$0</strong>.';
+      }
+      setCallout('good', html);
+      return;
+    }
+
+    badge.className = 'badge ok';
+    badge.textContent = 'Estimated federal tax';
+    html = 'Provisional income = other income ' + usd(r.other) + (r.taxExempt > 0 ? ' + tax-exempt interest ' + usd(r.taxExempt) : '') + ' + 50% of Social Security ' + usd(r.ss * 0.5) + ' = <strong>' + usd(r.prov) + '</strong>. Using the Pub 915 Worksheet 1 tiers, <strong>' + usd(r.taxableSS) + '</strong> of your Social Security is taxable (' + pct(r.ssTaxablePct) + '% of benefits), giving AGI of <strong>' + usd(r.agi) + '</strong>. ';
+    html += 'Subtract the 2026 standard deduction ' + usd(r.sd) + ' (' + usd(r.sdBase) + (r.addAge > 0 ? ' + ' + usd(r.addAge) + ' age 65+' : '') + ') and the enhanced senior deduction ' + usd(r.senior);
+    if (r.qualifiers > 0 && r.excess > 0) {
+      html += ' ($' + (r.qualifiers > 1 ? r.qualifiers + ' × ' : '') + usd(r.seniorEach) + ', after the 6% phase-out on MAGI over ' + usd(RET_SENIOR_THRESHOLD[r.status]) + ')';
+    }
+    html += ': taxable income is <strong>' + usd(r.taxableIncome) + '</strong>. ';
+    html += 'At the ' + pct(r.marginalRate * 100) + '% bracket, the estimated <strong>2026 federal income tax is ' + usd(r.tax) + '</strong> — an effective rate of ' + pct(r.effective) + '% on your ' + usd(r.totalIncome) + ' of Social Security and other income.';
+    setCallout('good', html);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="status"], input[name="age65"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['ss', 'other', 'tax-exempt'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-ss]'), function (btn) {
+    btn.addEventListener('click', function () { $('ss').value = btn.getAttribute('data-ss'); calc(); });
+  });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
