@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冬の体感温度・室内湿度チェッカー | くらしツールハブ</title>
+  <meta name="description" content="気温と風速から韓国気象庁（KMA）の式で冬の体感温度（気温10℃以下・風速1.3m/s以上）を計算します。室内温度・相対湿度・窓の表面温度からWMO Magnus式の露点を求め、適正湿度（40〜60%）と結露の危険を判定します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/taikan-ondo.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/wind-chill.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/wind-chill.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/taikan-ondo.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/wind-chill.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="冬の体感温度・室内湿度チェッカー | くらしツールハブ">
+  <meta property="og:description" content="韓国気象庁の式で冬の体感温度を計算し、WMO Magnus式の露点から室内の適正湿度（40〜60%）と窓の結露の危険を判定します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/taikan-ondo.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    @media (max-width: 560px) { .tab { font-size: .88rem; padding: 11px 6px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "冬の体感温度・室内湿度チェッカー",
+  "url": "https://nk4578.github.io/ja/taikan-ondo.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "気温と風速から韓国気象庁（KMA）の冬の体感温度の式（気温10℃以下・風速1.3m/s以上）で体感温度を計算し、室内温度・相対湿度・窓の表面温度からWMO Magnus式の露点を求めて、適正湿度（40〜60%）と結露の危険を判定します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 冬の体感温度・室内湿度チェッカー</nav>
+      <div class="page-head">
+        <h1>冬の体感温度・室内湿度チェッカー</h1>
+        <p><strong>タブ1</strong>では、気温と風速から<strong>韓国気象庁（KMA）の冬の体感温度（Wind Chill）</strong>の式で体感温度と気温との差を計算します（気温<strong>10℃以下</strong>・風速<strong>1.3 m/s以上</strong>のとき）。<strong>タブ2</strong>では、室内温度・相対湿度・窓の表面温度から<strong>WMO Magnus式の露点</strong>を求め、室内湿度が<strong>40〜60%</strong>の適正範囲か、窓に<strong>結露</strong>のおそれがないかを判定します。</p>
+        <p style="font-size:.9rem;color:#475569">基準：韓国気象庁（KMA）気象資料開放ポータル「体感温度」の式・寒波特報基準、韓国疾病管理庁（KDCA）の寒波対策健康心得、WMO-No.8 Magnus式、韓国保健福祉部・環境部の室内湿度の推奨、厚生労働省の冬場の室温・湿度の目安、米国EPAの湿度ガイド（2026年12月確認）。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="計算ツールの選択">
+        <button type="button" class="tab" role="tab" id="tab-wind" aria-selected="true" aria-controls="panel-wind" data-tab="wind">🌡️ 冬の体感温度</button>
+        <button type="button" class="tab" role="tab" id="tab-hum" aria-selected="false" aria-controls="panel-hum" data-tab="hum" tabindex="-1">💧 室内湿度・結露</button>
+      </div>
+
+      <div class="tab-panel" id="panel-wind" role="tabpanel" aria-labelledby="tab-wind">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="wind-input-title">
+            <h2 id="wind-input-title">気温・風速の入力</h2>
+
+            <div class="field">
+              <label for="temp">気温（℃）</label>
+              <div class="input-affix"><input type="number" id="temp" value="-5" min="-30" max="10" step="0.1" inputmode="decimal"><span class="affix">℃</span></div>
+              <div class="chips" role="group" aria-label="気温のクイック選択">
+                <button type="button" class="chip" data-temp="-15">−15℃</button>
+                <button type="button" class="chip" data-temp="-10">−10℃</button>
+                <button type="button" class="chip" data-temp="-5">−5℃</button>
+                <button type="button" class="chip" data-temp="0">0℃</button>
+                <button type="button" class="chip" data-temp="5">5℃</button>
+                <button type="button" class="chip" data-temp="10">10℃</button>
+              </div>
+              <span class="hint">韓国気象庁の冬の体感温度は、気温<strong>10℃以下</strong>・風速<strong>1.3 m/s（4.68 km/h）以上</strong>のときに算出します。範囲外では体感温度の数値を出さず、案内だけを表示します。</span>
+            </div>
+
+            <div class="field">
+              <label for="wind">風速（10分平均）</label>
+              <div class="unit-row">
+                <input type="number" id="wind" value="5" min="0" step="0.1" inputmode="decimal" style="flex:1">
+                <span class="unit" id="wind-unit-label">m/s</span>
+              </div>
+              <div class="segmented" role="radiogroup" aria-label="風速の単位">
+                <input type="radio" name="wind-unit" id="unit-ms" value="ms" checked><label for="unit-ms">m/s</label>
+                <input type="radio" name="wind-unit" id="unit-kmh" value="kmh"><label for="unit-kmh">km/h</label>
+              </div>
+              <div class="chips" role="group" aria-label="風速のクイック選択">
+                <button type="button" class="chip" data-wind="1.3">1.3 m/s</button>
+                <button type="button" class="chip" data-wind="5">5 m/s</button>
+                <button type="button" class="chip" data-wind="10">10 m/s</button>
+                <button type="button" class="chip" data-wind="20">20 m/s</button>
+              </div>
+              <span class="hint">10分平均の風速を入れてください。単位を切り替えると入力値が自動で換算されます（1 m/s = 3.6 km/h）。結果には両方の単位を表示します。</span>
+            </div>
+
+            <p class="tool-meta">計算はすべてブラウザ内で行われ、入力値はサーバーに保存されません。式：韓国気象庁の体感温度 Twc = 13.12 + 0.6215T − 11.37V<sup>0.16</sup> + 0.3965V<sup>0.16</sup>T（T：気温 ℃、V：10分平均風速 km/h）。</p>
+          </section>
+
+          <aside aria-labelledby="wc-result-title">
+            <div class="result">
+              <div class="badge ok" id="wc-badge">体感温度を算出</div>
+              <div class="result-label" id="wc-result-title">冬の体感温度（Wind Chill）</div>
+              <div class="result-main" id="wc-main">—</div>
+              <div class="result-sub" id="wc-sub">—</div>
+              <dl class="rows">
+                <div><dt>気温</dt><dd id="wc-temp">—</dd></div>
+                <div><dt>風速 <span class="sub-note">10分平均</span></dt><dd id="wc-wind">—</dd></div>
+                <div><dt>気温との差</dt><dd id="wc-diff">—</dd></div>
+                <div><dt>寒波特報の参考 <span class="sub-note">気温基準・体感温度ではない</span></dt><dd id="wc-advisory">—</dd></div>
+                <div class="total"><dt>体感温度</dt><dd id="wc-chill">—</dd></div>
+              </dl>
+              <div class="callout good" id="wc-callout" style="margin-top:12px">—</div>
+              <div class="callout" style="margin-top:12px"><strong>韓国疾病管理庁（KDCA）の寒波対策健康心得</strong> — 室内は18〜20℃を保つ · 外出時は手袋・マフラー・帽子で防寒 · 長時間の屋外活動は控える · 高齢者・子ども・慢性疾患のある方は特に注意 · 凍結した路面での転倒に注意。</div>
+              <div class="callout warn" style="margin-top:12px">目安の推定値です。寒波特報は韓国気象庁が朝の最低気温の予報をもとに発表し、体感温度は特報の基準ではありません。実際の寒さは湿度・日差し・服装でも変わります。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-hum" role="tabpanel" aria-labelledby="tab-hum" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="hum-input-title">
+            <h2 id="hum-input-title">室内の温度・湿度の入力</h2>
+
+            <div class="field">
+              <label for="room-temp">室内温度（℃）</label>
+              <div class="input-affix"><input type="number" id="room-temp" value="22" min="10" max="35" step="0.1" inputmode="decimal"><span class="affix">℃</span></div>
+              <div class="chips" role="group" aria-label="室内温度のクイック選択">
+                <button type="button" class="chip" data-room="18">18℃</button>
+                <button type="button" class="chip" data-room="20">20℃</button>
+                <button type="button" class="chip" data-room="22">22℃</button>
+                <button type="button" class="chip" data-room="24">24℃</button>
+              </div>
+              <span class="hint">暖房中の部屋の温度です。韓国疾病管理庁は冬の室内温度として<strong>18〜20℃</strong>を勧めています。</span>
+            </div>
+
+            <div class="field">
+              <label for="humidity">相対湿度（%）</label>
+              <div class="input-affix"><input type="number" id="humidity" value="50" min="10" max="95" step="1" inputmode="numeric"><span class="affix">%</span></div>
+              <div class="chips" role="group" aria-label="相対湿度のクイック選択">
+                <button type="button" class="chip" data-rh="30">30%</button>
+                <button type="button" class="chip" data-rh="40">40%</button>
+                <button type="button" class="chip" data-rh="50">50%</button>
+                <button type="button" class="chip" data-rh="60">60%</button>
+                <button type="button" class="chip" data-rh="70">70%</button>
+              </div>
+              <span class="hint">温湿度計の値で入力してください。<strong>40%未満は乾燥・40〜60%は適正・60%超は多湿・結露注意</strong>と判定します。</span>
+            </div>
+
+            <div class="field">
+              <label for="surface">窓の内側の表面温度（℃・任意）</label>
+              <div class="input-affix"><input type="number" id="surface" value="" min="-20" max="45" step="0.1" inputmode="decimal" placeholder="例: 10"><span class="affix">℃</span></div>
+              <div class="chips" role="group" aria-label="表面温度のクイック選択">
+                <button type="button" class="chip" data-surface="5">5℃</button>
+                <button type="button" class="chip" data-surface="10">10℃</button>
+                <button type="button" class="chip" data-surface="15">15℃</button>
+              </div>
+              <span class="hint">空欄なら結露の判定はしません。赤外線温度計で窓の内側のガラス表面を測って入力すると、結露の危険・注意・安全を判定します。</span>
+            </div>
+
+            <p class="tool-meta">計算はすべてブラウザ内で行われ、入力値はサーバーに保存されません。式：WMO-No.8 Magnus γ = ln(RH/100) + 17.62T/(243.12+T)、Td = 243.12γ/(17.62−γ)（T：室内温度 ℃、RH：相対湿度 %）。</p>
+          </section>
+
+          <aside aria-labelledby="hm-result-title">
+            <div class="result">
+              <div class="badge ok" id="hm-badge">適正（40〜60%）</div>
+              <div class="result-label" id="hm-result-title">露点（表面温度がこれより低いと結露）</div>
+              <div class="result-main" id="hm-main">—</div>
+              <div class="result-sub" id="hm-sub">—</div>
+              <dl class="rows">
+                <div><dt>室内温度</dt><dd id="hm-temp">—</dd></div>
+                <div><dt>相対湿度</dt><dd id="hm-rh">—</dd></div>
+                <div><dt>湿度の判定 <span class="sub-note">適正 40〜60%</span></dt><dd id="hm-verdict">—</dd></div>
+                <div class="total"><dt>露点（Magnus）</dt><dd id="hm-dew">—</dd></div>
+                <div><dt>窓の表面温度</dt><dd id="hm-surface">—</dd></div>
+                <div><dt>表面温度 − 露点</dt><dd id="hm-margin">—</dd></div>
+                <div class="total"><dt>結露の判定</dt><dd id="hm-cond">—</dd></div>
+              </dl>
+              <div class="callout good" id="hm-callout" style="margin-top:12px">—</div>
+              <div class="callout" style="margin-top:12px"><strong>換気・加湿器のヒント</strong> — 換気は1日3回・1回10〜30分 · 加湿器の水は毎日取り替え、2日ごとに洗浄（週1回は中性洗剤） · 湿度が60%を超えたら加湿器を止めて換気 · 加湿器用の除菌剤は使わない。</div>
+              <div class="callout warn" style="margin-top:12px">目安の推定値です。露点はWMO Magnus式で計算した値で、実際の結露は窓や壁の表面温度、断熱の状態、家の中の温度差によって変わります。表面温度は赤外線温度計で直接測ってください。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="heating-cost.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">暖房費比較計算機</span>
+              <span class="quick-desc">同じ熱量をエアコン・電気・ガス・灯油で比べ、1日の使用時間別の1か月費用も確認できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">シニア健康指標計算機</span>
+              <span class="quick-desc">BMI・適正体重、65歳以上の1日のたんぱく質（1.0〜1.2g/kg）と水分量を計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="wc-what">
+        <h2 id="wc-what">冬の体感温度とは？ — 韓国気象庁の式と適用条件</h2>
+        <p>体感温度（Wind Chill）は、気温に風による冷えの効果を加えて、人が実際に感じる寒さを1つの数値で表したものです。韓国気象庁は、アメリカ・カナダの気象機関と共通の次の式を使います。</p>
+        <div class="callout"><strong>Twc = 13.12 + 0.6215 × T − 11.37 × V<sup>0.16</sup> + 0.3965 × V<sup>0.16</sup> × T</strong><br>T = 気温（℃）、V = 10分平均風速（km/h）。m/sの風速は3.6を掛けてkm/hにします。</div>
+        <ul>
+          <li><strong>適用条件は気温10℃以下、風速1.3 m/s（4.68 km/h）以上</strong>です。この範囲外では式の意味が変わるため、このツールは体感温度の数値を出さず案内だけを表示します。</li>
+          <li>同じ気温でも風が強いほど体感温度は下がります。0℃・10 km/hで−3.3℃、−10℃・30 km/hでは−19.5℃まで下がります。</li>
+          <li>風速は瞬間最大ではなく<strong>10分平均風速</strong>を入れてください。</li>
+        </ul>
+        <h3>気温・風速別の体感温度の例</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>気温</th><th>風速</th><th class="num">体感温度</th><th class="num">気温との差</th></tr></thead>
+            <tbody>
+              <tr><td>0℃</td><td>10 km/h（2.8 m/s）</td><td class="num">−3.3℃</td><td class="num">−3.3℃</td></tr>
+              <tr><td>−5℃</td><td>18 km/h（5 m/s）</td><td class="num">−11.2℃</td><td class="num">−6.2℃</td></tr>
+              <tr><td>−5℃</td><td>20 km/h（5.6 m/s）</td><td class="num">−11.6℃</td><td class="num">−6.6℃</td></tr>
+              <tr><td>−10℃</td><td>30 km/h（8.3 m/s）</td><td class="num">−19.5℃</td><td class="num">−9.5℃</td></tr>
+              <tr><td>5℃</td><td>10.8 km/h（3 m/s）</td><td class="num">2.5℃</td><td class="num">−2.5℃</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tool-meta">小数第1位に四捨五入。韓国気象庁・気象資料開放ポータル「体感温度」の式（2026年12月確認）。</p>
+      </section>
+
+      <section class="section" aria-labelledby="wc-advisory-title">
+        <h2 id="wc-advisory-title">寒波特報の基準 — 気温が基準で、体感温度ではありません</h2>
+        <p>韓国気象庁の寒波特報は<strong>日最低気温（予報）</strong>をもとに発表します。体感温度は寒波特報の発表基準ではありません。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>特報</th><th>発表基準（韓国気象庁）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>寒波注意報</strong>（한파주의보）</td><td>日最低気温が前日より10℃以上下がって3℃以下となり、平年より3℃以上低い場合。または日最低気温が−12℃以下で2日以上続くと予想される場合。</td></tr>
+              <tr><td><strong>寒波警報</strong>（한파경보）</td><td>日最低気温が前日より15℃以上下がって3℃以下となり、平年より3℃以上低い場合。または日最低気温が−15℃以下で2日以上続くと予想される場合。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>計算結果の<strong>「寒波特報の参考」</strong>の行は、入力した気温が−12℃・−15℃の基準以下かどうかを示すだけの参考表示です。実際の特報の発表は韓国気象庁の発表で確認してください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="wc-health-title">
+        <h2 id="wc-health-title">韓国疾病管理庁（KDCA）の寒波対策健康心得</h2>
+        <ul>
+          <li><strong>室内は18〜20℃</strong>を保ち、室内湿度は40〜50%を目安にします。</li>
+          <li>外出時は手袋・マフラー・帽子で肌の露出を減らし、薄い服を重ね着します。</li>
+          <li>長時間の屋外活動は控え、高齢者・子ども・慢性疾患のある方（高血圧・心臓病など）は特に注意します。</li>
+          <li>凍結した路面では歩幅を小さくして転倒に注意します。</li>
+          <li>のどが渇かなくても水をこまめに飲み、暖かい場所でこまめに休みます。</li>
+          <li>入浴・シャワーの前には浴室を暖めて、急な温度変化を避けます。</li>
+        </ul>
+        <p class="tool-meta">韓国疾病管理庁（KDCA）「冬の寒波対策健康心得」基準（2026年12月確認）。</p>
+      </section>
+
+      <section class="section" aria-labelledby="hum-standard">
+        <h2 id="hum-standard">室内の適正な温度・湿度</h2>
+        <p>冬は暖房をつけると室内湿度が30%を切ることも珍しくありません。公的機関の目安は次のとおりです。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>機関</th><th>室内温度</th><th>室内湿度</th></tr></thead>
+            <tbody>
+              <tr><td>韓国疾病管理庁（KDCA）冬の寒波対策健康心得</td><td>18〜20℃</td><td>40〜50%</td></tr>
+              <tr><td>韓国保健福祉部</td><td>—</td><td>40〜60%</td></tr>
+              <tr><td>韓国環境部</td><td>—</td><td>40〜60%</td></tr>
+              <tr><td>韓国環境保健ポータル</td><td>18〜22℃</td><td>40〜60%</td></tr>
+              <tr><td>厚生労働省（冬場の換気・室温の目安）</td><td>18℃以上</td><td>40%以上</td></tr>
+              <tr><td>米国EPA（カビ・湿気ガイド）</td><td>—</td><td>30〜50%が理想、60%以下を維持</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>40%未満 — 乾燥</strong>：鼻や気管の粘膜が乾き、肌や目も乾燥して、呼吸器・アレルギーの症状が悪化しやすくなります。</li>
+          <li><strong>40〜60% — 適正</strong>：このツールの基本的な判定範囲です。</li>
+          <li><strong>60%超 — 多湿・結露注意</strong>：微生物が増え、結露やカビの胞子が喘息・鼻炎・アトピーに影響することがあります。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="dew-title">
+        <h2 id="dew-title">結露はなぜ起きる？ — 露点（dew point）</h2>
+        <p>空気は温度が下がるほど含める水蒸気の量が減ります。<strong>露点</strong>は、空気が水蒸気を含みきれなくなって水滴になり始める温度です。窓や壁の表面温度が露点より下がると、室内の水蒸気が表面に水滴となって付くのが<strong>結露</strong>です。</p>
+        <div class="callout"><strong>γ = ln(RH/100) + 17.62 × T / (243.12 + T)</strong><br><strong>Td = 243.12 × γ / (17.62 − γ)</strong><br>T = 室内温度（℃）、RH = 相対湿度（%）。WMO-No.8 Magnus式。</div>
+        <h3>室内条件別の露点の例</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>室内温度</th><th>相対湿度</th><th class="num">露点</th><th>この温度より低い表面で</th></tr></thead>
+            <tbody>
+              <tr><td>22℃</td><td>50%</td><td class="num">11.1℃</td><td>結露が始まる</td></tr>
+              <tr><td>20℃</td><td>60%</td><td class="num">12.0℃</td><td>結露が始まる</td></tr>
+              <tr><td>24℃</td><td>70%</td><td class="num">18.2℃</td><td>結露が始まる</td></tr>
+              <tr><td>25℃</td><td>60%</td><td class="num">16.7℃</td><td>結露が始まる</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>結露の危険</strong>：窓の表面温度が露点より低い状態です。</li>
+          <li><strong>結露注意</strong>：表面温度が露点より高くても、その差が3℃以内の状態です（夜間に気温が下がると露点に届きます）。</li>
+          <li><strong>安全</strong>：表面温度が露点より3℃を超えて高い状態です。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="manage-title">
+        <h2 id="manage-title">換気・加湿器・結露の管理</h2>
+        <ul>
+          <li><strong>換気</strong>：1日3回、1回10〜30分。2か所の窓を開けて空気の通り道を作ると効果的です。</li>
+          <li><strong>加湿器の洗浄</strong>：水は毎日取り替え（残り水は捨ててタンクをすすぐ）、2日ごとにスポンジや布で洗い、週1回は中性洗剤で洗って十分すすぎます。</li>
+          <li><strong>多湿のサイン</strong>：湿度が60%を超えたら、まず加湿器を止めて換気します。</li>
+          <li><strong>結露の対処</strong>：水滴はすぐ拭き、すき間テープや断熱シートで窓の表面温度を上げます。</li>
+          <li><strong>カビの対処</strong>：マスクと手袋をして取り除いたあと換気します。加湿器用の除菌剤は使わないでください。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>気温が10℃より高いとき、なぜ体感温度が出ないのですか？</summary>
+          <div class="faq-body"><p>韓国気象庁の冬の体感温度の式は、<strong>気温10℃以下・風速1.3 m/s（4.68 km/h）以上</strong>のときにだけ使います。範囲外では式の結果が実際の体感と合わないため、数値を出さず案内だけを表示します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>風速はどの値を入れればよいですか？</summary>
+          <div class="faq-body"><p><strong>10分平均の風速</strong>を入れてください。天気予報やアプリに表示される風速が10分平均です。1 m/sは3.6 km/h、1.3 m/sは4.68 km/hです。単位の切り替えで入力値は自動で換算されます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>体感温度が低いと寒波特報は出ますか？</summary>
+          <div class="faq-body"><p>いいえ。韓国の寒波特報は<strong>日最低気温の予報</strong>をもとに発表します（注意報は−12℃以下または10℃の急降下、警報は−15℃以下または15℃の急降下など）。体感温度は特報の発表基準ではありません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>冬の室内の適正湿度はどのくらいですか？</summary>
+          <div class="faq-body"><p>韓国疾病管理庁は冬の室内湿度を<strong>40〜50%</strong>、保健福祉部・環境部は<strong>40〜60%</strong>と案内しています。厚生労働省は冬場の室内を室温18℃以上・相対湿度40%以上に保つことを勧め、米国EPAは60%以下（理想は30〜50%）を推奨しています。このツールは40〜60%を適正、40%未満を乾燥、60%超を多湿・結露注意と判定します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>窓の表面温度はどうやって測りますか？</summary>
+          <div class="faq-body"><p>赤外線温度計で窓の内側のガラス表面の中央を測ります。温度計がない場合は表面温度を空欄にして、湿度と露点だけを確認してください。露点より表面温度が低いと、窓に水滴が付きます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>加湿器を一日中つけっぱなしにしても大丈夫ですか？</summary>
+          <div class="faq-body"><p>推奨湿度（40〜60%）までの範囲で使ってください。60%を超えると多湿・結露注意の段階となり、カビのリスクが高まります。水は毎日取り替え、2日ごとに洗浄し、加湿器用の除菌剤は使わないでください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>露点とは何ですか？</summary>
+          <div class="faq-body"><p>空気中の水蒸気が冷えて水滴になり始める温度です。たとえば22℃・50%の部屋の露点は11.1℃なので、窓の表面が11.1℃より低くなると結露します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した値は保存・送信されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力値がサーバーに送られたり保存されたりすることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見ておきたいツール</h2>
+        <div class="grid">
+          <a class="card" href="heating-cost.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">暮らし · 暖房費</span>
+            <h3>暖房費比較計算機</h3>
+            <p>同じ熱量をエアコン・電気・ガス・灯油で比べ、1日の使用時間別の1か月費用を確認できます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">シニア · 健康</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>性別・年齢・身長・体重から、BMI・適正体重、65歳以上の1日のたんぱく質（1.0〜1.2g/kg）と水分量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">暮らし · 睡眠</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>90分の睡眠サイクルに合わせて、起きる時刻や寝る時刻からおすすめの時間を4つ提案します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールを一か所にまとめた無料サイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金 税引後利息シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算（令和8年分）</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税・令和8年分）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安の推定値であり、法的効力はありません。体感温度は韓国気象庁の式による推定値で、寒波特報は気温の予報を基準に発表されます。結露・湿度の判定は表面温度や断熱の状態で変わるため、参考としてご利用ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var WC_MIN_KMH = 4.68;
+var WC_MIN_TEMP = -30;
+var WC_WATCH_TEMP = -12;
+var WC_WARNING_TEMP = -15;
+var HUM_TEMP_MIN = 10;
+var HUM_TEMP_MAX = 35;
+var HUM_RH_MIN = 10;
+var HUM_RH_MAX = 95;
+var HUM_SURF_MIN = -20;
+var HUM_SURF_MAX = 45;
+
+function __wcHas(v) { return !(v === '' || v === null || v === undefined); }
+function __wcRound1(x) { return Math.round(x * 10) / 10; }
+
+function computeWindChill(o) {
+  o = o || {};
+  var unit = o.unit === 'kmh' ? 'kmh' : 'ms';
+  if (!__wcHas(o.temp) || !__wcHas(o.wind)) return { valid: false, reason: 'empty' };
+  var temp = Number(o.temp);
+  var wind = Number(o.wind);
+  if (!isFinite(temp) || !isFinite(wind)) return { valid: false, reason: 'empty' };
+  if (temp < WC_MIN_TEMP || wind < 0) return { valid: false, reason: 'range' };
+  var windKmh = unit === 'kmh' ? wind : wind * 3.6;
+  var windMs = windKmh / 3.6;
+  if (windKmh > 360) return { valid: false, reason: 'range' };
+  var tempOk = temp <= 10;
+  var windOk = windKmh >= WC_MIN_KMH - 1e-9;
+  if (!tempOk || !windOk) {
+    return {
+      valid: true, inRange: false,
+      reason: !tempOk && !windOk ? 'both' : (!tempOk ? 'temp' : 'wind'),
+      temp: temp, windMs: windMs, windKmh: windKmh
+    };
+  }
+  var v16 = Math.pow(windKmh, 0.16);
+  var raw = 13.12 + 0.6215 * temp - 11.37 * v16 + 0.3965 * v16 * temp;
+  var chill = __wcRound1(raw);
+  if (chill === 0) chill = 0;
+  var diff = __wcRound1(chill - temp);
+  if (diff === 0) diff = 0;
+  var advisory = temp <= WC_WARNING_TEMP ? 'warning' : (temp <= WC_WATCH_TEMP ? 'watch' : 'none');
+  return {
+    valid: true, inRange: true, temp: temp, windMs: windMs, windKmh: windKmh,
+    chill: chill, diff: diff, advisory: advisory
+  };
+}
+
+function computeHumidity(o) {
+  o = o || {};
+  if (!__wcHas(o.temp) || !__wcHas(o.rh)) return { valid: false, reason: 'empty' };
+  var temp = Number(o.temp);
+  var rh = Number(o.rh);
+  if (!isFinite(temp) || !isFinite(rh)) return { valid: false, reason: 'empty' };
+  var hasSurface = __wcHas(o.surface);
+  var surface = hasSurface ? Number(o.surface) : null;
+  if (hasSurface && !isFinite(surface)) return { valid: false, reason: 'empty' };
+  if (temp < HUM_TEMP_MIN || temp > HUM_TEMP_MAX || rh < HUM_RH_MIN || rh > HUM_RH_MAX) {
+    return { valid: false, reason: 'range' };
+  }
+  if (hasSurface && (surface < HUM_SURF_MIN || surface > HUM_SURF_MAX)) {
+    return { valid: false, reason: 'range' };
+  }
+  var gamma = Math.log(rh / 100) + 17.62 * temp / (243.12 + temp);
+  var tdRaw = 243.12 * gamma / (17.62 - gamma);
+  var td = __wcRound1(tdRaw);
+  if (td === 0) td = 0;
+  var verdict = rh < 40 ? 'dry' : (rh <= 60 ? 'ok' : 'wet');
+  var cond = null;
+  var margin = null;
+  if (hasSurface) {
+    margin = __wcRound1(surface - td);
+    if (margin === 0) margin = 0;
+    if (surface < td) cond = 'danger';
+    else if (margin <= 3) cond = 'caution';
+    else cond = 'safe';
+  }
+  return {
+    valid: true, temp: temp, rh: rh, dewPoint: td, verdict: verdict,
+    hasSurface: hasSurface, surface: surface, margin: margin, cond: cond
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function minus(s) { return s.replace('-', '−'); }
+  function trim(v, d) {
+    var s = v.toFixed(d);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    if (s === '-0') s = '0';
+    return minus(s);
+  }
+  function sg(v) {
+    var s = Math.abs(v).toFixed(1);
+    if (v < 0 && Number(s) !== 0) return '−' + s;
+    return s;
+  }
+  function windBoth(vMs, vKmh) {
+    return trim(vMs, 2) + ' m/s (' + trim(vKmh, 2) + ' km/h)';
+  }
+
+  function currentUnit() {
+    var el = document.querySelector('input[name="wind-unit"]:checked');
+    return el && el.value === 'kmh' ? 'kmh' : 'ms';
+  }
+  var lastUnit = currentUnit();
+
+  function calcWind() {
+    var r = computeWindChill({ temp: $('temp').value, wind: $('wind').value, unit: currentUnit() });
+    var badge = $('wc-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = '入力確認';
+      setText('wc-main', '—');
+      setText('wc-sub', '気温は−30〜10℃、風速は0以上の数字で入力してください。');
+      setText('wc-temp', '—'); setText('wc-wind', '—'); setText('wc-diff', '—');
+      setText('wc-advisory', '—'); setText('wc-chill', '—');
+      setCallout('wc-callout', 'warn', '気温は−30〜10℃、風速は0〜360 km/h（100 m/s）の範囲の数字で入力してください。');
+      return;
+    }
+    var windText = windBoth(r.windMs, r.windKmh);
+    setText('wc-temp', trim(r.temp, 1) + '℃');
+    setText('wc-wind', windText);
+    if (!r.inRange) {
+      badge.className = 'badge warn';
+      badge.textContent = '算出範囲外';
+      setText('wc-main', '—');
+      setText('wc-sub', '冬の体感温度は、気温10℃以下・風速1.3 m/s以上のときに算出します。');
+      setText('wc-diff', '—'); setText('wc-advisory', '—'); setText('wc-chill', '—');
+      var why;
+      if (r.reason === 'temp') why = '気温が' + trim(r.temp, 1) + '℃で10℃を超えています。';
+      else if (r.reason === 'wind') why = '風速が' + windText + 'で1.3 m/s（4.68 km/h）より弱いです。';
+      else why = '気温' + trim(r.temp, 1) + '℃が10℃を超え、風速' + windText + 'も1.3 m/s（4.68 km/h）より弱いです。';
+      setCallout('wc-callout', 'warn', why + ' 冬の体感温度は<strong>気温10℃以下・風速1.3 m/s（4.68 km/h）以上</strong>のときに算出します。');
+      return;
+    }
+    var advisoryText = r.advisory === 'warning' ? '警報基準（−15℃以下）' : (r.advisory === 'watch' ? '注意報基準（−12℃以下）' : 'なし');
+    badge.className = 'badge ok';
+    badge.textContent = '体感温度を算出';
+    setText('wc-main', sg(r.chill) + '℃');
+    setText('wc-sub', '気温' + trim(r.temp, 1) + '℃・風速' + windText + 'のときの体感温度');
+    setText('wc-diff', sg(r.diff) + '℃');
+    setText('wc-advisory', advisoryText);
+    setText('wc-chill', sg(r.chill) + '℃');
+    var msg = '気温 ' + trim(r.temp, 1) + '℃・風速 ' + windText + ' のとき、体感温度は <strong>' + sg(r.chill) + '℃</strong>';
+    if (r.diff < 0) msg += ' で、気温より ' + Math.abs(r.diff).toFixed(1) + '℃ 低い値です。 ';
+    else msg += ' で、気温と同じ値です。 ';
+    if (r.advisory === 'warning' || r.advisory === 'watch') {
+      msg += '入力した気温は寒波' + (r.advisory === 'warning' ? '警報' : '注意報') + '基準（' + (r.advisory === 'warning' ? '−15℃' : '−12℃') + '以下）に当たりますが、寒波特報は朝の最低気温の予報が基準で、体感温度は特報の基準ではありません。 ';
+    }
+    msg += '韓国気象庁の冬の体感温度は、気温10℃以下・風速1.3 m/s（4.68 km/h）以上のときに算出します。';
+    setCallout('wc-callout', 'good', msg);
+  }
+
+  function calcHum() {
+    var sRaw = $('surface').value;
+    var r = computeHumidity({
+      temp: $('room-temp').value,
+      rh: $('humidity').value,
+      surface: sRaw === '' ? null : sRaw
+    });
+    var badge = $('hm-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = '入力確認';
+      setText('hm-main', '—');
+      setText('hm-sub', '室内温度は10〜35℃、相対湿度は10〜95%の範囲で入力してください。');
+      setText('hm-temp', '—'); setText('hm-rh', '—'); setText('hm-verdict', '—');
+      setText('hm-dew', '—'); setText('hm-surface', '—'); setText('hm-margin', '—'); setText('hm-cond', '—');
+      setCallout('hm-callout', 'warn', '室内温度は10〜35℃、相対湿度は10〜95%、窓の表面温度（任意）は−20〜45℃の範囲の数字で入力してください。');
+      return;
+    }
+    var verdictText = r.verdict === 'dry' ? '乾燥' : (r.verdict === 'ok' ? '適正' : '多湿・結露注意');
+    var badgeText = r.verdict === 'dry' ? '乾燥（40%未満）' : (r.verdict === 'ok' ? '適正（40〜60%）' : '多湿・結露注意（60%超）');
+    badge.className = r.verdict === 'ok' ? 'badge ok' : 'badge warn';
+    badge.textContent = badgeText;
+    setText('hm-main', sg(r.dewPoint) + '℃');
+    setText('hm-sub', '表面温度がこの温度を下回ると結露します。');
+    setText('hm-temp', trim(r.temp, 1) + '℃');
+    setText('hm-rh', trim(r.rh, 1) + '%');
+    setText('hm-verdict', verdictText);
+    setText('hm-dew', sg(r.dewPoint) + '℃');
+    if (!r.hasSurface) {
+      setText('hm-surface', '未入力');
+      setText('hm-margin', '—');
+      setText('hm-cond', '表面温度未入力');
+      var base;
+      if (r.verdict === 'dry') base = '室内湿度' + trim(r.rh, 1) + '%は<strong>乾燥</strong>しています（目安40〜60%、韓国疾病管理庁は冬40〜50%を推奨）。加湿器や部屋干しで湿度を上げましょう。';
+      else if (r.verdict === 'ok') base = '室内湿度' + trim(r.rh, 1) + '%は<strong>適正</strong>範囲（40〜60%）です。';
+      else base = '室内湿度' + trim(r.rh, 1) + '%は<strong>多湿・結露注意</strong>の範囲（60%超）です。加湿器を止めて換気し、湿度を下げましょう。';
+      base += ' 露点は ' + sg(r.dewPoint) + '℃ です。窓の表面温度を入力すると結露の判定ができます。';
+      setCallout('hm-callout', r.verdict === 'ok' ? 'good' : 'warn', base);
+      return;
+    }
+    setText('hm-surface', trim(r.surface, 1) + '℃');
+    setText('hm-margin', sg(r.margin) + '℃');
+    setText('hm-cond', r.cond === 'danger' ? '結露の危険' : (r.cond === 'caution' ? '結露注意' : '安全'));
+    var gap = Math.abs(r.margin).toFixed(1);
+    var cmsg;
+    if (r.cond === 'danger') {
+      cmsg = '窓の表面温度 ' + trim(r.surface, 1) + '℃ が露点 ' + sg(r.dewPoint) + '℃ より ' + gap + '℃ 低く、<strong>結露の危険</strong>があります。水滴が出たらすぐ拭き、換気と断熱で表面温度を上げましょう。';
+      setCallout('hm-callout', 'warn', cmsg);
+    } else if (r.cond === 'caution') {
+      cmsg = '窓の表面温度 ' + trim(r.surface, 1) + '℃ は露点 ' + sg(r.dewPoint) + '℃ より ' + gap + '℃ 高いものの、<strong>結露注意</strong>の段階です（露点から3℃以内）。換気と湿度管理に気をつけましょう。';
+      setCallout('hm-callout', 'warn', cmsg);
+    } else {
+      cmsg = '窓の表面温度 ' + trim(r.surface, 1) + '℃ は露点 ' + sg(r.dewPoint) + '℃ より ' + gap + '℃ 高く、結露のリスクは低いです（<strong>安全</strong>）。';
+      setCallout('hm-callout', 'good', cmsg);
+    }
+    if (r.verdict !== 'ok') {
+      cmsg += ' 室内湿度 ' + trim(r.rh, 1) + '%は' + (r.verdict === 'dry' ? '乾燥' : '多湿') + 'の範囲です。';
+      setCallout('hm-callout', 'warn', cmsg);
+    }
+  }
+
+  function showTab(name) {
+    ['wind', 'hum'].forEach(function (n) {
+      var panel = $('panel-' + n);
+      var tab = $('tab-' + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.className = on ? 'tab active' : 'tab';
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+  });
+
+  function onUnitChange() {
+    var u = currentUnit();
+    if (u !== lastUnit) {
+      var v = parseFloat($('wind').value);
+      if (isFinite(v)) {
+        $('wind').value = String(u === 'kmh' ? Math.round(v * 3.6 * 10) / 10 : Math.round(v / 3.6 * 100) / 100);
+      }
+      lastUnit = u;
+    }
+    setText('wind-unit-label', u === 'kmh' ? 'km/h' : 'm/s');
+    calcWind();
+  }
+  function setUnit(u) {
+    var ms = document.querySelector('input[name="wind-unit"][value="ms"]');
+    var kmh = document.querySelector('input[name="wind-unit"][value="kmh"]');
+    if (ms) ms.checked = (u === 'ms');
+    if (kmh) kmh.checked = (u === 'kmh');
+    onUnitChange();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="wind-unit"]'), function (el) {
+    el.addEventListener('change', onUnitChange);
+  });
+  ['temp', 'wind'].forEach(function (id) { $(id).addEventListener('input', calcWind); });
+  ['room-temp', 'humidity', 'surface'].forEach(function (id) { $(id).addEventListener('input', calcHum); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-temp]'), function (btn) {
+    btn.addEventListener('click', function () { $('temp').value = btn.getAttribute('data-temp'); calcWind(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-wind]'), function (btn) {
+    btn.addEventListener('click', function () {
+      setUnit('ms');
+      $('wind').value = btn.getAttribute('data-wind');
+      calcWind();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-room]'), function (btn) {
+    btn.addEventListener('click', function () { $('room-temp').value = btn.getAttribute('data-room'); calcHum(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-rh]'), function (btn) {
+    btn.addEventListener('click', function () { $('humidity').value = btn.getAttribute('data-rh'); calcHum(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-surface]'), function (btn) {
+    btn.addEventListener('click', function () { $('surface').value = btn.getAttribute('data-surface'); calcHum(); });
+  });
+
+  calcWind();
+  calcHum();
+})();
+  </script>
+</body>
+</html>

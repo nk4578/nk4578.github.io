@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Winter Wind Chill &amp; Indoor Humidity Calculator | LifeToolHub</title>
+  <meta name="description" content="Enter air temperature and wind speed to calculate winter wind chill with the KMA formula (valid at 10°C or below and wind of 1.3 m/s or more). Enter indoor temperature, relative humidity and window surface temperature to find the WMO Magnus dew point, check the 40–60% humidity range and assess condensation risk.">
+  <link rel="canonical" href="https://nk4578.github.io/en/wind-chill.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/wind-chill.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/wind-chill.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/taikan-ondo.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/wind-chill.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Winter Wind Chill &amp; Indoor Humidity Calculator | LifeToolHub">
+  <meta property="og:description" content="Calculate winter wind chill with the KMA formula and check indoor humidity (40–60%), dew point and window condensation risk with the WMO Magnus equation.">
+  <meta property="og:url" content="https://nk4578.github.io/en/wind-chill.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    @media (max-width: 560px) { .tab { font-size: .88rem; padding: 11px 6px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Winter Wind Chill & Indoor Humidity Calculator",
+  "url": "https://nk4578.github.io/en/wind-chill.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Calculate winter wind chill from air temperature and wind speed with the KMA formula (10°C or below, wind 1.3 m/s or more), and find the WMO Magnus dew point from indoor temperature, relative humidity and window surface temperature to judge the 40–60% humidity range and condensation risk.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Winter Wind Chill &amp; Indoor Humidity Calculator</nav>
+      <div class="page-head">
+        <h1>Winter Wind Chill &amp; Indoor Humidity Calculator</h1>
+        <p><strong>Tab 1</strong> takes the air temperature and wind speed and computes the <strong>winter wind chill</strong> with the Korea Meteorological Administration (KMA) formula, showing the wind chill and how much colder it feels than the air temperature (only at <strong>10°C or below</strong> with wind of <strong>1.3 m/s or more</strong>). <strong>Tab 2</strong> takes the indoor temperature, relative humidity and window surface temperature, finds the <strong>WMO Magnus dew point</strong>, and tells you whether humidity is in the <strong>40–60%</strong> range and whether the window is at risk of <strong>condensation</strong>.</p>
+        <p style="font-size:.9rem;color:#475569">Basis: KMA Open Data Portal wind chill formula and cold-wave advisory criteria, Korea CDC (KDCA) winter cold-wave health tips, WMO-No.8 Magnus equation, Korean Ministry of Health and Welfare / Ministry of Environment indoor humidity guidance, U.S. EPA indoor humidity guidance (checked December 2026).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Choose a calculator">
+        <button type="button" class="tab" role="tab" id="tab-wind" aria-selected="true" aria-controls="panel-wind" data-tab="wind">🌡️ Wind Chill</button>
+        <button type="button" class="tab" role="tab" id="tab-hum" aria-selected="false" aria-controls="panel-hum" data-tab="hum" tabindex="-1">💧 Indoor Humidity &amp; Condensation</button>
+      </div>
+
+      <div class="tab-panel" id="panel-wind" role="tabpanel" aria-labelledby="tab-wind">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="wind-input-title">
+            <h2 id="wind-input-title">Air temperature &amp; wind speed</h2>
+
+            <div class="field">
+              <label for="temp">Air temperature (°C)</label>
+              <div class="input-affix"><input type="number" id="temp" value="-5" min="-30" max="10" step="0.1" inputmode="decimal"><span class="affix">°C</span></div>
+              <div class="chips" role="group" aria-label="Quick temperature presets">
+                <button type="button" class="chip" data-temp="-15">−15°C</button>
+                <button type="button" class="chip" data-temp="-10">−10°C</button>
+                <button type="button" class="chip" data-temp="-5">−5°C</button>
+                <button type="button" class="chip" data-temp="0">0°C</button>
+                <button type="button" class="chip" data-temp="5">5°C</button>
+                <button type="button" class="chip" data-temp="10">10°C</button>
+              </div>
+              <span class="hint">The KMA winter wind chill formula applies at <strong>10°C or below</strong> and wind of <strong>1.3 m/s (4.68 km/h) or more</strong>. Outside that range you get a notice instead of a number.</span>
+            </div>
+
+            <div class="field">
+              <label for="wind">Wind speed (10-minute average)</label>
+              <div class="unit-row">
+                <input type="number" id="wind" value="5" min="0" step="0.1" inputmode="decimal" style="flex:1">
+                <span class="unit" id="wind-unit-label">m/s</span>
+              </div>
+              <div class="segmented" role="radiogroup" aria-label="Wind speed unit">
+                <input type="radio" name="wind-unit" id="unit-ms" value="ms" checked><label for="unit-ms">m/s</label>
+                <input type="radio" name="wind-unit" id="unit-kmh" value="kmh"><label for="unit-kmh">km/h</label>
+              </div>
+              <div class="chips" role="group" aria-label="Quick wind presets">
+                <button type="button" class="chip" data-wind="1.3">1.3 m/s</button>
+                <button type="button" class="chip" data-wind="5">5 m/s</button>
+                <button type="button" class="chip" data-wind="10">10 m/s</button>
+                <button type="button" class="chip" data-wind="20">20 m/s</button>
+              </div>
+              <span class="hint">Use the 10-minute average wind speed. Changing the unit converts the value automatically (1 m/s = 3.6 km/h); the result shows both units.</span>
+            </div>
+
+            <p class="tool-meta">Everything is calculated inside your browser and nothing you type is sent to a server. Formula: KMA wind chill Twc = 13.12 + 0.6215T − 11.37V<sup>0.16</sup> + 0.3965V<sup>0.16</sup>T (T in °C, V = 10-minute average wind speed in km/h).</p>
+          </section>
+
+          <aside aria-labelledby="wc-result-title">
+            <div class="result">
+              <div class="badge ok" id="wc-badge">KMA formula applied</div>
+              <div class="result-label" id="wc-result-title">Winter wind chill</div>
+              <div class="result-main" id="wc-main">—</div>
+              <div class="result-sub" id="wc-sub">—</div>
+              <dl class="rows">
+                <div><dt>Air temperature</dt><dd id="wc-temp">—</dd></div>
+                <div><dt>Wind speed <span class="sub-note">10-minute average</span></dt><dd id="wc-wind">—</dd></div>
+                <div><dt>Difference from air temperature</dt><dd id="wc-diff">—</dd></div>
+                <div><dt>Cold-wave advisory reference <span class="sub-note">air temperature only · not wind chill</span></dt><dd id="wc-advisory">—</dd></div>
+                <div class="total"><dt>Wind chill</dt><dd id="wc-chill">—</dd></div>
+              </dl>
+              <div class="callout good" id="wc-callout" style="margin-top:12px">—</div>
+              <div class="callout" style="margin-top:12px"><strong>KDCA cold-weather health tips</strong> — Keep rooms at 18–20°C · Wear gloves, a scarf and a hat outdoors · Avoid long outdoor activity · Take extra care with older adults, children and people with chronic conditions · Watch for falls on ice.</div>
+              <div class="callout warn" style="margin-top:12px">General estimate. Cold-wave advisories are issued by KMA from the forecast daily minimum air temperature; wind chill is not an advisory criterion. How cold it feels also depends on humidity, sunshine and clothing.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-hum" role="tabpanel" aria-labelledby="tab-hum" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="hum-input-title">
+            <h2 id="hum-input-title">Indoor temperature &amp; humidity</h2>
+
+            <div class="field">
+              <label for="room-temp">Indoor temperature (°C)</label>
+              <div class="input-affix"><input type="number" id="room-temp" value="22" min="10" max="35" step="0.1" inputmode="decimal"><span class="affix">°C</span></div>
+              <div class="chips" role="group" aria-label="Quick room temperature presets">
+                <button type="button" class="chip" data-room="18">18°C</button>
+                <button type="button" class="chip" data-room="20">20°C</button>
+                <button type="button" class="chip" data-room="22">22°C</button>
+                <button type="button" class="chip" data-room="24">24°C</button>
+              </div>
+              <span class="hint">Temperature of the heated room. Korea's KDCA advises <strong>18–20°C</strong> indoors in winter.</span>
+            </div>
+
+            <div class="field">
+              <label for="humidity">Relative humidity (%)</label>
+              <div class="input-affix"><input type="number" id="humidity" value="50" min="10" max="95" step="1" inputmode="numeric"><span class="affix">%</span></div>
+              <div class="chips" role="group" aria-label="Quick humidity presets">
+                <button type="button" class="chip" data-rh="30">30%</button>
+                <button type="button" class="chip" data-rh="40">40%</button>
+                <button type="button" class="chip" data-rh="50">50%</button>
+                <button type="button" class="chip" data-rh="60">60%</button>
+                <button type="button" class="chip" data-rh="70">70%</button>
+              </div>
+              <span class="hint">Use your hygrometer reading. <strong>Below 40% dry · 40–60% OK · over 60% too humid, condensation watch</strong>.</span>
+            </div>
+
+            <div class="field">
+              <label for="surface">Window inside surface temperature (°C, optional)</label>
+              <div class="input-affix"><input type="number" id="surface" value="" min="-20" max="45" step="0.1" inputmode="decimal" placeholder="e.g. 10"><span class="affix">°C</span></div>
+              <div class="chips" role="group" aria-label="Quick surface temperature presets">
+                <button type="button" class="chip" data-surface="5">5°C</button>
+                <button type="button" class="chip" data-surface="10">10°C</button>
+                <button type="button" class="chip" data-surface="15">15°C</button>
+              </div>
+              <span class="hint">Leave blank to skip the condensation check. Point an infrared thermometer at the inside of the window glass and enter the reading to get a risk / caution / safe verdict.</span>
+            </div>
+
+            <p class="tool-meta">Everything is calculated inside your browser and nothing you type is sent to a server. Formula: WMO-No.8 Magnus γ = ln(RH/100) + 17.62T/(243.12+T), Td = 243.12γ/(17.62−γ) (T in °C, RH in %).</p>
+          </section>
+
+          <aside aria-labelledby="hm-result-title">
+            <div class="result">
+              <div class="badge ok" id="hm-badge">OK (40–60%)</div>
+              <div class="result-label" id="hm-result-title">Dew point (condensation forms below this surface temperature)</div>
+              <div class="result-main" id="hm-main">—</div>
+              <div class="result-sub" id="hm-sub">—</div>
+              <dl class="rows">
+                <div><dt>Indoor temperature</dt><dd id="hm-temp">—</dd></div>
+                <div><dt>Relative humidity</dt><dd id="hm-rh">—</dd></div>
+                <div><dt>Humidity verdict <span class="sub-note">40–60% is OK</span></dt><dd id="hm-verdict">—</dd></div>
+                <div class="total"><dt>Dew point (Magnus)</dt><dd id="hm-dew">—</dd></div>
+                <div><dt>Window surface temperature</dt><dd id="hm-surface">—</dd></div>
+                <div><dt>Surface − dew point</dt><dd id="hm-margin">—</dd></div>
+                <div class="total"><dt>Condensation</dt><dd id="hm-cond">—</dd></div>
+              </dl>
+              <div class="callout good" id="hm-callout" style="margin-top:12px">—</div>
+              <div class="callout" style="margin-top:12px"><strong>Ventilation &amp; humidifier tips</strong> — Ventilate 3 times a day for 10–30 minutes each time · Change humidifier water daily and clean the tank every other day (mild detergent once a week) · Above 60% humidity, turn the humidifier off and air the room · Never use humidifier disinfectant.</div>
+              <div class="callout warn" style="margin-top:12px">General estimate. The dew point comes from the WMO Magnus equation; real condensation depends on the surface temperature of each window or wall, insulation and temperature differences around the home. Measure surface temperatures directly with an infrared thermometer.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="electricity-cost.html">
+            <span class="quick-icon" aria-hidden="true">🔌</span>
+            <span class="quick-text">
+              <span class="quick-name">Appliance Electricity Cost Calculator</span>
+              <span class="quick-desc">Enter watts, hours and your price per kWh to see what a heater or other appliance costs per day, month and year.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">Check BMI, healthy weight, daily protein (1.0–1.2 g/kg for 65+) and daily water needs.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="wc-what">
+        <h2 id="wc-what">What is wind chill? — the KMA formula and when it applies</h2>
+        <p>Wind chill turns air temperature plus the cooling effect of wind into one number for how cold it actually feels. Korea's Meteorological Administration (KMA) uses the formula below; it is the same equation used by the U.S. National Weather Service and Environment Canada (after converting to °F and mph).</p>
+        <div class="callout"><strong>Twc = 13.12 + 0.6215 × T − 11.37 × V<sup>0.16</sup> + 0.3965 × V<sup>0.16</sup> × T</strong><br>T = air temperature (°C), V = 10-minute average wind speed in km/h (multiply m/s by 3.6).</div>
+        <ul>
+          <li><strong>It applies only at 10°C or below and wind of 1.3 m/s (4.68 km/h) or more.</strong> Outside that range the formula has no meaning, so this calculator shows a notice instead of a number.</li>
+          <li>Wind makes the same air temperature feel colder: 0°C at 10 km/h feels like −3.3°C, and −10°C at 30 km/h feels like −19.5°C.</li>
+          <li>Use the <strong>10-minute average wind speed</strong>, not a gust.</li>
+        </ul>
+        <h3>Wind chill examples</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Air temperature</th><th>Wind speed</th><th class="num">Wind chill</th><th class="num">vs. air temperature</th></tr></thead>
+            <tbody>
+              <tr><td>0°C</td><td>10 km/h (2.8 m/s)</td><td class="num">−3.3°C</td><td class="num">−3.3°C</td></tr>
+              <tr><td>−5°C</td><td>18 km/h (5 m/s)</td><td class="num">−11.2°C</td><td class="num">−6.2°C</td></tr>
+              <tr><td>−5°C</td><td>20 km/h (5.6 m/s)</td><td class="num">−11.6°C</td><td class="num">−6.6°C</td></tr>
+              <tr><td>−10°C</td><td>30 km/h (8.3 m/s)</td><td class="num">−19.5°C</td><td class="num">−9.5°C</td></tr>
+              <tr><td>5°C</td><td>10.8 km/h (3 m/s)</td><td class="num">2.5°C</td><td class="num">−2.5°C</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tool-meta">Rounded to one decimal place. KMA Open Data Portal, “Wind Chill” formula (checked December 2026).</p>
+      </section>
+
+      <section class="section" aria-labelledby="wc-advisory-title">
+        <h2 id="wc-advisory-title">Cold-wave advisory thresholds — air temperature, not wind chill</h2>
+        <p>KMA cold-wave advisories are issued on the <strong>forecast daily minimum air temperature</strong>. Wind chill is not an advisory criterion in Korea.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Advisory</th><th>KMA criteria</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Cold-wave advisory</strong> (한파주의보)</td><td>Daily minimum temperature falls 10°C or more below the previous day to 3°C or lower and at least 3°C below normal, or is forecast to stay at −12°C or below for 2 days or more.</td></tr>
+              <tr><td><strong>Cold-wave warning</strong> (한파경보)</td><td>Daily minimum temperature falls 15°C or more below the previous day to 3°C or lower and at least 3°C below normal, or is forecast to stay at −15°C or below for 2 days or more.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The <strong>“Cold-wave advisory reference”</strong> row in the result only tells you whether the temperature you entered is at or below −12°C or −15°C. Check KMA announcements for actual advisories.</p>
+      </section>
+
+      <section class="section" aria-labelledby="wc-health-title">
+        <h2 id="wc-health-title">KDCA cold-weather health tips</h2>
+        <ul>
+          <li>Keep rooms at <strong>18–20°C</strong> and indoor humidity at 40–50%.</li>
+          <li>Wear gloves, a scarf and a hat outdoors, and dress in layers.</li>
+          <li>Avoid long outdoor activity; older adults, children and people with chronic conditions (high blood pressure, heart disease) should take extra care.</li>
+          <li>Take shorter steps on icy ground to avoid falls.</li>
+          <li>Drink water regularly even if you do not feel thirsty, and rest in a warm place.</li>
+          <li>Warm the bathroom before showering or bathing to avoid sudden temperature changes.</li>
+        </ul>
+        <p class="tool-meta">Korea Disease Control and Prevention Agency (KDCA), winter cold-wave health tips (checked December 2026).</p>
+      </section>
+
+      <section class="section" aria-labelledby="hum-standard">
+        <h2 id="hum-standard">Recommended indoor temperature and humidity</h2>
+        <p>In winter, heating easily drops indoor humidity below 30%. Official guidance:</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Source</th><th>Indoor temperature</th><th>Indoor humidity</th></tr></thead>
+            <tbody>
+              <tr><td>Korea CDC (KDCA) — winter cold-wave health tips</td><td>18–20°C</td><td>40–50%</td></tr>
+              <tr><td>Korea Ministry of Health and Welfare</td><td>—</td><td>40–60%</td></tr>
+              <tr><td>Korea Ministry of Environment</td><td>—</td><td>40–60%</td></tr>
+              <tr><td>Korea Environmental Health Portal</td><td>18–22°C</td><td>40–60%</td></tr>
+              <tr><td>U.S. EPA (mold &amp; moisture guidance)</td><td>—</td><td>30–50% ideal; keep below 60%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Below 40% — dry</strong>: nose and throat passages dry out, skin and eyes feel dry, and respiratory and allergy symptoms can worsen.</li>
+          <li><strong>40–60% — OK</strong>: the calculator's default range.</li>
+          <li><strong>Above 60% — too humid, condensation watch</strong>: microbes multiply and condensation and mold spores can aggravate asthma, rhinitis and eczema.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="dew-title">
+        <h2 id="dew-title">Why does condensation form? — the dew point</h2>
+        <p>Cooler air can hold less water vapour. The <strong>dew point</strong> is the temperature at which air can no longer hold its moisture and water starts to condense. When a window or wall surface drops below the dew point, moisture in the room air beads up on it as <strong>condensation</strong>.</p>
+        <div class="callout"><strong>γ = ln(RH/100) + 17.62 × T / (243.12 + T)</strong><br><strong>Td = 243.12 × γ / (17.62 − γ)</strong><br>T = indoor temperature (°C), RH = relative humidity (%). WMO-No.8 Magnus equation.</div>
+        <h3>Dew point examples</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Indoor temperature</th><th>Relative humidity</th><th class="num">Dew point</th><th>Surfaces below this temperature</th></tr></thead>
+            <tbody>
+              <tr><td>22°C</td><td>50%</td><td class="num">11.1°C</td><td>condensation starts</td></tr>
+              <tr><td>20°C</td><td>60%</td><td class="num">12.0°C</td><td>condensation starts</td></tr>
+              <tr><td>24°C</td><td>70%</td><td class="num">18.2°C</td><td>condensation starts</td></tr>
+              <tr><td>25°C</td><td>60%</td><td class="num">16.7°C</td><td>condensation starts</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Condensation risk</strong>: the window surface temperature is below the dew point.</li>
+          <li><strong>Condensation caution</strong>: the surface is above the dew point but within 3°C of it (as the temperature drops overnight, it can reach it).</li>
+          <li><strong>Safe</strong>: the surface is more than 3°C above the dew point.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="manage-title">
+        <h2 id="manage-title">Ventilation, humidifiers and condensation</h2>
+        <ul>
+          <li><strong>Ventilate</strong>: 3 times a day for 10–30 minutes. Open two windows on opposite sides so air flows through.</li>
+          <li><strong>Clean the humidifier</strong>: change the water daily (empty the tank and rinse it), wipe the tank with a sponge or cloth every other day, and wash with mild detergent once a week, then rinse well.</li>
+          <li><strong>Too humid</strong>: above 60%, turn the humidifier off and ventilate.</li>
+          <li><strong>Condensation</strong>: wipe up water drops right away and raise the window surface temperature with insulation (storm windows, window film, weatherstripping).</li>
+          <li><strong>Mold</strong>: wear a mask and gloves to remove it, then ventilate. Never use humidifier disinfectant.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>Why do I get no wind chill when the temperature is above 10°C?</summary>
+          <div class="faq-body"><p>The KMA winter wind chill formula only applies at <strong>10°C or below with wind of 1.3 m/s (4.68 km/h) or more</strong>. Outside that range the formula does not match how cold it feels, so the calculator shows a notice instead of a number.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Which wind speed should I enter?</summary>
+          <div class="faq-body"><p>Use the <strong>10-minute average wind speed</strong> shown by weather services. 1 m/s is 3.6 km/h, and 1.3 m/s is 4.68 km/h. Switching the unit converts the value automatically.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does a low wind chill trigger a cold-wave advisory?</summary>
+          <div class="faq-body"><p>No. Korean cold-wave advisories are issued on the <strong>forecast daily minimum air temperature</strong> (advisory at −12°C or below or a 10°C drop, warning at −15°C or below or a 15°C drop). Wind chill is not an advisory criterion.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What indoor humidity is best in winter?</summary>
+          <div class="faq-body"><p>Korea's KDCA advises <strong>40–50%</strong> in winter, and the Ministry of Health and Welfare and Ministry of Environment advise <strong>40–60%</strong>. The U.S. EPA recommends keeping indoor humidity below 60% (ideally 30–50%) to prevent mold. This calculator treats 40–60% as OK, below 40% as dry and above 60% as too humid.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do I measure the window surface temperature?</summary>
+          <div class="faq-body"><p>Point an infrared thermometer at the middle of the inside of the window glass. If you don't have one, leave the field blank and use the humidity and dew point only — when the surface is colder than the dew point, water drops appear on the window.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I leave the humidifier on all day?</summary>
+          <div class="faq-body"><p>Run it only up to the recommended 40–60%. Above 60% is the too-humid and condensation-watch range and raises the risk of mold. Change the water daily, clean every other day, and never use humidifier disinfectant.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What exactly is the dew point?</summary>
+          <div class="faq-body"><p>It is the temperature at which moisture in the air starts to condense into water drops as the air cools. For example, a room at 22°C and 50% humidity has a dew point of 11.1°C — a window surface below 11.1°C will fog up and form drops.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is anything I enter stored or sent?</summary>
+          <div class="faq-body"><p>No. Everything is calculated inside your browser and your inputs are never sent to or stored on a server. Reloading the page resets the defaults.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">More tools you may like</h2>
+        <div class="grid">
+          <a class="card" href="electricity-cost.html">
+            <span class="card-icon" aria-hidden="true">🔌</span>
+            <span class="card-tag">Utility · Energy bills</span>
+            <h3>Appliance Electricity Cost Calculator</h3>
+            <p>Enter an appliance's watts, the hours it runs and your price per kWh to see the cost per day, month and year — with presets for heaters and dryers.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter sex, age, height and weight to see BMI, ideal weight, daily protein for 65+ (1.0–1.2 g/kg) and daily water needs.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Sleep</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Tell it when you need to wake up, or when you are going to bed, and get four times built on 90-minute sleep cycles.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are general estimates for information only. Wind chill is an estimate from the KMA formula and Korean cold-wave advisories are issued on forecast air temperature. Condensation and humidity verdicts depend on surface temperatures and insulation — use them as a guide only.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var WC_MIN_KMH = 4.68;
+var WC_MIN_TEMP = -30;
+var WC_WATCH_TEMP = -12;
+var WC_WARNING_TEMP = -15;
+var HUM_TEMP_MIN = 10;
+var HUM_TEMP_MAX = 35;
+var HUM_RH_MIN = 10;
+var HUM_RH_MAX = 95;
+var HUM_SURF_MIN = -20;
+var HUM_SURF_MAX = 45;
+
+function __wcHas(v) { return !(v === '' || v === null || v === undefined); }
+function __wcRound1(x) { return Math.round(x * 10) / 10; }
+
+function computeWindChill(o) {
+  o = o || {};
+  var unit = o.unit === 'kmh' ? 'kmh' : 'ms';
+  if (!__wcHas(o.temp) || !__wcHas(o.wind)) return { valid: false, reason: 'empty' };
+  var temp = Number(o.temp);
+  var wind = Number(o.wind);
+  if (!isFinite(temp) || !isFinite(wind)) return { valid: false, reason: 'empty' };
+  if (temp < WC_MIN_TEMP || wind < 0) return { valid: false, reason: 'range' };
+  var windKmh = unit === 'kmh' ? wind : wind * 3.6;
+  var windMs = windKmh / 3.6;
+  if (windKmh > 360) return { valid: false, reason: 'range' };
+  var tempOk = temp <= 10;
+  var windOk = windKmh >= WC_MIN_KMH - 1e-9;
+  if (!tempOk || !windOk) {
+    return {
+      valid: true, inRange: false,
+      reason: !tempOk && !windOk ? 'both' : (!tempOk ? 'temp' : 'wind'),
+      temp: temp, windMs: windMs, windKmh: windKmh
+    };
+  }
+  var v16 = Math.pow(windKmh, 0.16);
+  var raw = 13.12 + 0.6215 * temp - 11.37 * v16 + 0.3965 * v16 * temp;
+  var chill = __wcRound1(raw);
+  if (chill === 0) chill = 0;
+  var diff = __wcRound1(chill - temp);
+  if (diff === 0) diff = 0;
+  var advisory = temp <= WC_WARNING_TEMP ? 'warning' : (temp <= WC_WATCH_TEMP ? 'watch' : 'none');
+  return {
+    valid: true, inRange: true, temp: temp, windMs: windMs, windKmh: windKmh,
+    chill: chill, diff: diff, advisory: advisory
+  };
+}
+
+function computeHumidity(o) {
+  o = o || {};
+  if (!__wcHas(o.temp) || !__wcHas(o.rh)) return { valid: false, reason: 'empty' };
+  var temp = Number(o.temp);
+  var rh = Number(o.rh);
+  if (!isFinite(temp) || !isFinite(rh)) return { valid: false, reason: 'empty' };
+  var hasSurface = __wcHas(o.surface);
+  var surface = hasSurface ? Number(o.surface) : null;
+  if (hasSurface && !isFinite(surface)) return { valid: false, reason: 'empty' };
+  if (temp < HUM_TEMP_MIN || temp > HUM_TEMP_MAX || rh < HUM_RH_MIN || rh > HUM_RH_MAX) {
+    return { valid: false, reason: 'range' };
+  }
+  if (hasSurface && (surface < HUM_SURF_MIN || surface > HUM_SURF_MAX)) {
+    return { valid: false, reason: 'range' };
+  }
+  var gamma = Math.log(rh / 100) + 17.62 * temp / (243.12 + temp);
+  var tdRaw = 243.12 * gamma / (17.62 - gamma);
+  var td = __wcRound1(tdRaw);
+  if (td === 0) td = 0;
+  var verdict = rh < 40 ? 'dry' : (rh <= 60 ? 'ok' : 'wet');
+  var cond = null;
+  var margin = null;
+  if (hasSurface) {
+    margin = __wcRound1(surface - td);
+    if (margin === 0) margin = 0;
+    if (surface < td) cond = 'danger';
+    else if (margin <= 3) cond = 'caution';
+    else cond = 'safe';
+  }
+  return {
+    valid: true, temp: temp, rh: rh, dewPoint: td, verdict: verdict,
+    hasSurface: hasSurface, surface: surface, margin: margin, cond: cond
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function minus(s) { return s.replace('-', '−'); }
+  function trim(v, d) {
+    var s = v.toFixed(d);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    if (s === '-0') s = '0';
+    return minus(s);
+  }
+  function sg(v) {
+    var s = Math.abs(v).toFixed(1);
+    if (v < 0 && Number(s) !== 0) return '−' + s;
+    return s;
+  }
+  function windBoth(vMs, vKmh) {
+    return trim(vMs, 2) + ' m/s (' + trim(vKmh, 2) + ' km/h)';
+  }
+
+  function currentUnit() {
+    var el = document.querySelector('input[name="wind-unit"]:checked');
+    return el && el.value === 'kmh' ? 'kmh' : 'ms';
+  }
+  var lastUnit = currentUnit();
+
+  function calcWind() {
+    var r = computeWindChill({ temp: $('temp').value, wind: $('wind').value, unit: currentUnit() });
+    var badge = $('wc-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = 'Check your input';
+      setText('wc-main', '—');
+      setText('wc-sub', 'Enter a temperature from −30 to 10°C and a wind speed of 0 or more.');
+      setText('wc-temp', '—'); setText('wc-wind', '—'); setText('wc-diff', '—');
+      setText('wc-advisory', '—'); setText('wc-chill', '—');
+      setCallout('wc-callout', 'warn', 'Enter a temperature from −30 to 10°C and a wind speed from 0 to 360 km/h (100 m/s).');
+      return;
+    }
+    var windText = windBoth(r.windMs, r.windKmh);
+    setText('wc-temp', trim(r.temp, 1) + '°C');
+    setText('wc-wind', windText);
+    if (!r.inRange) {
+      badge.className = 'badge warn';
+      badge.textContent = 'Outside formula range';
+      setText('wc-main', '—');
+      setText('wc-sub', 'The KMA winter wind chill formula applies only at 10°C or below and wind of 1.3 m/s or more.');
+      setText('wc-diff', '—'); setText('wc-advisory', '—'); setText('wc-chill', '—');
+      var why;
+      if (r.reason === 'temp') why = 'The air temperature (' + trim(r.temp, 1) + '°C) is above 10°C.';
+      else if (r.reason === 'wind') why = 'The wind speed (' + windText + ') is below 1.3 m/s (4.68 km/h).';
+      else why = 'The air temperature (' + trim(r.temp, 1) + '°C) is above 10°C and the wind speed (' + windText + ') is below 1.3 m/s (4.68 km/h).';
+      setCallout('wc-callout', 'warn', why + ' The KMA winter wind chill formula applies only at <strong>10°C or below with wind of 1.3 m/s (4.68 km/h) or more</strong>.');
+      return;
+    }
+    var advisoryText = r.advisory === 'warning' ? 'Warning level (−15°C or below)' : (r.advisory === 'watch' ? 'Advisory level (−12°C or below)' : 'None');
+    badge.className = 'badge ok';
+    badge.textContent = 'KMA formula applied';
+    setText('wc-main', sg(r.chill) + '°C');
+    setText('wc-sub', 'Feels like at ' + trim(r.temp, 1) + '°C with ' + windText + ' wind');
+    setText('wc-diff', sg(r.diff) + '°C');
+    setText('wc-advisory', advisoryText);
+    setText('wc-chill', sg(r.chill) + '°C');
+    var msg = 'At ' + trim(r.temp, 1) + '°C and ' + windText + ' wind, the wind chill is <strong>' + sg(r.chill) + '°C</strong>';
+    if (r.diff < 0) msg += ', ' + Math.abs(r.diff).toFixed(1) + '°C colder than the air temperature. ';
+    else msg += ', the same as the air temperature. ';
+    if (r.advisory === 'warning' || r.advisory === 'watch') {
+      msg += 'Your entered temperature is at the cold-wave ' + (r.advisory === 'warning' ? 'warning' : 'advisory') + ' reference (' + (r.advisory === 'warning' ? '−15°C' : '−12°C') + ' or below), but KMA issues cold-wave advisories on the forecast daily minimum air temperature, not on wind chill. ';
+    }
+    msg += 'The KMA winter wind chill formula applies at 10°C or below with wind of 1.3 m/s (4.68 km/h) or more.';
+    setCallout('wc-callout', 'good', msg);
+  }
+
+  function calcHum() {
+    var sRaw = $('surface').value;
+    var r = computeHumidity({
+      temp: $('room-temp').value,
+      rh: $('humidity').value,
+      surface: sRaw === '' ? null : sRaw
+    });
+    var badge = $('hm-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = 'Check your input';
+      setText('hm-main', '—');
+      setText('hm-sub', 'Enter an indoor temperature of 10–35°C and relative humidity of 10–95%.');
+      setText('hm-temp', '—'); setText('hm-rh', '—'); setText('hm-verdict', '—');
+      setText('hm-dew', '—'); setText('hm-surface', '—'); setText('hm-margin', '—'); setText('hm-cond', '—');
+      setCallout('hm-callout', 'warn', 'Enter an indoor temperature of 10–35°C, relative humidity of 10–95%, and (optionally) a window surface temperature of −20–45°C.');
+      return;
+    }
+    var verdictText = r.verdict === 'dry' ? 'Dry' : (r.verdict === 'ok' ? 'OK' : 'Too humid');
+    var badgeText = r.verdict === 'dry' ? 'Dry (below 40%)' : (r.verdict === 'ok' ? 'OK (40–60%)' : 'Too humid (over 60%)');
+    badge.className = r.verdict === 'ok' ? 'badge ok' : 'badge warn';
+    badge.textContent = badgeText;
+    setText('hm-main', sg(r.dewPoint) + '°C');
+    setText('hm-sub', 'Condensation forms on surfaces below this temperature.');
+    setText('hm-temp', trim(r.temp, 1) + '°C');
+    setText('hm-rh', trim(r.rh, 1) + '%');
+    setText('hm-verdict', verdictText);
+    setText('hm-dew', sg(r.dewPoint) + '°C');
+    if (!r.hasSurface) {
+      setText('hm-surface', 'Not entered');
+      setText('hm-margin', '—');
+      setText('hm-cond', 'Surface not entered');
+      var base;
+      if (r.verdict === 'dry') base = 'Indoor humidity of ' + trim(r.rh, 1) + '% is <strong>dry</strong> (recommended 40–60%; Korea\'s KDCA advises 40–50% in winter). A humidifier or drying laundry indoors can raise it.';
+      else if (r.verdict === 'ok') base = 'Indoor humidity of ' + trim(r.rh, 1) + '% is in the <strong>recommended</strong> 40–60% range.';
+      else base = 'Indoor humidity of ' + trim(r.rh, 1) + '% is <strong>too humid</strong> (over 60%) and raises condensation risk. Turn the humidifier off and ventilate to bring it down.';
+      base += ' The dew point is ' + sg(r.dewPoint) + '°C. Enter a window surface temperature to get a condensation verdict.';
+      setCallout('hm-callout', r.verdict === 'ok' ? 'good' : 'warn', base);
+      return;
+    }
+    setText('hm-surface', trim(r.surface, 1) + '°C');
+    setText('hm-margin', sg(r.margin) + '°C');
+    setText('hm-cond', r.cond === 'danger' ? 'Condensation risk' : (r.cond === 'caution' ? 'Condensation caution' : 'Safe'));
+    var gap = Math.abs(r.margin).toFixed(1);
+    var cmsg;
+    if (r.cond === 'danger') {
+      cmsg = 'The window surface (' + trim(r.surface, 1) + '°C) is ' + gap + '°C below the dew point (' + sg(r.dewPoint) + '°C), so <strong>condensation risk</strong> is high. Wipe up water drops right away and raise the surface temperature with ventilation and insulation.';
+      setCallout('hm-callout', 'warn', cmsg);
+    } else if (r.cond === 'caution') {
+      cmsg = 'The window surface (' + trim(r.surface, 1) + '°C) is only ' + gap + '°C above the dew point (' + sg(r.dewPoint) + '°C) — <strong>condensation caution</strong> (within 3°C of the dew point). Ventilate and keep an eye on indoor humidity.';
+      setCallout('hm-callout', 'warn', cmsg);
+    } else {
+      cmsg = 'The window surface (' + trim(r.surface, 1) + '°C) is ' + gap + '°C above the dew point (' + sg(r.dewPoint) + '°C), so condensation risk is low (<strong>safe</strong>).';
+      setCallout('hm-callout', 'good', cmsg);
+    }
+    if (r.verdict !== 'ok') {
+      cmsg += ' Indoor humidity of ' + trim(r.rh, 1) + '% is ' + (r.verdict === 'dry' ? 'dry' : 'too humid') + '.';
+      setCallout('hm-callout', 'warn', cmsg);
+    }
+  }
+
+  function showTab(name) {
+    ['wind', 'hum'].forEach(function (n) {
+      var panel = $('panel-' + n);
+      var tab = $('tab-' + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.className = on ? 'tab active' : 'tab';
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+  });
+
+  function onUnitChange() {
+    var u = currentUnit();
+    if (u !== lastUnit) {
+      var v = parseFloat($('wind').value);
+      if (isFinite(v)) {
+        $('wind').value = String(u === 'kmh' ? Math.round(v * 3.6 * 10) / 10 : Math.round(v / 3.6 * 100) / 100);
+      }
+      lastUnit = u;
+    }
+    setText('wind-unit-label', u === 'kmh' ? 'km/h' : 'm/s');
+    calcWind();
+  }
+  function setUnit(u) {
+    var ms = document.querySelector('input[name="wind-unit"][value="ms"]');
+    var kmh = document.querySelector('input[name="wind-unit"][value="kmh"]');
+    if (ms) ms.checked = (u === 'ms');
+    if (kmh) kmh.checked = (u === 'kmh');
+    onUnitChange();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="wind-unit"]'), function (el) {
+    el.addEventListener('change', onUnitChange);
+  });
+  ['temp', 'wind'].forEach(function (id) { $(id).addEventListener('input', calcWind); });
+  ['room-temp', 'humidity', 'surface'].forEach(function (id) { $(id).addEventListener('input', calcHum); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-temp]'), function (btn) {
+    btn.addEventListener('click', function () { $('temp').value = btn.getAttribute('data-temp'); calcWind(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-wind]'), function (btn) {
+    btn.addEventListener('click', function () {
+      setUnit('ms');
+      $('wind').value = btn.getAttribute('data-wind');
+      calcWind();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-room]'), function (btn) {
+    btn.addEventListener('click', function () { $('room-temp').value = btn.getAttribute('data-room'); calcHum(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-rh]'), function (btn) {
+    btn.addEventListener('click', function () { $('humidity').value = btn.getAttribute('data-rh'); calcHum(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-surface]'), function (btn) {
+    btn.addEventListener('click', function () { $('surface').value = btn.getAttribute('data-surface'); calcHum(); });
+  });
+
+  calcWind();
+  calcHum();
+})();
+  </script>
+</body>
+</html>
