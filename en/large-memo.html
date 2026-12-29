@@ -194,6 +194,54 @@
           <summary>Why does a platform show a different character count?</summary>
           <div class="faq-body"><p>Sites differ on whether line breaks count as one or two characters, whether they count UTF-16 units, and whether they strip spaces first. This tool uses the most common convention: line break = 1 character, spaces included.</p></div>
         </details>
+        <details class="faq">
+          <summary>What text size should I use for an older reader?</summary>
+          <div class="faq-body"><p>Larger is easier: try at least 40px on a phone or tablet, and up to 80px when showing the screen from across a table. Turn on the dark background for high contrast, and keep each line short so the eye does not lose its place.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do I make a note easier to read quickly?</summary>
+          <div class="faq-body"><p>Put the most important line first (for example the appointment time), then the place and the phone number on separate lines. Short lines with a blank line between ideas are easier to scan than one long sentence.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">Character and byte count examples</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>Text</th><th class="num">Characters (with spaces)</th><th class="num">Characters (no spaces)</th><th class="num">UTF-8 bytes</th><th class="num">EUC-KR bytes</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Thanks</th><td class="num">6</td><td class="num">6</td><td class="num">6</td><td class="num">6</td></tr>
+              <tr><th scope="row">Call me at 10 a.m.</th><td class="num">18</td><td class="num">14</td><td class="num">18</td><td class="num">18</td></tr>
+              <tr><th scope="row">Take 1 tablet after breakfast.</th><td class="num">30</td><td class="num">26</td><td class="num">30</td><td class="num">30</td></tr>
+              <tr><th scope="row">감사합니다</th><td class="num">5</td><td class="num">5</td><td class="num">15</td><td class="num">10</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>English letters, digits and spaces are 1 byte in both UTF-8 and EUC-KR. Korean (Hangul) characters are 3 bytes in UTF-8 and 2 bytes in EUC-KR, so Korean text uses roughly 3× or 2× as many bytes as characters. Platforms that set a byte limit usually mean EUC-KR unless they say UTF-8.</p>
+      </section>
+
+      <section class="section" aria-labelledby="bigtext-title">
+        <h2 id="bigtext-title">Writing a note that is easy to read aloud or show</h2>
+        <ul>
+          <li><strong>Short sentences, one idea each</strong>: plainlanguage.gov guidance is to use familiar words and keep sentences short, so a reader can take in one point at a time.</li>
+          <li><strong>Large type and high contrast</strong>: Section508.gov covers accessibility requirements for text size and contrast. Use the size slider (24–80px) and the dark background option when showing the screen to someone else.</li>
+          <li><strong>Good uses</strong>: doctor's appointment times, medication schedules, phone numbers, meeting reminders and speech notes.</li>
+          <li><strong>Printing</strong>: use the print view or your browser's print command (Ctrl+P / Cmd+P) to print the large-text view or save it as a PDF.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">As of &amp; Official Sources</h2>
+        <div class="callout">
+          <strong>Checked</strong> December 29, 2026 · <strong>Assumption</strong> counts use one character per line break and include spaces; UTF-8 counts English letters as 1 byte and Hangul as 3 bytes, and EUC-KR counts Hangul as 2 bytes, so emoji and extended characters can differ from the real encoding.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://www.plainlanguage.gov/" target="_blank" rel="noopener noreferrer">PlainLanguage.gov (Digital.gov) — Federal plain language guidelines</a></li>
+            <li><a href="https://www.section508.gov/" target="_blank" rel="noopener noreferrer">Section508.gov — Accessibility requirements and guidance</a></li>
+          </ul>
+        </div>
       </section>
 
       <section class="section" aria-labelledby="related-title">

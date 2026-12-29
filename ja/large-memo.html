@@ -192,6 +192,102 @@
           <summary>サイトによって文字数が違うのはなぜですか。</summary>
           <div class="faq-body"><p>改行を1文字と数えるか2文字と数えるか、空白を除いてから数えるか、UTF-16 の単位で数えるかがサイトごとに違うためです。このツールは一般的な基準（改行1文字、空白を含む）で数えています。</p></div>
         </details>
+        <details class="faq">
+          <summary>改行は1文字として数えられますか。</summary>
+          <div class="faq-body"><p>このツールは改行を1文字として数えます。サイトによっては改行を2文字（CRLF）として数えることもあるため、提出先の文字数表示と併せて確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>長い文章を大きな文字で見せるときに気をつけることはありますか。</summary>
+          <div class="faq-body"><p>一度に全部を表示せず、用件ごとに改行して短いメモに分けると読みやすくなります。文字の大きさは24〜80pxの範囲で調整し、高齢の方が読む場合は40px以上にすると見やすくなります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>文字数を減らしたいときのコツはありますか。</summary>
+          <div class="faq-body"><p>同じ意味の言葉の繰り返しを削り、箇条書きにして改行で区切ると、意味を変えずに文字数を減らせます。提出先の制限に近いときは、まず「空白・空行を整理」ボタンで余分な空白と空行を除き、重複した表現を削るのが効果的です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した文章はあとから見返せますか。</summary>
+          <div class="faq-body"><p>入力した文章はブラウザの中だけで処理され、サーバーには保存されません。ページを再読み込みすると消えてしまうため、残しておきたいメモは印刷・PDF保存するか、端末のメモ帳にも残しておくと安心です。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">文字数・バイト数の計算例</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>例文</th><th class="num">文字数（空白を含む）</th><th class="num">文字数（空白を除く）</th><th class="num">UTF-8 バイト</th><th class="num">EUC-KR バイト</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">今日はいい天気ですね。</th><td class="num">11</td><td class="num">11</td><td class="num">33</td><td class="num">22</td></tr>
+              <tr><th scope="row">おはようございます。明日の朝9時に病院へ行きます。</th><td class="num">25</td><td class="num">25</td><td class="num">73</td><td class="num">49</td></tr>
+              <tr><th scope="row">おやすみなさい</th><td class="num">7</td><td class="num">7</td><td class="num">21</td><td class="num">14</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>日本語の文字は、UTF-8 では1文字3バイト、EUC-KR（日本語環境ではシフトJISなどと同じく2バイト系）では1文字2バイトで数えるのが一般的です。漢字・ひらがな・カタカナはどちらも同じ扱いですが、半角の英数字やスペースは1バイトになります。<strong>この計算機の「EUC-KR バイト」は韓国の2バイト系文字コード（CP949）基準</strong>なので、日本語の2バイト系サイトの目安として近い値になります。正確な値は提出先の文字数カウンターで確認してください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="bigtext-title">
+        <h2 id="bigtext-title">大きな文字で伝えるためのコツ</h2>
+        <ul>
+          <li><strong>文は短く</strong>：文化庁「公用文作成の考え方」は、読み手に合わせて分かりやすく親しみやすい書き方を積極的に認めています。1文に1つの用件だけを入れ、短く区切ります。</li>
+          <li><strong>使う場面</strong>：病院の予約時刻、薬を飲む時間、家族の連絡先、集会の案内など、目で見てすぐ分かってほしい内容に向いています。</li>
+          <li><strong>文字の大きさ</strong>：スライダーで24〜80pxまで変えられます。暗い背景に切り替えると明るい場所でも読みやすくなります。</li>
+          <li><strong>印刷</strong>：「印刷」ボタンかブラウザの印刷機能で、表示中の大きな文字をそのまま印刷・PDF保存できます。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="sample-title">
+        <h2 id="sample-title">大きな文字メモの文例</h2>
+        <p>日時・場所・用件の順に、1行に1つずつ書くと読みやすくなります。下の文例をそのまま貼り付けて、大きな文字で表示してみてください。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>用件</th><th>文例</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">病院の予約</th><td>1月15日（木）10時30分　内科　〇〇病院　受付</td></tr>
+              <tr><th scope="row">服薬の案内</th><td>朝食後　1錠　血圧の薬</td></tr>
+              <tr><th scope="row">家族の連絡先</th><td>長男　090-XXXX-XXXX</td></tr>
+              <tr><th scope="row">集まりの案内</th><td>1月20日（火）14時　公民館　第2会議室</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>短く分かりやすく書くコツ</h3>
+        <ul>
+          <li><strong>1行に1つの用件</strong>：日時、場所、名前を別の行に分けます。</li>
+          <li><strong>数字は半角で</strong>：「午前十時三十分」より「10:30」のほうがすぐ読めます。</li>
+          <li><strong>余分な言葉を省く</strong>：「〜していただくことになっております」は「〜します」に言い換えます。</li>
+          <li><strong>改行と空白を使う</strong>：用件のまとまりごとに1行空けると、どこからどこまでが1つの用件か分かりやすくなります。</li>
+          <li><strong>印刷して渡す</strong>：印刷ボタンから、スライダーで選んだ文字の大きさのまま印刷できます。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="sp-title">
+        <h2 id="sp-title">スマートフォンで使うときのポイント</h2>
+        <ul>
+          <li><strong>全画面で表示</strong>：「全画面」ボタンを押すと、ツールの入力欄が隠れて大きな文字だけが画面いっぱいに表示されます。文字の大きさはスライダーで24〜80pxに調整できます。</li>
+          <li><strong>暗い背景を使う</strong>：明るい場所や夜間は「暗い背景」に切り替えると、画面のまぶしさを抑えて読みやすくなります。</li>
+          <li><strong>印刷やPDF保存</strong>：「印刷」ボタンか、ブラウザの共有メニューから印刷・PDF保存ができます。</li>
+          <li><strong>文字数の確認</strong>：入力した文章の文字数は、キーボードの上に表示される数字でリアルタイムに確認できます。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="ready-title">
+        <h2 id="ready-title">文字数の目安を覚えておくと便利です</h2>
+        <p>日本語の文章は、400字詰め原稿用紙1枚で約400字です。スマートフォンの画面に大きな文字で表示するときは、1画面に10〜15行ほどが読みやすい目安になります。長い案内文は用件ごとに分け、1つのメモを短く仕上げると、相手が立ち止まって読む負担を減らせます。</p>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・公式出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2026年12月29日確認 · <strong>計算の前提</strong> 文字数は改行を1文字、空白を含む一般的な基準で数え、UTF-8（日本語3バイト・英数字1バイト）と2バイト系（EUC-KR）で計算しています。書き方の参考は文化庁の国語施策を参照しました。<br>
+          <strong>公式出典</strong>
+          <ul>
+            <li><a href="https://www.bunka.go.jp/seisaku/kokugo_nihongo/index.html" target="_blank" rel="noopener noreferrer">文化庁 — 国語施策</a></li>
+            <li><a href="https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/93650001_01.html" target="_blank" rel="noopener noreferrer">文化庁 — 「公用文作成の考え方」について（建議）</a></li>
+          </ul>
+        </div>
       </section>
 
       <section class="section" aria-labelledby="related-title">

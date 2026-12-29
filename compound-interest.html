@@ -195,6 +195,121 @@
           <summary>입력한 금액이 저장되나요?</summary>
           <div class="faq-body"><p>아니요. 모두 브라우저 안에서 계산되며 서버로 전송되거나 저장되지 않습니다. 새로 고치면 초기값으로 돌아갑니다.</p></div>
         </details>
+        <details class="faq">
+          <summary>물가가 오르면 20년 뒤 금액은 실제로 얼마의 가치인가요?</summary>
+          <div class="faq-body"><p>연 2% 물가상승을 가정하면 20년 뒤 1억 원의 구매력은 약 6,700만 원입니다. 계산기에 수익률을 넣을 때 물가상승률을 뺀 실질 수익률(예: 5% - 2% = 3%)로 한 번 더 계산해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>수익률이 해마다 다르면 결과가 달라지나요?</summary>
+          <div class="faq-body"><p>이 계산기는 매년 같은 수익률이 반복된다고 가정합니다. 실제로는 순서에 따라 결과가 달라지고, 은퇴 직전에 크게 하락하면 회복 기간이 줄어듭니다. 평균 수익률뿐 아니라 하락 폭도 함께 가정해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>목표 금액이 정해져 있을 때 필요한 월 적립액은 어떻게 구하나요?</summary>
+          <div class="faq-body"><p>이 계산기에 목표에 가까운 금액이 나올 때까지 월 적립액을 바꿔 넣어 보는 것이 가장 빠릅니다. 직접 계산하려면 목표 금액에서 초기 투자금의 미래 가치를 뺀 뒤, 월 복리 계수 ((1+i)^n − 1) ÷ i (i = 연 수익률 ÷ 12, n = 개월 수)로 나누면 한 달 적립액이 나옵니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>목돈을 한 번에 넣는 것과 매달 나눠 넣는 것 중 어느 쪽이 유리한가요?</summary>
+          <div class="faq-body"><p>굴리는 기간이 같다면 목돈을 한 번에 넣는 쪽이 이자가 더 붙습니다. 다만 한 번에 넣은 뒤 시장이 하락하면 손실도 커집니다. 매달 나눠 넣는 방식은 가격이 높을 때 적게, 낮을 때 많이 사게 되어 평균 매입 단가를 낮추는 효과가 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>매년 적립액을 조금씩 늘리면 결과는 얼마나 달라지나요?</summary>
+          <div class="faq-body"><p>예를 들어 매월 50만 원에서 시작해 해마다 2%씩 적립액을 올리면(연 5%, 20년) 최종 자산은 2억 551만 원이 아니라 2억 4,168만 원(납입 1억 4,578만 원, 이자 9,590만 원)이 됩니다. 이 계산기는 매월 같은 금액을 가정하므로, 적립액을 해마다 나눠 계산해 더해 보면 확인할 수 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>중간에 일부를 인출하면 결과가 어떻게 바뀌나요?</summary>
+          <div class="faq-body"><p>이 계산기는 기간 동안 한 푼도 빼지 않는다고 가정합니다. 중도 인출은 원금을 줄일 뿐 아니라 그때부터 이자가 붙는 기준 금액도 함께 줄이므로, 예상보다 결과가 크게 낮아질 수 있습니다. 인출 계획이 있다면 기간을 나눠 두 번에 걸쳐 계산해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>수익률을 0%로 두면 어떻게 되나요?</summary>
+          <div class="faq-body"><p>이자가 전혀 붙지 않아 최종 자산이 납입 원금과 같아집니다. 세금과 수수료를 빼면 실제보다 많게 보일 수 있으므로, 원금도 잃을 수 있다는 전제로 수익률을 보수적으로 잡는 편이 안전합니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">계산 예시로 보는 복리 효과</h2>
+        <p>초기 투자금 없이 <strong>매월 50만 원</strong>을 <strong>연 5%(월 복리)</strong>로 넣었을 때입니다. 10년이면 이자가 원금의 29%지만, 30년이면 131%로 늘어납니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>기간</th><th class="num">납입 원금</th><th class="num">이자(복리 수익)</th><th class="num">최종 자산</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">10년</th><td class="num">6,000만 원</td><td class="num">1,764만 원</td><td class="num">7,764만 원</td></tr>
+              <tr><th scope="row">20년</th><td class="num">1억 2,000만 원</td><td class="num">8,552만 원</td><td class="num">2억 551만 원</td></tr>
+              <tr><th scope="row">30년</th><td class="num">1억 8,000만 원</td><td class="num">2억 3,613만 원</td><td class="num">4억 1,613만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>목돈 <strong>1,000만 원</strong>만 연 5%로 20년 굴려도 2,713만 원(이자 1,713만 원)이 됩니다. 남은 기간이 길수록 나중에 붙는 이자의 비중이 커집니다.</p>
+        <h3>72의 법칙 — 원금이 두 배가 되는 시간</h3>
+        <p>72를 연 수익률로 나누면 원금이 2배가 되는 데 걸리는 기간이 나옵니다. 공식이 아니라 암산용 어림값입니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>연 수익률</th><th class="num">원금이 2배가 되는 기간 (72의 법칙)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">연 3%</th><td class="num">약 24년</td></tr>
+              <tr><th scope="row">연 5%</th><td class="num">약 14.4년</td></tr>
+              <tr><th scope="row">연 6%</th><td class="num">약 12년</td></tr>
+              <tr><th scope="row">연 7%</th><td class="num">약 10.3년</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="compare-title">
+        <h2 id="compare-title">적립액과 수익률을 바꾸면 얼마나 달라지나요?</h2>
+        <p>같은 20년이라도 <strong>매월 적립액</strong>과 <strong>수익률</strong>에 따라 결과가 크게 달라집니다. 아래는 이 계산기로 같은 조건에서 한 가지만 바꿔 본 값입니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>매월 적립액 (연 5%, 20년)</th><th class="num">납입 원금</th><th class="num">이자</th><th class="num">최종 자산</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">30만 원</th><td class="num">7,200만 원</td><td class="num">5,131만 원</td><td class="num">1억 2,331만 원</td></tr>
+              <tr><th scope="row">50만 원</th><td class="num">1억 2,000만 원</td><td class="num">8,552만 원</td><td class="num">2억 551만 원</td></tr>
+              <tr><th scope="row">70만 원</th><td class="num">1억 6,800만 원</td><td class="num">1억 1,972만 원</td><td class="num">2억 8,772만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>적립액을 50만 원에서 70만 원으로 1.4배 늘리면 최종 자산은 2억 551만 원에서 2억 8,772만 원으로 약 <strong>8,200만 원</strong> 늘어납니다. 매달 넣는 돈은 내가 직접 조절할 수 있습니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>연 수익률 (매월 50만 원, 20년)</th><th class="num">납입 원금</th><th class="num">이자</th><th class="num">최종 자산</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">연 4%</th><td class="num">1억 2,000만 원</td><td class="num">6,339만 원</td><td class="num">1억 8,339만 원</td></tr>
+              <tr><th scope="row">연 5%</th><td class="num">1억 2,000만 원</td><td class="num">8,552만 원</td><td class="num">2억 551만 원</td></tr>
+              <tr><th scope="row">연 6%</th><td class="num">1억 2,000만 원</td><td class="num">1억 1,102만 원</td><td class="num">2억 3,102만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>반면 수익률을 4%에서 6%로 올리면 최종 자산이 1억 8,339만 원에서 2억 3,102만 원으로 <strong>4,763만 원</strong> 늘어나지만, 수익률은 내가 정할 수 없고 손실도 감수해야 합니다. 그래서 계획을 세울 때는 <strong>적립액은 현실적으로, 수익률은 보수적으로</strong> 잡는 편이 안전합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="plan-title">
+        <h2 id="plan-title">복리 계획, 이 순서로 세우세요</h2>
+        <ol>
+          <li><strong>목표 금액과 시점 정하기</strong>: 은퇴 시점에 필요한 목돈과 매달 쓸 생활비를 먼저 적어 봅니다.</li>
+          <li><strong>지금 있는 돈 파악하기</strong>: 현재 예금·투자 잔액과 매달 모을 수 있는 금액을 확인합니다.</li>
+          <li><strong>보수적 수익률로 계산</strong>: 연 3~5%를 넣어 초기 투자금과 월 적립액을 바꿔 가며 목표에 닿는지 봅니다.</li>
+          <li><strong>세금·수수료·물가 반영</strong>: 일반 계좌의 15.4% 세금, 펀드 보수, 물가상승률을 빼고 다시 확인합니다.</li>
+          <li><strong>연 1회 점검</strong>: 적립액이나 목표가 바뀌면 다시 계산하고, 수익률이 좋다고 적립을 멈추지 않습니다.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">기준일 · 공식 출처</h2>
+        <div class="callout">
+          <strong>기준일</strong> 2026년 12월 29일 확인 · <strong>계산 가정</strong> 초기 투자금은 첫 달, 매월 적립액은 매월 말에 납입하는 월 복리 기준이며 세금·수수료·물가상승률은 반영하지 않았습니다. 금리는 금융감독원 「금융상품 한눈에」와 한국은행 기준금리를 참고하세요.<br>
+          <strong>공식 출처</strong>
+          <ul>
+            <li><a href="https://finlife.fss.or.kr/finlife/main/main.do" target="_blank" rel="noopener noreferrer">금융감독원 금융상품통합비교공시 — 금융상품 한눈에</a></li>
+            <li><a href="https://www.bok.or.kr/portal/singl/baseRate/list.do?dtype=recent&menuNo=200643" target="_blank" rel="noopener noreferrer">한국은행 — 기준금리 추이</a></li>
+          </ul>
+        </div>
       </section>
 
       <section class="section" aria-labelledby="related-title">

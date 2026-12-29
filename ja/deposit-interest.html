@@ -230,6 +230,57 @@
           <summary>入力した金額は保存されますか。</summary>
           <div class="faq-body"><p>いいえ。すべてブラウザ内で計算され、送信も保存もされません。ページを再読み込みすると初期値に戻ります。</p></div>
         </details>
+        <details class="faq">
+          <summary>金利が上がったら、定期預金を預け替えたほうがいいですか。</summary>
+          <div class="faq-body"><p>満期前に解約すると、一般に普通預金の金利しか付きません。満期までの残り期間と金利差を比べ、差が大きければ預け替えを検討します。預入期間を分けておくと、金利が上がったときに乗り換えやすくなります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>満期後に自動継続すると、金利はどうなりますか。</summary>
+          <div class="faq-body"><p>自動継続の場合は、継続した時点の金利が適用されます。金利が下がった時期に継続されると低い金利のままになるので、満期前に継続条件を確認しておくと安心です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>利息の受け取り方で税金は変わりますか。</summary>
+          <div class="faq-body"><p>銀行の定期預金は、利息を支払うときに金融機関が所得税・復興特別所得税・地方税を合計20.315%源泉徴収します。そのため通常は確定申告が不要です（申告不要制度）。給与所得者の場合は、源泉徴収された利息の税金と本業の税金を分けて計算する分離課税の扱いになります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>金利はこれから上がりますか。</summary>
+          <div class="faq-body"><p>定期預金の金利は、日本銀行の金融政策や市場の金利動向に影響されます。この計算機は入力した年利が満期まで変わらない前提で計算しています。金利が上昇したときに預け替えられるよう、預入期間を分けておく方法もあります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>定期預金と普通預金の利息はどう違いますか。</summary>
+          <div class="faq-body"><p>普通預金はいつでも引き出せる代わりに金利が低く、利息は毎日計算して3月と9月にまとめて支払われるのが一般的です。定期預金は満期まで預ける代わりに金利が高く、満期に利息を一括で受け取ります。生活費としてすぐ使うお金は普通預金に、しばらく使わないお金は定期預金に分けると使いやすいです。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">計算例（100万円を12か月・一括定期で預けた場合）</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr><th>年利</th><th class="num">税引前利息</th><th class="num">税金（20.315%）</th><th class="num">税引後利息</th><th class="num">税引後受取額</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">0.3%</th><td class="num">3,000円</td><td class="num">609円</td><td class="num">2,391円</td><td class="num">1,002,391円</td></tr>
+              <tr><th scope="row">0.5%</th><td class="num">5,000円</td><td class="num">1,016円</td><td class="num">3,984円</td><td class="num">1,003,984円</td></tr>
+              <tr><th scope="row">1.0%</th><td class="num">10,000円</td><td class="num">2,032円</td><td class="num">7,968円</td><td class="num">1,007,968円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>同じ100万円・12か月・年0.5%でも、課税口座なら税引後利息は3,984円、NISA口座などで非課税運用できた場合は5,000円が残る計算です（銀行の定期預金はNISAの対象外なので比較用の目安です）。</p>
+        <h3>預金保険制度</h3>
+        <p>銀行・信用金庫・信用組合などの預金は預金保険機構により保護されます。1金融機関あたり元本1,000万円とその利息が保護され、当座預金などは全額が保護対象です。詳しい対象商品と手続きは預金保険機構の案内で確認してください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・公式出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2026年12月29日確認 · <strong>計算の前提</strong> 単利・満期一括受取、毎月積立は月初入金の前提で、日割り計算・端数処理・中途解約は反映していません。税率は課税口座20.315%（所得税15%・復興特別所得税0.315%・地方税5%）です。<br>
+          <strong>公式出典</strong>
+          <ul>
+            <li><a href="https://www.dic.go.jp/" target="_blank" rel="noopener noreferrer">預金保険機構 — 預金保険制度</a></li>
+            <li><a href="https://www.fsa.go.jp/" target="_blank" rel="noopener noreferrer">金融庁 — 利用者向け情報</a></li>
+          </ul>
+        </div>
       </section>
 
       <section class="section" aria-labelledby="related-title">
