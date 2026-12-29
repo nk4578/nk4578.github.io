@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>基礎代謝量・1日の必要カロリー計算機 | くらしツールハブ</title>
+  <meta name="description" content="厚生労働省「日本人の食事摂取基準（2025年版）」の基礎代謝基準値と身体活動レベルから、基礎代謝量と推定エネルギー必要量を計算します。BMIの目安と年齢区分別の参考表も確認できます。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/kiso-taisha.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/bmr-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/bmr-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/kiso-taisha.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/bmr-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="基礎代謝量・1日の必要カロリー計算機 | くらしツールハブ">
+  <meta property="og:description" content="日本人の食事摂取基準（2025年版）の基礎代謝基準値と身体活動レベルから、基礎代謝量と推定エネルギー必要量を計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/kiso-taisha.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "基礎代謝量・1日の必要カロリー計算機",
+  "url": "https://nk4578.github.io/ja/kiso-taisha.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "厚生労働省「日本人の食事摂取基準（2025年版）」の基礎代謝基準値×体重と身体活動レベルから、基礎代謝量と推定エネルギー必要量を計算し、参考としてBMIを表示します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 基礎代謝量・1日の必要カロリー計算機</nav>
+      <div class="page-head">
+        <h1>基礎代謝量・1日の必要カロリー計算機</h1>
+        <p><strong>性別・年齢・体重・身体活動レベル</strong>を入れると、厚生労働省<strong>「日本人の食事摂取基準（2025年版）」</strong>の<strong>基礎代謝基準値×体重</strong>で<strong>基礎代謝量</strong>を、そこに<strong>身体活動レベル</strong>を掛けて<strong>推定エネルギー必要量（1日の必要カロリー）</strong>を計算します。身長を入れると参考の<strong>BMI</strong>も表示します。</p>
+        <p style="font-size:.9rem;color:#475569">基準：厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書（2026年12月確認）。</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">性別・年齢・体格・身体活動レベルの入力</h2>
+
+          <div class="field">
+            <label id="sex-label">性別</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="M" checked><label for="sex-m">男性</label>
+              <input type="radio" name="sex" id="sex-f" value="F"><label for="sex-f">女性</label>
+            </div>
+            <span class="hint">基礎代謝基準値と身体活動レベルの基準値が男女で異なります。</span>
+          </div>
+
+          <div class="field">
+            <label for="age">年齢（歳）</label>
+            <div class="input-affix"><input type="number" id="age" value="70" min="18" max="100" step="1" inputmode="numeric"><span class="affix">歳</span></div>
+            <span class="hint">18歳以上が対象です。18歳未満は計算せず、案内文だけを表示します。入力範囲 18〜100歳。</span>
+          </div>
+
+          <div class="field">
+            <label for="height">身長（cm）</label>
+            <div class="input-affix"><input type="number" id="height" value="165" min="120" max="220" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <span class="hint">BMIの計算に使います（基礎代謝量・推定エネルギー必要量には使いません）。120〜220cm、小数第1位まで入力できます。</span>
+          </div>
+
+          <div class="field">
+            <label for="weight">体重（kg）</label>
+            <div class="input-affix"><input type="number" id="weight" value="65" min="30" max="200" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <span class="hint">30〜200kgの範囲で入力してください。小数第1位まで入力できます（例：64.4）。</span>
+          </div>
+
+          <div class="field">
+            <label id="level-label">身体活動レベル（PAL）</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+              <input type="radio" name="level" id="lv-low" value="low"><label for="lv-low">低い</label>
+              <input type="radio" name="level" id="lv-mid" value="mid" checked><label for="lv-mid">ふつう</label>
+              <input type="radio" name="level" id="lv-high" value="high"><label for="lv-high">高い</label>
+            </div>
+            <span class="hint">18〜64歳：低い 1.50・ふつう 1.75・高い 2.00／65〜74歳：低い 1.50・ふつう 1.70・高い 1.90／75歳以上：低い 1.40・ふつう 1.70（「高い」の基準値はありません）。</span>
+          </div>
+
+          <p class="tool-meta">すべての計算はブラウザ内で処理され、入力内容はサーバーに保存されません。計算式 — 基礎代謝量 = 基礎代謝基準値（kcal/kg体重/日）× 体重（kg）、推定エネルギー必要量 = 基礎代謝量 × 身体活動レベル。</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">2025年版 基準</div>
+            <div class="result-label" id="result-title">基礎代謝量（BMR）</div>
+            <div class="result-main" id="res-bmr">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>性別・年齢</dt><dd id="row-profile">—</dd></div>
+              <div><dt>基礎代謝基準値 <span class="sub-note">kcal/kg体重/日</span></dt><dd id="row-base">—</dd></div>
+              <div><dt>身体活動レベル <span class="sub-note">PAL</span></dt><dd id="row-pal">—</dd></div>
+              <div class="total"><dt>基礎代謝量（BMR）</dt><dd id="row-bmr">—</dd></div>
+              <div class="total"><dt>推定エネルギー必要量（1日）</dt><dd id="row-eer">—</dd></div>
+              <div><dt>BMI <span class="sub-note">参考</span></dt><dd id="row-bmi">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout" style="margin-top:12px"><strong>参考表（2025年版 公表値）</strong> — 65〜74歳：男性 低い 2,100・ふつう 2,350・高い 2,650 kcal、女性 1,650・1,850・2,050 kcal／75歳以上：男性 1,850・2,250 kcal、女性 1,450・1,750 kcal（低い・ふつう）。報告書の参考表は基準体重と端数処理をもとにした公表値のため、この計算機の計算値とは±20kcal程度異なることがあります。</div>
+            <div class="callout warn" style="margin-top:12px">目安の推定値であり、医学的診断ではありません。病気・妊娠・授乳中・成長期・アスリートにはそのまま当てはまりません。食事量を大きく変える前には医師や管理栄養士に相談してください。</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 よく一緒に使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">シニア健康指標計算機</span>
+              <span class="quick-desc">適正体重（標準体重）、日本肥満学会基準のBMI判定、1日のたんぱく質量(g)、1日の水分量(ml・コップ数)を計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">睡眠サイクル計算機</span>
+              <span class="quick-desc">90分の睡眠サイクルから、おすすめの就寝時刻・起床時刻を4つ計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="what-title">
+        <h2 id="what-title">基礎代謝量（BMR）と推定エネルギー必要量（EER）とは</h2>
+        <p><strong>基礎代謝量</strong>は、何もせず横になっていても呼吸や心拍、体温の維持、細胞の働きに使われる最小限のエネルギーです。1日に使う全体のエネルギー量の<strong>60〜75%</strong>を占めるとされています。年齢や性別、体格によって異なり、<strong>年齢が上がるほど体重1kgあたりの値は下がる</strong>傾向があります。</p>
+        <p><strong>推定エネルギー必要量</strong>は、基礎代謝量に歩く・働くなどの活動や、食べ物の消化・吸収に使われるエネルギーを加えた「この量を食べると体重が維持できる1日のカロリー」です。日本人の食事摂取基準（2025年版）では、基礎代謝量に<strong>身体活動レベル（PAL）</strong>を掛けて求めます。摂取量が推定エネルギー必要量より少なければ体重は減り、多ければ増えます。</p>
+        <ul>
+          <li><strong>基礎代謝量（BMR）</strong> — 何もしなくても使うエネルギー。この計算機の1つ目の結果です。</li>
+          <li><strong>推定エネルギー必要量（EER）</strong> — 基礎代謝量に身体活動レベルを掛けた1日の必要カロリー。</li>
+          <li><strong>身体活動レベル（PAL）</strong> — 活動量を数値にしたもので、低い1.40〜高い2.00の範囲です。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">日本人の食事摂取基準（2025年版）の計算式</h2>
+        <p>この計算機は、厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書に示された<strong>基礎代謝基準値</strong>と<strong>身体活動レベル</strong>を使います。式は次のとおりです。</p>
+        <div class="callout">
+          <strong>基礎代謝量（kcal/日）＝ 基礎代謝基準値（kcal/kg体重/日）× 体重（kg）</strong><br>
+          <strong>推定エネルギー必要量（kcal/日）＝ 基礎代謝量 × 身体活動レベル</strong>
+        </div>
+        <h3>年齢区分別の基礎代謝基準値（kcal/kg体重/日）</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>年齢区分</th><th class="num">男性</th><th class="num">女性</th></tr></thead>
+            <tbody>
+              <tr><td>18〜29歳</td><td class="num">23.7</td><td class="num">22.1</td></tr>
+              <tr><td>30〜49歳</td><td class="num">22.5</td><td class="num">21.9</td></tr>
+              <tr><td>50〜64歳</td><td class="num">21.8</td><td class="num">20.7</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>65〜74歳</td><td class="num">21.6</td><td class="num">20.7</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>75歳以上</td><td class="num">21.5</td><td class="num">20.7</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>身体活動レベル（PAL）の基準値</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>年齢区分</th><th class="num">低い</th><th class="num">ふつう</th><th class="num">高い</th></tr></thead>
+            <tbody>
+              <tr><td>18〜64歳</td><td class="num">1.50</td><td class="num">1.75</td><td class="num">2.00</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>65〜74歳</td><td class="num">1.50</td><td class="num">1.70</td><td class="num">1.90</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>75歳以上</td><td class="num">1.40</td><td class="num">1.70</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>75歳以上には「高い」の基準値が設けられていないため、この計算機では「高い」を選ぶと計算せずに案内文を表示します。「ふつう」または「低い」を選んでください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="reference-title">
+        <h2 id="reference-title">年齢区分別の参考表（報告書の公表値）</h2>
+        <p>報告書には、年齢区分ごとの参照体重をもとにした推定エネルギー必要量の参考表が載っています。65歳以上の部分を抜き出すと次のとおりです。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>年齢区分・性別</th><th class="num">低い</th><th class="num">ふつう</th><th class="num">高い</th></tr></thead>
+            <tbody>
+              <tr><td>65〜74歳 男性</td><td class="num">2,100 kcal</td><td class="num">2,350 kcal</td><td class="num">2,650 kcal</td></tr>
+              <tr><td>65〜74歳 女性</td><td class="num">1,650 kcal</td><td class="num">1,850 kcal</td><td class="num">2,050 kcal</td></tr>
+              <tr><td>75歳以上 男性</td><td class="num">1,850 kcal</td><td class="num">2,250 kcal</td><td class="num">—</td></tr>
+              <tr><td>75歳以上 女性</td><td class="num">1,450 kcal</td><td class="num">1,750 kcal</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>この参考表は、年齢区分ごとの基準体重 (65〜74歳 男性64.4kg・女性52.6kg、75歳以上 男性61.0kg・女性49.3kg) と端数処理をもとにした公表値です。そのため、自分の体重をそのまま入れて計算した値とは<strong>±20kcal程度</strong>ずれることがあります。実際の目安は、この計算機の計算値と参考表をあわせて見てください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">計算例 4人</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>性別・年齢</th><th>体重</th><th>身体活動レベル</th><th class="num">基礎代謝量</th><th class="num">推定エネルギー必要量</th></tr></thead>
+            <tbody>
+              <tr><td>男性 70歳</td><td>64.4 kg</td><td>ふつう 1.70</td><td class="num">1,391 kcal</td><td class="num">2,365 kcal</td></tr>
+              <tr><td>女性 70歳</td><td>52.6 kg</td><td>低い 1.50</td><td class="num">1,089 kcal</td><td class="num">1,633 kcal</td></tr>
+              <tr><td>男性 80歳</td><td>61.0 kg</td><td>ふつう 1.70</td><td class="num">1,312 kcal</td><td class="num">2,230 kcal</td></tr>
+              <tr><td>女性 80歳</td><td>49.3 kg</td><td>低い 1.40</td><td class="num">1,021 kcal</td><td class="num">1,429 kcal</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>計算結果はすべて四捨五入したkcalです。たとえば70歳男性・64.4kg・「ふつう」なら、基礎代謝量は21.6 × 64.4 ＝ 1,391kcal、推定エネルギー必要量は1,391.04 × 1.70 ＝ 2,365kcalです。参考表の65〜74歳男性「ふつう」は2,350kcalなので、計算値のほうが15kcalほど高くなります。これは参考表が基準体重と端数処理による公表値であるためで、誤りではありません。</p>
+      </section>
+
+      <section class="section" aria-labelledby="age-title">
+        <h2 id="age-title">年齢とともに下がる基礎代謝量</h2>
+        <p>基礎代謝基準値は、男性では18〜29歳の23.7から75歳以上の21.5へ、女性では22.1から20.7へと下がります。同じ体重なら、年齢区分が上がるほど基礎代謝量も推定エネルギー必要量も少なくなります。年齢とともに筋肉量が減り、体脂肪の割合が増えることが主な理由です。</p>
+        <p>また「日本人の食事摂取基準（2025年版）」では、年齢別の目標BMIの範囲が示されています。18〜49歳は18.5〜24.9、50〜64歳は20.0〜24.9、<strong>65〜74歳と75歳以上は21.5〜24.9</strong>です。高齢期はフレイル（虚弱）の予防にも配慮して、下限が21.5に設定されています。65歳以上ではBMIだけで厳しく体重を管理せず、個人の状態に合わせて判断することが大切です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">結果の使い方と注意点</h2>
+        <ul>
+          <li><strong>体重を維持したいとき</strong> — 推定エネルギー必要量と同じくらいの量を食べるのが基本の考え方です。</li>
+          <li><strong>65歳以上は無理な減量を避ける</strong> — 65歳以上では、同じBMIでも筋肉や骨が減り体脂肪が増えていることがあります。特別な理由なく体重が減っている場合（6か月で5%以上、60kgの人なら3kg以上）は、計算機よりも医療機関への相談を優先してください。</li>
+          <li><strong>たんぱく質・水分も一緒に確認</strong> — 高齢期の1日のたんぱく質量と水分量は「シニア健康指標計算機」で確認できます。</li>
+          <li><strong>持病があるときは主治医の指示が優先</strong> — 糖尿病・慢性腎臓病・心不全などで食事療法を受けている場合は、この計算値よりも医療機関で決められた量に従ってください。</li>
+          <li><strong>1日単位で見ない</strong> — 体重や食事量は日によって変わるので、1週間ほどの平均で見るのがおすすめです。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>基礎代謝量と推定エネルギー必要量は何が違いますか？</summary>
+          <div class="faq-body"><p>基礎代謝量は何もしなくても使うエネルギー、推定エネルギー必要量は基礎代謝量に身体活動レベルを掛けた1日の必要カロリーです。身体活動レベルを変えると推定エネルギー必要量だけが変わり、基礎代謝量はそのままです。</p></div>
+        </details>
+        <details class="faq">
+          <summary>この計算式はどこから来たものですか？</summary>
+          <div class="faq-body"><p>厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書に示された基礎代謝基準値と身体活動レベルの基準値です。基礎代謝量＝基礎代謝基準値×体重、推定エネルギー必要量＝基礎代謝量×身体活動レベルで計算します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>75歳以上で「高い」を選べないのはなぜですか？</summary>
+          <div class="faq-body"><p>「日本人の食事摂取基準（2025年版）」では、75歳以上の身体活動レベルは「低い（1.40）」と「ふつう（1.70）」のみで、「高い」の基準値が設けられていません。そのため「高い」を選ぶと計算せずに案内文を表示します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>参考表の数値と計算結果が少し違うのはなぜですか？</summary>
+          <div class="faq-body"><p>報告書の参考表は、年齢区分ごとの基準体重と端数処理をもとにした公表値だからです。自分の体重を入れて計算すると±20kcal程度ずれることがありますが、どちらも同じ基準値から出発しています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>身長は使われないのですか？</summary>
+          <div class="faq-body"><p>基礎代謝量と推定エネルギー必要量は基礎代謝基準値×体重で計算するため、身長は使いません。身長は参考のBMI（体重÷身長(m)²）の計算だけに使います。</p></div>
+        </details>
+        <details class="faq">
+          <summary>18歳未満や100歳を超える場合は計算できますか？</summary>
+          <div class="faq-body"><p>この計算機は18歳以上100歳以下を対象にしています。18歳未満は発達段階に応じた別の基準があるため計算せず、案内文を表示します。100歳を超える値も範囲外として扱います。</p></div>
+        </details>
+        <details class="faq">
+          <summary>65歳を過ぎたら食事量を減らさなければいけませんか？</summary>
+          <div class="faq-body"><p>同じ体重でも年齢とともに必要カロリーは下がるので、推定エネルギー必要量は参考になります。ただし高齢期は低栄養やフレイルの予防が大切で、無理な減量はおすすめしません。意図しない体重減少があるときは医療機関に相談してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した値は保存・送信されますか？</summary>
+          <div class="faq-body"><p>いいえ。計算はすべてブラウザ内で行われ、入力内容がサーバーに送信されたり保存されたりすることはありません。ページを再読み込みすると初期値に戻ります。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2026年12月30日確認 · <strong>計算の前提</strong> 18歳以上の基礎代謝基準値と身体活動レベルは厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書によります。結果は四捨五入したkcal、BMIは小数第1位までの参考値です。<br>
+          <strong>出典</strong>
+          <ul>
+            <li><a href="https://www.mhlw.go.jp/stf/newpage_44138.html" target="_blank" rel="noopener noreferrer">厚生労働省「日本人の食事摂取基準（2025年版）」策定検討会報告書</a></li>
+            <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">WHO — Healthy diet fact sheet</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見ると便利なツール</h2>
+        <div class="grid">
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>性別・年齢・身長・体重・活動量から、適正体重、日本肥満学会基準のBMI判定、1日のたんぱく質量(g)、1日の水分量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">便利ツール · 睡眠</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>90分の睡眠サイクルから、おすすめの就寝時刻・起床時刻を4つ計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="heating-cost.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">便利ツール · 光熱費</span>
+            <h3>暖房費比較計算機</h3>
+            <p>同じ熱量を電気ヒーターと都市ガスで使ったとき、どちらが安いかを1か月の料金で比較します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さなツールを一か所にまとめた無料サイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金 税引後利息シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">シルバー・再就職の在職老齢年金 減額チェッカー</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算（地域別最低賃金対応）</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算（令和8年分）</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税・令和8年分）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+            <li><a href="kiso-taisha.html">基礎代謝量・1日の必要カロリー計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>計算結果は目安の推定値であり、法的効力はありません。基礎代謝量・推定エネルギー必要量は「日本人の食事摂取基準（2025年版）」の基準値から計算した推定値で、医学的診断ではありません。病気・妊娠・授乳中などには当てはまらないことがあるため、参考としてご利用ください。</p>
+        <p>© 2026 くらしツールハブ · 入力内容はサーバーに保存されず、ブラウザ内でのみ処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var BMR_AGE_MIN = 18;
+var BMR_AGE_MAX = 100;
+var BMR_H_MIN = 120;
+var BMR_H_MAX = 220;
+var BMR_W_MIN = 30;
+var BMR_W_MAX = 200;
+var JA_BASE = {
+  M: [[18, 29, 23.7], [30, 49, 22.5], [50, 64, 21.8], [65, 74, 21.6], [75, 100, 21.5]],
+  F: [[18, 29, 22.1], [30, 49, 21.9], [50, 64, 20.7], [65, 74, 20.7], [75, 100, 20.7]]
+};
+var JA_BASE_BAND = { M: ['18〜29歳', '30〜49歳', '50〜64歳', '65〜74歳', '75歳以上'], F: ['18〜29歳', '30〜49歳', '50〜64歳', '65〜74歳', '75歳以上'] };
+var JA_LEVEL_LABEL = { low: '低い', mid: 'ふつう', high: '高い' };
+var JA_REF = {
+  M: { '65-74': { low: 2100, mid: 2350, high: 2650 }, '75': { low: 1850, mid: 2250, high: null } },
+  F: { '65-74': { low: 1650, mid: 1850, high: 2050 }, '75': { low: 1450, mid: 1750, high: null } }
+};
+
+function __hasVal(v) { return !(v === '' || v === null || v === undefined); }
+function roundKcal(x) { return Math.round(x + 1e-9); }
+function roundHalfUp1(x) { return Math.round(x * 10 + 1e-9) / 10; }
+
+function jaBaseIndex(age) {
+  if (age < 30) return 0;
+  if (age < 50) return 1;
+  if (age < 65) return 2;
+  if (age < 75) return 3;
+  return 4;
+}
+
+function jaPal(age, level) {
+  if (age >= 75) {
+    if (level === 'low') return 1.40;
+    if (level === 'mid') return 1.70;
+    return null;
+  }
+  if (age >= 65) {
+    if (level === 'low') return 1.50;
+    if (level === 'mid') return 1.70;
+    if (level === 'high') return 1.90;
+    return null;
+  }
+  if (level === 'low') return 1.50;
+  if (level === 'mid') return 1.75;
+  if (level === 'high') return 2.00;
+  return null;
+}
+
+function classifyBmiJa(bmi) {
+  if (bmi < 18.5) return '低体重（やせ）';
+  if (bmi < 25) return '普通体重';
+  if (bmi < 30) return '肥満（1度）';
+  if (bmi < 35) return '肥満（2度）';
+  if (bmi < 40) return '肥満（3度）';
+  return '肥満（4度）';
+}
+
+function computeBmr(o) {
+  o = o || {};
+  var sex = (o.sex === 'M' || o.sex === 'F') ? o.sex : null;
+  if (!sex) return { valid: false, reason: 'sex' };
+  var level = (o.level === 'low' || o.level === 'mid' || o.level === 'high') ? o.level : 'mid';
+  if (!__hasVal(o.age) || !__hasVal(o.weight)) return { valid: false, reason: 'empty' };
+  var age = Number(o.age), w = Number(o.weight);
+  if (!isFinite(age) || !isFinite(w)) return { valid: false, reason: 'empty' };
+  if (age < BMR_AGE_MIN) return { valid: false, reason: 'under18' };
+  if (age > BMR_AGE_MAX || w < BMR_W_MIN || w > BMR_W_MAX) return { valid: false, reason: 'range' };
+  var height = null;
+  if (__hasVal(o.height)) {
+    height = Number(o.height);
+    if (!isFinite(height) || height < BMR_H_MIN || height > BMR_H_MAX) return { valid: false, reason: 'range' };
+  }
+  var idx = jaBaseIndex(age);
+  var base = JA_BASE[sex][idx][2];
+  var pal = jaPal(age, level);
+  if (pal === null) return { valid: false, reason: 'noHigh' };
+  var bmrRaw = base * w;
+  var eerRaw = bmrRaw * pal;
+  var bmr = roundKcal(bmrRaw);
+  var eer = roundKcal(eerRaw);
+  var bmi = null, bmiCat = null, bmiRaw = null;
+  if (height !== null) {
+    var m = height / 100;
+    bmiRaw = w / (m * m);
+    bmi = roundHalfUp1(bmiRaw);
+    bmiCat = classifyBmiJa(bmi);
+  }
+  return {
+    valid: true, sex: sex, age: age, weight: w, height: height, level: level,
+    baseIndex: idx, baseBand: JA_BASE_BAND[sex][idx], base: base, pal: pal,
+    bmrRaw: bmrRaw, bmr: bmr, eerRaw: eerRaw, eer: eer,
+    bmiRaw: bmiRaw, bmi: bmi, bmiCat: bmiCat
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function comma(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function trim(v, d) {
+    var s = v.toFixed(d);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    if (s === '-0') s = '0';
+    return s;
+  }
+  function radioVal(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+
+  function calc() {
+    var r = computeBmr({
+      sex: radioVal('sex'), age: $('age').value, height: $('height').value,
+      weight: $('weight').value, level: radioVal('level')
+    });
+    var badge = $('res-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      setText('res-bmr', '—');
+      setText('row-profile', '—'); setText('row-base', '—'); setText('row-pal', '—');
+      setText('row-bmr', '—'); setText('row-eer', '—'); setText('row-bmi', '—');
+      if (r.reason === 'noHigh') {
+        badge.textContent = '基準値なし';
+        setText('res-sub', '75歳以上は「ふつう」までです。');
+        setCallout('res-callout', 'warn', '「日本人の食事摂取基準（2025年版）」では、<strong>75歳以上に身体活動レベル「高い」の基準値がありません</strong>。「ふつう（1.70）」または「低い（1.40）」を選んでください。');
+      } else if (r.reason === 'under18') {
+        badge.textContent = '18歳未満は対象外';
+        setText('res-sub', 'この計算機は18歳以上が対象です。');
+        setCallout('res-callout', 'warn', 'この計算機は<strong>18歳以上</strong>の基礎代謝基準値を使っています。18歳未満は発達段階に応じた別の基準があるため、計算せずに案内だけを表示します。');
+      } else if (r.reason === 'range') {
+        badge.textContent = '範囲を確認';
+        setText('res-sub', '年齢 18〜100歳、身長 120〜220cm、体重 30〜200kg の範囲で入力してください。');
+        setCallout('res-callout', 'warn', '年齢は<strong>18〜100歳</strong>、身長は<strong>120〜220cm</strong>、体重は<strong>30〜200kg</strong>の範囲の数字で入力してください。');
+      } else {
+        badge.textContent = '入力を確認';
+        setText('res-sub', '性別を選び、年齢・身長・体重を数字で入力してください。');
+        setCallout('res-callout', 'warn', '性別を選び、年齢・身長・体重を数字で入力してください。');
+      }
+      return;
+    }
+    badge.className = 'badge ok';
+    badge.textContent = '2025年版 基準';
+    setText('res-bmr', comma(r.bmr) + ' kcal');
+    setText('res-sub', '推定エネルギー必要量は ' + comma(r.eer) + ' kcal です。');
+    setText('row-profile', (r.sex === 'M' ? '男性' : '女性') + '・' + trim(r.age, 1) + '歳');
+    setText('row-base', r.base.toFixed(1) + '（' + r.baseBand + '）');
+    setText('row-pal', JA_LEVEL_LABEL[r.level] + '（' + r.pal.toFixed(2) + '）');
+    setText('row-bmr', comma(r.bmr) + ' kcal');
+    setText('row-eer', comma(r.eer) + ' kcal');
+    if (r.bmi !== null) setText('row-bmi', r.bmi.toFixed(1) + '（' + r.bmiCat + '）');
+    else setText('row-bmi', '身長 未入力');
+    var msg = (r.sex === 'M' ? '男性' : '女性') + ' ' + trim(r.age, 1) + '歳・体重 ' + trim(r.weight, 1) + 'kg・身体活動レベル「' + JA_LEVEL_LABEL[r.level] + '」（' + r.pal.toFixed(2) + '）の場合、基礎代謝量は <strong>' + comma(r.bmr) + ' kcal</strong>、推定エネルギー必要量は <strong>' + comma(r.eer) + ' kcal</strong>です。';
+    if (r.bmi !== null) msg += ' BMI は ' + r.bmi.toFixed(1) + '（' + r.bmiCat + '）です。';
+    if (r.age >= 65) {
+      var band = r.age >= 75 ? '75' : '65-74';
+      var ref = JA_REF[r.sex][band][r.level];
+      if (ref !== null && ref !== undefined) {
+        msg += ' 参考表の' + (band === '75' ? '75歳以上' : '65〜74歳') + (r.sex === 'M' ? '男性' : '女性') + '「' + JA_LEVEL_LABEL[r.level] + '」は ' + comma(ref) + ' kcal です（基準体重・端数処理による公表値のため、計算値とは±20kcal程度ずれることがあります）。';
+      }
+    }
+    setCallout('res-callout', 'good', msg);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="level"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['age', 'height', 'weight'].forEach(function (id) { $(id).addEventListener('input', calc); });
+
+  calc();
+})();
+  </script>
+</body>
+</html>

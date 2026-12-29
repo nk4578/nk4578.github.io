@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMR &amp; Calorie Calculator (Mifflin-St Jeor) | LifeToolHub</title>
+  <meta name="description" content="Find your BMR with the Mifflin-St Jeor equation (1990) and daily calories (TDEE) at five activity levels, plus BMI. Free, no sign-up, nothing stored.">
+  <link rel="canonical" href="https://nk4578.github.io/en/bmr-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/bmr-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/bmr-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/kiso-taisha.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/bmr-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="BMR &amp; Calorie Calculator (Mifflin-St Jeor) | LifeToolHub">
+  <meta property="og:description" content="Calculate your BMR with the Mifflin-St Jeor equation and your daily calorie needs (TDEE) at five activity levels, with BMI as a reference.">
+  <meta property="og:url" content="https://nk4578.github.io/en/bmr-calculator.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "BMR & Daily Calorie Calculator (Mifflin-St Jeor)",
+  "url": "https://nk4578.github.io/en/bmr-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Calculate basal metabolic rate (BMR) with the Mifflin-St Jeor equation (1990) and daily calories (TDEE) at five activity levels (1.2 to 1.9), with BMI as a reference.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</nav>
+      <div class="page-head">
+        <h1>BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</h1>
+        <p>Enter your <strong>sex, age, height, weight and activity level</strong> to get your <strong>basal metabolic rate (BMR)</strong> from the <strong>Mifflin-St Jeor equation (1990)</strong> and your <strong>daily calorie needs (TDEE)</strong> at five activity levels. A reference <strong>BMI</strong> and all five activity multipliers are shown alongside.</p>
+        <p style="font-size:.9rem;color:#475569">Basis: Mifflin MD et al., Am J Clin Nutr 1990;51:241–247 (Mifflin-St Jeor equation), physical activity levels as summarized by the U.S. National Cancer Institute, WHO healthy diet guidance (checked December 2026).</p>
+      </div>
+
+      <div class="tool-layout">
+        <section class="panel" aria-labelledby="input-title">
+          <h2 id="input-title">Sex, age, height, weight &amp; activity</h2>
+
+          <div class="field">
+            <label id="sex-label">Sex</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="M" checked><label for="sex-m">Male</label>
+              <input type="radio" name="sex" id="sex-f" value="F"><label for="sex-f">Female</label>
+            </div>
+            <span class="hint">The equation has a constant term for men (+5) and women (−161).</span>
+          </div>
+
+          <div class="field">
+            <label for="age">Age (years)</label>
+            <div class="input-affix"><input type="number" id="age" value="70" min="19" max="100" step="1" inputmode="numeric"><span class="affix">yrs</span></div>
+            <span class="hint">Adult formula (19+). Below 19 the calculator shows a notice instead of a result. Accepted range 19–100.</span>
+          </div>
+
+          <div class="field">
+            <label for="height">Height (cm)</label>
+            <div class="input-affix"><input type="number" id="height" value="170" min="120" max="220" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <span class="hint">Accepted range 120–220 cm, up to one decimal place (for example 170.5).</span>
+          </div>
+
+          <div class="field">
+            <label for="weight">Weight (kg)</label>
+            <div class="input-affix"><input type="number" id="weight" value="70" min="30" max="200" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <span class="hint">Accepted range 30–200 kg, up to one decimal place (for example 64.4).</span>
+          </div>
+
+          <div class="field">
+            <label id="level-label">Activity level</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+              <input type="radio" name="level" id="lv-sed" value="sedentary"><label for="lv-sed">Sedentary</label>
+              <input type="radio" name="level" id="lv-light" value="light" checked><label for="lv-light">Light</label>
+              <input type="radio" name="level" id="lv-mod" value="moderate"><label for="lv-mod">Moderate</label>
+              <input type="radio" name="level" id="lv-very" value="very"><label for="lv-very">Very active</label>
+              <input type="radio" name="level" id="lv-extra" value="extra"><label for="lv-extra">Extra active</label>
+            </div>
+            <span class="hint">Multipliers — Sedentary 1.2 · Lightly active 1.375 · Moderately active 1.55 · Very active 1.725 · Extra active 1.9. Not sure? Pick Lightly active and compare the five rows in the result.</span>
+          </div>
+
+          <p class="tool-meta">Everything runs inside your browser and nothing is sent to a server. Equations — men: BMR = 10×weight(kg) + 6.25×height(cm) − 5×age + 5; women: BMR = 10×weight(kg) + 6.25×height(cm) − 5×age − 161. Daily calories (TDEE) = BMR × activity multiplier.</p>
+        </section>
+
+        <aside aria-labelledby="result-title">
+          <div class="result">
+            <div class="badge ok" id="res-badge">Mifflin-St Jeor (1990)</div>
+            <div class="result-label" id="result-title">BMR (basal metabolic rate)</div>
+            <div class="result-main" id="res-bmr">—</div>
+            <div class="result-sub" id="res-sub">—</div>
+            <dl class="rows">
+              <div><dt>Sex · age</dt><dd id="row-profile">—</dd></div>
+              <div><dt>Activity level</dt><dd id="row-level">—</dd></div>
+              <div class="total"><dt>BMR</dt><dd id="row-bmr">—</dd></div>
+              <div class="total"><dt>Daily calories (TDEE)</dt><dd id="row-tdee">—</dd></div>
+              <div><dt>Sedentary <span class="sub-note">× 1.2</span></dt><dd id="row-sed">—</dd></div>
+              <div><dt>Lightly active <span class="sub-note">× 1.375</span></dt><dd id="row-light">—</dd></div>
+              <div><dt>Moderately active <span class="sub-note">× 1.55</span></dt><dd id="row-mod">—</dd></div>
+              <div><dt>Very active <span class="sub-note">× 1.725</span></dt><dd id="row-very">—</dd></div>
+              <div><dt>Extra active <span class="sub-note">× 1.9</span></dt><dd id="row-extra">—</dd></div>
+              <div><dt>BMI <span class="sub-note">reference</span></dt><dd id="row-bmi">—</dd></div>
+            </dl>
+            <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+            <div class="callout" style="margin-top:12px"><strong>Reading the five rows</strong> — the two bold rows use the activity level you selected. The five rows below them show what the same BMR becomes at each of the five standard multipliers, so you can see how much the activity choice moves the number.</div>
+            <div class="callout warn" style="margin-top:12px">Estimates only; not medical advice. Mifflin-St Jeor was derived in adults 19–78, so values above that age are extrapolations. The equation does not apply to pregnancy, lactation, children or competitive athletes, and illness changes energy needs. Talk to a clinician or registered dietitian before making large changes to what you eat.</div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Frequently used together</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">BMI (WHO), ideal weight, daily protein for adults 65+ (1.0–1.2 g/kg) and daily water in ml, fl oz and cups.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">Sleep Cycle Calculator</span>
+              <span class="quick-desc">Get four bedtimes or wake-up times built on 90-minute sleep cycles from the time you need to wake or go to bed.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="what-title">
+        <h2 id="what-title">What are BMR and daily calories (TDEE)?</h2>
+        <p><strong>Basal metabolic rate (BMR)</strong> is the energy your body uses at complete rest: breathing, circulating blood, keeping your temperature steady and running your cells. In most people it makes up roughly 60–75% of the energy burned in a day. <strong>Total daily energy expenditure (TDEE)</strong> — what this page calls your daily calories — adds movement, exercise and the energy spent digesting food on top of BMR. It is the amount of food that keeps your weight where it is.</p>
+        <p>Two people of the same weight can have quite different daily calorie needs. BMR depends on sex, age and body size: larger bodies need more energy at rest, and the equation subtracts 5 kcal for every year of age in both men and women. That is why the same meal that kept your weight steady at 35 may push it up at 70 unless your activity goes up too.</p>
+        <ul>
+          <li><strong>BMR</strong> — what you burn doing nothing. The first bold row in the result.</li>
+          <li><strong>Daily calories (TDEE)</strong> — BMR multiplied by an activity factor from 1.2 to 1.9.</li>
+          <li><strong>Activity multiplier</strong> — a single number that stands in for how active your average week is.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">The Mifflin-St Jeor equation (1990)</h2>
+        <p>Mifflin and colleagues published this predictive equation in the <em>American Journal of Clinical Nutrition</em> in 1990. It is one of the equations most often used by dietitians and health apps because it tracks measured resting energy expenditure closely in healthy adults.</p>
+        <div class="callout">
+          <strong>Men</strong> — BMR = 10 × weight(kg) + 6.25 × height(cm) − 5 × age + 5<br>
+          <strong>Women</strong> — BMR = 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161<br>
+          <strong>Daily calories</strong> — TDEE = BMR × activity multiplier
+        </div>
+        <p>Height is entered in <strong>centimetres</strong> and weight in <strong>kilograms</strong>. The calculation keeps the full decimal value of BMR and rounds only the final result to the nearest kcal (0.5 rounds up): a 70-year-old man at 170 cm and 70 kg has a raw BMR of 1,417.5 kcal, shown as 1,418.</p>
+        <h3>Activity multipliers</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Level</th><th class="num">Multiplier</th><th>Typical pattern</th></tr></thead>
+            <tbody>
+              <tr><td>Sedentary</td><td class="num">1.2</td><td>Little or no exercise; mostly sitting</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Lightly active</td><td class="num">1.375</td><td>Light exercise or sport 1–3 days a week</td></tr>
+              <tr><td>Moderately active</td><td class="num">1.55</td><td>Moderate exercise or sport 3–5 days a week</td></tr>
+              <tr><td>Very active</td><td class="num">1.725</td><td>Hard exercise or sport 6–7 days a week</td></tr>
+              <tr><td>Extra active</td><td class="num">1.9</td><td>Very hard exercise, physical job or training twice a day</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The U.S. National Cancer Institute describes physical activity level (PAL) in the same spirit: it is total energy expenditure divided by resting energy expenditure, and it is multiplied by resting energy expenditure to estimate daily needs. A desk-based week often sits near 1.4–1.6, while a physically demanding job can push it higher.</p>
+      </section>
+
+      <section class="section" aria-labelledby="examples-title">
+        <h2 id="examples-title">Worked examples</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Profile</th><th class="num">BMR</th><th class="num">Lightly active <span class="sub-note">× 1.375</span></th><th class="num">Moderately active <span class="sub-note">× 1.55</span></th><th class="num">BMI</th></tr></thead>
+            <tbody>
+              <tr><td>Man, 70 · 170 cm · 70 kg</td><td class="num">1,418 kcal</td><td class="num">1,949 kcal</td><td class="num">2,197 kcal</td><td class="num">24.2</td></tr>
+              <tr><td>Woman, 72 · 158 cm · 58 kg</td><td class="num">1,047 kcal</td><td class="num">1,439 kcal</td><td class="num">1,622 kcal</td><td class="num">23.2</td></tr>
+              <tr><td>Man, 65 · 165 cm · 64.4 kg</td><td class="num">1,355 kcal</td><td class="num">1,863 kcal</td><td class="num">2,101 kcal</td><td class="num">23.7</td></tr>
+              <tr><td>Woman, 80 · 150 cm · 50 kg</td><td class="num">877 kcal</td><td class="num">1,205 kcal</td><td class="num">1,359 kcal</td><td class="num">22.2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For the first man the full ladder is 1,701 kcal (sedentary), 1,949 (light), 2,197 (moderate), 2,445 (very active) and 2,693 (extra active) — a spread of almost 1,000 kcal a day from the same body. That is why the activity answer matters at least as much as the formula.</p>
+      </section>
+
+      <section class="section" aria-labelledby="age-title">
+        <h2 id="age-title">Why daily calories fall with age — and what that means after 65</h2>
+        <p>At the same height and weight, each extra year of age lowers the calculated BMR by <strong>5 kcal</strong> for both men and women. Between 30 and 70 that is 200 kcal a day from age alone. In real life the change comes mainly from losing muscle mass and gaining fat relative to muscle, which slows resting energy use. Strength exercise and enough protein are the usual advice for protecting muscle, but this calculator does not put a number on how much they raise BMR.</p>
+        <p>After 65, the bigger risk is often eating <em>too little</em>, not too much. Unintended weight loss, poor appetite and losing muscle raise the risk of falls and weakness. If you are 65 or older and your weight is dropping without trying — roughly 5% in six months, such as 3 kg for a 60 kg person — see a clinician rather than cutting calories further. For protein and water targets after 65, use the <a href="senior-health.html">Senior Health &amp; BMI Calculator</a>.</p>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">How to use the result</h2>
+        <ul>
+          <li><strong>To hold your weight</strong> — aim for food intake near your TDEE at the activity level that matches your real week.</li>
+          <li><strong>To lose weight</strong> — a deficit of about 500 kcal a day is a common starting point for roughly 0.5 kg (about 1 lb) a week, but check with a clinician first, especially after 65 or if you take medicine for diabetes or blood pressure.</li>
+          <li><strong>To gain weight</strong> — the same idea in reverse; add calorie-dense, protein-rich foods rather than large meals if appetite is small.</li>
+          <li><strong>Track a weekly average</strong> — daily weight and intake swing a lot; judge by the trend over a week or two.</li>
+          <li><strong>If you have a condition</strong> — diabetes, kidney disease, heart failure and other conditions change what you should eat. Follow the plan from your care team over any calculator.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What is the difference between BMR and TDEE?</summary>
+          <div class="faq-body"><p>BMR is the energy you use at complete rest. TDEE (your daily calories) is BMR multiplied by an activity factor, so it also covers moving around, exercise and digesting food. Changing the activity level moves TDEE but leaves BMR the same.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Which formula does this calculator use?</summary>
+          <div class="faq-body"><p>The Mifflin-St Jeor equation, published in 1990 in the <em>American Journal of Clinical Nutrition</em>: 10 × weight(kg) + 6.25 × height(cm) − 5 × age + 5 for men, and − 161 instead of + 5 for women. Daily calories are BMR times one of five standard activity multipliers (1.2 to 1.9).</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is Mifflin-St Jeor accurate for someone over 70?</summary>
+          <div class="faq-body"><p>The equation was derived in healthy adults aged 19–78, so a result for an 80- or 90-year-old is an extrapolation. It is still a reasonable planning estimate, but individual energy needs vary with muscle mass, illness, medicine and how much you move. Treat it as a starting point, not a measurement.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Which activity level should I choose?</summary>
+          <div class="faq-body"><p>Pick the one that matches an ordinary week, not your best week. Mostly sitting with little exercise is Sedentary (1.2); light exercise 1–3 days a week is Lightly active (1.375); moderate exercise 3–5 days is Moderately active (1.55). The result shows all five rows, so you can compare them.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why does the calculator subtract 5 kcal for every year of age?</summary>
+          <div class="faq-body"><p>That is the age term in the Mifflin-St Jeor equation: resting energy use tends to fall as people get older at the same height and weight. In the equation the same −5 × age applies to men and women.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is a BMI value shown too?</summary>
+          <div class="faq-body"><p>A calorie number means little without context about body size. BMI is weight (kg) divided by height (m) squared and is shown with WHO categories: under 18.5 underweight, 18.5–24.9 normal, 25–29.9 overweight, 30 or more obesity. BMI does not tell muscle from fat, and after 65 a slightly higher BMI is generally less concerning than being underweight.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does this work for pregnancy, children or athletes?</summary>
+          <div class="faq-body"><p>No. The calculator is for adults 19 and over and does not include the extra energy needed in pregnancy or lactation, growth in children, or the very high muscle mass and training load of competitive athletes. Ask a clinician or registered dietitian for those situations.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is anything I type stored or sent anywhere?</summary>
+          <div class="faq-body"><p>No. Everything is calculated in your browser and your inputs are never sent to a server or saved. Refresh the page and the fields return to their starting values.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">As of &amp; Official Sources</h2>
+        <div class="callout">
+          <strong>Checked</strong> December 30, 2026 · <strong>Assumption</strong> BMR uses the Mifflin-St Jeor equation (1990) and daily calories use the five standard activity multipliers (1.2, 1.375, 1.55, 1.725, 1.9); results are rounded to the nearest kcal and BMI to one decimal place.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://doi.org/10.1093/ajcn/51.2.241" target="_blank" rel="noopener noreferrer">Mifflin MD et al., A new predictive equation for resting energy expenditure in healthy individuals — Am J Clin Nutr 1990;51:241–247</a></li>
+            <li><a href="https://cancercontrol.cancer.gov/brp/research/group-evaluated-measures/adopt/ree-pal" target="_blank" rel="noopener noreferrer">National Cancer Institute — Resting Energy Expenditure and Physical Activity Level (REE–PAL)</a></li>
+            <li><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">WHO — Healthy diet fact sheet</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">More tools you may like</h2>
+        <div class="grid">
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter sex, age, height, weight and activity level to see your BMI (WHO categories), ideal and healthy weight range, daily protein for older adults and daily water.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Tell it when you need to wake up, or when you are going to bed, and get four bedtimes or wake-up times built on 90-minute sleep cycles.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="electricity-cost.html">
+            <span class="card-icon" aria-hidden="true">🔌</span>
+            <span class="card-tag">Utility · Energy bills</span>
+            <h3>Appliance Electricity Cost Calculator</h3>
+            <p>Enter an appliance's watts, the hours it runs and your price per kWh to see what it costs per day, month and year.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+            <li><a href="bmr-calculator.html">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are general estimates for information only. BMR and daily calories come from the Mifflin-St Jeor equation (1990) with standard activity multipliers and are not medical advice. The equation was derived in adults 19–78 and does not apply to pregnancy, children or athletes — use the numbers as a guide only.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var BMR_AGE_MIN = 19;
+var BMR_AGE_MAX = 100;
+var BMR_H_MIN = 120;
+var BMR_H_MAX = 220;
+var BMR_W_MIN = 30;
+var BMR_W_MAX = 200;
+var EN_ACT = { sedentary: 1.2, light: 1.375, moderate: 1.55, very: 1.725, extra: 1.9 };
+var EN_ACT_NAME = { sedentary: 'Sedentary', light: 'Lightly active', moderate: 'Moderately active', very: 'Very active', extra: 'Extra active' };
+var EN_ACT_ORDER = ['sedentary', 'light', 'moderate', 'very', 'extra'];
+
+function __hasVal(v) { return !(v === '' || v === null || v === undefined); }
+function roundKcal(x) { return Math.round(x + 1e-9); }
+function roundHalfUp1(x) { return Math.round(x * 10 + 1e-9) / 10; }
+
+function classifyBmi(bmi) {
+  if (bmi < 18.5) return 'Underweight';
+  if (bmi < 25) return 'Normal';
+  if (bmi < 30) return 'Overweight';
+  if (bmi < 35) return 'Obesity class I';
+  if (bmi < 40) return 'Obesity class II';
+  return 'Obesity class III';
+}
+
+function computeBmr(o) {
+  o = o || {};
+  var sex = (o.sex === 'M' || o.sex === 'F') ? o.sex : null;
+  if (!sex) return { valid: false, reason: 'sex' };
+  var level = __hasVal(o.level) ? String(o.level) : 'light';
+  if (!EN_ACT[level]) return { valid: false, reason: 'level' };
+  if (!__hasVal(o.age) || !__hasVal(o.height) || !__hasVal(o.weight)) return { valid: false, reason: 'empty' };
+  var age = Number(o.age), h = Number(o.height), w = Number(o.weight);
+  if (!isFinite(age) || !isFinite(h) || !isFinite(w)) return { valid: false, reason: 'empty' };
+  if (age < BMR_AGE_MIN) return { valid: false, reason: 'under19' };
+  if (age > BMR_AGE_MAX || h < BMR_H_MIN || h > BMR_H_MAX || w < BMR_W_MIN || w > BMR_W_MAX) {
+    return { valid: false, reason: 'range' };
+  }
+  var bmrRaw = 10 * w + 6.25 * h - 5 * age + (sex === 'M' ? 5 : -161);
+  var bmr = roundKcal(bmrRaw);
+  var tdee = {};
+  for (var i = 0; i < EN_ACT_ORDER.length; i++) {
+    var k = EN_ACT_ORDER[i];
+    tdee[k] = roundKcal(bmrRaw * EN_ACT[k]);
+  }
+  var m = h / 100;
+  var bmiRaw = w / (m * m);
+  var bmi = roundHalfUp1(bmiRaw);
+  return {
+    valid: true, sex: sex, age: age, height: h, weight: w, level: level, factor: EN_ACT[level],
+    bmrRaw: bmrRaw, bmr: bmr, tdee: tdee, tdeeSelected: tdee[level],
+    bmi: bmi, bmiCat: classifyBmi(bmi)
+  };
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function comma(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function trim(v, d) {
+    var s = v.toFixed(d);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    if (s === '-0') s = '0';
+    return s;
+  }
+  function radioVal(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  var TDEE_IDS = { sedentary: 'row-sed', light: 'row-light', moderate: 'row-mod', very: 'row-very', extra: 'row-extra' };
+
+  function calc() {
+    var r = computeBmr({
+      sex: radioVal('sex'), age: $('age').value, height: $('height').value,
+      weight: $('weight').value, level: radioVal('level')
+    });
+    var badge = $('res-badge');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      setText('res-bmr', '—');
+      setText('row-profile', '—'); setText('row-level', '—'); setText('row-bmr', '—');
+      setText('row-tdee', '—'); setText('row-bmi', '—');
+      for (var i = 0; i < EN_ACT_ORDER.length; i++) setText(TDEE_IDS[EN_ACT_ORDER[i]], '—');
+      if (r.reason === 'under19') {
+        badge.textContent = 'Adult formula not applied';
+        setText('res-sub', 'The adult formula applies from age 19.');
+        setCallout('res-callout', 'warn', 'This calculator uses the <strong>adult (19+)</strong> Mifflin-St Jeor equation. Below 19, energy needs follow growth charts and different equations — ask a pediatrician or dietitian.');
+      } else if (r.reason === 'range') {
+        badge.textContent = 'Check the range';
+        setText('res-sub', 'Enter age 19–100, height 120–220 cm and weight 30–200 kg.');
+        setCallout('res-callout', 'warn', 'Enter age <strong>19–100</strong>, height <strong>120–220 cm</strong> and weight <strong>30–200 kg</strong> as numbers.');
+      } else {
+        badge.textContent = 'Check your input';
+        setText('res-sub', 'Choose a sex and enter age, height and weight as numbers.');
+        setCallout('res-callout', 'warn', 'Choose a sex and enter age, height and weight as numbers.');
+      }
+      return;
+    }
+    badge.className = 'badge ok';
+    badge.textContent = 'Mifflin-St Jeor (1990)';
+    setText('res-bmr', comma(r.bmr) + ' kcal');
+    setText('res-sub', 'Daily calories (TDEE) at ' + EN_ACT_NAME[r.level].toLowerCase() + ' level: ' + comma(r.tdeeSelected) + ' kcal.');
+    setText('row-profile', (r.sex === 'M' ? 'Male' : 'Female') + ' · ' + trim(r.age, 1));
+    setText('row-level', EN_ACT_NAME[r.level] + ' (× ' + r.factor + ')');
+    setText('row-bmr', comma(r.bmr) + ' kcal');
+    setText('row-tdee', comma(r.tdeeSelected) + ' kcal');
+    for (var j = 0; j < EN_ACT_ORDER.length; j++) {
+      var k = EN_ACT_ORDER[j];
+      setText(TDEE_IDS[k], comma(r.tdee[k]) + ' kcal');
+    }
+    setText('row-bmi', r.bmi.toFixed(1) + ' (' + r.bmiCat + ')');
+    var msg = (r.sex === 'M' ? 'Male' : 'Female') + ', age ' + trim(r.age, 1) + ', ' + trim(r.height, 1) + ' cm, ' + trim(r.weight, 1) + ' kg — BMR <strong>' + comma(r.bmr) + ' kcal</strong> and daily calories <strong>' + comma(r.tdeeSelected) + ' kcal</strong> at ' + EN_ACT_NAME[r.level].toLowerCase() + ' (× ' + r.factor + '). ';
+    msg += 'BMI is ' + r.bmi.toFixed(1) + ' (' + r.bmiCat + ').';
+    if (r.age > 78) msg += ' Mifflin-St Jeor was derived in adults 19–78, so this value is an extrapolation.';
+    setCallout('res-callout', 'good', msg);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="level"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['age', 'height', 'weight'].forEach(function (id) { $(id).addEventListener('input', calc); });
+
+  calc();
+})();
+  </script>
+</body>
+</html>
