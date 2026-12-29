@@ -77,13 +77,21 @@
         <section class="panel" aria-labelledby="input-title">
           <h2 id="input-title">受給の条件</h2>
           <div class="field">
+            <label for="cohort">生年月日の区分（繰上げ減額率）</label>
+            <select id="cohort">
+              <option value="0.004" selected>1962年4月2日以降生まれ（繰上げ 0.4%/月・最大−24%）</option>
+              <option value="0.005">1962年4月1日以前生まれ（繰上げ 0.5%/月・最大−30%）</option>
+            </select>
+            <span class="hint">昭和37年4月2日以降生まれは1か月0.4%減（60歳で最大24%減）、昭和37年4月1日以前生まれは1か月0.5%減（60歳で最大30%減）です。繰下げの増額率（0.7%/月）は生年月日で変わりません。</span>
+          </div>
+          <div class="field">
             <label for="age">受給開始年齢</label>
             <select id="age">
-              <option value="60">60歳（繰上げ・30%減）</option>
-              <option value="61">61歳（24%減）</option>
-              <option value="62">62歳（18%減）</option>
-              <option value="63">63歳（12%減）</option>
-              <option value="64">64歳（6%減）</option>
+              <option value="60">60歳（繰上げ・24%減）</option>
+              <option value="61">61歳（19.2%減）</option>
+              <option value="62">62歳（14.4%減）</option>
+              <option value="63">63歳（9.6%減）</option>
+              <option value="64">64歳（4.8%減）</option>
               <option value="65" selected>65歳（基準）</option>
               <option value="66">66歳（+8.4%）</option>
               <option value="67">67歳（+16.8%）</option>
@@ -107,7 +115,7 @@
             <div class="input-affix"><input type="number" id="employee" value="0" min="0" step="1000" inputmode="decimal"><span class="affix">円 / 月</span></div>
             <span class="hint">会社員だった方は加算できます。加給年金・振替加算は含みません。</span>
           </div>
-          <p class="tool-meta">繰上げは1か月あたり0.5%減（最大30%減）、繰下げは1か月あたり0.7%増（75歳まで、最大84%増）。</p>
+          <p class="tool-meta" id="rate-note">繰上げは1か月あたり0.4%減（最大24%減）、繰下げは1か月あたり0.7%増（75歳まで、最大84%増）。</p>
         </section>
 
         <aside aria-labelledby="result-title">
@@ -187,7 +195,7 @@
       <section class="section" aria-labelledby="how">
         <h2 id="how">繰上げ・繰下げのしくみ</h2>
         <p>
-          老齢基礎年金と老齢厚生年金は、65歳より早く受け取ると1か月あたり0.5%減額され、60歳まで繰り上げると30%減の70%になります。
+          老齢基礎年金と老齢厚生年金は、65歳より早く受け取ると1か月あたり<span id="how-cut">0.4%</span>減額され、60歳まで繰り上げると<span id="how-max">24%減の76%</span>になります。
           逆に65歳より後に繰り下げると1か月あたり0.7%増え、70歳で42%増、75歳で84%増の184%になります。
           2022年4月から繰下げの上限が70歳から75歳に延びました。
         </p>
@@ -199,7 +207,7 @@
         <h3>損益分岐点の読み方</h3>
         <p>
           早く受け取ると、少ない額を長く受け取ります。遅く受け取ると、多い額を短く受け取ります。合計が逆転する年齢が「損益分岐点」です。
-          65歳基準で、60歳繰上げなら約77歳、70歳繰下げなら約82歳、75歳繰下げなら約87歳が目安になります。
+          65歳基準で、60歳繰上げなら<span id="break-cut">約81歳</span>、70歳繰下げなら約82歳、75歳繰下げなら約87歳が目安になります。
           つまり、それ以上長生きすると思うなら繰下げが有利、そうでなければ繰上げも合理的です。
         </p>
 
@@ -275,7 +283,7 @@
           </table>
         </div>
         <p class="tool-meta">65歳時点の年金額に増減率を掛けた単純計算で、物価スライドやマクロ経済スライド、税金・社会保険料は反映していません。</p>
-        <div class="callout warn"><strong>生年月日による減額率の違い</strong>：繰上げの減額率は、昭和37年4月1日以前生まれの方は1か月0.5%（最大30%減）、<strong>昭和37年4月2日以降生まれの方は1か月0.4%（最大24%減）</strong>です（日本年金機構）。この計算機は0.5%で計算しているため、1962年4月2日以降生まれの方が表示する減額は実際より大きくなります。繰下げの増額率（1か月0.7%、最大84%）は生年月日で変わりません。</div>
+        <div class="callout warn"><strong>生年月日による減額率の違い</strong>：繰上げの減額率は、昭和37年4月1日以前生まれの方は1か月0.5%（最大30%減）、<strong>昭和37年4月2日以降生まれの方は1か月0.4%（最大24%減）</strong>です（日本年金機構）。上の「生年月日の区分」を切り替えると、結果・表・案内の率がすべて連動して変わります。繰下げの増額率（1か月0.7%、最大84%）は生年月日で変わりません。</div>
       </section>
 
       <section class="section" aria-labelledby="sources-title">
@@ -353,9 +361,36 @@
   var nf = new Intl.NumberFormat('ja-JP');
   function num(id) { var v = parseFloat(String($(id).value).replace(/[^0-9.\-]/g, '')); return isFinite(v) && v > 0 ? v : 0; }
   function yen(v) { return '¥' + nf.format(Math.round(v)); }
+  function cutRate() { return parseFloat($('cohort').value) || 0.004; }
   function rateFor(age) {
-    if (age < 65) return 1 - 0.005 * (65 - age) * 12;
+    if (age < 65) return 1 - cutRate() * (65 - age) * 12;
     return 1 + 0.007 * (age - 65) * 12;
+  }
+  function fmtPct(p) {
+    var r = Math.round(p * 10) / 10;
+    if (Math.abs(r) < 0.05) return '±0%';
+    return (r > 0 ? '+' : '−') + Math.abs(r).toFixed(Math.abs(r) % 1 < 0.05 ? 0 : 1) + '%';
+  }
+  function breakAge(age) {
+    var rt = rateFor(age);
+    return (rt * age - 65) / (rt - 1);
+  }
+  function syncLabels() {
+    var cut = cutRate();
+    var opts = $('age').options;
+    for (var i = 0; i < opts.length; i++) {
+      var v = parseInt(opts[i].value, 10);
+      if (v < 65) {
+        var cutPct = Math.round(cut * (65 - v) * 12 * 1000) / 10;
+        opts[i].textContent = v + '歳（' + (v === 60 ? '繰上げ・' : '') + cutPct + '%減）';
+      }
+    }
+    var maxCut = Math.round(cut * 60 * 1000) / 10;
+    var cutTxt = (cut * 100).toFixed(1) + '%';
+    $('rate-note').textContent = '繰上げは1か月あたり' + cutTxt + '減（最大' + maxCut + '%減）、繰下げは1か月あたり0.7%増（75歳まで、最大84%増）。';
+    $('how-cut').textContent = cutTxt;
+    $('how-max').textContent = maxCut + '%減の' + (100 - maxCut) + '%';
+    $('break-cut').textContent = '約' + Math.round(breakAge(60)) + '歳';
   }
 
   function calc() {
@@ -367,7 +402,7 @@
 
     $('res-monthly').textContent = yen(monthly);
     $('res-annual').textContent = yen(annual);
-    $('res-pct').textContent = age === 65 ? '±0%' : (pct > 0 ? '+' : '−') + Math.abs(pct).toFixed(1) + '%';
+    $('res-pct').textContent = fmtPct(pct);
     $('res-basic').textContent = yen(basic * rt);
     $('res-employee').textContent = yen(employee * rt);
     $('res-sub').textContent = age + '歳から受給 · 65歳受給の' + (rt * 100).toFixed(1) + '%';
@@ -375,7 +410,7 @@
     if (age === 65) {
       $('res-break').textContent = '65歳（基準）';
     } else {
-      var t = (rt * age - 65) / (rt - 1);
+      var t = breakAge(age);
       $('res-break').textContent = isFinite(t) ? '約' + t.toFixed(1) + '歳' : '—';
     }
 
@@ -383,16 +418,18 @@
     for (var i = 0; i < ages.length; i++) {
       var a = ages[i], r2 = rateFor(a), m2 = total * r2;
       var mark = a === age ? ' style="background:#eef4ff;font-weight:800"' : '';
-      var pctTxt = Math.abs(r2 - 1) < 0.005 ? '±0%' : ((r2 > 1 ? '+' : '−') + Math.abs((r2 - 1) * 100).toFixed(0) + '%');
+      var pctTxt = fmtPct((r2 - 1) * 100);
       rows += '<tr><td' + mark + '>' + a + '歳</td><td class="num">' + yen(m2) + '</td><td class="num">' +
         pctTxt + '</td><td class="num">' + yen(m2 * 12) + '</td></tr>';
     }
     $('tbody').innerHTML = rows;
   }
 
+  $('cohort').addEventListener('change', function () { syncLabels(); calc(); });
   $('age').addEventListener('change', calc);
   $('basic').addEventListener('input', calc);
   $('employee').addEventListener('input', calc);
+  syncLabels();
   calc();
 })();
 
