@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>家庭血圧チェッカー・7日記録帳（JSH2025対応） | くらしツールハブ</title>
+  <meta name="description" content="測定場所（家庭/診察室）と収縮期・拡張期血圧を入れると、日本高血圧学会 JSH2025 の診察室140/90・家庭135/85基準で血圧の区分を判定し、朝晩7日分の記録の全体平均・初日を除く平均を計算します。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/ketsuatsu.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/blood-pressure.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/blood-pressure.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/ketsuatsu.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/blood-pressure.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="家庭血圧チェッカー・7日記録帳（JSH2025対応） | くらしツールハブ">
+  <meta property="og:description" content="JSH2025 の診察室140/90・家庭135/85基準で血圧の区分を判定し、朝晩7日分の記録の全体平均・初日を除く平均を計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/ketsuatsu.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .log-actions { margin-top: 14px; }
+    @media (max-width: 560px) { .tab { font-size: .88rem; padding: 11px 6px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "家庭血圧チェッカー・7日記録帳（JSH2025対応）",
+  "url": "https://nk4578.github.io/ja/ketsuatsu.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "日本高血圧学会 JSH2025 の診察室血圧区分（140/90）と家庭血圧区分（135/85）で血圧を判定し、朝・晩7日分の記録の全体平均・初日を除く平均・朝晩の平均を計算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 家庭血圧チェッカー・7日記録帳</nav>
+      <div class="page-head">
+        <h1>家庭血圧チェッカー・7日記録帳</h1>
+        <p><strong>測定場所（家庭か診察室か）</strong>と<strong>収縮期・拡張期血圧</strong>を入れると、<strong>日本高血圧学会 JSH2025</strong> の診察室基準（140/90）と<strong>家庭血圧 135/85</strong>基準で血圧の区分を判定します。<strong>7日記録帳</strong>タブでは、朝・晩に測った血圧を最大14日分ブラウザに保存し、<strong>全体平均・初日を除く平均・朝／晩の平均</strong>を計算します。</p>
+        <p style="font-size:.9rem;color:#475569">基準：日本高血圧学会「高血圧治療ガイドライン2025（JSH2025）」の診察室血圧・家庭血圧の区分（2026年12月31日確認）。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="ツールの選択">
+        <button type="button" class="tab" role="tab" id="tab-check" aria-selected="true" aria-controls="panel-check" data-tab="check">🩺 血圧チェック</button>
+        <button type="button" class="tab" role="tab" id="tab-log" aria-selected="false" aria-controls="panel-log" data-tab="log" tabindex="-1">📅 7日記録帳</button>
+      </div>
+
+      <div class="tab-panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="check-input-title">
+            <h2 id="check-input-title">測定場所と血圧の入力</h2>
+
+            <div class="field">
+              <label id="place-label">測定場所</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="place-label">
+                <input type="radio" name="place" id="place-home" value="home" checked><label for="place-home">🏠 家庭血圧（自宅）</label>
+                <input type="radio" name="place" id="place-clinic" value="clinic"><label for="place-clinic">🏥 診察室（医療機関）</label>
+              </div>
+              <span class="hint">家庭血圧は <strong>135/85 以上</strong>、診察室血圧は <strong>140/90 以上</strong>で高血圧の基準が異なります。測った場所を選んでください。</span>
+            </div>
+
+            <div class="field">
+              <label for="sbp">収縮期血圧（mmHg）</label>
+              <div class="input-affix"><input type="number" id="sbp" value="128" min="60" max="260" step="1" inputmode="numeric"><span class="affix">mmHg</span></div>
+              <span class="hint">血圧計の上に表示される大きい数字です。60〜260の範囲で入力してください。</span>
+            </div>
+
+            <div class="field">
+              <label for="dbp">拡張期血圧（mmHg）</label>
+              <div class="input-affix"><input type="number" id="dbp" value="82" min="30" max="160" step="1" inputmode="numeric"><span class="affix">mmHg</span></div>
+              <span class="hint">下の小さい数字です。30〜160の範囲で、収縮期より小さく入力してください。</span>
+            </div>
+
+            <div class="field">
+              <label for="pulse">脈拍（回/分）— 任意</label>
+              <div class="input-affix"><input type="number" id="pulse" min="30" max="220" step="1" inputmode="numeric" placeholder="例：72"><span class="affix">回/分</span></div>
+              <span class="hint">30〜220の範囲で入力できます。脈拍は血圧の区分判定には反映されません。</span>
+            </div>
+
+            <p class="tool-meta">判定はすべてブラウザ内で計算し、入力値はサーバーに送信されません。診察室140/90（JSH2025）と家庭135/85の基準を当てはめた参考値です。</p>
+          </section>
+
+          <aside aria-labelledby="result-title">
+            <div class="result">
+              <div class="badge ok" id="res-badge">JSH2025 基準</div>
+              <div class="result-label" id="result-title">血圧の区分</div>
+              <div class="result-main" id="res-stage">—</div>
+              <div class="result-sub" id="res-sub">—</div>
+              <dl class="rows">
+                <div><dt>測定場所</dt><dd id="row-place">—</dd></div>
+                <div><dt>収縮期／拡張期</dt><dd id="row-bp">—</dd></div>
+                <div><dt>脈拍 <span class="sub-note">任意・判定には未反映</span></dt><dd id="row-pulse">—</dd></div>
+                <div><dt>適用した基準</dt><dd id="row-crit">—</dd></div>
+              </dl>
+              <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+              <div class="callout warn hidden" id="res-urgent">—</div>
+              <div class="callout warn" style="margin-top:12px">参考情報であり、医学的診断ではありません。この結果だけで薬を始めたりやめたりしないでください。数値が非常に高い（180/120以上）場合や、胸の痛み・激しい頭痛・めまい・ろれつが回らない・片側の麻痺などの症状がある場合は、すぐに<strong>119番</strong>へ連絡するか受診してください。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-log" role="tabpanel" aria-labelledby="tab-log" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="log-input-title">
+            <h2 id="log-input-title">朝・晩の血圧を記録に追加</h2>
+
+            <div class="field">
+              <label for="log-date">日付</label>
+              <input type="date" id="log-date" value="">
+              <span class="hint">測った日付を選びます。同じ日の同じ時間帯（朝または晩）をもう一度記録すると、新しい値に置き換わります。</span>
+            </div>
+
+            <div class="field">
+              <label id="slot-label">時間帯</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="slot-label">
+                <input type="radio" name="slot" id="slot-am" value="am" checked><label for="slot-am">🌅 朝</label>
+                <input type="radio" name="slot" id="slot-pm" value="pm"><label for="slot-pm">🌙 晩</label>
+              </div>
+              <span class="hint">朝は起床後1時間以内・排尿後・食事や服薬の前に、晩は就寝1時間前に測ります。各時間帯に1〜2分あけて2回測り、その平均を入れてください。</span>
+            </div>
+
+            <div class="field">
+              <label for="log-sbp">収縮期血圧（mmHg）</label>
+              <div class="input-affix"><input type="number" id="log-sbp" min="60" max="260" step="1" inputmode="numeric" placeholder="例：128"><span class="affix">mmHg</span></div>
+            </div>
+
+            <div class="field">
+              <label for="log-dbp">拡張期血圧（mmHg）</label>
+              <div class="input-affix"><input type="number" id="log-dbp" min="30" max="160" step="1" inputmode="numeric" placeholder="例：82"><span class="affix">mmHg</span></div>
+            </div>
+
+            <div class="btn-row log-actions">
+              <button type="button" class="btn" id="log-add">➕ 記録を追加</button>
+            </div>
+            <div class="callout" id="log-msg" role="status" style="margin-top:12px">朝・晩の血圧を入れて［記録を追加］を押すと、この端末のブラウザに保存されます。</div>
+            <p class="tool-meta">記録はこの端末のブラウザ（localStorage）にだけ保存され、サーバーには送信されません。最大14日分を保存し、それより古い日付は自動で削除されます。</p>
+          </section>
+
+          <aside aria-labelledby="avg-title">
+            <div class="result">
+              <div class="badge warn" id="avg-badge">記録なし</div>
+              <div class="result-label" id="avg-title">初日を除く平均 <span class="sub-note">家庭血圧 135/85 基準</span></div>
+              <div class="result-main" id="avg-ex">—</div>
+              <div class="result-sub" id="avg-ex-sub">—</div>
+              <dl class="rows">
+                <div><dt>全体平均</dt><dd id="avg-all">—</dd></div>
+                <div><dt>初日を除く平均</dt><dd id="avg-ex-row">—</dd></div>
+                <div><dt>朝の平均</dt><dd id="avg-am">—</dd></div>
+                <div><dt>晩の平均</dt><dd id="avg-pm">—</dd></div>
+                <div><dt>記録日数</dt><dd id="avg-days">0日</dd></div>
+                <div><dt>記録回数</dt><dd id="avg-count">0回</dd></div>
+              </dl>
+              <div class="callout good" id="avg-callout" style="margin-top:12px">—</div>
+              <div class="btn-row" style="margin-top:12px">
+                <button type="button" class="btn ghost" id="log-clear">記録を消去</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="section" aria-labelledby="log-list-title">
+          <h2 id="log-list-title">保存された記録</h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>日付</th><th>時間帯</th><th class="num">収縮期</th><th class="num">拡張期</th></tr></thead>
+              <tbody id="log-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="log-empty">まだ記録がありません。上の日付・収縮期・拡張期を入れて［記録を追加］を押してみてください。</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">シニア健康指標計算機</span>
+              <span class="quick-desc">適正体重（BMI 22基準）・日本肥満学会基準のBMI判定・サルコペニア予防の1日のたんぱく質量・水分量を計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">睡眠サイクル計算機</span>
+              <span class="quick-desc">90分の睡眠サイクルから、おすすめの就寝時刻・起床時刻を4つ計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="why-title">
+        <h2 id="why-title">家庭血圧が大切な理由</h2>
+        <p>診察室で測った血圧と、家で測った血圧が食い違うことがあります。診察室だけで高く家では正常な<strong>白衣高血圧</strong>、反対に診察室では正常でも家でだけ高い<strong>仮面高血圧</strong>が代表例です。診察室血圧だけでは、どちらも見逃しやすくなります。</p>
+        <p>日本高血圧学会の JSH2025 は、診察室血圧 <strong>140/90 mmHg 以上</strong>を高血圧とし、家庭血圧では <strong>135/85 mmHg 以上</strong>を高血圧の基準にします。さらに、診察室血圧より<strong>家庭血圧を優先して</strong>診断・治療を判断するよう勧めています。だからこのチェッカーは、測定場所によって違う基準を当てはめます。</p>
+        <ul>
+          <li><strong>診察室血圧</strong> — 医療機関で測る血圧。140/90 以上なら高血圧です。</li>
+          <li><strong>家庭血圧</strong> — 自宅で検証された上腕式血圧計で測る血圧。135/85 以上なら高血圧です。</li>
+          <li><strong>7日平均</strong> — 1回の値ではなく、5日以上（7日推奨）記録した平均で判断します。初日は除いて平均します。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="clinic-title">
+        <h2 id="clinic-title">JSH2025 の血圧区分 — 診察室と家庭</h2>
+        <p>日本高血圧学会「高血圧治療ガイドライン2025（JSH2025）」の区分です。このチェッカーは下表と同じ基準で判定します。数値はいずれか高いほうの区分を当てはめます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>区分</th><th>診察室血圧（mmHg）</th><th>家庭血圧（mmHg）</th></tr></thead>
+            <tbody>
+              <tr><td>正常</td><td>120未満／80未満</td><td>115未満／75未満</td></tr>
+              <tr><td>正常高値</td><td>120〜129／80未満</td><td>115〜124／75未満</td></tr>
+              <tr><td>高値血圧</td><td>130〜139 または 80〜89</td><td>125〜134 または 75〜84</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>I度高血圧</td><td>140〜159 または 90〜99</td><td>135〜144 または 85〜89</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>II度高血圧</td><td>160〜179 または 100〜109</td><td>145〜159 または 90〜99</td></tr>
+              <tr style="background:#fdeceb;font-weight:700"><td>III度高血圧</td><td>180以上 または 110以上</td><td>160以上 または 100以上</td></tr>
+              <tr><td>孤立性収縮期高血圧</td><td>収縮期140以上・拡張期90未満</td><td>収縮期135以上・拡張期85未満</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>収縮期だけが高い<strong>孤立性収縮期高血圧</strong>は、高齢者に多いタイプです。このチェッカーは、診察室では収縮期140以上・拡張期90未満、家庭では収縮期135以上・拡張期85未満のときにこの区分を表示します。</p>
+        <p>収縮期 <strong>90 mmHg 未満</strong>または拡張期 <strong>60 mmHg 未満</strong>は低血圧の目安として参考表示します。めまい・疲労・失神などがある場合は受診してください。</p>
+      </section>
+
+      <section class="section" aria-labelledby="home-title">
+        <h2 id="home-title">家庭血圧の正しい測り方 5か条</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>ポイント</th><th>内容</th></tr></thead>
+            <tbody>
+              <tr><td><strong>① 測定前</strong></td><td>測定30分前までの禁煙・飲酒・カフェイン・運動・入浴を避け、5分（最低1〜2分）静かに座って安静にします。</td></tr>
+              <tr><td><strong>② 姿勢</strong></td><td>背もたれのある椅子に浅く座り、脚を組まず足を床につけます。上腕は心臓の高さの台に置きます。</td></tr>
+              <tr><td><strong>③ カフ・機器</strong></td><td>検証された<strong>上腕式自動血圧計</strong>を使い、カフはひじの2〜3cm上に巻きます。測定中は話しません。</td></tr>
+              <tr><td><strong>④ 時間</strong></td><td>朝は起床後1時間以内・排尿後・食事前（服薬前）、晩は就寝1時間前に測ります。</td></tr>
+              <tr><td><strong>⑤ 回数・期間</strong></td><td>1〜2分あけて2回測り、7日（最低5日）記録して<strong>初日を除く平均</strong>を出します。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>手首式の血圧計は心臓の高さを保てないと値がぶれることがあり、指先式は一貫性が低いため家庭血圧にはおすすめしません。年に1度は医療機関の血圧計と比べてみましょう。</p>
+      </section>
+
+      <section class="section" aria-labelledby="average-title">
+        <h2 id="average-title">7日平均の出し方 — 記録例</h2>
+        <p>下は7日間、朝と晩に1回ずつ記録した例です。このチェッカーの7日記録帳に同じ値を入れると、<strong>全体平均 136/86</strong>、<strong>初日を除く平均 135/85</strong>になります。初日を除く平均 135/85 は家庭血圧の I度高血圧の基準（135/85以上）に当てはまるため、「I度高血圧」と判定されます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>日</th><th class="num">朝（収縮期／拡張期）</th><th class="num">晩（収縮期／拡張期）</th></tr></thead>
+            <tbody>
+              <tr><td>1日目（初日）</td><td class="num">150 / 95</td><td class="num">140 / 90</td></tr>
+              <tr><td>2日目</td><td class="num">135 / 86</td><td class="num">130 / 82</td></tr>
+              <tr><td>3日目</td><td class="num">132 / 84</td><td class="num">128 / 80</td></tr>
+              <tr><td>4日目</td><td class="num">133 / 83</td><td class="num">152 / 96</td></tr>
+              <tr><td>5日目</td><td class="num">142 / 91</td><td class="num">136 / 87</td></tr>
+              <tr><td>6日目</td><td class="num">131 / 81</td><td class="num">133 / 85</td></tr>
+              <tr><td>7日目</td><td class="num">129 / 81</td><td class="num">134 / 84</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>平均</td><td class="num" colspan="2">全体14回 136/86 ・ 初日を除く12回 135/85</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>初日を除くのは、測り始めの日は姿勢や環境に慣れず高めに出やすいためです。平均は合計してから四捨五入します（例：1615 ÷ 12 = 134.58 → 135）。</p>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">結果をこのように活かしてください</h2>
+        <ul>
+          <li><strong>5日以上記録を集めましょう</strong> — 1日や2日の値はぶれます。最低5日、できれば7日の朝・晩の記録で平均を出します。</li>
+          <li><strong>記録を持って受診しましょう</strong> — 初日を除く平均が135/85以上なら、この記録をそのまま見せてください。診察室血圧だけでは仮面高血圧を見逃すことがあります。</li>
+          <li><strong>薬は自己判断で変えないでください</strong> — 血圧の薬は処方どおりに続け、数値が良くなったからと勝手にやめないでください。</li>
+          <li><strong>非常に高いときはすぐ相談を</strong> — 180/120 mmHg 以上、または胸の痛み・激しい頭痛・めまい・ろれつが回らない・片側の麻痺があれば、すぐに119番へ。</li>
+          <li><strong>記録はこの端末だけに</strong> — 保存した記録はブラウザにだけ残り、ほかの端末とは同期されません。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>家庭血圧 135/85 とはどの基準ですか？</summary>
+          <div class="faq-body"><p>日本高血圧学会 JSH2025 の家庭血圧の基準です。家庭血圧が <strong>135/85 mmHg 以上</strong>で高血圧と判定し、診察室血圧の 140/90 mmHg に相当します。このチェッカーは、家庭血圧を選んだときに 135/85 以上なら I度高血圧以上、未満なら正常域〜高値血圧として判定します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>朝・晩はいつ測ればいいですか？</summary>
+          <div class="faq-body"><p>朝は起床後1時間以内に排尿を済ませ、食事や服薬の前に測ります。晩は就寝1時間前に測ります。各時間帯に1〜2分あけて2回測り、その平均を記録してください。測定前30分は禁煙・カフェイン・運動・入浴を避け、5分ほど静かに座るのが目安です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>初日を除くのはなぜですか？</summary>
+          <div class="faq-body"><p>初日は測定の姿勢や環境に慣れず、ほかの日より高めに出やすいためです。JSH2025 も7日（最低5日）の記録のうち初日を除いた平均を推奨しています。このツールは全体平均と初日を除く平均の両方を表示し、<strong>初日を除く平均</strong>で家庭血圧の基準を判定します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>孤立性収縮期高血圧とは何ですか？</summary>
+          <div class="faq-body"><p>収縮期血圧だけが基準を超え、拡張期血圧が基準未満のタイプです。高齢者に多くみられます。診察室では収縮期140以上・拡張期90未満、家庭では収縮期135以上・拡張期85未満が目安で、このチェッカーは該当するときに結果に表示します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>低血圧の目安はありますか？</summary>
+          <div class="faq-body"><p>収縮期 <strong>90 mmHg 未満</strong>または拡張期 <strong>60 mmHg 未満</strong>は低血圧の目安として参考表示します。めまい・疲労・失神などの症状がある場合は医療機関に相談してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>手首式・指先式の血圧計でもいいですか？</summary>
+          <div class="faq-body"><p>家庭血圧には検証された<strong>上腕式</strong>の自動血圧計がおすすめです。手首式は心臓の高さを保てないと不正確になることがあり、指先式は一貫性が低いため使われません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>記録はどこに保存されますか？</summary>
+          <div class="faq-body"><p>7日記録帳の内容はサーバーではなく、お使いのブラウザの保存領域（localStorage）にだけ保存されます。最大14日分を保存し、それより古い日付は自動で削除されます。「記録を消去」ボタンですべて消せます。ほかの端末とは同期されません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>この結果で高血圧と診断できますか？</summary>
+          <div class="faq-body"><p>いいえ。このツールは公開されている基準と入力値を比べた参考情報であり、医学的診断ではありません。高血圧の診断や治療は、医師が診察室血圧・家庭血圧の記録・健康状態をあわせて判断します。数値が非常に高い場合や症状がある場合は、すぐに受診するか119番へ連絡してください。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2026年12月31日確認 · <strong>計算の前提</strong> 診察室血圧は JSH2025 の診察室血圧区分（正常・正常高値・高値血圧・I度〜III度高血圧、孤立性収縮期高血圧）、家庭血圧は JSH2025 の家庭血圧区分（135/85以上でI度以上）を当てはめます。7日記録の平均は合計のあと四捨五入（<code>Math.round</code>）し、初日を除く平均は最も古い日付の記録を除いた値です。<br>
+          <strong>出典</strong>
+          <ul>
+            <li><a href="https://www.jpnsh.jp/guideline.html" target="_blank" rel="noopener noreferrer">日本高血圧学会「高血圧治療ガイドライン2025（JSH2025）」</a></li>
+            <li><a href="https://www.nature.com/articles/s41440-025-02462-y" target="_blank" rel="noopener noreferrer">Hypertension Research — 高血圧治療ガイドライン2025（JSH2025）本文</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見ると便利なツール</h2>
+        <div class="grid">
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>性別・年齢・身長・体重・活動量から、適正体重、日本肥満学会基準のBMI判定、1日のたんぱく質量(g)、1日の水分量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">便利ツール · 睡眠</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>90分の睡眠サイクルから、おすすめの就寝時刻・起床時刻を4つ計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="kiso-taisha.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>基礎代謝量・1日の必要カロリー計算機</h3>
+            <p>「日本人の食事摂取基準（2025年版）」の基礎代謝基準値から、基礎代謝量と1日の推定エネルギー必要量、BMIの目安を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さな道具をひとつにまとめた無料ツールサイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">在職老齢年金 減額チェッカー</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+            <li><a href="kiso-taisha.html">基礎代謝量・1日の必要カロリー計算機</a></li>
+            <li><a href="ketsuatsu.html">家庭血圧チェッカー・7日記録帳</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>このサイトの计算结果は参考の推定値であり、法的効力はありません。血圧の区分判定は日本高血圧学会 JSH2025 と家庭血圧135/85の基準を当てはめた参考値で、医学的診断ではありません。7日記録帳はこのブラウザにのみ保存されます。</p>
+        <p>© 2026 くらしツールハブ · 入力値はサーバーに保存されず、ブラウザ内だけで処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var BP_SBP_MIN = 60;
+var BP_SBP_MAX = 260;
+var BP_DBP_MIN = 30;
+var BP_DBP_MAX = 160;
+var BP_PULSE_MIN = 30;
+var BP_PULSE_MAX = 220;
+var BP_MAX_DAYS = 14;
+var BP_STORE_KEY = 'nk4578.bpLog.v1';
+
+function __hasVal(v) { return !(v === '' || v === null || v === undefined); }
+function roundBp(x) { return Math.round(x + 1e-9); }
+
+var JA_STAGES = ['正常', '正常高値', '高値血圧', 'I度高血圧', 'II度高血圧', 'III度高血圧'];
+
+function jaGrade(s, d, place) {
+  var g = 0;
+  if (place === 'clinic') {
+    if (s >= 180) g = Math.max(g, 5); else if (s >= 160) g = Math.max(g, 4); else if (s >= 140) g = Math.max(g, 3); else if (s >= 130) g = Math.max(g, 2); else if (s >= 120) g = Math.max(g, 1);
+    if (d >= 110) g = Math.max(g, 5); else if (d >= 100) g = Math.max(g, 4); else if (d >= 90) g = Math.max(g, 3); else if (d >= 80) g = Math.max(g, 2);
+  } else {
+    if (s >= 160) g = Math.max(g, 5); else if (s >= 145) g = Math.max(g, 4); else if (s >= 135) g = Math.max(g, 3); else if (s >= 125) g = Math.max(g, 2); else if (s >= 115) g = Math.max(g, 1);
+    if (d >= 100) g = Math.max(g, 5); else if (d >= 90) g = Math.max(g, 4); else if (d >= 85) g = Math.max(g, 3); else if (d >= 75) g = Math.max(g, 2);
+  }
+  return g;
+}
+
+function jaFlag(s, d, place) {
+  if (place === 'clinic') return (s >= 140 && d < 90) ? '孤立性収縮期高血圧' : null;
+  return (s >= 135 && d < 85) ? '孤立性収縮期高血圧' : null;
+}
+
+function classifyBp(o) {
+  o = o || {};
+  var place = (o.place === 'clinic') ? 'clinic' : 'home';
+  if (!__hasVal(o.sbp) || !__hasVal(o.dbp)) return { valid: false, reason: 'empty' };
+  var s = Number(o.sbp), d = Number(o.dbp);
+  if (!isFinite(s) || !isFinite(d)) return { valid: false, reason: 'empty' };
+  if (s <= 0 || d <= 0) return { valid: false, reason: 'nonpositive' };
+  var sr = Math.round(s), dr = Math.round(d);
+  if (sr <= dr) return { valid: false, reason: 'order' };
+  if (sr < BP_SBP_MIN || sr > BP_SBP_MAX || dr < BP_DBP_MIN || dr > BP_DBP_MAX) return { valid: false, reason: 'range' };
+  var pulse = null, pulseOut = false;
+  if (__hasVal(o.pulse)) {
+    var p = Number(o.pulse);
+    if (!isFinite(p) || p <= 0) pulseOut = true;
+    else {
+      p = Math.round(p);
+      if (p < BP_PULSE_MIN || p > BP_PULSE_MAX) pulseOut = true; else pulse = p;
+    }
+  }
+  var g = jaGrade(sr, dr, place);
+  var stage = JA_STAGES[g];
+  var flag = jaFlag(sr, dr, place);
+  var low = (sr < 90 || dr < 60);
+  var urgent = (sr >= 180 || dr >= 120);
+  var level = 'ok';
+  if (g === 1 || g === 2) level = 'warn';
+  if (g >= 3) level = 'bad';
+  if (low && level === 'ok') level = 'warn';
+  return {
+    valid: true, place: place, sbp: sr, dbp: dr, pulse: pulse, pulseOut: pulseOut,
+    stage: stage, grade: g, flag: flag, low: low, urgent: urgent, level: level,
+    crit: place === 'home' ? '家庭 135/85' : '診察室 140/90'
+  };
+}
+
+function bpSort(entries) {
+  var arr = (entries || []).slice();
+  arr.sort(function (a, b) {
+    if (a.date < b.date) return -1;
+    if (a.date > b.date) return 1;
+    var sa = a.slot === 'pm' ? 1 : 0, sb = b.slot === 'pm' ? 1 : 0;
+    return sa - sb;
+  });
+  return arr;
+}
+
+function bpDays(entries) {
+  var seen = {}, out = [];
+  for (var i = 0; i < entries.length; i++) {
+    if (!seen[entries[i].date]) { seen[entries[i].date] = true; out.push(entries[i].date); }
+  }
+  out.sort();
+  return out;
+}
+
+function bpMean(list) {
+  if (!list || !list.length) return null;
+  var ss = 0, dd = 0;
+  for (var i = 0; i < list.length; i++) { ss += Number(list[i].sbp); dd += Number(list[i].dbp); }
+  return { sbp: roundBp(ss / list.length), dbp: roundBp(dd / list.length), n: list.length };
+}
+
+function bpAverages(entries) {
+  var list = bpSort(entries);
+  var days = bpDays(list);
+  if (!list.length) return { count: 0, days: 0, all: null, ex: null, am: null, pm: null, dayList: [] };
+  var first = days[0];
+  var exList = [], amList = [], pmList = [];
+  for (var i = 0; i < list.length; i++) {
+    if (list[i].date !== first) exList.push(list[i]);
+    if (list[i].slot === 'am') amList.push(list[i]); else pmList.push(list[i]);
+  }
+  return {
+    count: list.length, days: days.length, dayList: days,
+    all: bpMean(list), ex: days.length >= 2 ? bpMean(exList) : null,
+    am: amList.length ? bpMean(amList) : null,
+    pm: pmList.length ? bpMean(pmList) : null
+  };
+}
+
+function bpTrimDays(entries) {
+  var list = bpSort(entries);
+  var days = bpDays(list);
+  if (days.length <= BP_MAX_DAYS) return list;
+  var keep = {};
+  for (var i = days.length - BP_MAX_DAYS; i < days.length; i++) keep[days[i]] = true;
+  var out = [];
+  for (var j = 0; j < list.length; j++) if (keep[list[j].date]) out.push(list[j]);
+  return out;
+}
+
+function bpUpsert(entries, e) {
+  var out = [];
+  for (var i = 0; i < (entries || []).length; i++) {
+    var x = entries[i];
+    if (x.date === e.date && x.slot === e.slot) continue;
+    out.push({ date: x.date, slot: x.slot, sbp: x.sbp, dbp: x.dbp });
+  }
+  out.push({ date: e.date, slot: e.slot, sbp: e.sbp, dbp: e.dbp });
+  return bpTrimDays(out);
+}
+
+function bpSanitize(arr) {
+  var out = [];
+  if (!Array.isArray(arr)) return out;
+  for (var i = 0; i < arr.length; i++) {
+    var e = arr[i];
+    if (!e || typeof e.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(e.date)) continue;
+    var s = Number(e.sbp), d = Number(e.dbp);
+    if (!isFinite(s) || !isFinite(d)) continue;
+    s = Math.round(s); d = Math.round(d);
+    if (s <= d || s < BP_SBP_MIN || s > BP_SBP_MAX || d < BP_DBP_MIN || d > BP_DBP_MAX) continue;
+    var slot = (e.slot === 'pm') ? 'pm' : 'am';
+    var kept = [];
+    for (var j = 0; j < out.length; j++) {
+      if (!(out[j].date === e.date && out[j].slot === slot)) kept.push(out[j]);
+    }
+    kept.push({ date: e.date, slot: slot, sbp: s, dbp: d });
+    out = kept;
+  }
+  return bpTrimDays(out);
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function radioVal(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function todayIso() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+
+  var REASON_MSG = {
+    empty: '収縮期と拡張期の血圧をどちらも数字で入力してください。',
+    nonpositive: '血圧は0より大きい数字で入力してください。',
+    order: '収縮期（上の数字）は拡張期（下の数字）より大きい必要があります。数値を確認してください。',
+    range: '収縮期60〜260 mmHg、拡張期30〜160 mmHgの範囲で入力してください。'
+  };
+  var PLACE_NAME = { home: '家庭血圧（自宅）', clinic: '診察室（医療機関）' };
+  var SLOT_NAME = { am: '朝', pm: '晩' };
+  var STAGE_DESC = {
+    '正常': '正常域（診察室120/80未満・家庭115/75未満）です。',
+    '正常高値': '正常高値（診察室120〜129/80未満・家庭115〜124/75未満）です。',
+    '高値血圧': '高値血圧（診察室130〜139または80〜89・家庭125〜134または75〜84）です。',
+    'I度高血圧': 'I度高血圧（診察室140〜159または90〜99・家庭135〜144または85〜89）の基準に当てはまります。',
+    'II度高血圧': 'II度高血圧（診察室160〜179または100〜109・家庭145〜159または90〜99）の基準に当てはまります。',
+    'III度高血圧': 'III度高血圧（診察室180以上または110以上・家庭160以上または100以上）の基準に当てはまります。'
+  };
+  function isHigh(stage) { return stage.indexOf('度高血圧') >= 0; }
+
+  function calc() {
+    var place = radioVal('place') === 'clinic' ? 'clinic' : 'home';
+    var r = classifyBp({ place: place, sbp: $('sbp').value, dbp: $('dbp').value, pulse: $('pulse').value });
+    var badge = $('res-badge');
+    var urg = $('res-urgent');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = '入力を確認';
+      setText('res-stage', '—');
+      setText('res-sub', '測定場所を選び、収縮期・拡張期の血圧を入力してください。');
+      setText('row-place', PLACE_NAME[place]);
+      setText('row-bp', '—');
+      setText('row-pulse', '—');
+      setText('row-crit', '—');
+      setCallout('res-callout', 'warn', REASON_MSG[r.reason] || REASON_MSG.empty);
+      urg.className = 'callout warn hidden';
+      urg.hidden = true;
+      urg.innerHTML = '';
+      return;
+    }
+    badge.className = 'badge ' + r.level;
+    badge.textContent = 'JSH2025 基準';
+    setText('res-stage', r.stage);
+    setText('res-sub', r.sbp + '/' + r.dbp + ' mmHg · ' + (r.place === 'home' ? '家庭血圧' : '診察室血圧') + 'として判定');
+    setText('row-place', PLACE_NAME[r.place]);
+    setText('row-bp', r.sbp + ' / ' + r.dbp + ' mmHg');
+    setText('row-pulse', r.pulse !== null ? r.pulse + '回/分' : (r.pulseOut ? '範囲外（判定に未反映）' : '—'));
+    setText('row-crit', r.place === 'home' ? '家庭 135/85（JSH2025）' : '診察室 140/90（JSH2025）');
+
+    var msg = (r.place === 'home' ? '家庭血圧' : '診察室血圧') + ' <strong>' + r.sbp + '/' + r.dbp + ' mmHg</strong> — ' + STAGE_DESC[r.stage];
+    if (r.place === 'home' && isHigh(r.stage)) msg += ' 1回の値ではなく、5日以上（7日推奨）の平均で確認し、記録を持って受診してください。';
+    if (r.flag) msg += ' <strong>' + r.flag + '</strong>に該当します。';
+    if (r.low) msg += ' 収縮期90未満または拡張期60未満は低血圧の目安です（参考）。めまい・疲労・失神などがあれば受診してください。';
+    if (r.pulseOut) msg += ' 脈拍は30〜220の範囲で入力してください。脈拍は血圧の区分判定には反映されません。';
+    setCallout('res-callout', r.level === 'ok' ? 'good' : 'warn', msg);
+
+    if (r.urgent) {
+      urg.className = 'callout warn';
+      urg.hidden = false;
+      urg.innerHTML = '血圧が<strong>180/120 mmHg以上</strong>と非常に高い状態です。めまい・胸の痛み・激しい頭痛・視野の異常・ろれつが回らない・片側の麻痺などがあれば、すぐに<strong>119番</strong>へ連絡してください。症状がなくても早めに受診が必要です。';
+    } else {
+      urg.className = 'callout warn hidden';
+      urg.hidden = true;
+      urg.innerHTML = '';
+    }
+  }
+
+  var logEntries = [];
+  var clearArmed = false;
+
+  function loadLog() {
+    var raw = null;
+    try { raw = localStorage.getItem(BP_STORE_KEY); } catch (e) { raw = null; }
+    if (!raw) return [];
+    var arr = null;
+    try { arr = JSON.parse(raw); } catch (e2) { arr = null; }
+    return bpSanitize(arr);
+  }
+
+  function saveLog() {
+    try { localStorage.setItem(BP_STORE_KEY, JSON.stringify(logEntries)); return true; } catch (e) { return false; }
+  }
+
+  function fmtPair(m) { return m ? (m.sbp + ' / ' + m.dbp + ' mmHg') : '—'; }
+
+  function renderLog() {
+    var st = bpAverages(logEntries);
+    var badge = $('avg-badge');
+    if (!st.count) {
+      badge.className = 'badge warn';
+      badge.textContent = '記録なし';
+      setText('avg-ex', '—');
+      setText('avg-ex-sub', 'まだ記録がありません。「7日記録帳」タブで朝・晩の血圧を追加してください。');
+      setText('avg-all', '—');
+      setText('avg-ex-row', '—');
+      setText('avg-am', '—');
+      setText('avg-pm', '—');
+      setText('avg-days', '0日');
+      setText('avg-count', '0回');
+      setCallout('avg-callout', 'good', '記録がありません。朝・晩に測った血圧を<strong>7日（最低5日）</strong>集めると、初日を除く平均で家庭血圧の基準（135/85）を判定します。');
+    } else {
+      if (st.days < 5) { badge.className = 'badge warn'; badge.textContent = '記録 ' + st.days + '日・最低5日推奨'; }
+      else if (st.days < 7) { badge.className = 'badge ok'; badge.textContent = '記録 ' + st.days + '日・5日以上'; }
+      else { badge.className = 'badge ok'; badge.textContent = '記録 ' + st.days + '日・7日達成'; }
+      var chosen = st.ex || st.all;
+      var chosenLabel = st.ex ? '初日を除く平均' : '全体平均（1日分のみ）';
+      var jr = classifyBp({ place: 'home', sbp: chosen.sbp, dbp: chosen.dbp });
+      setText('avg-ex', fmtPair(chosen));
+      setText('avg-ex-sub', chosenLabel + ' ' + chosen.n + '回 · ' + jr.stage);
+      setText('avg-all', fmtPair(st.all));
+      setText('avg-ex-row', st.ex ? fmtPair(st.ex) : '—');
+      setText('avg-am', st.am ? fmtPair(st.am) : '—');
+      setText('avg-pm', st.pm ? fmtPair(st.pm) : '—');
+      setText('avg-days', st.days + '日');
+      setText('avg-count', st.count + '回');
+      var cm;
+      if (isHigh(jr.stage)) {
+        cm = chosenLabel + ' <strong>' + chosen.sbp + '/' + chosen.dbp + ' mmHg</strong>は家庭血圧の基準（<strong>135/85以上</strong>）に当てはまり、<strong>' + jr.stage + '</strong>です。';
+        if (st.days >= 5) cm += '5日以上記録できているので、この記録を持って受診してください。';
+      } else {
+        cm = chosenLabel + ' <strong>' + chosen.sbp + '/' + chosen.dbp + ' mmHg</strong>は家庭血圧の正常域（<strong>135/85未満</strong>）です。';
+      }
+      if (st.days < 5) cm += ' 記録が' + st.days + '日分だけです。家庭血圧は<strong>最低5日（7日推奨）</strong>記録しないと平均を信用できません。';
+      setCallout('avg-callout', isHigh(jr.stage) ? 'warn' : 'good', cm);
+    }
+
+    var list = bpSort(logEntries);
+    var days = bpDays(list);
+    var first = days.length >= 2 ? days[0] : null;
+    var html = '';
+    for (var i = list.length - 1; i >= 0; i--) {
+      var e = list[i];
+      var mark = (first && e.date === first) ? '（初日）' : '';
+      html += '<tr><td>' + e.date + mark + '</td><td>' + SLOT_NAME[e.slot] + '</td><td class="num">' + e.sbp + ' mmHg</td><td class="num">' + e.dbp + ' mmHg</td></tr>';
+    }
+    $('log-body').innerHTML = html;
+    $('log-empty').hidden = list.length > 0;
+  }
+
+  function addEntry() {
+    var date = $('log-date').value;
+    if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+      setCallout('log-msg', 'warn', '先に日付を選んでください。');
+      return;
+    }
+    var chk = classifyBp({ place: 'home', sbp: $('log-sbp').value, dbp: $('log-dbp').value });
+    if (!chk.valid) {
+      setCallout('log-msg', 'warn', REASON_MSG[chk.reason] || REASON_MSG.empty);
+      return;
+    }
+    var slot = radioVal('slot') === 'pm' ? 'pm' : 'am';
+    var replaced = false;
+    for (var i = 0; i < logEntries.length; i++) {
+      if (logEntries[i].date === date && logEntries[i].slot === slot) { replaced = true; break; }
+    }
+    logEntries = bpUpsert(logEntries, { date: date, slot: slot, sbp: chk.sbp, dbp: chk.dbp });
+    var okSave = saveLog();
+    clearArmed = false;
+    $('log-clear').textContent = '記録を消去';
+    renderLog();
+    var m = date + ' ' + SLOT_NAME[slot] + ' の記録を' + (replaced ? '新しい値に置き換えました' : '保存しました') + '：' + chk.sbp + '/' + chk.dbp + ' mmHg（' + chk.stage + '）。';
+    if (!okSave) m += ' ただしこのブラウザには保存できなかったため、再読み込みすると消えます。';
+    setCallout('log-msg', okSave ? 'good' : 'warn', m);
+  }
+
+  function onClear() {
+    var btn = $('log-clear');
+    if (!logEntries.length) {
+      setCallout('log-msg', 'warn', '消去する記録がありません。');
+      btn.textContent = '記録を消去';
+      clearArmed = false;
+      return;
+    }
+    if (!clearArmed) {
+      clearArmed = true;
+      btn.textContent = 'もう一度押すとすべて消えます';
+      setCallout('log-msg', 'warn', '記録 ' + logEntries.length + '件をすべて消去するには<strong>もう一度</strong>押してください。');
+      return;
+    }
+    clearArmed = false;
+    logEntries = [];
+    try { localStorage.removeItem(BP_STORE_KEY); } catch (e) { }
+    btn.textContent = '記録を消去';
+    renderLog();
+    setCallout('log-msg', 'good', '保存された記録をすべて消去しました。');
+  }
+
+  function showTab(name) {
+    ['check', 'log'].forEach(function (n) {
+      var panel = $('panel-' + n);
+      var tab = $('tab-' + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.className = on ? 'tab active' : 'tab';
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="place"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['sbp', 'dbp', 'pulse'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  $('log-add').addEventListener('click', addEntry);
+  $('log-clear').addEventListener('click', onClear);
+  if (!$('log-date').value) $('log-date').value = todayIso();
+  logEntries = loadLog();
+  calc();
+  renderLog();
+})();
+  </script>
+</body>
+</html>

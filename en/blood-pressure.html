@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Blood Pressure Checker &amp; 7-Day Log (NICE) | LifeToolHub</title>
+  <meta name="description" content="Classify a home (135/85) or clinic (140/90) reading with NICE NG136 and NHS thresholds, and log 7 days of morning and evening readings with averages.">
+  <link rel="canonical" href="https://nk4578.github.io/en/blood-pressure.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/blood-pressure.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/blood-pressure.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/ketsuatsu.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/blood-pressure.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Home Blood Pressure Checker &amp; 7-Day Log (NICE) | LifeToolHub">
+  <meta property="og:description" content="Classify a home (135/85) or clinic (140/90) reading with NICE NG136 and NHS thresholds, and log 7 days of morning and evening readings with averages.">
+  <meta property="og:url" content="https://nk4578.github.io/en/blood-pressure.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .log-actions { margin-top: 14px; }
+    @media (max-width: 560px) { .tab { font-size: .88rem; padding: 11px 6px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Home Blood Pressure Checker & 7-Day Log (NICE 135/85)",
+  "url": "https://nk4578.github.io/en/blood-pressure.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Classify a home or clinic blood pressure reading with NICE NG136 and NHS thresholds (home 135/85), and log 7 days of morning and evening readings with all-reading, first-day-excluded and morning/evening averages.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Home Blood Pressure Checker &amp; 7-Day Log</nav>
+      <div class="page-head">
+        <h1>Home Blood Pressure Checker &amp; 7-Day Log</h1>
+        <p>Enter <strong>where you measured (home or clinic)</strong> and your <strong>systolic and diastolic numbers</strong> to classify the reading with <strong>NICE NG136</strong> and <strong>NHS</strong> thresholds — clinic <strong>140/90</strong>, home <strong>135/85</strong>. The <strong>7-day log</strong> tab stores morning and evening readings in your browser (up to 14 days) and works out the <strong>overall average</strong>, the <strong>first-day-excluded average</strong> and the <strong>morning and evening averages</strong>.</p>
+        <p style="font-size:.9rem;color:#475569">Basis: NICE NG136 «Hypertension in adults: diagnosis and management», NHS «High blood pressure» and «Check your blood pressure reading», WHO hypertension fact sheet (checked 31 December 2026).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Choose a tool">
+        <button type="button" class="tab" role="tab" id="tab-check" aria-selected="true" aria-controls="panel-check" data-tab="check">🩺 Reading Checker</button>
+        <button type="button" class="tab" role="tab" id="tab-log" aria-selected="false" aria-controls="panel-log" data-tab="log" tabindex="-1">📅 7-Day Log</button>
+      </div>
+
+      <div class="tab-panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="check-input-title">
+            <h2 id="check-input-title">Where you measured &amp; your reading</h2>
+
+            <div class="field">
+              <label id="place-label">Where did you measure?</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="place-label">
+                <input type="radio" name="place" id="place-home" value="home" checked><label for="place-home">🏠 Home (HBPM)</label>
+                <input type="radio" name="place" id="place-clinic" value="clinic"><label for="place-clinic">🏥 Clinic (GP or nurse)</label>
+              </div>
+              <span class="hint">The thresholds differ: <strong>135/85 or more at home</strong>, <strong>140/90 or more in a clinic</strong>. Pick where the reading was taken.</span>
+            </div>
+
+            <div class="field">
+              <label for="sbp">Systolic (mmHg)</label>
+              <div class="input-affix"><input type="number" id="sbp" value="128" min="60" max="260" step="1" inputmode="numeric"><span class="affix">mmHg</span></div>
+              <span class="hint">The top, larger number on the monitor. Accepted range 60–260.</span>
+            </div>
+
+            <div class="field">
+              <label for="dbp">Diastolic (mmHg)</label>
+              <div class="input-affix"><input type="number" id="dbp" value="82" min="30" max="160" step="1" inputmode="numeric"><span class="affix">mmHg</span></div>
+              <span class="hint">The bottom number. Accepted range 30–160, and it must be lower than the systolic number.</span>
+            </div>
+
+            <div class="field">
+              <label for="pulse">Pulse (beats per minute) — optional</label>
+              <div class="input-affix"><input type="number" id="pulse" min="30" max="220" step="1" inputmode="numeric" placeholder="e.g. 72"><span class="affix">bpm</span></div>
+              <span class="hint">Enter 30–220 if you have it. Pulse is shown for reference and does not change the blood pressure category.</span>
+            </div>
+
+            <p class="tool-meta">Everything is computed inside your browser and your inputs are never sent to a server. The category compares your numbers with the clinic 140/90 (NICE NG136) and home 135/85 thresholds and is a reference only.</p>
+          </section>
+
+          <aside aria-labelledby="result-title">
+            <div class="result">
+              <div class="badge ok" id="res-badge">NICE NG136</div>
+              <div class="result-label" id="result-title">Blood pressure category</div>
+              <div class="result-main" id="res-stage">—</div>
+              <div class="result-sub" id="res-sub">—</div>
+              <dl class="rows">
+                <div><dt>Measured at</dt><dd id="row-place">—</dd></div>
+                <div><dt>Systolic / diastolic</dt><dd id="row-bp">—</dd></div>
+                <div><dt>Pulse <span class="sub-note">optional · not used for the category</span></dt><dd id="row-pulse">—</dd></div>
+                <div><dt>Threshold applied</dt><dd id="row-crit">—</dd></div>
+              </dl>
+              <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+              <div class="callout warn hidden" id="res-urgent">—</div>
+              <div class="callout warn" style="margin-top:12px">For information only — not medical advice. Do not start, stop or change any medicine based on this result. If your reading is very high (180/120 or more) or you have chest pain, severe headache, dizziness, vision changes, weakness or trouble speaking, call emergency services (911 in the US, 999 in the UK, 119 in Korea) now.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-log" role="tabpanel" aria-labelledby="tab-log" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="log-input-title">
+            <h2 id="log-input-title">Add a morning or evening reading</h2>
+
+            <div class="field">
+              <label for="log-date">Date</label>
+              <input type="date" id="log-date" value="">
+              <span class="hint">Pick the day you measured. Adding the same date and time of day again replaces the earlier value.</span>
+            </div>
+
+            <div class="field">
+              <label id="slot-label">Time of day</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="slot-label">
+                <input type="radio" name="slot" id="slot-am" value="am" checked><label for="slot-am">🌅 Morning</label>
+                <input type="radio" name="slot" id="slot-pm" value="pm"><label for="slot-pm">🌙 Evening</label>
+              </div>
+              <span class="hint">Morning: within 1 hour of waking, after emptying your bladder, before food or medicines. Evening: before going to bed. Take two readings 1 minute apart and enter their average.</span>
+            </div>
+
+            <div class="field">
+              <label for="log-sbp">Systolic (mmHg)</label>
+              <div class="input-affix"><input type="number" id="log-sbp" min="60" max="260" step="1" inputmode="numeric" placeholder="e.g. 128"><span class="affix">mmHg</span></div>
+            </div>
+
+            <div class="field">
+              <label for="log-dbp">Diastolic (mmHg)</label>
+              <div class="input-affix"><input type="number" id="log-dbp" min="30" max="160" step="1" inputmode="numeric" placeholder="e.g. 82"><span class="affix">mmHg</span></div>
+            </div>
+
+            <div class="btn-row log-actions">
+              <button type="button" class="btn" id="log-add">➕ Add reading</button>
+            </div>
+            <div class="callout" id="log-msg" role="status" style="margin-top:12px">Enter your morning or evening reading and press Add reading — it is saved in this browser only.</div>
+            <p class="tool-meta">Readings are kept only in this browser (localStorage) and are never sent to a server. Up to 14 days are kept; older dates are removed automatically.</p>
+          </section>
+
+          <aside aria-labelledby="avg-title">
+            <div class="result">
+              <div class="badge warn" id="avg-badge">No readings</div>
+              <div class="result-label" id="avg-title">First-day-excluded average <span class="sub-note">home 135/85 threshold</span></div>
+              <div class="result-main" id="avg-ex">—</div>
+              <div class="result-sub" id="avg-ex-sub">—</div>
+              <dl class="rows">
+                <div><dt>All readings average</dt><dd id="avg-all">—</dd></div>
+                <div><dt>First-day-excluded average</dt><dd id="avg-ex-row">—</dd></div>
+                <div><dt>Morning average</dt><dd id="avg-am">—</dd></div>
+                <div><dt>Evening average</dt><dd id="avg-pm">—</dd></div>
+                <div><dt>Days recorded</dt><dd id="avg-days">0 days</dd></div>
+                <div><dt>Readings</dt><dd id="avg-count">0</dd></div>
+              </dl>
+              <div class="callout good" id="avg-callout" style="margin-top:12px">—</div>
+              <div class="btn-row" style="margin-top:12px">
+                <button type="button" class="btn ghost" id="log-clear">Clear all readings</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="section" aria-labelledby="log-list-title">
+          <h2 id="log-list-title">Saved readings</h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>Date</th><th>Time</th><th class="num">Systolic</th><th class="num">Diastolic</th></tr></thead>
+              <tbody id="log-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="log-empty">No saved readings yet. Enter a date, systolic and diastolic above and press Add reading.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">Check your BMI, ideal weight, daily protein (1.0–1.2 g/kg) and water for age 65 and over.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">Sleep Cycle Calculator</span>
+              <span class="quick-desc">Work backwards from 90-minute sleep cycles to bedtimes or wake-up times that leave you refreshed.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="why-title">
+        <h2 id="why-title">Why home blood pressure matters</h2>
+        <p>A single clinic reading can be misleading. Some people have <strong>white-coat hypertension</strong> — high in the clinic, normal at home — while others have <strong>masked hypertension</strong>, normal in the clinic but high at home. Both are missed if you only ever measure in a surgery.</p>
+        <p>NICE NG136 therefore asks for home blood pressure monitoring (HBPM) or ambulatory monitoring to confirm a clinic reading of <strong>140/90 mmHg or more</strong> before diagnosing hypertension. The home threshold is lower than the clinic one — <strong>135/85 mmHg</strong> — because repeated home readings average out the short-term rise of a clinic visit. NHS advice uses the same two thresholds: <strong>140/90 in a clinic</strong> and <strong>135/85 at home</strong>.</p>
+        <ul>
+          <li><strong>Clinic blood pressure</strong> — measured by a doctor or nurse. 140/90 or more is the hypertension threshold.</li>
+          <li><strong>Home blood pressure (HBPM)</strong> — measured at home with a validated upper-arm monitor. A home average of 135/85 or more suggests hypertension.</li>
+          <li><strong>7-day average</strong> — judge the average of 7 days (at least 4 with HBPM, 7 ideal), dropping the first day rather than a single reading.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="clinic-title">
+        <h2 id="clinic-title">NICE NG136 thresholds — clinic and home</h2>
+        <p>NICE NG136 grades clinic blood pressure in three stages, and home (HBPM) averages in two. The table below is exactly what this checker applies.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Category</th><th class="num">Clinic BP (mmHg)</th><th class="num">Home average (HBPM)</th></tr></thead>
+            <tbody>
+              <tr><td>Ideal</td><td class="num">below 120/80</td><td class="num">below 120/80</td></tr>
+              <tr><td>Slightly raised</td><td class="num">120/80 – 139/89</td><td class="num">120/80 – 134/84</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Stage 1 hypertension</td><td class="num">140/90 – 159/99</td><td class="num">135/85 – 149/94</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Stage 2 hypertension</td><td class="num">160/100 – 179/119</td><td class="num">150/95 or more</td></tr>
+              <tr style="background:#fdeceb;font-weight:700"><td>Stage 3 (severe) hypertension</td><td class="num">180/120 or more</td><td class="num">180/120 or more — seek urgent advice</td></tr>
+              <tr><td>Low</td><td class="num">below 90/60</td><td class="num">below 90/60</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In <strong>Stage 3</strong> and in the home <strong>Very high</strong> range (180/120 or more) this checker flags the reading and shows an urgent-care message. Low blood pressure (below 90/60) is shown with a reference note: if you feel dizzy, faint or unwell, speak to a clinician.</p>
+        <p>NICE decides whether to offer treatment for stage 1 hypertension based on age, kidney function and cardiovascular risk — a calculator cannot make that call. Take your readings to your GP.</p>
+      </section>
+
+      <section class="section" aria-labelledby="home-title">
+        <h2 id="home-title">How to measure blood pressure at home (HBPM)</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Step</th><th>What to do</th></tr></thead>
+            <tbody>
+              <tr><td><strong>① Before measuring</strong></td><td>Avoid caffeine, exercise, smoking and alcohol for 30 minutes. Sit quietly for 5 minutes.</td></tr>
+              <tr><td><strong>② Position</strong></td><td>Sit on a chair with your back supported, feet flat on the floor and legs uncrossed. Rest your upper arm on a support at heart level.</td></tr>
+              <tr><td><strong>③ Cuff and monitor</strong></td><td>Use a validated <strong>upper-arm</strong> monitor. Place the cuff 2–3 cm above the elbow and do not talk while it measures.</td></tr>
+              <tr><td><strong>④ When</strong></td><td>Morning: within 1 hour of waking, after emptying your bladder, before food (and before medicines). Evening: before going to bed.</td></tr>
+              <tr><td><strong>⑤ How many</strong></td><td>Two consecutive readings at least 1 minute apart, morning and evening, for at least 4 days (ideally 7). Discard the first day and average the rest.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Wrist and finger monitors are not recommended for home monitoring: wrist readings depend on holding the arm at heart level and finger devices are less consistent. Take your monitor to your GP practice once a year to check it against theirs.</p>
+      </section>
+
+      <section class="section" aria-labelledby="average-title">
+        <h2 id="average-title">How the 7-day average works — worked example</h2>
+        <p>Below is a 7-day example with one morning and one evening reading per day. Enter the same numbers in the 7-day log tab and you get an <strong>overall average of 136/86</strong> and a <strong>first-day-excluded average of 135/85</strong>. The first-day-excluded average reaches the home 135/85 threshold, so it is flagged as Stage 1 hypertension (home average).</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Day</th><th class="num">Morning (systolic/diastolic)</th><th class="num">Evening (systolic/diastolic)</th></tr></thead>
+            <tbody>
+              <tr><td>Day 1 (first day)</td><td class="num">150 / 95</td><td class="num">140 / 90</td></tr>
+              <tr><td>Day 2</td><td class="num">135 / 86</td><td class="num">130 / 82</td></tr>
+              <tr><td>Day 3</td><td class="num">132 / 84</td><td class="num">128 / 80</td></tr>
+              <tr><td>Day 4</td><td class="num">133 / 83</td><td class="num">152 / 96</td></tr>
+              <tr><td>Day 5</td><td class="num">142 / 91</td><td class="num">136 / 87</td></tr>
+              <tr><td>Day 6</td><td class="num">131 / 81</td><td class="num">133 / 85</td></tr>
+              <tr><td>Day 7</td><td class="num">129 / 81</td><td class="num">134 / 84</td></tr>
+              <tr style="background:#eaf0ff;font-weight:700"><td>Average</td><td class="num" colspan="2">All 14 readings 136/86 · first day excluded (12 readings) 135/85</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>NICE discards the first day because readings on day one are often higher while you get used to the routine. Averages are summed and then rounded half up (e.g. 1615 ÷ 12 = 134.58 → 135).</p>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">What to do with your numbers</h2>
+        <ul>
+          <li><strong>Record at least 5 days</strong> — a single day swings up and down. Aim for 7 days of morning and evening readings.</li>
+          <li><strong>Take your log to your GP</strong> — if the first-day-excluded average is 135/85 or more, share the record. A clinic reading alone can miss masked hypertension.</li>
+          <li><strong>Do not change medicines on your own</strong> — take blood pressure medicine as prescribed and never stop it because a number looks better.</li>
+          <li><strong>Act quickly on very high readings</strong> — 180/120 or more, or chest pain, severe headache, dizziness, trouble speaking or one-sided weakness: seek emergency care now.</li>
+          <li><strong>The log stays on this device</strong> — saved readings live only in this browser and do not sync to other devices.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What counts as high blood pressure at home?</summary>
+          <div class="faq-body"><p>Under NICE NG136 and NHS guidance, a <strong>home average of 135/85 mmHg or more</strong> is the hypertension threshold — it corresponds to 140/90 or more in a clinic. This checker labels home readings of 135/85 or more as Stage 1 (home average), 150/95 or more as Stage 2 (home average), and 180/120 or more as very high.</p></div>
+        </details>
+        <details class="faq">
+          <summary>When and how often should I measure?</summary>
+          <div class="faq-body"><p>Twice a day: in the morning (within 1 hour of waking, after emptying your bladder, before food or medicines) and in the evening (before bed). Take two readings at least 1 minute apart and record the average. NICE asks for HBPM over at least 4 days, ideally 7, and this tool recommends at least 5 days for a stable average.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is the first day left out of the average?</summary>
+          <div class="faq-body"><p>NICE NG136 says to discard measurements taken on the first day of HBPM, because people often read higher while they get used to the routine. This tool shows both the all-reading average and the first-day-excluded average, and judges the first-day-excluded average against the home threshold.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is the home threshold lower than the clinic threshold?</summary>
+          <div class="faq-body"><p>A clinic visit can raise blood pressure briefly. Home readings taken over several days average that effect out, so the equivalent home number is lower: <strong>135/85 at home</strong> corresponds to <strong>140/90 in a clinic</strong>.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What does a low reading mean?</summary>
+          <div class="faq-body"><p>A systolic below <strong>90 mmHg</strong> or a diastolic below <strong>60 mmHg</strong> is shown as Low. For many people this is normal, but if you feel dizzy, faint, tired or unwell, speak to a clinician.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are wrist or finger monitors accurate enough?</summary>
+          <div class="faq-body"><p>Home monitoring should use a validated <strong>upper-arm</strong> cuff. Wrist monitors are sensitive to arm height and finger monitors are less consistent, so they are not recommended for HBPM.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Where is my 7-day log stored?</summary>
+          <div class="faq-body"><p>Only in this browser (localStorage) on this device. Nothing is sent to a server, up to 14 days are kept, older dates are removed automatically, and the Clear all readings button deletes everything.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is this a diagnosis?</summary>
+          <div class="faq-body"><p>No. The checker compares your numbers with published thresholds and is for information only — not medical advice. Diagnosis and treatment decisions belong to a doctor who can look at your readings, history and other risk factors.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">As of &amp; Official Sources</h2>
+        <div class="callout">
+          <strong>Checked</strong> 31 December 2026 · <strong>Assumption</strong> clinic readings are classified with NICE NG136 stages (ideal, slightly raised, stage 1 140/90–159/99, stage 2 160/100–179/119, stage 3 180/120 or more) and home readings with the HBPM thresholds (135/85–149/94 stage 1, 150/95 or more stage 2). Low is below 90/60. Log averages are summed and rounded half up (<code>Math.round</code>); the first-day-excluded average drops the earliest date in the log.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://www.nice.org.uk/guidance/NG136/chapter/Recommendations" target="_blank" rel="noopener noreferrer">NICE NG136 — Hypertension in adults: diagnosis and management</a></li>
+            <li><a href="https://www.nhs.uk/conditions/high-blood-pressure/" target="_blank" rel="noopener noreferrer">NHS — High blood pressure (hypertension)</a></li>
+            <li><a href="https://www.nhs.uk/health-assessment-tools/check-your-blood-pressure-reading" target="_blank" rel="noopener noreferrer">NHS — Check your blood pressure reading</a></li>
+            <li><a href="https://www.who.int/news-room/fact-sheets/detail/hypertension" target="_blank" rel="noopener noreferrer">WHO — Hypertension fact sheet</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter sex, age, height, weight and activity to see your BMI, ideal weight, daily protein (1.0–1.2 g/kg) and daily water.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Use 90-minute sleep cycles to work out bedtimes or wake-up times that leave you feeling refreshed.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="bmr-calculator.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</h3>
+            <p>Get your basal metabolic rate and daily calories at five activity levels with the Mifflin-St Jeor equation, plus a BMI check.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+            <li><a href="bmr-calculator.html">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</a></li>
+            <li><a href="blood-pressure.html">Home Blood Pressure Checker &amp; 7-Day Log (NICE 135/85)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are general estimates for information only. Blood pressure categories follow the NICE NG136 clinic thresholds and home (HBPM) thresholds and are not medical advice. The 7-day log is stored only in your browser.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var BP_SBP_MIN = 60;
+var BP_SBP_MAX = 260;
+var BP_DBP_MIN = 30;
+var BP_DBP_MAX = 160;
+var BP_PULSE_MIN = 30;
+var BP_PULSE_MAX = 220;
+var BP_MAX_DAYS = 14;
+var BP_STORE_KEY = 'nk4578.bpLog.v1';
+
+function __hasVal(v) { return !(v === '' || v === null || v === undefined); }
+function roundBp(x) { return Math.round(x + 1e-9); }
+
+function enCategory(s, d, place) {
+  var low = (s < 90 || d < 60);
+  var veryHigh = (s >= 180 || d >= 120);
+  if (place === 'clinic') {
+    if (low) return 'Low';
+    if (veryHigh) return 'Stage 3 (severe) hypertension';
+    if (s >= 160 || d >= 100) return 'Stage 2 hypertension';
+    if (s >= 140 || d >= 90) return 'Stage 1 hypertension';
+    if (s >= 120 || d >= 80) return 'Slightly raised (high-normal)';
+    return 'Ideal';
+  }
+  if (low) return 'Low';
+  if (veryHigh) return 'Very high - seek urgent advice';
+  if (s >= 150 || d >= 95) return 'Stage 2 hypertension (home average)';
+  if (s >= 135 || d >= 85) return 'Stage 1 hypertension (home average)';
+  if (s >= 120 || d >= 80) return 'Slightly raised';
+  return 'Ideal';
+}
+
+function classifyBp(o) {
+  o = o || {};
+  var place = (o.place === 'clinic') ? 'clinic' : 'home';
+  if (!__hasVal(o.sbp) || !__hasVal(o.dbp)) return { valid: false, reason: 'empty' };
+  var s = Number(o.sbp), d = Number(o.dbp);
+  if (!isFinite(s) || !isFinite(d)) return { valid: false, reason: 'empty' };
+  if (s <= 0 || d <= 0) return { valid: false, reason: 'nonpositive' };
+  var sr = Math.round(s), dr = Math.round(d);
+  if (sr <= dr) return { valid: false, reason: 'order' };
+  if (sr < BP_SBP_MIN || sr > BP_SBP_MAX || dr < BP_DBP_MIN || dr > BP_DBP_MAX) return { valid: false, reason: 'range' };
+  var pulse = null, pulseOut = false;
+  if (__hasVal(o.pulse)) {
+    var p = Number(o.pulse);
+    if (!isFinite(p) || p <= 0) pulseOut = true;
+    else {
+      p = Math.round(p);
+      if (p < BP_PULSE_MIN || p > BP_PULSE_MAX) pulseOut = true; else pulse = p;
+    }
+  }
+  var stage = enCategory(sr, dr, place);
+  var low = (sr < 90 || dr < 60);
+  var urgent = (sr >= 180 || dr >= 120);
+  var level = 'ok';
+  if (stage === 'Low' || stage === 'Slightly raised (high-normal)' || stage === 'Slightly raised') level = 'warn';
+  if (stage === 'Stage 1 hypertension' || stage === 'Stage 2 hypertension' || stage === 'Stage 3 (severe) hypertension' ||
+      stage === 'Stage 1 hypertension (home average)' || stage === 'Stage 2 hypertension (home average)' ||
+      stage === 'Very high - seek urgent advice') level = 'bad';
+  return {
+    valid: true, place: place, sbp: sr, dbp: dr, pulse: pulse, pulseOut: pulseOut,
+    stage: stage, flag: null, low: low, urgent: urgent, level: level,
+    crit: place === 'home' ? 'Home 135/85' : 'Clinic 140/90'
+  };
+}
+
+function bpSort(entries) {
+  var arr = (entries || []).slice();
+  arr.sort(function (a, b) {
+    if (a.date < b.date) return -1;
+    if (a.date > b.date) return 1;
+    var sa = a.slot === 'pm' ? 1 : 0, sb = b.slot === 'pm' ? 1 : 0;
+    return sa - sb;
+  });
+  return arr;
+}
+
+function bpDays(entries) {
+  var seen = {}, out = [];
+  for (var i = 0; i < entries.length; i++) {
+    if (!seen[entries[i].date]) { seen[entries[i].date] = true; out.push(entries[i].date); }
+  }
+  out.sort();
+  return out;
+}
+
+function bpMean(list) {
+  if (!list || !list.length) return null;
+  var ss = 0, dd = 0;
+  for (var i = 0; i < list.length; i++) { ss += Number(list[i].sbp); dd += Number(list[i].dbp); }
+  return { sbp: roundBp(ss / list.length), dbp: roundBp(dd / list.length), n: list.length };
+}
+
+function bpAverages(entries) {
+  var list = bpSort(entries);
+  var days = bpDays(list);
+  if (!list.length) return { count: 0, days: 0, all: null, ex: null, am: null, pm: null, dayList: [] };
+  var first = days[0];
+  var exList = [], amList = [], pmList = [];
+  for (var i = 0; i < list.length; i++) {
+    if (list[i].date !== first) exList.push(list[i]);
+    if (list[i].slot === 'am') amList.push(list[i]); else pmList.push(list[i]);
+  }
+  return {
+    count: list.length, days: days.length, dayList: days,
+    all: bpMean(list), ex: days.length >= 2 ? bpMean(exList) : null,
+    am: amList.length ? bpMean(amList) : null,
+    pm: pmList.length ? bpMean(pmList) : null
+  };
+}
+
+function bpTrimDays(entries) {
+  var list = bpSort(entries);
+  var days = bpDays(list);
+  if (days.length <= BP_MAX_DAYS) return list;
+  var keep = {};
+  for (var i = days.length - BP_MAX_DAYS; i < days.length; i++) keep[days[i]] = true;
+  var out = [];
+  for (var j = 0; j < list.length; j++) if (keep[list[j].date]) out.push(list[j]);
+  return out;
+}
+
+function bpUpsert(entries, e) {
+  var out = [];
+  for (var i = 0; i < (entries || []).length; i++) {
+    var x = entries[i];
+    if (x.date === e.date && x.slot === e.slot) continue;
+    out.push({ date: x.date, slot: x.slot, sbp: x.sbp, dbp: x.dbp });
+  }
+  out.push({ date: e.date, slot: e.slot, sbp: e.sbp, dbp: e.dbp });
+  return bpTrimDays(out);
+}
+
+function bpSanitize(arr) {
+  var out = [];
+  if (!Array.isArray(arr)) return out;
+  for (var i = 0; i < arr.length; i++) {
+    var e = arr[i];
+    if (!e || typeof e.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(e.date)) continue;
+    var s = Number(e.sbp), d = Number(e.dbp);
+    if (!isFinite(s) || !isFinite(d)) continue;
+    s = Math.round(s); d = Math.round(d);
+    if (s <= d || s < BP_SBP_MIN || s > BP_SBP_MAX || d < BP_DBP_MIN || d > BP_DBP_MAX) continue;
+    var slot = (e.slot === 'pm') ? 'pm' : 'am';
+    var kept = [];
+    for (var j = 0; j < out.length; j++) {
+      if (!(out[j].date === e.date && out[j].slot === slot)) kept.push(out[j]);
+    }
+    kept.push({ date: e.date, slot: slot, sbp: s, dbp: d });
+    out = kept;
+  }
+  return bpTrimDays(out);
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) {
+    var el = $(id);
+    if (!el) return;
+    el.className = 'callout ' + cls;
+    el.innerHTML = html;
+  }
+  function radioVal(name) {
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function todayIso() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+
+  var REASON_MSG = {
+    empty: 'Enter both systolic and diastolic blood pressure as numbers.',
+    nonpositive: 'Enter blood pressure as numbers greater than 0.',
+    order: 'Systolic (top) must be higher than diastolic (bottom). Please check the numbers.',
+    range: 'Enter systolic 60–260 mmHg and diastolic 30–160 mmHg.'
+  };
+  var PLACE_NAME = { home: 'Home (HBPM)', clinic: 'Clinic (GP or nurse)' };
+  var SLOT_NAME = { am: 'Morning', pm: 'Evening' };
+  var STAGE_DESC = {
+    'Ideal': 'below 120/80 — ideal.',
+    'Slightly raised (high-normal)': 'clinic 120–139/80–89 — below the hypertension threshold, but worth checking at home.',
+    'Slightly raised': 'home 120–134/80–84 — above ideal but below the 135/85 home threshold.',
+    'Stage 1 hypertension': 'clinic 140/90–159/99 meets the NICE Stage 1 threshold.',
+    'Stage 2 hypertension': 'clinic 160/100–179/119 meets the NICE Stage 2 threshold.',
+    'Stage 3 (severe) hypertension': 'clinic 180/120 or more — NICE Stage 3 (severe). Seek medical advice promptly.',
+    'Stage 1 hypertension (home average)': 'a home average of 135/85–149/94 meets the NICE Stage 1 threshold.',
+    'Stage 2 hypertension (home average)': 'a home average of 150/95 or more meets the NICE Stage 2 threshold.',
+    'Very high - seek urgent advice': 'a home reading of 180/120 or more — seek urgent medical advice.',
+    'Low': 'below 90/60 — if you feel dizzy, faint or unwell, speak to a clinician.'
+  };
+
+  function calc() {
+    var place = radioVal('place') === 'clinic' ? 'clinic' : 'home';
+    var r = classifyBp({ place: place, sbp: $('sbp').value, dbp: $('dbp').value, pulse: $('pulse').value });
+    var badge = $('res-badge');
+    var urg = $('res-urgent');
+    if (!r.valid) {
+      badge.className = 'badge warn';
+      badge.textContent = 'Check your input';
+      setText('res-stage', '—');
+      setText('res-sub', 'Choose where you measured and enter systolic and diastolic numbers.');
+      setText('row-place', PLACE_NAME[place]);
+      setText('row-bp', '—');
+      setText('row-pulse', '—');
+      setText('row-crit', '—');
+      setCallout('res-callout', 'warn', REASON_MSG[r.reason] || REASON_MSG.empty);
+      urg.className = 'callout warn hidden';
+      urg.hidden = true;
+      urg.innerHTML = '';
+      return;
+    }
+    badge.className = 'badge ' + r.level;
+    badge.textContent = 'NICE NG136';
+    setText('res-stage', r.stage);
+    setText('res-sub', r.sbp + '/' + r.dbp + ' mmHg · ' + (r.place === 'home' ? 'home' : 'clinic') + ' reading');
+    setText('row-place', PLACE_NAME[r.place]);
+    setText('row-bp', r.sbp + ' / ' + r.dbp + ' mmHg');
+    setText('row-pulse', r.pulse !== null ? r.pulse + ' bpm' : (r.pulseOut ? 'Out of range (not used)' : '—'));
+    setText('row-crit', r.place === 'home' ? 'Home 135/85 (HBPM)' : 'Clinic 140/90 (NICE NG136)');
+
+    var msg = (r.place === 'home' ? 'Home' : 'Clinic') + ' reading <strong>' + r.sbp + '/' + r.dbp + ' mmHg</strong> — ' + STAGE_DESC[r.stage];
+    if (r.place === 'home' && r.stage === 'Stage 1 hypertension (home average)') msg += ' Keep a 7-day log and take it to your GP.';
+    if (r.low) msg += ' If you feel dizzy, faint or unwell, speak to a clinician.';
+    if (r.pulseOut) msg += ' Enter a pulse between 30 and 220; pulse does not change the blood pressure category.';
+    setCallout('res-callout', r.level === 'ok' ? 'good' : 'warn', msg);
+
+    if (r.urgent) {
+      urg.className = 'callout warn';
+      urg.hidden = false;
+      urg.innerHTML = 'A reading of <strong>180/120 mmHg or more</strong> is very high. If you have chest pain, severe headache, dizziness, vision changes, weakness or trouble speaking, call emergency services (911 in the US, 999 in the UK, 119 in Korea) now. Even without symptoms, see a clinician promptly.';
+    } else {
+      urg.className = 'callout warn hidden';
+      urg.hidden = true;
+      urg.innerHTML = '';
+    }
+  }
+
+  var logEntries = [];
+  var clearArmed = false;
+
+  function loadLog() {
+    var raw = null;
+    try { raw = localStorage.getItem(BP_STORE_KEY); } catch (e) { raw = null; }
+    if (!raw) return [];
+    var arr = null;
+    try { arr = JSON.parse(raw); } catch (e2) { arr = null; }
+    return bpSanitize(arr);
+  }
+
+  function saveLog() {
+    try { localStorage.setItem(BP_STORE_KEY, JSON.stringify(logEntries)); return true; } catch (e) { return false; }
+  }
+
+  function fmtPair(m) { return m ? (m.sbp + ' / ' + m.dbp + ' mmHg') : '—'; }
+  function dayWord(n) { return n + (n === 1 ? ' day' : ' days'); }
+
+  function renderLog() {
+    var st = bpAverages(logEntries);
+    var badge = $('avg-badge');
+    if (!st.count) {
+      badge.className = 'badge warn';
+      badge.textContent = 'No readings';
+      setText('avg-ex', '—');
+      setText('avg-ex-sub', 'No readings yet. Add morning and evening readings in the 7-day log tab.');
+      setText('avg-all', '—');
+      setText('avg-ex-row', '—');
+      setText('avg-am', '—');
+      setText('avg-pm', '—');
+      setText('avg-days', '0 days');
+      setText('avg-count', '0');
+      setCallout('avg-callout', 'good', 'No readings yet. Add morning and evening readings for <strong>7 days (at least 5)</strong> and this tab will judge the first-day-excluded average against the home 135/85 threshold.');
+    } else {
+      if (st.days < 5) { badge.className = 'badge warn'; badge.textContent = dayWord(st.days) + ' · at least 5 recommended'; }
+      else if (st.days < 7) { badge.className = 'badge ok'; badge.textContent = dayWord(st.days) + ' · 5+ days'; }
+      else { badge.className = 'badge ok'; badge.textContent = dayWord(st.days) + ' · 7-day target met'; }
+      var chosen = st.ex || st.all;
+      var chosenLabel = st.ex ? 'First-day-excluded average' : 'Overall average (1 day only)';
+      var jr = classifyBp({ place: 'home', sbp: chosen.sbp, dbp: chosen.dbp });
+      setText('avg-ex', fmtPair(chosen));
+      setText('avg-ex-sub', chosenLabel + ' of ' + chosen.n + ' readings · ' + jr.stage);
+      setText('avg-all', fmtPair(st.all));
+      setText('avg-ex-row', st.ex ? fmtPair(st.ex) : '—');
+      setText('avg-am', st.am ? fmtPair(st.am) : '—');
+      setText('avg-pm', st.pm ? fmtPair(st.pm) : '—');
+      setText('avg-days', dayWord(st.days));
+      setText('avg-count', String(st.count));
+      var bad = (jr.stage !== 'Ideal' && jr.stage !== 'Slightly raised');
+      var cm = chosenLabel + ' <strong>' + chosen.sbp + '/' + chosen.dbp + ' mmHg</strong> — <strong>' + jr.stage + '</strong>. ';
+      if (bad) cm += 'That reaches the home threshold (135/85 or more).';
+      else cm += 'That is below the home threshold (135/85).';
+      if (bad && st.days >= 5) cm += ' You have 5 or more days recorded — take this log to your GP.';
+      if (st.days < 5) cm += ' Only ' + dayWord(st.days) + ' recorded — a home average should cover at least 5 days (7 ideal).';
+      setCallout('avg-callout', bad ? 'warn' : 'good', cm);
+    }
+
+    var list = bpSort(logEntries);
+    var days = bpDays(list);
+    var first = days.length >= 2 ? days[0] : null;
+    var html = '';
+    for (var i = list.length - 1; i >= 0; i--) {
+      var e = list[i];
+      var mark = (first && e.date === first) ? ' (first day)' : '';
+      html += '<tr><td>' + e.date + mark + '</td><td>' + SLOT_NAME[e.slot] + '</td><td class="num">' + e.sbp + ' mmHg</td><td class="num">' + e.dbp + ' mmHg</td></tr>';
+    }
+    $('log-body').innerHTML = html;
+    $('log-empty').hidden = list.length > 0;
+  }
+
+  function addEntry() {
+    var date = $('log-date').value;
+    if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) {
+      setCallout('log-msg', 'warn', 'Pick a date first.');
+      return;
+    }
+    var chk = classifyBp({ place: 'home', sbp: $('log-sbp').value, dbp: $('log-dbp').value });
+    if (!chk.valid) {
+      setCallout('log-msg', 'warn', REASON_MSG[chk.reason] || REASON_MSG.empty);
+      return;
+    }
+    var slot = radioVal('slot') === 'pm' ? 'pm' : 'am';
+    var replaced = false;
+    for (var i = 0; i < logEntries.length; i++) {
+      if (logEntries[i].date === date && logEntries[i].slot === slot) { replaced = true; break; }
+    }
+    logEntries = bpUpsert(logEntries, { date: date, slot: slot, sbp: chk.sbp, dbp: chk.dbp });
+    var okSave = saveLog();
+    clearArmed = false;
+    $('log-clear').textContent = 'Clear all readings';
+    renderLog();
+    var m = date + ' ' + SLOT_NAME[slot] + ' reading ' + (replaced ? 'updated' : 'saved') + ': ' + chk.sbp + '/' + chk.dbp + ' mmHg (' + chk.stage + ').';
+    if (!okSave) m += ' It could not be saved in this browser, so it will disappear on reload.';
+    setCallout('log-msg', okSave ? 'good' : 'warn', m);
+  }
+
+  function onClear() {
+    var btn = $('log-clear');
+    if (!logEntries.length) {
+      setCallout('log-msg', 'warn', 'There are no readings to clear.');
+      btn.textContent = 'Clear all readings';
+      clearArmed = false;
+      return;
+    }
+    if (!clearArmed) {
+      clearArmed = true;
+      btn.textContent = 'Press again to delete all';
+      setCallout('log-msg', 'warn', 'Press the button <strong>once more</strong> to delete all ' + logEntries.length + ' saved readings.');
+      return;
+    }
+    clearArmed = false;
+    logEntries = [];
+    try { localStorage.removeItem(BP_STORE_KEY); } catch (e) { }
+    btn.textContent = 'Clear all readings';
+    renderLog();
+    setCallout('log-msg', 'good', 'All saved readings were deleted.');
+  }
+
+  function showTab(name) {
+    ['check', 'log'].forEach(function (n) {
+      var panel = $('panel-' + n);
+      var tab = $('tab-' + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.className = on ? 'tab active' : 'tab';
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="place"]'), function (el) {
+    el.addEventListener('change', calc);
+  });
+  ['sbp', 'dbp', 'pulse'].forEach(function (id) { $(id).addEventListener('input', calc); });
+  $('log-add').addEventListener('click', addEntry);
+  $('log-clear').addEventListener('click', onClear);
+  if (!$('log-date').value) $('log-date').value = todayIso();
+  logEntries = loadLog();
+  calc();
+  renderLog();
+})();
+  </script>
+</body>
+</html>
