@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>만 나이 계산기 · D-day · 2027 공휴일 | 생활툴허브</title>
+  <meta name="description" content="생년월일을 넣으면 만 나이와 다음 생일 D-day·태어난 지 며칠인지 계산하고, 두 날짜로 D-day·날짜 더하기를, 2027년 한국 24일·일본 17일·미국 11일 공휴일까지 한 번에 확인합니다.">
+  <link rel="canonical" href="https://nk4578.github.io/date-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/date-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/date-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/date-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/date-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="만 나이 계산기 · D-day · 2027 공휴일 | 생활툴허브">
+  <meta property="og:description" content="만 나이·다음 생일 D-day·태어난 지 며칠, D-day·날짜 더하기·빼기, 2027년 한국·일본·미국 공휴일과 다음 공휴일 D-day를 한 번에 계산합니다.">
+  <meta property="og:url" content="https://nk4578.github.io/date-calculator.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; word-break: keep-all; overflow-wrap: anywhere; }
+    .hol-past td { color: #94a3b8; }
+    .hol-next td { background: #eaf0ff; font-weight: 700; }
+    .hol-today td { background: #e7f6ec; font-weight: 700; }
+    @media (max-width: 560px) { .tab { font-size: .86rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "만 나이·D-day·2027 공휴일 계산기",
+  "url": "https://nk4578.github.io/date-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "생년월일과 기준일로 만 나이·다음 생일 D-day·태어난 지 며칠을 계산하고, 두 날짜로 D-day와 날짜 더하기·빼기를, 2027년 한국·일본·미국 공휴일과 다음 공휴일 D-day를 계산합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#daily-utils">일상 유틸리티</a> › 만 나이·D-day·2027 공휴일 계산기</nav>
+      <div class="page-head">
+        <h1>만 나이·D-day·2027 공휴일 계산기</h1>
+        <p><strong>생년월일</strong>을 넣으면 <strong>만 나이</strong>(생일 당일 +1, 1세 미만은 개월 수)와 <strong>다음 생일 D-day·태어난 지 며칠</strong>을 계산하고, 두 날짜로 <strong>D-day·날짜 더하기/빼기</strong>를, <strong>2027년 공휴일</strong>(한국 24일·일본 17일·미국 11일)을 각국 공식 발표 그대로 보여 드립니다.</p>
+        <p style="font-size:.9rem;color:#475569">기준: 민법 제158조·행정기본법 제7조의2(만 나이), 우주항공청 「2027년 월력요항」·한국천문연구원 달력자료, 일본 내각부 「国民の祝日」·국립천문대 暦要項, 미국 OPM Federal Holidays 2027 (2027년 1월 1일 확인).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="계산기 선택">
+        <button type="button" class="tab" role="tab" id="tab-age" aria-selected="true" aria-controls="panel-age" data-tab="age">🎂 만 나이</button>
+        <button type="button" class="tab" role="tab" id="tab-dday" aria-selected="false" aria-controls="panel-dday" data-tab="dday" tabindex="-1">📅 D-day·날짜</button>
+        <button type="button" class="tab" role="tab" id="tab-holiday" aria-selected="false" aria-controls="panel-holiday" data-tab="holiday" tabindex="-1">📆 2027 공휴일</button>
+      </div>
+
+      <div class="tab-panel" id="panel-age" role="tabpanel" aria-labelledby="tab-age">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="age-input-title">
+            <h2 id="age-input-title">생년월일·기준일 입력</h2>
+
+            <div class="field">
+              <label for="birth">생년월일</label>
+              <input type="date" id="birth" min="1900-01-01" max="2100-12-31">
+              <span class="hint">양력 생년월일을 고르세요. 2월 29일생은 평년에 3월 1일에 한 살이 늡니다.</span>
+            </div>
+
+            <div class="field">
+              <label for="age-ref">기준일 (기본: 오늘)</label>
+              <input type="date" id="age-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">비워 두면 오늘 날짜로 계산합니다. 생일·계약·시험 날짜처럼 특정 날짜 기준 나이도 계산할 수 있습니다.</span>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn ghost" id="age-today">오늘 날짜로 되돌리기</button>
+            </div>
+            <p class="tool-meta">나이 계산은 민법 제158조·행정기본법 제7조의2의 만 나이 기준을 따릅니다. 입력한 날짜는 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p>
+          </section>
+
+          <aside aria-labelledby="age-result-title">
+            <div class="result">
+              <div class="badge warn" id="age-badge">만 나이</div>
+              <div class="result-label" id="age-result-title">만 나이</div>
+              <div class="result-main" id="age-main">—</div>
+              <div class="result-sub" id="age-sub">생년월일을 고르면 오늘 기준 만 나이를 계산해 드립니다.</div>
+              <dl class="rows">
+                <div><dt>만 나이</dt><dd id="age-years">—</dd></div>
+                <div><dt>다음 생일</dt><dd id="age-next-bday" class="long">—</dd></div>
+                <div><dt>태어난 지</dt><dd id="age-days">—</dd></div>
+                <div><dt>기준일</dt><dd id="age-ref-row">—</dd></div>
+              </dl>
+              <div class="callout good" id="age-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-dday" role="tabpanel" aria-labelledby="tab-dday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dday-input-title">
+            <h2 id="dday-input-title">D-day·날짜 계산</h2>
+
+            <div class="field">
+              <label for="dday-base">기준일 (기본: 오늘)</label>
+              <input type="date" id="dday-base" min="1900-01-01" max="2100-12-31">
+              <span class="hint">D-day와 날짜 더하기에 함께 쓰는 기준 날짜입니다. 비워 두면 오늘로 계산합니다.</span>
+            </div>
+
+            <div class="field">
+              <label for="dday-target">목표일</label>
+              <input type="date" id="dday-target" min="1900-01-01" max="2100-12-31">
+              <span class="hint">D-day를 셀 날짜를 고르세요. 기준일과 같으면 D-DAY, 남았으면 D-n, 지났으면 D+n으로 표시합니다.</span>
+            </div>
+
+            <div class="field">
+              <label for="add-days">기준일에서 며칠 더하거나 빼기</label>
+              <div class="segmented" role="radiogroup" aria-label="더하기 또는 빼기">
+                <input type="radio" name="add-sign" id="add-plus" value="plus" checked><label for="add-plus">＋ 더하기</label>
+                <input type="radio" name="add-sign" id="add-minus" value="minus"><label for="add-minus">− 빼기</label>
+              </div>
+              <div class="input-affix" style="margin-top:8px"><input type="number" id="add-days" value="100" min="0" max="36500" step="1" inputmode="numeric"><span class="affix">일</span></div>
+              <span class="hint">0~36,500일(약 100년) 사이의 정수를 넣으세요. 윤년도 자동으로 반영합니다.</span>
+            </div>
+
+            <p class="tool-meta">날짜 계산은 시간대·서머타임 영향을 받지 않도록 UTC 날짜 연산으로 처리하며, 입력값은 어디에도 저장되지 않습니다.</p>
+          </section>
+
+          <aside aria-labelledby="dday-result-title add-result-title" style="display:grid;gap:16px">
+            <div class="result">
+              <div class="badge warn" id="dday-badge">목표일 입력</div>
+              <div class="result-label" id="dday-result-title">D-day</div>
+              <div class="result-main" id="dday-main">—</div>
+              <div class="result-sub" id="dday-sub">목표일을 고르면 기준일부터 며칠인지 계산해 드립니다.</div>
+              <dl class="rows">
+                <div><dt>기준일</dt><dd id="dday-base-row">—</dd></div>
+                <div><dt>목표일</dt><dd id="dday-target-row">—</dd></div>
+                <div><dt>요일</dt><dd id="dday-weekday">—</dd></div>
+                <div><dt>남은 일수</dt><dd id="dday-days">—</dd></div>
+              </dl>
+              <div class="callout good" id="dday-callout" style="margin-top:12px">—</div>
+            </div>
+            <div class="result">
+              <div class="badge ok" id="add-badge">날짜 계산</div>
+              <div class="result-label" id="add-result-title">날짜 더하기·빼기</div>
+              <div class="result-main" id="add-main">—</div>
+              <div class="result-sub" id="add-sub">—</div>
+              <div class="callout good" id="add-callout">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-holiday" role="tabpanel" aria-labelledby="tab-holiday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="hol-input-title">
+            <h2 id="hol-input-title">2027년 공휴일 조회</h2>
+
+            <div class="field">
+              <label id="hol-country-label">국가</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="hol-country-label">
+                <input type="radio" name="hol-country" id="hol-kr" value="kr" checked><label for="hol-kr">🇰🇷 한국</label>
+                <input type="radio" name="hol-country" id="hol-jp" value="jp"><label for="hol-jp">🇯🇵 일본</label>
+                <input type="radio" name="hol-country" id="hol-us" value="us"><label for="hol-us">🇺🇸 미국</label>
+              </div>
+              <span class="hint">한국 24일 · 일본 17일 · 미국 11일(2027년). 각국 공식 발표를 그대로 옮겼습니다.</span>
+            </div>
+
+            <div class="field">
+              <label for="hol-ref">기준일 (기본: 오늘)</label>
+              <input type="date" id="hol-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">비워 두면 오늘. 기준일과 같은 날 또는 그다음에 오는 공휴일을 찾아 D-day로 보여 드립니다.</span>
+            </div>
+
+            <p class="tool-meta">2027년 공휴일만 제공합니다. 임시공휴일·선거일, 회사·학교 고유 휴무는 포함하지 않았습니다. 일본 3/22와 미국 6/18·7/5·12/24처럼 대체·이월된 날짜는 실제로 쉬는 날짜로 넣었습니다.</p>
+          </section>
+
+          <aside aria-labelledby="hol-result-title">
+            <div class="result">
+              <div class="badge ok" id="hol-badge">2027 공휴일</div>
+              <div class="result-label" id="hol-result-title">다음 공휴일까지</div>
+              <div class="result-main" id="hol-main">—</div>
+              <div class="result-sub" id="hol-sub">국가와 기준일을 고르면 다음 공휴일을 알려 드립니다.</div>
+              <dl class="rows">
+                <div><dt>기준일</dt><dd id="hol-ref-row">—</dd></div>
+                <div><dt>다음 공휴일</dt><dd id="hol-next" class="long">—</dd></div>
+                <div><dt>남은 일수</dt><dd id="hol-days">—</dd></div>
+                <div><dt>2027년 공휴일 수</dt><dd id="hol-count">—</dd></div>
+                <div><dt>마지막 공휴일</dt><dd id="hol-last" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="hol-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="section" aria-labelledby="hol-list-title">
+          <h2 id="hol-list-title">2027년 <span id="hol-list-country">한국</span> 공휴일 전체 목록</h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>날짜</th><th>요일</th><th>공휴일</th></tr></thead>
+              <tbody id="hol-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="hol-list-note">기준일이 지난 공휴일은 흐리게, 다음 공휴일은 파란색, 기준일이 공휴일이면 초록색으로 표시합니다. 임시공휴일·선거일은 포함하지 않았습니다.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">수면 주기 계산기</span>
+              <span class="quick-desc">일찍 나가야 하는 날, 90분 수면 주기로 취침 시각을 역산해 보세요. 공휴일 전날 밤 계획에도 쓸 수 있습니다.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="char-counter.html">
+            <span class="quick-icon" aria-hidden="true">✍️</span>
+            <span class="quick-text">
+              <span class="quick-name">큰글씨 글자수·메모 변환기</span>
+              <span class="quick-desc">초대장·공지 문구의 글자수를 세고, 어르신도 읽기 쉬운 큰 글씨 화면으로 바꿔 보여 줄 수 있습니다.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how-age-title">
+        <h2 id="how-age-title">만 나이, 이렇게 계산합니다</h2>
+        <p>2023년 6월 28일부터 행정과 민사에서 나이는 특별한 규정이 없으면 <strong>만 나이</strong>로 계산합니다(행정기본법 제7조의2, 민법 제158조). 만 나이는 출생일을 0세로 보고, <strong>생일이 돌아올 때마다</strong> 한 살씩 늘어나는 방식입니다. 생일 당일부터 새 나이가 되고, 생일 전날까지는 이전 나이입니다.</p>
+        <ul>
+          <li><strong>계산 공식</strong> — 기준일의 월·일이 생년월일의 월·일보다 앞서면 <code>기준 연도 − 출생 연도 − 1</code>, 같거나 뒤면 <code>기준 연도 − 출생 연도</code>입니다.</li>
+          <li><strong>생일 당일 +1</strong> — 예를 들어 1988년 7월 8일생은 2026년 7월 8일부터 만 38세, 2027년 7월 8일부터 만 39세입니다.</li>
+          <li><strong>1세 미만</strong> — 민법 제158조 단서에 따라 개월 수로 표시합니다. 태어난 날은 0개월입니다.</li>
+          <li><strong>2월 29일생</strong> — 윤년에는 2월 29일, 평년에는 <strong>3월 1일</strong>에 한 살이 늡니다. 민법 제160조 제3항은 월·연으로 정한 기간의 마지막 달에 해당 일이 없으면 그 달의 말일에 기간이 끝난다고 정하고 있어, 평년에는 2월 28일이 끝나는 때(3월 1일 0시)에 한 살이 늘어난다고 해석합니다. 다만 2월 29일생만 따로 다룬 조문은 아니므로 기관에 따라 처리와 확인이 다를 수 있습니다 — 중요한 일정은 해당 기관에 확인하세요.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>생년월일</th><th>기준일</th><th>만 나이</th><th>다음 생일</th><th class="num">태어난 지</th></tr></thead>
+            <tbody>
+              <tr><td>1988-07-08</td><td>2027-01-01</td><td>38세</td><td>2027-07-08 (목) · D-188</td><td class="num">14,056일</td></tr>
+              <tr><td>2000-02-29</td><td>2027-01-01</td><td>26세</td><td>2027-03-01 (월) · D-59</td><td class="num">9,803일</td></tr>
+              <tr><td>2026-10-15</td><td>2026-12-31</td><td>2개월</td><td>2027-10-15 (금) · D-288</td><td class="num">77일</td></tr>
+              <tr><td>2000-02-29</td><td>2027-03-01</td><td>27세</td><td>2027-03-01 (월) · D-DAY</td><td class="num">9,862일</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>같은 표를 위 <strong>만 나이</strong> 탭에 그대로 넣으면 같은 값이 나옵니다. 기준일을 생일로 바꾸면 다음 생일이 <strong>D-DAY</strong>로 표시됩니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how-dday-title">
+        <h2 id="how-dday-title">D-day·날짜 더하기 사용법</h2>
+        <p>D-day는 기준일을 0일로 보고 목표일까지의 날짜 차이를 셉니다. 목표일이 기준일과 같으면 <strong>D-DAY</strong>, 하루 뒤면 <strong>D-1</strong>, 하루 지났으면 <strong>D+1</strong>입니다. 날짜를 셀 때 첫날을 포함하느냐에 따라 하루 차이가 날 수 있으니, 시험·계약 날짜는 기준일을 꼭 확인하세요.</p>
+        <ul>
+          <li><strong>D-day 예시</strong> — 2027-01-01을 기준일로 하면 설 연휴 첫날 2027-02-06(토)은 <strong>D-36</strong>, 추석 2027-09-15(수)은 <strong>D-257</strong>, 2027-01-18(월·미국 MLK 데이)은 <strong>D-17</strong>입니다.</li>
+          <li><strong>날짜 더하기</strong> — 2027-01-01에서 100일 더하면 2027-04-11(일), 32일 더하면 2027-02-02(화)입니다.</li>
+          <li><strong>날짜 빼기</strong> — 2027-01-01에서 32일 빼면 2026-11-30(월)입니다.</li>
+          <li><strong>윤년</strong> — 2027년은 365일(평년), 2028년은 2월 29일이 있는 366일(윤년)입니다. 날짜 계산은 윤년과 월별 일수를 자동으로 반영합니다.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="kr-holiday-title">
+        <h2 id="kr-holiday-title">2027년 한국 공휴일 — 24일</h2>
+        <p>우주항공청 「2027년 월력요항」(2026년 6월 29일 발표)과 한국천문연구원 「2027년 달력자료」 기준으로, 2027년 관공서 공휴일과 대체공휴일은 모두 <strong>24일</strong>입니다. 이 가운데 9일이 토·일과 겹쳐 <strong>평일 공휴일은 15일</strong>이고, 주 5일제 기준으로 토·일을 더하면 1년에 <strong>119일</strong>을 쉽니다.</p>
+        <ul>
+          <li><strong>설날</strong> — 2월 7일(일). 연휴는 2월 6일(토)~9일(화) <strong>나흘</strong>이며, 설날이 일요일과 겹쳐 2월 9일(화)이 대체공휴일입니다.</li>
+          <li><strong>추석</strong> — 9월 15일(수). 연휴는 9월 14일(화)~16일(목) <strong>사흘</strong>입니다.</li>
+          <li><strong>대체공휴일 7일</strong> — 2/9(설날), 5/3(노동절), 7/19(제헌절), 8/16(광복절), 10/4(개천절), 10/11(한글날), 12/27(기독탄신일).</li>
+          <li><strong>대체공휴일이 없는 날</strong> — 신정(1/1)과 현충일(6/6)은 일요일·다른 공휴일과 겹쳐도 대체공휴일이 없습니다(관공서의 공휴일에 관한 규정).</li>
+          <li><strong>제헌절·노동절</strong> — 2026년부터 공휴일로 다시 지정되어 2027년에는 노동절 5/1(토)·제헌절 7/17(토)과 각각의 대체공휴일이 더해졌습니다.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>날짜</th><th>요일</th><th>공휴일</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>금</td><td>신정</td></tr>
+              <tr><td>2027-02-06</td><td>토</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-07</td><td>일</td><td>설날</td></tr>
+              <tr><td>2027-02-08</td><td>월</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-09</td><td>화</td><td>대체공휴일(설날)</td></tr>
+              <tr><td>2027-03-01</td><td>월</td><td>3·1절</td></tr>
+              <tr><td>2027-05-01</td><td>토</td><td>노동절</td></tr>
+              <tr><td>2027-05-03</td><td>월</td><td>대체공휴일(노동절)</td></tr>
+              <tr><td>2027-05-05</td><td>수</td><td>어린이날</td></tr>
+              <tr><td>2027-05-13</td><td>목</td><td>부처님오신날</td></tr>
+              <tr><td>2027-06-06</td><td>일</td><td>현충일</td></tr>
+              <tr><td>2027-07-17</td><td>토</td><td>제헌절</td></tr>
+              <tr><td>2027-07-19</td><td>월</td><td>대체공휴일(제헌절)</td></tr>
+              <tr><td>2027-08-15</td><td>일</td><td>광복절</td></tr>
+              <tr><td>2027-08-16</td><td>월</td><td>대체공휴일(광복절)</td></tr>
+              <tr><td>2027-09-14</td><td>화</td><td>추석 연휴</td></tr>
+              <tr><td>2027-09-15</td><td>수</td><td>추석</td></tr>
+              <tr><td>2027-09-16</td><td>목</td><td>추석 연휴</td></tr>
+              <tr><td>2027-10-03</td><td>일</td><td>개천절</td></tr>
+              <tr><td>2027-10-04</td><td>월</td><td>대체공휴일(개천절)</td></tr>
+              <tr><td>2027-10-09</td><td>토</td><td>한글날</td></tr>
+              <tr><td>2027-10-11</td><td>월</td><td>대체공휴일(한글날)</td></tr>
+              <tr><td>2027-12-25</td><td>토</td><td>기독탄신일</td></tr>
+              <tr><td>2027-12-27</td><td>월</td><td>대체공휴일(기독탄신일)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>2027년 3일 이상 연휴 — 10번</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>연휴</th><th>기간</th><th class="num">일수</th></tr></thead>
+            <tbody>
+              <tr><td>신정</td><td>1/1(금)~1/3(일)</td><td class="num">3</td></tr>
+              <tr><td>설날</td><td>2/6(토)~2/9(화)</td><td class="num">4</td></tr>
+              <tr><td>3·1절</td><td>2/27(토)~3/1(월)</td><td class="num">3</td></tr>
+              <tr><td>노동절</td><td>5/1(토)~5/3(월)</td><td class="num">3</td></tr>
+              <tr><td>제헌절</td><td>7/17(토)~7/19(월)</td><td class="num">3</td></tr>
+              <tr><td>광복절</td><td>8/14(토)~8/16(월)</td><td class="num">3</td></tr>
+              <tr><td>추석</td><td>9/14(화)~9/16(목)</td><td class="num">3</td></tr>
+              <tr><td>개천절</td><td>10/2(토)~10/4(월)</td><td class="num">3</td></tr>
+              <tr><td>한글날</td><td>10/9(토)~10/11(월)</td><td class="num">3</td></tr>
+              <tr><td>성탄절</td><td>12/25(토)~12/27(월)</td><td class="num">3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>임시공휴일·선거일은 들어 있지 않습니다.</strong> 월력요항의 공휴일 표에는 선거일과 임시공휴일이 포함되지 않으므로, 정부가 따로 정하면 그때 추가됩니다. 병원·은행·관공서 휴무는 기관 안내를 함께 확인하세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="jp-holiday-title">
+        <h2 id="jp-holiday-title">2027년 일본 공휴일 — 17일</h2>
+        <p>일본 내각부 「令和9年(2027年)の国民の祝日・休日」와 국립천문대 「令和9年暦要項」 기준으로, 2027년 일본의 공휴일(国民の祝日)은 16일이고, 3월 21일 春分の日(일요일)의 <strong>振替休日</strong>인 3월 22일(월)을 더해 모두 <strong>17일</strong>입니다. 振替休日은 「国民の祝日に関する法律」 제3조 제2항에 따라 공휴일이 일요일이면 그다음 평일을 공휴일로 하는 제도입니다.</p>
+        <ul>
+          <li><strong>5월 황금연휴</strong> — 5월 3일(월) 憲法記念日, 5월 4일(화) みどりの日, 5월 5일(수) こどもの日 3일 연속.</li>
+          <li><strong>9월 연휴</strong> — 9월 20일(월) 敬老の日과 9월 23일(목) 秋分の日 사이의 9월 22일(수)에 유급휴가를 내면 5연휴가 됩니다.</li>
+          <li><strong>해외여행·일정</strong> — 3월 22일(월)과 5월 3~5일, 9월 20·23일은 일본 현지 관공서·은행도 쉽니다.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>날짜</th><th>요일</th><th>공휴일</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>금</td><td>元日</td></tr>
+              <tr><td>2027-01-11</td><td>월</td><td>成人の日</td></tr>
+              <tr><td>2027-02-11</td><td>목</td><td>建国記念の日</td></tr>
+              <tr><td>2027-02-23</td><td>화</td><td>天皇誕生日</td></tr>
+              <tr><td>2027-03-21</td><td>일</td><td>春分の日</td></tr>
+              <tr><td>2027-03-22</td><td>월</td><td>休日（振替休日）</td></tr>
+              <tr><td>2027-04-29</td><td>목</td><td>昭和の日</td></tr>
+              <tr><td>2027-05-03</td><td>월</td><td>憲法記念日</td></tr>
+              <tr><td>2027-05-04</td><td>화</td><td>みどりの日</td></tr>
+              <tr><td>2027-05-05</td><td>수</td><td>こどもの日</td></tr>
+              <tr><td>2027-07-19</td><td>월</td><td>海の日</td></tr>
+              <tr><td>2027-08-11</td><td>수</td><td>山の日</td></tr>
+              <tr><td>2027-09-20</td><td>월</td><td>敬老の日</td></tr>
+              <tr><td>2027-09-23</td><td>목</td><td>秋分の日</td></tr>
+              <tr><td>2027-10-11</td><td>월</td><td>スポーツの日</td></tr>
+              <tr><td>2027-11-03</td><td>수</td><td>文化の日</td></tr>
+              <tr><td>2027-11-23</td><td>화</td><td>勤労感謝の日</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="us-holiday-title">
+        <h2 id="us-holiday-title">2027년 미국 연방 공휴일 — 11일</h2>
+        <p>미국 인사관리국(OPM) 「Federal Holidays 2027」 기준으로 2027년 연방 공휴일은 <strong>11일</strong>입니다. 연방 공휴일이 토요일이면 대부분의 연방 직원은 <strong>앞선 금요일</strong>에, 일요일이면 <strong>다음 월요일</strong>에 쉽니다(5 U.S.C. 6103(b), Executive Order 11582). 그래서 2027년에는 6월 18일(금)·7월 5일(월)·12월 24일(금)이 대체일(observed)로 쉬는 날입니다.</p>
+        <ul>
+          <li><strong>observed 3일</strong> — 6/18 Juneteenth National Independence Day(6/19가 토요일), 7/5 Independence Day(7/4가 일요일), 12/24 Christmas Day(12/25가 토요일).</li>
+          <li><strong>주·회사 휴무</strong> — 주(州) 공휴일, 회사·학교 휴무는 연방 공휴일과 다를 수 있습니다. 은행·우체국 휴무도 기관 안내를 확인하세요.</li>
+          <li><strong>한국과 다른 점</strong> — 미국에는 설·추석 같은 음력 명절이나 대체공휴일 제도가 따로 없고, 토·일과 겹치면 위 규칙대로 앞뒤 평일로 옮깁니다.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>날짜</th><th>요일</th><th>공휴일</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>금</td><td>New Year's Day</td></tr>
+              <tr><td>2027-01-18</td><td>월</td><td>Birthday of Martin Luther King, Jr.</td></tr>
+              <tr><td>2027-02-15</td><td>월</td><td>Washington's Birthday</td></tr>
+              <tr><td>2027-05-31</td><td>월</td><td>Memorial Day</td></tr>
+              <tr><td>2027-06-18</td><td>금</td><td>Juneteenth National Independence Day (observed)</td></tr>
+              <tr><td>2027-07-05</td><td>월</td><td>Independence Day (observed)</td></tr>
+              <tr><td>2027-09-06</td><td>월</td><td>Labor Day</td></tr>
+              <tr><td>2027-10-11</td><td>월</td><td>Columbus Day</td></tr>
+              <tr><td>2027-11-11</td><td>목</td><td>Veterans Day</td></tr>
+              <tr><td>2027-11-25</td><td>목</td><td>Thanksgiving Day</td></tr>
+              <tr><td>2027-12-24</td><td>금</td><td>Christmas Day (observed)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>만 나이와 흔히 말하는 나이(세는나이)는 어떻게 다른가요?</summary>
+          <div class="faq-body"><p>2023년 6월 28일부터 법령과 행정에서는 특별한 규정이 없으면 <strong>만 나이</strong>를 씁니다. 만 나이는 생일이 돌아올 때마다 한 살 늘고, 세는나이는 태어난 해를 1살로 보고 새해 1월 1일에 한 살 늘어납니다. 2027년 1월 1일 기준으로 1988년 7월 8일생의 만 나이는 38세이고, 세는나이로는 40살입니다. 이 도구는 만 나이만 계산합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>생일 당일에는 몇 살인가요?</summary>
+          <div class="faq-body"><p>생일 당일부터 새 나이입니다. 1988년 7월 8일생은 2027년 7월 7일까지 만 38세, 2027년 7월 8일부터 만 39세입니다. 만 나이 탭의 기준일을 생일로 바꾸면 다음 생일이 D-DAY로 표시됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>2월 29일생은 평년에 언제 한 살이 되나요?</summary>
+          <div class="faq-body"><p>이 계산기는 평년에 <strong>3월 1일</strong>에 한 살이 느는 것으로 계산합니다(민법 제160조 제3항 해석). 2월 28일에는 아직 이전 나이이고, 3월 1일부터 새 나이입니다. 다만 2월 29일생만 따로 정한 조문은 없어 기관에 따라 다를 수 있으니, 취업·계약·학교처럼 나이가 중요한 일은 해당 기관에 확인하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>1세 미만은 어떻게 표시되나요?</summary>
+          <div class="faq-body"><p>민법 제158조 단서와 행정기본법 제7조의2 단서에 따라 1세가 되지 않으면 <strong>개월 수</strong>로 표시할 수 있습니다. 이 계산기는 1세 미만이면 만 N개월로 보여 드리고, 태어난 지 며칠인지도 함께 계산합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>D-day는 기준일을 포함해서 세나요?</summary>
+          <div class="faq-body"><p>기준일을 0일(오늘이면 D-DAY)로 보고 셉니다. 내일이면 D-1, 어제면 D+1입니다. 기준일을 포함해 세는 방식과는 하루 차이가 날 수 있으니, 시험·계약·접수 마감은 기준일을 꼭 확인하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>2027년 한국 공휴일은 모두 며칠인가요?</summary>
+          <div class="faq-body"><p>관공서 공휴일·대체공휴일이 <strong>24일</strong>이고, 이 가운데 9일이 토·일과 겹쳐 평일 공휴일은 15일입니다. 주 5일제 기준으로 토·일을 더하면 119일을 쉽니다(우주항공청 「2027년 월력요항」).</p></div>
+        </details>
+        <details class="faq">
+          <summary>임시공휴일과 선거일도 들어 있나요?</summary>
+          <div class="faq-body"><p>아닙니다. 월력요항의 공휴일 표에는 선거일·임시공휴일이 들어가지 않으므로 이 도구에도 포함하지 않았습니다. 정부가 임시공휴일을 정하면 그때 추가됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>2027년이 아닌 날짜도 계산할 수 있나요?</summary>
+          <div class="faq-body"><p>만 나이와 D-day·날짜 더하기는 1900년~2100년 사이의 날짜라면 어느 날짜든 계산할 수 있습니다. 공휴일은 <strong>2027년만</strong> 제공하며, 기준일이 2027년 밖이면 그 사실을 알려 드립니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>계산한 공휴일이 실제 휴무와 다를 수 있나요?</summary>
+          <div class="faq-body"><p>각국 공식 발표를 그대로 옮겼지만, 임시공휴일·선거일, 회사·학교·주(州)의 고유 휴무, 기관별 사정으로 달라질 수 있습니다. 중요한 일정은 관보·기관 공고를 확인하세요. 기준일은 2027년 1월 1일입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 생년월일이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 생년월일·날짜는 서버로 보내지 않고 지금 쓰는 브라우저 안에서만 계산합니다. 페이지를 새로 고치거나 닫으면 입력값은 남지 않습니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">기준일 · 공식 출처</h2>
+        <div class="callout">
+          <strong>기준일</strong> 2027년 1월 1일 확인 · <strong>계산 가정</strong> 만 나이는 민법 제158조·행정기본법 제7조의2의 만 나이 기준(생일 당일 +1, 1세 미만 개월 수, 2월 29일생은 평년 3월 1일)을 따릅니다. D-day는 기준일을 0일로 계산하고, 날짜 연산은 UTC 날짜 기준으로 처리합니다. 공휴일은 2027년 각국 공식 발표를 옮긴 것이며 임시공휴일·선거일은 제외했습니다. 참고용이며 법적 효력이 없습니다 — 중요한 일정은 공식 기관 안내를 확인하세요.<br>
+          <strong>공식 출처</strong>
+          <ul>
+            <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474" target="_blank" rel="noopener noreferrer">우주항공청 「2027년 월력요항」 보도자료 (2026. 6. 29.)</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/calendarData?bbs_uniq_id=calendarData&amp;search_year=2027" target="_blank" rel="noopener noreferrer">한국천문연구원 천문우주지식정보 「2027년 달력자료」</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/almanac?search_year=2027" target="_blank" rel="noopener noreferrer">한국천문연구원 「2027년 월력요항」</a></li>
+            <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EA%B3%B5%EC%84%9C%EC%9D%98%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95" target="_blank" rel="noopener noreferrer">국가법령정보센터 「관공서의 공휴일에 관한 규정」</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=015800&amp;lsNm=%EB%AF%BC%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">국가법령정보센터 「민법」 제158조(나이의 계산과 표시)</a></li>
+            <li><a href="https://www.law.go.kr/lsLinkProc.do?joNo=000702000&amp;lsNm=%ED%96%89%EC%A0%95%EA%B8%B0%EB%B3%B8%EB%B2%95&amp;mode=10" target="_blank" rel="noopener noreferrer">국가법령정보센터 「행정기본법」 제7조의2(행정에 관한 나이의 계산 및 표시)</a></li>
+            <li><a href="https://www.moleg.go.kr/board.es?act=view&amp;bid=0048&amp;list_no=135763&amp;mid=a10501000000" target="_blank" rel="noopener noreferrer">법제처 보도자료 「6월부터는 만 나이로 셉니다!」 (2023. 5. 31.)</a></li>
+            <li><a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" target="_blank" rel="noopener noreferrer">일본 내각부 「令和9年(2027年)の国民の祝日・休日」</a></li>
+            <li><a href="https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou271.html" target="_blank" rel="noopener noreferrer">일본 국립천문대 「令和9年(2027年)暦要項」</a></li>
+            <li><a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noopener noreferrer">미국 인사관리국(OPM) 「Federal Holidays 2027」</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">일상 · 수면</span>
+            <h3>수면 주기 계산기</h3>
+            <p>90분 수면 주기로 기상 시간이나 취침 시간을 역산해, 개운하게 일어날 시간대를 알려 드립니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="char-counter.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">일상 · 글쓰기</span>
+            <h3>큰글씨 글자수·메모 변환기</h3>
+            <p>공백 포함·제외 글자수와 바이트를 세고, 큰 글씨 화면으로 바꿔 읽기 쉽게 보여 드립니다.</p>
+            <span class="card-cta">사용해 보기 →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">건강 · 시니어</span>
+            <h3>시니어 건강 지표 계산기</h3>
+            <p>키·체중·활동량을 넣으면 BMI, 적정 체중, 65세 이상 하루 단백질과 수분 섭취량을 계산합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="hourly-wage.html">시급·주휴수당·월급 계산기</a></li>
+            <li><a href="severance-pay.html">퇴직금·퇴직소득세 계산기</a></li>
+            <li><a href="gift-tax.html">증여세 계산기</a></li>
+            <li><a href="inheritance-tax.html">상속세 계산기</a></li>
+            <li><a href="pension-income-tax.html">연금소득세 계산기 (연금저축·IRP)</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="senior-job-pension.html">노인일자리 소득·연금 감액 체크 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+            <li><a href="wind-chill.html">겨울 체감온도·실내 적정 습도 계산기</a></li>
+            <li><a href="bmr-calculator.html">기초대사량·하루 필요 열량 계산기</a></li>
+            <li><a href="blood-pressure.html">가정혈압 단계 판정·7일 기록기</a></li>
+            <li><a href="date-calculator.html">만 나이·D-day·2027 공휴일 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용이며 법적 효력이 없습니다. 만 나이 계산은 민법 제158조·행정기본법 제7조의2 기준을 따르며, 2월 29일생의 평년 생일 처리는 기관 확인이 필요합니다. 공휴일은 공식 발표를 옮긴 것으로 임시공휴일·회사 휴무는 다를 수 있습니다.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var DATE_MIN_YEAR = 1900;
+var DATE_MAX_YEAR = 2100;
+var HOLIDAY_YEAR = 2027;
+var HOL_KR = [
+  { date: "2027-01-01", name: "신정" },
+  { date: "2027-02-06", name: "설날 연휴" },
+  { date: "2027-02-07", name: "설날" },
+  { date: "2027-02-08", name: "설날 연휴" },
+  { date: "2027-02-09", name: "대체공휴일(설날)" },
+  { date: "2027-03-01", name: "3·1절" },
+  { date: "2027-05-01", name: "노동절" },
+  { date: "2027-05-03", name: "대체공휴일(노동절)" },
+  { date: "2027-05-05", name: "어린이날" },
+  { date: "2027-05-13", name: "부처님오신날" },
+  { date: "2027-06-06", name: "현충일" },
+  { date: "2027-07-17", name: "제헌절" },
+  { date: "2027-07-19", name: "대체공휴일(제헌절)" },
+  { date: "2027-08-15", name: "광복절" },
+  { date: "2027-08-16", name: "대체공휴일(광복절)" },
+  { date: "2027-09-14", name: "추석 연휴" },
+  { date: "2027-09-15", name: "추석" },
+  { date: "2027-09-16", name: "추석 연휴" },
+  { date: "2027-10-03", name: "개천절" },
+  { date: "2027-10-04", name: "대체공휴일(개천절)" },
+  { date: "2027-10-09", name: "한글날" },
+  { date: "2027-10-11", name: "대체공휴일(한글날)" },
+  { date: "2027-12-25", name: "기독탄신일" },
+  { date: "2027-12-27", name: "대체공휴일(기독탄신일)" }
+];
+var HOL_JP = [
+  { date: "2027-01-01", name: "元日" },
+  { date: "2027-01-11", name: "成人の日" },
+  { date: "2027-02-11", name: "建国記念の日" },
+  { date: "2027-02-23", name: "天皇誕生日" },
+  { date: "2027-03-21", name: "春分の日" },
+  { date: "2027-03-22", name: "休日（振替休日）" },
+  { date: "2027-04-29", name: "昭和の日" },
+  { date: "2027-05-03", name: "憲法記念日" },
+  { date: "2027-05-04", name: "みどりの日" },
+  { date: "2027-05-05", name: "こどもの日" },
+  { date: "2027-07-19", name: "海の日" },
+  { date: "2027-08-11", name: "山の日" },
+  { date: "2027-09-20", name: "敬老の日" },
+  { date: "2027-09-23", name: "秋分の日" },
+  { date: "2027-10-11", name: "スポーツの日" },
+  { date: "2027-11-03", name: "文化の日" },
+  { date: "2027-11-23", name: "勤労感謝の日" }
+];
+var HOL_US = [
+  { date: "2027-01-01", name: "New Year's Day" },
+  { date: "2027-01-18", name: "Birthday of Martin Luther King, Jr." },
+  { date: "2027-02-15", name: "Washington's Birthday" },
+  { date: "2027-05-31", name: "Memorial Day" },
+  { date: "2027-06-18", name: "Juneteenth National Independence Day (observed)" },
+  { date: "2027-07-05", name: "Independence Day (observed)" },
+  { date: "2027-09-06", name: "Labor Day" },
+  { date: "2027-10-11", name: "Columbus Day" },
+  { date: "2027-11-11", name: "Veterans Day" },
+  { date: "2027-11-25", name: "Thanksgiving Day" },
+  { date: "2027-12-24", name: "Christmas Day (observed)" }
+];
+var WD_NAMES = ["일", "월", "화", "수", "목", "금", "토"];
+
+function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+function isoInfo(s) {
+  if (s === null || s === undefined) return { valid: false, reason: "empty" };
+  s = String(s).trim();
+  if (!s) return { valid: false, reason: "empty" };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return { valid: false, reason: "invalid" };
+  var y = Number(s.slice(0, 4)), m = Number(s.slice(5, 7)), d = Number(s.slice(8, 10));
+  if (y < DATE_MIN_YEAR || y > DATE_MAX_YEAR) return { valid: false, reason: "range" };
+  var t = new Date(Date.UTC(y, m - 1, d));
+  if (t.getUTCFullYear() !== y || t.getUTCMonth() !== m - 1 || t.getUTCDate() !== d) return { valid: false, reason: "invalid" };
+  return { valid: true, y: y, m: m, d: d, iso: s };
+}
+
+function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
+
+function dayNum(iso) {
+  return Math.round(Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)) - 1, Number(iso.slice(8, 10))) / 86400000);
+}
+
+function addDaysIso(iso, n) {
+  var dt = new Date((dayNum(iso) + n) * 86400000);
+  return dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate());
+}
+
+function diffDaysIso(a, b) { return dayNum(b) - dayNum(a); }
+
+function weekdayIdx(iso) { return new Date(dayNum(iso) * 86400000).getUTCDay(); }
+
+function wdName(iso) { return WD_NAMES[weekdayIdx(iso)]; }
+
+function fmtNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+function birthdayInYear(b, year) {
+  if (b.m === 2 && b.d === 29 && !isLeap(year)) return year + "-03-01";
+  return year + "-" + pad2(b.m) + "-" + pad2(b.d);
+}
+
+function calcAge(birthIso, refIso) {
+  var b = isoInfo(birthIso);
+  if (!b.valid) return { valid: false, reason: "birth-" + b.reason };
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var bn = dayNum(b.iso), rn = dayNum(r.iso);
+  if (bn > rn) return { valid: false, reason: "future" };
+  var years = r.y - b.y;
+  if (r.m < b.m || (r.m === b.m && r.d < b.d)) years -= 1;
+  var months = (r.y - b.y) * 12 + (r.m - b.m);
+  if (r.d < b.d) months -= 1;
+  if (months < 0) months = 0;
+  var nb = birthdayInYear(b, r.y);
+  if (dayNum(nb) < rn) nb = birthdayInYear(b, r.y + 1);
+  return {
+    valid: true,
+    years: years,
+    months: months,
+    under1: years < 1,
+    daysAlive: rn - bn,
+    nextBirthday: nb,
+    nextDays: dayNum(nb) - rn,
+    birthdayPassed: (r.m > b.m || (r.m === b.m && r.d >= b.d)),
+    kazoe: r.y - b.y + 1,
+    feb29: (b.m === 2 && b.d === 29),
+    birth: b.iso,
+    ref: r.iso
+  };
+}
+
+function calcDday(baseIso, targetIso) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  var t = isoInfo(targetIso);
+  if (!t.valid) return { valid: false, reason: "target-" + t.reason };
+  var days = dayNum(t.iso) - dayNum(b.iso);
+  return {
+    valid: true,
+    days: days,
+    label: days > 0 ? "D-" + days : (days === 0 ? "D-DAY" : "D+" + (-days)),
+    base: b.iso,
+    target: t.iso
+  };
+}
+
+function calcAdd(baseIso, daysVal, sign) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  if (daysVal === null || daysVal === undefined || String(daysVal).trim() === "") return { valid: false, reason: "days-empty" };
+  var n = Number(daysVal);
+  if (!isFinite(n) || Math.floor(n) !== n || n < 0) return { valid: false, reason: "days-invalid" };
+  if (n > 36500) return { valid: false, reason: "days-range" };
+  var s = (sign === -1 || sign === "-" || sign === "minus") ? -1 : 1;
+  return { valid: true, date: addDaysIso(b.iso, s * n), days: s * n, base: b.iso };
+}
+
+function holData(country) {
+  if (country === "jp") return HOL_JP;
+  if (country === "us") return HOL_US;
+  return HOL_KR;
+}
+
+function holCount(country) { return holData(country).length; }
+
+function nextHoliday(country, refIso) {
+  var cc = (country === "jp" || country === "us") ? country : "kr";
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var list = holData(cc);
+  var out = {
+    valid: true, country: cc, ref: r.iso, count: list.length,
+    inYear: r.y === HOLIDAY_YEAR, next: null, nextIndex: -1, days: null, label: null,
+    last: list[list.length - 1]
+  };
+  if (!out.inYear) return out;
+  var rn = dayNum(r.iso);
+  for (var i = 0; i < list.length; i++) {
+    if (dayNum(list[i].date) >= rn) {
+      out.next = list[i];
+      out.nextIndex = i;
+      out.days = dayNum(list[i].date) - rn;
+      out.label = out.days === 0 ? "D-DAY" : "D-" + out.days;
+      break;
+    }
+  }
+  return out;
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function todayIso() { var d = new Date(); return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function dateW(iso) { return iso + " (" + wdName(iso) + ")"; }
+  function ddLabel(n) { return n === 0 ? "D-DAY" : "D-" + n; }
+  var COUNTRY_NAME = { kr: "한국", jp: "일본", us: "미국" };
+
+  function calcAgeUi() {
+    var refVal0 = $("age-ref").value || todayIso();
+    var r = calcAge($("birth").value, refVal0);
+    if (!r.valid) {
+      setText("age-main", "—");
+      setText("age-years", "—");
+      setText("age-next-bday", "—");
+      setText("age-days", "—");
+      var refInfo = isoInfo(refVal0);
+      setText("age-ref-row", refInfo.valid ? dateW(refInfo.iso) : "—");
+      if (r.reason === "birth-empty") {
+        setBadge("age-badge", "warn", "생년월일 입력");
+        setText("age-sub", "생년월일을 고르면 오늘 기준 만 나이를 계산해 드립니다.");
+        setCallout("age-callout", "good", "생년월일을 입력하면 <strong>만 나이·다음 생일 D-day·태어난 지 며칠</strong>인지 한 번에 보여 드립니다. 기준일을 비워 두면 오늘 날짜로 계산합니다.");
+      } else if (r.reason === "birth-invalid" || r.reason === "birth-range" || r.reason === "ref-invalid" || r.reason === "ref-range") {
+        setBadge("age-badge", "warn", "날짜 확인");
+        setText("age-sub", r.reason.indexOf("ref") === 0 ? "기준일을 다시 확인해 주세요." : "생년월일을 다시 확인해 주세요.");
+        if (r.reason === "birth-range" || r.reason === "ref-range") setCallout("age-callout", "warn", "날짜는 <strong>1900년~2100년</strong> 사이로 골라 주세요.");
+        else setCallout("age-callout", "warn", (r.reason.indexOf("ref") === 0 ? "기준일" : "생년월일") + "을 정확한 날짜(YYYY-MM-DD)로 골라 주세요.");
+      } else {
+        setBadge("age-badge", "warn", "날짜 확인");
+        setText("age-sub", "생년월일이 기준일보다 뒤에 있습니다.");
+        setCallout("age-callout", "warn", "생년월일이 기준일보다 뒤입니다. 두 날짜를 다시 확인해 주세요.");
+      }
+      return;
+    }
+    setBadge("age-badge", "ok", "만 나이");
+    setText("age-main", r.under1 ? r.months + "개월" : r.years + "세");
+    setText("age-sub", r.birth + " 출생 · 기준일 " + r.ref + " (" + wdName(r.ref) + ")");
+    setText("age-years", r.under1 ? r.months + "개월 (1세 미만)" : r.years + "세");
+    setText("age-next-bday", r.nextBirthday + " (" + wdName(r.nextBirthday) + ") · " + ddLabel(r.nextDays));
+    setText("age-days", fmtNum(r.daysAlive) + "일");
+    setText("age-ref-row", dateW(r.ref));
+    var msg;
+    if (r.nextDays === 0) {
+      if (r.years === 0) msg = "오늘이 태어난 날입니다. 아직 0개월(1세 미만)입니다.";
+      else msg = "오늘이 생일입니다! " + r.birth + "생은 오늘부터 <strong>만 " + r.years + "세</strong>입니다.";
+    } else if (r.under1) {
+      msg = r.birth + " 출생은 기준일 기준 <strong>" + r.months + "개월</strong>(1세 미만)입니다. 다음 생일 " + dateW(r.nextBirthday) + "까지 " + r.nextDays + "일 남았습니다(D-" + r.nextDays + ").";
+    } else if (r.birthdayPassed) {
+      msg = "생일이 지나 <strong>만 " + r.years + "세</strong>입니다. 다음 생일 " + dateW(r.nextBirthday) + "까지 " + r.nextDays + "일 남았습니다(D-" + r.nextDays + ").";
+    } else {
+      msg = "아직 생일 전이라 <strong>만 " + r.years + "세</strong>입니다. " + dateW(r.nextBirthday) + "에 " + (r.years + 1) + "세가 되며, " + r.nextDays + "일 남았습니다(D-" + r.nextDays + ").";
+    }
+    if (r.feb29) msg += " 2월 29일생은 평년에 3월 1일에 한 살이 늡니다(민법 제160조 제3항 해석 — 기관 확인 권장).";
+    setCallout("age-callout", "good", msg);
+  }
+
+  function calcDdayUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var r = calcDday(baseVal, $("dday-target").value);
+    var baseInfo = isoInfo(baseVal);
+    setText("dday-base-row", baseInfo.valid ? dateW(baseInfo.iso) : "—");
+    if (!r.valid) {
+      setText("dday-main", "—");
+      setText("dday-target-row", "—");
+      setText("dday-weekday", "—");
+      setText("dday-days", "—");
+      if (r.reason === "target-empty") {
+        setBadge("dday-badge", "warn", "목표일 입력");
+        setText("dday-sub", "목표일을 고르면 기준일부터 며칠인지 계산해 드립니다.");
+        setCallout("dday-callout", "good", "목표일을 고르면 <strong>D-n / D-DAY / D+n</strong>과 요일을 보여 드립니다. 기준일과 목표일이 같으면 D-DAY입니다.");
+      } else if (r.reason === "target-invalid" || r.reason === "target-range" || r.reason === "base-invalid" || r.reason === "base-range") {
+        setBadge("dday-badge", "warn", "날짜 확인");
+        setText("dday-sub", r.reason.indexOf("base") === 0 ? "기준일을 다시 확인해 주세요." : "목표일을 다시 확인해 주세요.");
+        if (r.reason === "target-range" || r.reason === "base-range") setCallout("dday-callout", "warn", "날짜는 1900년~2100년 사이로 골라 주세요.");
+        else setCallout("dday-callout", "warn", (r.reason.indexOf("base") === 0 ? "기준일" : "목표일") + "을 정확한 날짜(YYYY-MM-DD)로 골라 주세요.");
+      } else {
+        setBadge("dday-badge", "warn", "날짜 확인");
+        setText("dday-sub", "날짜를 다시 확인해 주세요.");
+        setCallout("dday-callout", "warn", "날짜를 다시 확인해 주세요.");
+      }
+      return;
+    }
+    setBadge("dday-badge", "ok", "D-day");
+    setText("dday-main", r.label);
+    setText("dday-sub", dateW(r.target) + " · 기준일 " + dateW(r.base));
+    setText("dday-target-row", dateW(r.target));
+    setText("dday-weekday", wdName(r.target) + "요일");
+    setText("dday-days", r.days === 0 ? "오늘 (D-DAY)" : (r.days > 0 ? r.days + "일 남음" : (-r.days) + "일 지남"));
+    if (r.days === 0) setCallout("dday-callout", "good", "목표일이 기준일과 같습니다. 오늘이 <strong>D-DAY</strong>입니다.");
+    else if (r.days > 0) setCallout("dday-callout", "good", "목표일 " + dateW(r.target) + "까지 <strong>" + r.days + "일</strong> 남았습니다(D-" + r.days + ").");
+    else setCallout("dday-callout", "good", "목표일 " + dateW(r.target) + "은 기준일보다 <strong>" + (-r.days) + "일</strong> 지났습니다(D+" + (-r.days) + ").");
+  }
+
+  function calcAddUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var signVal = radioVal("add-sign") === "minus" ? -1 : 1;
+    var r = calcAdd(baseVal, $("add-days").value, signVal);
+    if (!r.valid) {
+      setBadge("add-badge", "warn", r.reason === "days-empty" ? "일수 입력" : "날짜 확인");
+      setText("add-main", "—");
+      setText("add-sub", "기준일과 일수를 확인해 주세요.");
+      if (r.reason === "days-empty") setCallout("add-callout", "warn", "더하거나 뺄 일수를 숫자로 입력해 주세요.");
+      else if (r.reason === "days-invalid") setCallout("add-callout", "warn", "일수는 0 이상의 정수로 입력해 주세요.");
+      else if (r.reason === "days-range") setCallout("add-callout", "warn", "일수는 0~36,500일(약 100년) 사이로 입력해 주세요.");
+      else if (r.reason.indexOf("base") === 0) setCallout("add-callout", "warn", "기준일을 정확한 날짜(YYYY-MM-DD)로 골라 주세요.");
+      else setCallout("add-callout", "warn", "기준일과 일수를 다시 확인해 주세요.");
+      return;
+    }
+    var abs = Math.abs(r.days);
+    setBadge("add-badge", "ok", "날짜 계산");
+    setText("add-main", r.date);
+    setText("add-sub", "(" + wdName(r.date) + ") · " + r.base + (r.days >= 0 ? " + " : " − ") + abs + "일");
+    if (r.days === 0) setCallout("add-callout", "good", "0일을 더하면 날짜는 그대로 <strong>" + dateW(r.date) + "</strong>입니다.");
+    else setCallout("add-callout", "good", "기준일 " + dateW(r.base) + "에서 " + abs + "일 " + (r.days > 0 ? "더하면" : "빼면") + " <strong>" + dateW(r.date) + "</strong>입니다.");
+  }
+
+  function calcHolUi() {
+    var country = radioVal("hol-country") || "kr";
+    if (country !== "kr" && country !== "jp" && country !== "us") country = "kr";
+    var refVal = $("hol-ref").value || todayIso();
+    var r = nextHoliday(country, refVal);
+    var list = holData(country);
+    setText("hol-list-country", COUNTRY_NAME[country]);
+    var refInfo = isoInfo(r.valid ? r.ref : refVal);
+    var rn = refInfo.valid ? dayNum(refInfo.iso) : null;
+    var html = "";
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i];
+      var cls = "";
+      if (rn !== null && r.valid && r.inYear) {
+        var dn = dayNum(it.date);
+        if (dn < rn) cls = "hol-past";
+        else if (dn === rn) cls = "hol-today";
+        else if (r.next && it.date === r.next.date) cls = "hol-next";
+      }
+      html += "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + it.date + "</td><td>" + wdName(it.date) + "</td><td>" + it.name + "</td></tr>";
+    }
+    $("hol-body").innerHTML = html;
+    var last = list[list.length - 1];
+    setText("hol-count", list.length + "일");
+    setText("hol-last", last.date + " (" + wdName(last.date) + ") · " + last.name);
+    if (!r.valid) {
+      setBadge("hol-badge", "warn", "날짜 확인");
+      setText("hol-main", "—");
+      setText("hol-sub", "기준일을 정확한 날짜로 골라 주세요.");
+      setText("hol-ref-row", "—");
+      setText("hol-next", "—");
+      setText("hol-days", "—");
+      setCallout("hol-callout", "warn", "기준일을 정확한 날짜(YYYY-MM-DD)로 골라 주세요.");
+      return;
+    }
+    setText("hol-ref-row", dateW(r.ref));
+    setText("hol-days", r.days === null ? "—" : (r.days === 0 ? "오늘 (D-DAY)" : r.days + "일 남음"));
+    if (!r.inYear) {
+      setBadge("hol-badge", "warn", "2027년만");
+      setText("hol-main", "—");
+      setText("hol-sub", "2027년 공휴일만 제공합니다.");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "기준일 " + r.ref + "은 2027년이 아닙니다. 이 도구는 <strong>2027년 공휴일만</strong> 제공하니 기준일을 2027-01-01~2027-12-31 사이로 맞춰 주세요.");
+      return;
+    }
+    if (!r.next) {
+      setBadge("hol-badge", "warn", "2027년 끝");
+      setText("hol-main", "—");
+      setText("hol-sub", "2027년 남은 공휴일이 없습니다.");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "기준일 " + r.ref + " 이후 2027년에는 남은 공휴일이 없습니다. 2028년 공휴일은 아직 제공하지 않습니다.");
+      return;
+    }
+    setBadge("hol-badge", "ok", "2027 공휴일");
+    setText("hol-main", r.label);
+    setText("hol-sub", dateW(r.next.date) + " · " + r.next.name);
+    setText("hol-next", dateW(r.next.date) + " · " + r.next.name);
+    var msg;
+    if (r.days === 0) {
+      msg = "오늘이 공휴일입니다 — <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong>.";
+      var after = nextHoliday(country, addDaysIso(r.next.date, 1));
+      var afterDays = (after.valid && after.next) ? after.days + 1 : 0;
+      if (after.valid && after.next) msg += " 다음 공휴일은 " + dateW(after.next.date) + " " + after.next.name + "로 " + afterDays + "일 남았습니다(D-" + afterDays + ").";
+      else msg += " 2027년 남은 공휴일은 이것이 마지막입니다.";
+    } else {
+      msg = "기준일 " + dateW(r.ref) + " 다음 공휴일은 <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong>로 " + r.days + "일 남았습니다(D-" + r.days + "). 2027년 " + COUNTRY_NAME[country] + " 공휴일은 모두 " + r.count + "일입니다.";
+    }
+    setCallout("hol-callout", "good", msg);
+  }
+
+  function showTab(name) {
+    ["age", "dday", "holiday"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["birth", "age-ref"].forEach(function (id) {
+    $(id).addEventListener("input", calcAgeUi);
+    $(id).addEventListener("change", calcAgeUi);
+  });
+  $("age-today").addEventListener("click", function () {
+    $("age-ref").value = todayIso();
+    calcAgeUi();
+  });
+  ["dday-base", "dday-target"].forEach(function (id) {
+    $(id).addEventListener("input", function () { calcDdayUi(); calcAddUi(); });
+    $(id).addEventListener("change", function () { calcDdayUi(); calcAddUi(); });
+  });
+  $("add-days").addEventListener("input", calcAddUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="add-sign"]'), function (el) {
+    el.addEventListener("change", calcAddUi);
+  });
+  $("hol-ref").addEventListener("input", calcHolUi);
+  $("hol-ref").addEventListener("change", calcHolUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="hol-country"]'), function (el) {
+    el.addEventListener("change", calcHolUi);
+  });
+  if (!$("age-ref").value) $("age-ref").value = todayIso();
+  if (!$("dday-base").value) $("dday-base").value = todayIso();
+  if (!$("hol-ref").value) $("hol-ref").value = todayIso();
+  calcAgeUi();
+  calcDdayUi();
+  calcAddUi();
+  calcHolUi();
+})();
+  </script>
+</body>
+</html>

@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Age Calculator, Day Counter, 2027 US Holidays | LifeToolHub</title>
+  <meta name="description" content="Age in full years, next birthday D-day and days lived. Count days to any date and check the 11 US federal holidays for 2027, with observed dates.">
+  <link rel="canonical" href="https://nk4578.github.io/en/date-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/date-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/date-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/date-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/date-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Age Calculator, Day Counter, 2027 US Holidays | LifeToolHub">
+  <meta property="og:description" content="Age in full years, next birthday D-day and days lived, a date-to-date day counter with add/subtract, and the 2027 federal holidays for the US, Japan and Korea.">
+  <meta property="og:url" content="https://nk4578.github.io/en/date-calculator.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .hol-past td { color: #94a3b8; }
+    .hol-next td { background: #eaf0ff; font-weight: 700; }
+    .hol-today td { background: #e7f6ec; font-weight: 700; }
+    @media (max-width: 560px) { .tab { font-size: .86rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Age Calculator, Day Counter & 2027 Holiday Calendar",
+  "url": "https://nk4578.github.io/en/date-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Calculate age in full years, the D-day to your next birthday and days lived; count days between dates and add or subtract days; see the 2027 US federal holidays plus Japan and Korea with a next-holiday D-day.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Age, D-Day &amp; 2027 Holiday Calculator</nav>
+      <div class="page-head">
+        <h1>Age Calculator, D-Day Counter &amp; 2027 Holidays</h1>
+        <p>Enter a <strong>date of birth</strong> to get your <strong>age in full years</strong> (a birthday adds one year on the day itself, and under one year is shown in months), the <strong>D-day to your next birthday</strong> and <strong>days lived</strong>. Use two dates for a <strong>D-day count</strong> and <strong>add or subtract days</strong>, and check the <strong>2027 public holidays</strong> — US 11, Japan 17 and Korea 24 — exactly as each government publishes them.</p>
+        <p style="font-size:.9rem;color:#475569">Basis: US OPM Federal Holidays 2027; Japan Cabinet Office 「国民の祝日」 and NAOJ 暦要項; Korea Aerospace Administration 「2027 월력요항」 and KASI; Korean Civil Act art. 158 and Framework Act on Administration art. 7-2 for full age (checked 1 January 2027).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Choose a tool">
+        <button type="button" class="tab" role="tab" id="tab-age" aria-selected="true" aria-controls="panel-age" data-tab="age">🎂 Age</button>
+        <button type="button" class="tab" role="tab" id="tab-dday" aria-selected="false" aria-controls="panel-dday" data-tab="dday" tabindex="-1">📅 D-Day &amp; Date</button>
+        <button type="button" class="tab" role="tab" id="tab-holiday" aria-selected="false" aria-controls="panel-holiday" data-tab="holiday" tabindex="-1">📆 2027 Holidays</button>
+      </div>
+
+      <div class="tab-panel" id="panel-age" role="tabpanel" aria-labelledby="tab-age">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="age-input-title">
+            <h2 id="age-input-title">Date of birth &amp; reference date</h2>
+
+            <div class="field">
+              <label for="birth">Date of birth</label>
+              <input type="date" id="birth" min="1900-01-01" max="2100-12-31">
+              <span class="hint">Pick a calendar date. A February 29 birthday is counted on March 1 in common years.</span>
+            </div>
+
+            <div class="field">
+              <label for="age-ref">Reference date (default: today)</label>
+              <input type="date" id="age-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">Leave it empty to use today. Pick another date to see how old someone was — or will be — on that day.</span>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn ghost" id="age-today">Reset to today</button>
+            </div>
+            <p class="tool-meta">Age is counted in completed years, adding one on the birthday itself (full-age rule of Korean Civil Act art. 158 / Framework Act on Administration art. 7-2). Dates are never sent to a server — everything runs in your browser.</p>
+          </section>
+
+          <aside aria-labelledby="age-result-title">
+            <div class="result">
+              <div class="badge warn" id="age-badge">Age</div>
+              <div class="result-label" id="age-result-title">Age in full years</div>
+              <div class="result-main" id="age-main">—</div>
+              <div class="result-sub" id="age-sub">Pick a date of birth to see the age as of today.</div>
+              <dl class="rows">
+                <div><dt>Age (full years)</dt><dd id="age-years">—</dd></div>
+                <div><dt>Next birthday</dt><dd id="age-next-bday" class="long">—</dd></div>
+                <div><dt>Days lived</dt><dd id="age-days">—</dd></div>
+                <div><dt>Reference date</dt><dd id="age-ref-row">—</dd></div>
+              </dl>
+              <div class="callout good" id="age-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-dday" role="tabpanel" aria-labelledby="tab-dday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dday-input-title">
+            <h2 id="dday-input-title">D-day &amp; date arithmetic</h2>
+
+            <div class="field">
+              <label for="dday-base">Base date (default: today)</label>
+              <input type="date" id="dday-base" min="1900-01-01" max="2100-12-31">
+              <span class="hint">The date both the D-day count and the add/subtract math start from. Leave it empty to use today.</span>
+            </div>
+
+            <div class="field">
+              <label for="dday-target">Target date</label>
+              <input type="date" id="dday-target" min="1900-01-01" max="2100-12-31">
+              <span class="hint">The same day as the base date shows D-DAY, a later day D-n, an earlier day D+n.</span>
+            </div>
+
+            <div class="field">
+              <label for="add-days">Add or subtract days from the base date</label>
+              <div class="segmented" role="radiogroup" aria-label="Add or subtract">
+                <input type="radio" name="add-sign" id="add-plus" value="plus" checked><label for="add-plus">＋ Add</label>
+                <input type="radio" name="add-sign" id="add-minus" value="minus"><label for="add-minus">− Subtract</label>
+              </div>
+              <div class="input-affix" style="margin-top:8px"><input type="number" id="add-days" value="100" min="0" max="36500" step="1" inputmode="numeric"><span class="affix">days</span></div>
+              <span class="hint">A whole number from 0 to 36,500 (about 100 years). Leap years are handled automatically.</span>
+            </div>
+
+            <p class="tool-meta">Dates are computed in UTC day numbers so time zones and daylight saving never shift a result by a day. Nothing you enter is stored.</p>
+          </section>
+
+          <aside aria-labelledby="dday-result-title add-result-title" style="display:grid;gap:16px">
+            <div class="result">
+              <div class="badge warn" id="dday-badge">Pick a target date</div>
+              <div class="result-label" id="dday-result-title">D-day</div>
+              <div class="result-main" id="dday-main">—</div>
+              <div class="result-sub" id="dday-sub">Pick a target date to count the days from the base date.</div>
+              <dl class="rows">
+                <div><dt>Base date</dt><dd id="dday-base-row">—</dd></div>
+                <div><dt>Target date</dt><dd id="dday-target-row">—</dd></div>
+                <div><dt>Weekday</dt><dd id="dday-weekday">—</dd></div>
+                <div><dt>Days from base</dt><dd id="dday-days">—</dd></div>
+              </dl>
+              <div class="callout good" id="dday-callout" style="margin-top:12px">—</div>
+            </div>
+            <div class="result">
+              <div class="badge ok" id="add-badge">Date math</div>
+              <div class="result-label" id="add-result-title">Add / subtract days</div>
+              <div class="result-main" id="add-main">—</div>
+              <div class="result-sub" id="add-sub">—</div>
+              <div class="callout good" id="add-callout">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-holiday" role="tabpanel" aria-labelledby="tab-holiday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="hol-input-title">
+            <h2 id="hol-input-title">2027 holidays lookup</h2>
+
+            <div class="field">
+              <label id="hol-country-label">Country</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="hol-country-label">
+                <input type="radio" name="hol-country" id="hol-kr" value="kr"><label for="hol-kr">🇰🇷 Korea</label>
+                <input type="radio" name="hol-country" id="hol-jp" value="jp"><label for="hol-jp">🇯🇵 Japan</label>
+                <input type="radio" name="hol-country" id="hol-us" value="us" checked><label for="hol-us">🇺🇸 United States</label>
+              </div>
+              <span class="hint">United States 11 · Japan 17 · Korea 24 days in 2027, copied from each government's official list.</span>
+            </div>
+
+            <div class="field">
+              <label for="hol-ref">Reference date (default: today)</label>
+              <input type="date" id="hol-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">Leave it empty to use today. The tool finds the first holiday on or after this date and shows it as a D-day count.</span>
+            </div>
+
+            <p class="tool-meta">Covers 2027 only. Temporary or one-off holidays, election days and company or state days off are not included. Where a holiday moves (US observed dates 6/18, 7/5 and 12/24; Japan's substitute holiday 3/22), the day actually taken off is listed.</p>
+          </section>
+
+          <aside aria-labelledby="hol-result-title">
+            <div class="result">
+              <div class="badge ok" id="hol-badge">2027 holidays</div>
+              <div class="result-label" id="hol-result-title">Next holiday</div>
+              <div class="result-main" id="hol-main">—</div>
+              <div class="result-sub" id="hol-sub">Pick a country and a date to see the next holiday.</div>
+              <dl class="rows">
+                <div><dt>Reference date</dt><dd id="hol-ref-row">—</dd></div>
+                <div><dt>Next holiday</dt><dd id="hol-next" class="long">—</dd></div>
+                <div><dt>Days to go</dt><dd id="hol-days">—</dd></div>
+                <div><dt>Holidays in 2027</dt><dd id="hol-count">—</dd></div>
+                <div><dt>Last holiday in 2027</dt><dd id="hol-last" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="hol-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="section" aria-labelledby="hol-list-title">
+          <h2 id="hol-list-title">All 2027 holidays — <span id="hol-list-country">United States</span></h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>Date</th><th>Day</th><th>Holiday</th></tr></thead>
+              <tbody id="hol-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="hol-list-note">Holidays before the reference date are dimmed, the next holiday is highlighted in blue and a holiday that falls on the reference date is green. Temporary holidays and election days are not included.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">Sleep Cycle Calculator</span>
+              <span class="quick-desc">Working backwards from an early start? Find bedtimes built on 90-minute sleep cycles for the night before a holiday trip.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="large-memo.html">
+            <span class="quick-icon" aria-hidden="true">✍️</span>
+            <span class="quick-text">
+              <span class="quick-name">Large-Text Notepad &amp; Word Counter</span>
+              <span class="quick-desc">Count words and characters, then flip a notice or invitation into a big, easy-to-read notepad screen.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how-age-title">
+        <h2 id="how-age-title">How the age calculator counts</h2>
+        <p>This tool works out your <strong>age in completed years</strong>: you start at 0 on the day you are born and add one year on each birthday. On the birthday itself you are already the new age; the day before you are still the old age. The formula is simple — subtract the birth year from the reference year, and take one off if the birthday has not come yet in the reference year.</p>
+        <ul>
+          <li><strong>Birthday itself</strong> — someone born 1988-07-08 is 38 from 2026-07-08 and 39 from 2027-07-08. Set the reference date to the birthday and the next birthday shows as D-DAY.</li>
+          <li><strong>Under one year</strong> — shown in months (the day of birth is 0 months), following the proviso of Korean Civil Act art. 158, which also lets administrative ages under one be shown in months.</li>
+          <li><strong>Leap-day birthday (Feb 29)</strong> — in a common year the calculator counts the birthday on <strong>March 1</strong>, so the age goes up on March 1, not February 28. That follows the interpretation of Korean Civil Act art. 160(3): a period fixed in years that ends in a month without the matching day ends on the last day of that month. No statute speaks to February 29 birthdays directly, and some agencies may treat it differently — check with the agency when it matters (passport, licence, school, contract).</li>
+          <li><strong>Days lived</strong> — the plain difference between the reference date and the birth date. Born 1988-07-08, you had lived 14,056 days on 2027-01-01.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Date of birth</th><th>Reference date</th><th>Age</th><th>Next birthday</th><th class="num">Days lived</th></tr></thead>
+            <tbody>
+              <tr><td>1988-07-08</td><td>2027-01-01</td><td>38 years</td><td>2027-07-08 (Thu) · D-188</td><td class="num">14,056 days</td></tr>
+              <tr><td>2000-02-29</td><td>2027-01-01</td><td>26 years</td><td>2027-03-01 (Mon) · D-59</td><td class="num">9,803 days</td></tr>
+              <tr><td>2026-10-15</td><td>2026-12-31</td><td>2 months</td><td>2027-10-15 (Fri) · D-288</td><td class="num">77 days</td></tr>
+              <tr><td>2000-02-29</td><td>2027-03-01</td><td>27 years</td><td>2027-03-01 (Mon) · D-DAY</td><td class="num">9,862 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Type the same rows into the <strong>Age</strong> tab and you will get the same results.</p>
+      </section>
+
+      <section class="section" aria-labelledby="how-dday-title">
+        <h2 id="how-dday-title">How D-day and date arithmetic work</h2>
+        <p>The base date is day 0. A target date on the same day shows <strong>D-DAY</strong>, one day later <strong>D-1</strong>, one day earlier <strong>D+1</strong>. Because some people count the first day in and some do not, a deadline can differ by one day — always check which base date the count uses.</p>
+        <ul>
+          <li><strong>Examples from 2027-01-01</strong> — Martin Luther King, Jr. Day (2027-01-18) is <strong>D-17</strong>; Independence Day (observed, 2027-07-05) is <strong>D-185</strong>; New Year's Eve (2027-12-31) is <strong>D-364</strong>.</li>
+          <li><strong>Adding days</strong> — 2027-01-01 + 100 days = 2027-04-11 (Sun); + 32 days = 2027-02-02 (Tue).</li>
+          <li><strong>Subtracting days</strong> — 2027-01-01 − 32 days = 2026-11-30 (Mon); − 1 day = 2026-12-31 (Thu).</li>
+          <li><strong>Leap years</strong> — 2027 has 365 days; 2028 has 366 with February 29. Date math handles leap years and month lengths automatically, and 1900–2100 dates are accepted.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="us-holiday-title">
+        <h2 id="us-holiday-title">2027 US federal holidays — 11 days</h2>
+        <p>The US Office of Personnel Management (OPM) lists <strong>11 federal holidays for 2027</strong>. When a holiday falls on a Saturday, most federal employees take the preceding Friday off; when it falls on a Sunday, the following Monday is the holiday (5 U.S.C. 6103(b); Executive Order 11582). In 2027 that moves three holidays: <strong>June 18</strong> (Juneteenth, June 19 is a Saturday), <strong>July 5</strong> (Independence Day, July 4 is a Sunday) and <strong>December 24</strong> (Christmas Day, December 25 is a Saturday).</p>
+        <ul>
+          <li><strong>Fixed dates</strong> — New Year's Day (Jan 1), Juneteenth (Jun 19), Independence Day (Jul 4), Veterans Day (Nov 11), Christmas Day (Dec 25).</li>
+          <li><strong>Monday holidays</strong> — Martin Luther King, Jr. Day (3rd Monday, Jan 18), Washington's Birthday (3rd Monday, Feb 15), Memorial Day (last Monday, May 31), Labor Day (1st Monday, Sep 6), Columbus Day (2nd Monday, Oct 11).</li>
+          <li><strong>Thursday holidays</strong> — Thanksgiving Day (4th Thursday, Nov 25).</li>
+          <li><strong>State and company days</strong> — state holidays, bank and school closures and company schedules can differ from the federal list. Check the agency or employer notice.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Date</th><th>Day</th><th>Holiday</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>Fri</td><td>New Year's Day</td></tr>
+              <tr><td>2027-01-18</td><td>Mon</td><td>Birthday of Martin Luther King, Jr.</td></tr>
+              <tr><td>2027-02-15</td><td>Mon</td><td>Washington's Birthday</td></tr>
+              <tr><td>2027-05-31</td><td>Mon</td><td>Memorial Day</td></tr>
+              <tr><td>2027-06-18</td><td>Fri</td><td>Juneteenth National Independence Day (observed)</td></tr>
+              <tr><td>2027-07-05</td><td>Mon</td><td>Independence Day (observed)</td></tr>
+              <tr><td>2027-09-06</td><td>Mon</td><td>Labor Day</td></tr>
+              <tr><td>2027-10-11</td><td>Mon</td><td>Columbus Day</td></tr>
+              <tr><td>2027-11-11</td><td>Thu</td><td>Veterans Day</td></tr>
+              <tr><td>2027-11-25</td><td>Thu</td><td>Thanksgiving Day</td></tr>
+              <tr><td>2027-12-24</td><td>Fri</td><td>Christmas Day (observed)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="jp-holiday-title">
+        <h2 id="jp-holiday-title">2027 Japanese holidays — 17 days</h2>
+        <p>Japan's Cabinet Office and the National Astronomical Observatory list 16 national holidays (国民の祝日) for 2027, plus <strong>March 22 (Mon)</strong>, the substitute holiday (振替休日) for Vernal Equinox Day on Sunday March 21 — <strong>17 days</strong> in total. Under the Act on National Holidays (art. 3(2)), when a national holiday falls on a Sunday the next non-holiday weekday becomes a holiday.</p>
+        <ul>
+          <li><strong>Golden Week</strong> — May 3 (Constitution Memorial Day), May 4 (Greenery Day) and May 5 (Children's Day) run three days straight.</li>
+          <li><strong>September</strong> — Respect for the Aged Day (Sep 20, Mon) and the Autumnal Equinox (Sep 23, Thu) are separated only by Sep 22 (Wed).</li>
+          <li><strong>Travel</strong> — government offices and banks in Japan are closed on March 22, May 3–5 and September 20 and 23.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Date</th><th>Day</th><th>Holiday</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>Fri</td><td>元日</td></tr>
+              <tr><td>2027-01-11</td><td>Mon</td><td>成人の日</td></tr>
+              <tr><td>2027-02-11</td><td>Thu</td><td>建国記念の日</td></tr>
+              <tr><td>2027-02-23</td><td>Tue</td><td>天皇誕生日</td></tr>
+              <tr><td>2027-03-21</td><td>Sun</td><td>春分の日</td></tr>
+              <tr><td>2027-03-22</td><td>Mon</td><td>休日（振替休日）</td></tr>
+              <tr><td>2027-04-29</td><td>Thu</td><td>昭和の日</td></tr>
+              <tr><td>2027-05-03</td><td>Mon</td><td>憲法記念日</td></tr>
+              <tr><td>2027-05-04</td><td>Tue</td><td>みどりの日</td></tr>
+              <tr><td>2027-05-05</td><td>Wed</td><td>こどもの日</td></tr>
+              <tr><td>2027-07-19</td><td>Mon</td><td>海の日</td></tr>
+              <tr><td>2027-08-11</td><td>Wed</td><td>山の日</td></tr>
+              <tr><td>2027-09-20</td><td>Mon</td><td>敬老の日</td></tr>
+              <tr><td>2027-09-23</td><td>Thu</td><td>秋分の日</td></tr>
+              <tr><td>2027-10-11</td><td>Mon</td><td>スポーツの日</td></tr>
+              <tr><td>2027-11-03</td><td>Wed</td><td>文化の日</td></tr>
+              <tr><td>2027-11-23</td><td>Tue</td><td>勤労感謝の日</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="kr-holiday-title">
+        <h2 id="kr-holiday-title">2027 South Korean public holidays — 24 days</h2>
+        <p>Korea's 2027 official calendar (우주항공청 「2027년 월력요항」, announced 29 June 2026, with KASI's 2027 calendar data) counts <strong>24 public holidays</strong>, including 7 substitute holidays (대체공휴일). Nine of the 24 fall on a Saturday or Sunday, leaving 15 weekday holidays; with weekends, a five-day-week worker gets 119 days off in the year.</p>
+        <ul>
+          <li><strong>Seollal (Lunar New Year)</strong> — February 7 (Sun); the four-day break runs February 6–9, with February 9 (Tue) a substitute holiday.</li>
+          <li><strong>Chuseok (harvest moon)</strong> — September 15 (Wed); the three-day break runs September 14–16.</li>
+          <li><strong>Substitute holidays (7)</strong> — Feb 9, May 3 (Labour Day), Jul 19 (Constitution Day), Aug 16 (Liberation Day), Oct 4 (National Foundation Day), Oct 11 (Hangul Day), Dec 27 (Christmas Day).</li>
+          <li><strong>No substitute</strong> — New Year's Day (Jan 1) and Memorial Day (Jun 6) are not given a substitute holiday when they fall on a weekend.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Date</th><th>Day</th><th>Holiday</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>Fri</td><td>신정</td></tr>
+              <tr><td>2027-02-06</td><td>Sat</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-07</td><td>Sun</td><td>설날</td></tr>
+              <tr><td>2027-02-08</td><td>Mon</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-09</td><td>Tue</td><td>대체공휴일(설날)</td></tr>
+              <tr><td>2027-03-01</td><td>Mon</td><td>3·1절</td></tr>
+              <tr><td>2027-05-01</td><td>Sat</td><td>노동절</td></tr>
+              <tr><td>2027-05-03</td><td>Mon</td><td>대체공휴일(노동절)</td></tr>
+              <tr><td>2027-05-05</td><td>Wed</td><td>어린이날</td></tr>
+              <tr><td>2027-05-13</td><td>Thu</td><td>부처님오신날</td></tr>
+              <tr><td>2027-06-06</td><td>Sun</td><td>현충일</td></tr>
+              <tr><td>2027-07-17</td><td>Sat</td><td>제헌절</td></tr>
+              <tr><td>2027-07-19</td><td>Mon</td><td>대체공휴일(제헌절)</td></tr>
+              <tr><td>2027-08-15</td><td>Sun</td><td>광복절</td></tr>
+              <tr><td>2027-08-16</td><td>Mon</td><td>대체공휴일(광복절)</td></tr>
+              <tr><td>2027-09-14</td><td>Tue</td><td>추석 연휴</td></tr>
+              <tr><td>2027-09-15</td><td>Wed</td><td>추석</td></tr>
+              <tr><td>2027-09-16</td><td>Thu</td><td>추석 연휴</td></tr>
+              <tr><td>2027-10-03</td><td>Sun</td><td>개천절</td></tr>
+              <tr><td>2027-10-04</td><td>Mon</td><td>대체공휴일(개천절)</td></tr>
+              <tr><td>2027-10-09</td><td>Sat</td><td>한글날</td></tr>
+              <tr><td>2027-10-11</td><td>Mon</td><td>대체공휴일(한글날)</td></tr>
+              <tr><td>2027-12-25</td><td>Sat</td><td>기독탄신일</td></tr>
+              <tr><td>2027-12-27</td><td>Mon</td><td>대체공휴일(기독탄신일)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Temporary holidays and election days are not part of the official 月曆 table, so they are not listed here. If the government declares one, it is added separately.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>What does "age in full years" mean?</summary>
+          <div class="faq-body"><p>You start at 0 on the day you are born and add a year on each birthday. On your birthday you are already the new age, and the day before you are still the previous age. Since 28 June 2023, Korean law and administration count age this way (Civil Act art. 158, Framework Act on Administration art. 7-2); this calculator uses the same completed-years rule used for US and international age statements.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Am I a year older on my birthday or the day before?</summary>
+          <div class="faq-body"><p>This calculator adds a year on the <strong>birthday itself</strong>. Someone born 1988-07-08 is 38 through 2027-07-07 and 39 from 2027-07-08. Some legal systems add the year at the end of the day before the birthday, which gives the same age on every calendar day.</p></div>
+        </details>
+        <details class="faq">
+          <summary>When is the birthday of someone born on February 29?</summary>
+          <div class="faq-body"><p>In a common year this tool counts it on <strong>March 1</strong> — following the interpretation of Korean Civil Act art. 160(3). Some agencies use February 28 or March 1; the rule is not spelled out for leap-day birthdays everywhere, so check with the agency for passports, licences, school or contracts.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How are babies under one year shown?</summary>
+          <div class="faq-body"><p>In months. The day of birth is 0 months, and the counter also shows the number of days lived. Korean Civil Act art. 158 allows an age under one year to be shown in months.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does D-day count the base date?</summary>
+          <div class="faq-body"><p>The base date is day 0, so today is D-DAY, tomorrow is D-1 and yesterday is D+1. A deadline that counts the starting day in will differ by one day — check which convention applies to your deadline.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How many US federal holidays are there in 2027?</summary>
+          <div class="faq-body"><p>Eleven, per the OPM 2027 schedule. Three of them are observed on a different day because the date falls on a weekend: Juneteenth on Friday June 18, Independence Day on Monday July 5 and Christmas Day on Friday December 24.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are temporary holidays or state holidays included?</summary>
+          <div class="faq-body"><p>No. Only the published national lists are included: the US federal schedule (not state holidays), Japan's national holidays and substitute holidays, and Korea's official 2027 calendar (temporary holidays and election days are not in it).</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can I calculate dates outside 2027?</summary>
+          <div class="faq-body"><p>Yes for age, D-day and adding or subtracting days — any date from 1900 to 2100. The holidays tab covers <strong>2027 only</strong>; if the reference date is outside 2027 it tells you so.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Could the holidays differ from what my office or bank observes?</summary>
+          <div class="faq-body"><p>Possibly. The lists come from each government's official schedule, but temporary holidays, election days, state or company days off and agency schedules can differ. For anything important, check the official notice or your employer. Checked 1 January 2027.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my date of birth stored?</summary>
+          <div class="faq-body"><p>No. All dates stay in your browser and are computed there; nothing is sent to a server or saved. Refresh or close the page and the entries are gone.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">As of &amp; Official Sources</h2>
+        <div class="callout">
+          <strong>Checked</strong> 1 January 2027 · <strong>Assumption</strong> age is counted in completed years, adding one on the birthday itself (under one year in months; a February 29 birthday counts on March 1 in common years). D-day treats the base date as day 0, and dates are computed as UTC day numbers. Holidays are copied from each country's official 2027 schedule; temporary holidays and election days are excluded. For reference only — no legal effect — check the official notice for anything important.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noopener noreferrer">US OPM — Federal Holidays 2027</a></li>
+            <li><a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" target="_blank" rel="noopener noreferrer">Cabinet Office, Japan — 令和9年(2027年)の国民の祝日・休日</a></li>
+            <li><a href="https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou271.html" target="_blank" rel="noopener noreferrer">National Astronomical Observatory of Japan — 令和9年(2027年)暦要項</a></li>
+            <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474" target="_blank" rel="noopener noreferrer">Korea Aerospace Administration — 2027 Calendar Announcement (월력요항), 29 June 2026</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/calendarData?bbs_uniq_id=calendarData&amp;search_year=2027" target="_blank" rel="noopener noreferrer">Korea Astronomy and Space Science Institute — 2027 Calendar Data</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/almanac?search_year=2027" target="_blank" rel="noopener noreferrer">Korea Astronomy and Space Science Institute — 2027 Almanac (월력요항)</a></li>
+            <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EA%B3%B5%EC%84%9C%EC%9D%98%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95" target="_blank" rel="noopener noreferrer">Korean law information center — Regulations on Public Holidays of Public Offices</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=015800&amp;lsNm=%EB%AF%BC%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">Korean Civil Act art. 158 — Calculation and statement of age</a></li>
+            <li><a href="https://www.law.go.kr/lsLinkProc.do?joNo=000702000&amp;lsNm=%ED%96%89%EC%A0%95%EA%B8%B0%EB%B3%B8%EB%B2%95&amp;mode=10" target="_blank" rel="noopener noreferrer">Framework Act on Administration art. 7-2 — Administrative age</a></li>
+            <li><a href="https://www.moleg.go.kr/board.es?act=view&amp;bid=0048&amp;list_no=135763&amp;mid=a10501000000" target="_blank" rel="noopener noreferrer">Ministry of Government Legislation — 「6월부터는 만 나이로 셉니다!」 (31 May 2023)</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Use 90-minute sleep cycles to work out bedtimes or wake-up times that leave you feeling refreshed.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="large-memo.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">Utility · Writing</span>
+            <h3>Large-Text Notepad &amp; Word Counter</h3>
+            <p>Count words, characters, sentences and reading time as you type, then flip your text into a big, easy-to-read notepad.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter sex, age, height, weight and activity level to see your BMI, ideal weight range, daily protein and daily water.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+            <li><a href="bmr-calculator.html">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</a></li>
+            <li><a href="blood-pressure.html">Home Blood Pressure Checker &amp; 7-Day Log</a></li>
+            <li><a href="date-calculator.html">Age Calculator, Day Counter &amp; 2027 Holidays</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are for reference only and carry no legal effect. Age is counted in completed years (a February 29 birthday counts on March 1 in common years), and holiday dates follow each country's official 2027 schedule — temporary holidays, state days and company schedules may differ.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var DATE_MIN_YEAR = 1900;
+var DATE_MAX_YEAR = 2100;
+var HOLIDAY_YEAR = 2027;
+var HOL_KR = [
+  { date: "2027-01-01", name: "신정" },
+  { date: "2027-02-06", name: "설날 연휴" },
+  { date: "2027-02-07", name: "설날" },
+  { date: "2027-02-08", name: "설날 연휴" },
+  { date: "2027-02-09", name: "대체공휴일(설날)" },
+  { date: "2027-03-01", name: "3·1절" },
+  { date: "2027-05-01", name: "노동절" },
+  { date: "2027-05-03", name: "대체공휴일(노동절)" },
+  { date: "2027-05-05", name: "어린이날" },
+  { date: "2027-05-13", name: "부처님오신날" },
+  { date: "2027-06-06", name: "현충일" },
+  { date: "2027-07-17", name: "제헌절" },
+  { date: "2027-07-19", name: "대체공휴일(제헌절)" },
+  { date: "2027-08-15", name: "광복절" },
+  { date: "2027-08-16", name: "대체공휴일(광복절)" },
+  { date: "2027-09-14", name: "추석 연휴" },
+  { date: "2027-09-15", name: "추석" },
+  { date: "2027-09-16", name: "추석 연휴" },
+  { date: "2027-10-03", name: "개천절" },
+  { date: "2027-10-04", name: "대체공휴일(개천절)" },
+  { date: "2027-10-09", name: "한글날" },
+  { date: "2027-10-11", name: "대체공휴일(한글날)" },
+  { date: "2027-12-25", name: "기독탄신일" },
+  { date: "2027-12-27", name: "대체공휴일(기독탄신일)" }
+];
+var HOL_JP = [
+  { date: "2027-01-01", name: "元日" },
+  { date: "2027-01-11", name: "成人の日" },
+  { date: "2027-02-11", name: "建国記念の日" },
+  { date: "2027-02-23", name: "天皇誕生日" },
+  { date: "2027-03-21", name: "春分の日" },
+  { date: "2027-03-22", name: "休日（振替休日）" },
+  { date: "2027-04-29", name: "昭和の日" },
+  { date: "2027-05-03", name: "憲法記念日" },
+  { date: "2027-05-04", name: "みどりの日" },
+  { date: "2027-05-05", name: "こどもの日" },
+  { date: "2027-07-19", name: "海の日" },
+  { date: "2027-08-11", name: "山の日" },
+  { date: "2027-09-20", name: "敬老の日" },
+  { date: "2027-09-23", name: "秋分の日" },
+  { date: "2027-10-11", name: "スポーツの日" },
+  { date: "2027-11-03", name: "文化の日" },
+  { date: "2027-11-23", name: "勤労感謝の日" }
+];
+var HOL_US = [
+  { date: "2027-01-01", name: "New Year's Day" },
+  { date: "2027-01-18", name: "Birthday of Martin Luther King, Jr." },
+  { date: "2027-02-15", name: "Washington's Birthday" },
+  { date: "2027-05-31", name: "Memorial Day" },
+  { date: "2027-06-18", name: "Juneteenth National Independence Day (observed)" },
+  { date: "2027-07-05", name: "Independence Day (observed)" },
+  { date: "2027-09-06", name: "Labor Day" },
+  { date: "2027-10-11", name: "Columbus Day" },
+  { date: "2027-11-11", name: "Veterans Day" },
+  { date: "2027-11-25", name: "Thanksgiving Day" },
+  { date: "2027-12-24", name: "Christmas Day (observed)" }
+];
+var WD_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+var WD_FULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+function isoInfo(s) {
+  if (s === null || s === undefined) return { valid: false, reason: "empty" };
+  s = String(s).trim();
+  if (!s) return { valid: false, reason: "empty" };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return { valid: false, reason: "invalid" };
+  var y = Number(s.slice(0, 4)), m = Number(s.slice(5, 7)), d = Number(s.slice(8, 10));
+  if (y < DATE_MIN_YEAR || y > DATE_MAX_YEAR) return { valid: false, reason: "range" };
+  var t = new Date(Date.UTC(y, m - 1, d));
+  if (t.getUTCFullYear() !== y || t.getUTCMonth() !== m - 1 || t.getUTCDate() !== d) return { valid: false, reason: "invalid" };
+  return { valid: true, y: y, m: m, d: d, iso: s };
+}
+
+function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
+
+function dayNum(iso) {
+  return Math.round(Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)) - 1, Number(iso.slice(8, 10))) / 86400000);
+}
+
+function addDaysIso(iso, n) {
+  var dt = new Date((dayNum(iso) + n) * 86400000);
+  return dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate());
+}
+
+function diffDaysIso(a, b) { return dayNum(b) - dayNum(a); }
+
+function weekdayIdx(iso) { return new Date(dayNum(iso) * 86400000).getUTCDay(); }
+
+function wdName(iso) { return WD_NAMES[weekdayIdx(iso)]; }
+
+function wdFull(iso) { return WD_FULL[weekdayIdx(iso)]; }
+
+function fmtNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+function birthdayInYear(b, year) {
+  if (b.m === 2 && b.d === 29 && !isLeap(year)) return year + "-03-01";
+  return year + "-" + pad2(b.m) + "-" + pad2(b.d);
+}
+
+function calcAge(birthIso, refIso) {
+  var b = isoInfo(birthIso);
+  if (!b.valid) return { valid: false, reason: "birth-" + b.reason };
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var bn = dayNum(b.iso), rn = dayNum(r.iso);
+  if (bn > rn) return { valid: false, reason: "future" };
+  var years = r.y - b.y;
+  if (r.m < b.m || (r.m === b.m && r.d < b.d)) years -= 1;
+  var months = (r.y - b.y) * 12 + (r.m - b.m);
+  if (r.d < b.d) months -= 1;
+  if (months < 0) months = 0;
+  var nb = birthdayInYear(b, r.y);
+  if (dayNum(nb) < rn) nb = birthdayInYear(b, r.y + 1);
+  return {
+    valid: true,
+    years: years,
+    months: months,
+    under1: years < 1,
+    daysAlive: rn - bn,
+    nextBirthday: nb,
+    nextDays: dayNum(nb) - rn,
+    birthdayPassed: (r.m > b.m || (r.m === b.m && r.d >= b.d)),
+    kazoe: r.y - b.y + 1,
+    feb29: (b.m === 2 && b.d === 29),
+    birth: b.iso,
+    ref: r.iso
+  };
+}
+
+function calcDday(baseIso, targetIso) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  var t = isoInfo(targetIso);
+  if (!t.valid) return { valid: false, reason: "target-" + t.reason };
+  var days = dayNum(t.iso) - dayNum(b.iso);
+  return {
+    valid: true,
+    days: days,
+    label: days > 0 ? "D-" + days : (days === 0 ? "D-DAY" : "D+" + (-days)),
+    base: b.iso,
+    target: t.iso
+  };
+}
+
+function calcAdd(baseIso, daysVal, sign) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  if (daysVal === null || daysVal === undefined || String(daysVal).trim() === "") return { valid: false, reason: "days-empty" };
+  var n = Number(daysVal);
+  if (!isFinite(n) || Math.floor(n) !== n || n < 0) return { valid: false, reason: "days-invalid" };
+  if (n > 36500) return { valid: false, reason: "days-range" };
+  var s = (sign === -1 || sign === "-" || sign === "minus") ? -1 : 1;
+  return { valid: true, date: addDaysIso(b.iso, s * n), days: s * n, base: b.iso };
+}
+
+function holData(country) {
+  if (country === "jp") return HOL_JP;
+  if (country === "us") return HOL_US;
+  return HOL_KR;
+}
+
+function holCount(country) { return holData(country).length; }
+
+function nextHoliday(country, refIso) {
+  var cc = (country === "jp" || country === "us") ? country : "kr";
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var list = holData(cc);
+  var out = {
+    valid: true, country: cc, ref: r.iso, count: list.length,
+    inYear: r.y === HOLIDAY_YEAR, next: null, nextIndex: -1, days: null, label: null,
+    last: list[list.length - 1]
+  };
+  if (!out.inYear) return out;
+  var rn = dayNum(r.iso);
+  for (var i = 0; i < list.length; i++) {
+    if (dayNum(list[i].date) >= rn) {
+      out.next = list[i];
+      out.nextIndex = i;
+      out.days = dayNum(list[i].date) - rn;
+      out.label = out.days === 0 ? "D-DAY" : "D-" + out.days;
+      break;
+    }
+  }
+  return out;
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function todayIso() { var d = new Date(); return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function dateW(iso) { return iso + " (" + wdName(iso) + ")"; }
+  function ddLabel(n) { return n === 0 ? "D-DAY" : "D-" + n; }
+  var COUNTRY_NAME = { kr: "Korea", jp: "Japan", us: "United States" };
+
+  function calcAgeUi() {
+    var refVal0 = $("age-ref").value || todayIso();
+    var r = calcAge($("birth").value, refVal0);
+    if (!r.valid) {
+      setText("age-main", "—");
+      setText("age-years", "—");
+      setText("age-next-bday", "—");
+      setText("age-days", "—");
+      var refInfo = isoInfo(refVal0);
+      setText("age-ref-row", refInfo.valid ? dateW(refInfo.iso) : "—");
+      if (r.reason === "birth-empty") {
+        setBadge("age-badge", "warn", "Enter a birth date");
+        setText("age-sub", "Pick a date of birth to see the age as of today.");
+        setCallout("age-callout", "good", "Enter a date of birth to see your <strong>age in full years, the D-day to your next birthday and days lived</strong>. Leave the reference date empty to use today.");
+      } else if (r.reason === "birth-invalid" || r.reason === "birth-range" || r.reason === "ref-invalid" || r.reason === "ref-range") {
+        setBadge("age-badge", "warn", "Check the date");
+        setText("age-sub", r.reason.indexOf("ref") === 0 ? "Check the reference date." : "Check the date of birth.");
+        if (r.reason === "birth-range" || r.reason === "ref-range") setCallout("age-callout", "warn", "Choose a date between <strong>1900 and 2100</strong>.");
+        else setCallout("age-callout", "warn", "Enter the " + (r.reason.indexOf("ref") === 0 ? "reference date" : "date of birth") + " as a valid calendar date (YYYY-MM-DD).");
+      } else {
+        setBadge("age-badge", "warn", "Check the date");
+        setText("age-sub", "The date of birth is after the reference date.");
+        setCallout("age-callout", "warn", "The date of birth is after the reference date. Check both dates.");
+      }
+      return;
+    }
+    setBadge("age-badge", "ok", "Full age");
+    setText("age-main", r.under1 ? r.months + " months old" : r.years + " years old");
+    setText("age-sub", "Born " + r.birth + " · as of " + r.ref + " (" + wdName(r.ref) + ")");
+    setText("age-years", r.under1 ? r.months + " months (under 1)" : r.years + " years");
+    setText("age-next-bday", r.nextBirthday + " (" + wdName(r.nextBirthday) + ") · " + ddLabel(r.nextDays));
+    setText("age-days", fmtNum(r.daysAlive) + " days");
+    setText("age-ref-row", dateW(r.ref));
+    var msg;
+    if (r.nextDays === 0) {
+      if (r.years === 0) msg = "Today is the day of birth — 0 months old (under 1).";
+      else msg = "Today is the birthday! From today you are <strong>" + r.years + " years old</strong>.";
+    } else if (r.under1) {
+      msg = "Born " + r.birth + ", the baby is <strong>" + r.months + " months</strong> old (under 1) on the reference date. The next birthday is " + dateW(r.nextBirthday) + " — " + r.nextDays + " days away (D-" + r.nextDays + ").";
+    } else if (r.birthdayPassed) {
+      msg = "The birthday has passed this year, so the age is <strong>" + r.years + " years</strong>. The next birthday is " + dateW(r.nextBirthday) + " — " + r.nextDays + " days away (D-" + r.nextDays + ").";
+    } else {
+      msg = "The birthday has not come yet this year, so the age is <strong>" + r.years + " years</strong>. On " + dateW(r.nextBirthday) + " the age becomes " + (r.years + 1) + " — " + r.nextDays + " days away (D-" + r.nextDays + ").";
+    }
+    if (r.feb29) msg += " A February 29 birthday is counted on March 1 in common years (interpretation of Korean Civil Act art. 160(3)) — some agencies may handle it differently, so check with them.";
+    setCallout("age-callout", "good", msg);
+  }
+
+  function calcDdayUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var r = calcDday(baseVal, $("dday-target").value);
+    var baseInfo = isoInfo(baseVal);
+    setText("dday-base-row", baseInfo.valid ? dateW(baseInfo.iso) : "—");
+    if (!r.valid) {
+      setText("dday-main", "—");
+      setText("dday-target-row", "—");
+      setText("dday-weekday", "—");
+      setText("dday-days", "—");
+      if (r.reason === "target-empty") {
+        setBadge("dday-badge", "warn", "Pick a target date");
+        setText("dday-sub", "Pick a target date to count the days from the base date.");
+        setCallout("dday-callout", "good", "Pick a target date to see <strong>D-n / D-DAY / D+n</strong> and its weekday. When the target is the base date, the result is D-DAY.");
+      } else if (r.reason === "target-invalid" || r.reason === "target-range" || r.reason === "base-invalid" || r.reason === "base-range") {
+        setBadge("dday-badge", "warn", "Check the date");
+        setText("dday-sub", r.reason.indexOf("base") === 0 ? "Check the base date." : "Check the target date.");
+        if (r.reason === "target-range" || r.reason === "base-range") setCallout("dday-callout", "warn", "Choose a date between 1900 and 2100.");
+        else setCallout("dday-callout", "warn", "Enter the " + (r.reason.indexOf("base") === 0 ? "base date" : "target date") + " as a valid calendar date (YYYY-MM-DD).");
+      } else {
+        setBadge("dday-badge", "warn", "Check the date");
+        setText("dday-sub", "Check the dates.");
+        setCallout("dday-callout", "warn", "Check the dates.");
+      }
+      return;
+    }
+    setBadge("dday-badge", "ok", "D-day");
+    setText("dday-main", r.label);
+    setText("dday-sub", dateW(r.target) + " · base " + dateW(r.base));
+    setText("dday-target-row", dateW(r.target));
+    setText("dday-weekday", wdFull(r.target));
+    setText("dday-days", r.days === 0 ? "Today (D-DAY)" : (r.days > 0 ? r.days + " days to go" : (-r.days) + " days ago"));
+    if (r.days === 0) setCallout("dday-callout", "good", "The target date is the same as the base date — today is <strong>D-DAY</strong>.");
+    else if (r.days > 0) setCallout("dday-callout", "good", "The target date " + dateW(r.target) + " is <strong>" + r.days + " days</strong> after the base date (D-" + r.days + ").");
+    else setCallout("dday-callout", "good", "The target date " + dateW(r.target) + " was <strong>" + (-r.days) + " days</strong> before the base date (D+" + (-r.days) + ").");
+  }
+
+  function calcAddUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var signVal = radioVal("add-sign") === "minus" ? -1 : 1;
+    var r = calcAdd(baseVal, $("add-days").value, signVal);
+    if (!r.valid) {
+      setBadge("add-badge", "warn", r.reason === "days-empty" ? "Enter days" : "Check the date");
+      setText("add-main", "—");
+      setText("add-sub", "Check the base date and the number of days.");
+      if (r.reason === "days-empty") setCallout("add-callout", "warn", "Enter the number of days to add or subtract.");
+      else if (r.reason === "days-invalid") setCallout("add-callout", "warn", "Enter the number of days as a whole number of 0 or more.");
+      else if (r.reason === "days-range") setCallout("add-callout", "warn", "Enter a number of days between 0 and 36,500 (about 100 years).");
+      else if (r.reason.indexOf("base") === 0) setCallout("add-callout", "warn", "Enter the base date as a valid calendar date (YYYY-MM-DD).");
+      else setCallout("add-callout", "warn", "Check the base date and the number of days.");
+      return;
+    }
+    var abs = Math.abs(r.days);
+    setBadge("add-badge", "ok", "Date math");
+    setText("add-main", r.date);
+    setText("add-sub", "(" + wdName(r.date) + ") · " + r.base + (r.days >= 0 ? " + " : " − ") + abs + " days");
+    if (r.days === 0) setCallout("add-callout", "good", "Adding 0 days leaves the date at <strong>" + dateW(r.date) + "</strong>.");
+    else if (r.days > 0) setCallout("add-callout", "good", "Add " + abs + " days to " + dateW(r.base) + " and you get <strong>" + dateW(r.date) + "</strong>.");
+    else setCallout("add-callout", "good", "Subtract " + abs + " days from " + dateW(r.base) + " and you get <strong>" + dateW(r.date) + "</strong>.");
+  }
+
+  function calcHolUi() {
+    var country = radioVal("hol-country") || "us";
+    if (country !== "kr" && country !== "jp" && country !== "us") country = "us";
+    var refVal = $("hol-ref").value || todayIso();
+    var r = nextHoliday(country, refVal);
+    var list = holData(country);
+    setText("hol-list-country", COUNTRY_NAME[country]);
+    var refInfo = isoInfo(r.valid ? r.ref : refVal);
+    var rn = refInfo.valid ? dayNum(refInfo.iso) : null;
+    var html = "";
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i];
+      var cls = "";
+      if (rn !== null && r.valid && r.inYear) {
+        var dn = dayNum(it.date);
+        if (dn < rn) cls = "hol-past";
+        else if (dn === rn) cls = "hol-today";
+        else if (r.next && it.date === r.next.date) cls = "hol-next";
+      }
+      html += "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + it.date + "</td><td>" + wdName(it.date) + "</td><td>" + it.name + "</td></tr>";
+    }
+    $("hol-body").innerHTML = html;
+    var last = list[list.length - 1];
+    setText("hol-count", list.length + " days");
+    setText("hol-last", last.date + " (" + wdName(last.date) + ") · " + last.name);
+    if (!r.valid) {
+      setBadge("hol-badge", "warn", "Check the date");
+      setText("hol-main", "—");
+      setText("hol-sub", "Enter a valid calendar date as the reference date.");
+      setText("hol-ref-row", "—");
+      setText("hol-next", "—");
+      setText("hol-days", "—");
+      setCallout("hol-callout", "warn", "Enter the reference date as a valid calendar date (YYYY-MM-DD).");
+      return;
+    }
+    setText("hol-ref-row", dateW(r.ref));
+    setText("hol-days", r.days === null ? "—" : (r.days === 0 ? "Today (D-DAY)" : r.days + " days to go"));
+    if (!r.inYear) {
+      setBadge("hol-badge", "warn", "2027 only");
+      setText("hol-main", "—");
+      setText("hol-sub", "2027 holidays only.");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "The reference date " + r.ref + " is not in 2027. This tool covers <strong>2027 holidays only</strong> — set the reference date between 2027-01-01 and 2027-12-31.");
+      return;
+    }
+    if (!r.next) {
+      setBadge("hol-badge", "warn", "End of 2027");
+      setText("hol-main", "—");
+      setText("hol-sub", "No more 2027 holidays after this date.");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "There are no more 2027 holidays after " + r.ref + ". 2028 holidays are not published here yet.");
+      return;
+    }
+    setBadge("hol-badge", "ok", "2027 holidays");
+    setText("hol-main", r.label);
+    setText("hol-sub", dateW(r.next.date) + " · " + r.next.name);
+    setText("hol-next", dateW(r.next.date) + " · " + r.next.name);
+    var msg;
+    if (r.days === 0) {
+      msg = "Today is a holiday — <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong>.";
+      var after = nextHoliday(country, addDaysIso(r.next.date, 1));
+      var afterDays = (after.valid && after.next) ? after.days + 1 : 0;
+      if (after.valid && after.next) msg += " The next one is " + dateW(after.next.date) + " " + after.next.name + " — " + afterDays + " days away (D-" + afterDays + ").";
+      else msg += " That is the last 2027 holiday.";
+    } else {
+      msg = "After " + dateW(r.ref) + ", the next " + COUNTRY_NAME[country] + " holiday is <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong> — " + r.days + " days away (D-" + r.days + "). There are " + r.count + " holidays in 2027.";
+    }
+    setCallout("hol-callout", "good", msg);
+  }
+
+  function showTab(name) {
+    ["age", "dday", "holiday"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["birth", "age-ref"].forEach(function (id) {
+    $(id).addEventListener("input", calcAgeUi);
+    $(id).addEventListener("change", calcAgeUi);
+  });
+  $("age-today").addEventListener("click", function () {
+    $("age-ref").value = todayIso();
+    calcAgeUi();
+  });
+  ["dday-base", "dday-target"].forEach(function (id) {
+    $(id).addEventListener("input", function () { calcDdayUi(); calcAddUi(); });
+    $(id).addEventListener("change", function () { calcDdayUi(); calcAddUi(); });
+  });
+  $("add-days").addEventListener("input", calcAddUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="add-sign"]'), function (el) {
+    el.addEventListener("change", calcAddUi);
+  });
+  $("hol-ref").addEventListener("input", calcHolUi);
+  $("hol-ref").addEventListener("change", calcHolUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="hol-country"]'), function (el) {
+    el.addEventListener("change", calcHolUi);
+  });
+  if (!$("age-ref").value) $("age-ref").value = todayIso();
+  if (!$("dday-base").value) $("dday-base").value = todayIso();
+  if (!$("hol-ref").value) $("hol-ref").value = todayIso();
+  calcAgeUi();
+  calcDdayUi();
+  calcAddUi();
+  calcHolUi();
+})();
+  </script>
+</body>
+</html>

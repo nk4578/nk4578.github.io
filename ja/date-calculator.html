@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>満年齢・数え年・日数計算（2027年祝日） | くらしツールハブ</title>
+  <meta name="description" content="生年月日を入れると満年齢（1歳未満は月数）・次の誕生日までのD-day・生まれてからの日数を計算。日数計算（D-day）と日付の足し引き、2027年の祝日（日本17日・韓国24日・アメリカ11日）も確認できます。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/date-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/date-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/date-calculator.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/date-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/date-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="満年齢・数え年・日数計算（2027年祝日） | くらしツールハブ">
+  <meta property="og:description" content="満年齢・数え年・次の誕生日D-day・生まれてからの日数、D-dayと日付の足し引き、2027年の日本・韓国・アメリカの祝日と次の祝日までの日数を計算します。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/date-calculator.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; word-break: keep-all; overflow-wrap: anywhere; }
+    .hol-past td { color: #94a3b8; }
+    .hol-next td { background: #eaf0ff; font-weight: 700; }
+    .hol-today td { background: #e7f6ec; font-weight: 700; }
+    @media (max-width: 560px) { .tab { font-size: .84rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "満年齢・数え年・日数計算（2027年祝日）",
+  "url": "https://nk4578.github.io/ja/date-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "生年月日と基準日から満年齢・数え年・次の誕生日までのD-day・生まれてからの日数を計算し、2つの日付でD-dayと日付の足し引き、2027年の日本・韓国・アメリカの祝日と次の祝日までのD-dayを表示します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 満年齢・数え年・日数計算</nav>
+      <div class="page-head">
+        <h1>満年齢・数え年・日数計算</h1>
+        <p><strong>生年月日</strong>を入れると<strong>満年齢</strong>（誕生日当日に+1、1歳未満は月数）・<strong>次の誕生日までのD-day</strong>・<strong>生まれてからの日数</strong>を計算し、2つの日付で<strong>D-dayと日付の足し引き</strong>、<strong>2027年の祝日</strong>（日本17日・韓国24日・アメリカ11日）を各国の公式発表どおりに表示します。</p>
+        <p style="font-size:.9rem;color:#475569">基準：内閣府「国民の祝日」・国立天文台「令和9年(2027年)暦要項」、韓国 宇宙航空庁「2027년 월력요항」・KASI、米国 OPM Federal Holidays 2027、満年齢は民法第158条・行政基本法第7条の2の考え方（2027年1月1日確認）。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="ツールの選択">
+        <button type="button" class="tab" role="tab" id="tab-age" aria-selected="true" aria-controls="panel-age" data-tab="age">🎂 満年齢</button>
+        <button type="button" class="tab" role="tab" id="tab-dday" aria-selected="false" aria-controls="panel-dday" data-tab="dday" tabindex="-1">📅 日数計算</button>
+        <button type="button" class="tab" role="tab" id="tab-holiday" aria-selected="false" aria-controls="panel-holiday" data-tab="holiday" tabindex="-1">📆 2027年祝日</button>
+      </div>
+
+      <div class="tab-panel" id="panel-age" role="tabpanel" aria-labelledby="tab-age">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="age-input-title">
+            <h2 id="age-input-title">生年月日・基準日の入力</h2>
+
+            <div class="field">
+              <label for="birth">生年月日</label>
+              <input type="date" id="birth" min="1900-01-01" max="2100-12-31">
+              <span class="hint">西暦の生年月日を選んでください。2月29日生まれは平年に3月1日で1つ加算します。</span>
+            </div>
+
+            <div class="field">
+              <label for="age-ref">基準日（既定：今日）</label>
+              <input type="date" id="age-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">空欄なら今日で計算します。誕生日・契約日・試験日など、特定の日付時点の年齢も計算できます。</span>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn ghost" id="age-today">今日に戻す</button>
+            </div>
+            <p class="tool-meta">満年齢は誕生日当日に+1、1歳未満は月数で計算します（民法第158条・行政基本法第7条の2の考え方）。入力した日付はサーバーに送信されず、ブラウザ内だけで処理されます。</p>
+          </section>
+
+          <aside aria-labelledby="age-result-title">
+            <div class="result">
+              <div class="badge warn" id="age-badge">満年齢</div>
+              <div class="result-label" id="age-result-title">満年齢</div>
+              <div class="result-main" id="age-main">—</div>
+              <div class="result-sub" id="age-sub">生年月日を選ぶと、今日時点の満年齢を計算します。</div>
+              <dl class="rows">
+                <div><dt>満年齢</dt><dd id="age-years">—</dd></div>
+                <div><dt>次の誕生日</dt><dd id="age-next-bday" class="long">—</dd></div>
+                <div><dt>数え年 <span class="sub-note">参考・法的効力なし</span></dt><dd id="age-kazoe">—</dd></div>
+                <div><dt>生まれてからの日数</dt><dd id="age-days">—</dd></div>
+                <div><dt>基準日</dt><dd id="age-ref-row">—</dd></div>
+              </dl>
+              <div class="callout good" id="age-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-dday" role="tabpanel" aria-labelledby="tab-dday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dday-input-title">
+            <h2 id="dday-input-title">日数計算（D-day・日付の加算）</h2>
+
+            <div class="field">
+              <label for="dday-base">基準日（既定：今日）</label>
+              <input type="date" id="dday-base" min="1900-01-01" max="2100-12-31">
+              <span class="hint">D-dayと日付の足し引きで共通に使う基準の日です。空欄なら今日で計算します。</span>
+            </div>
+
+            <div class="field">
+              <label for="dday-target">目標日</label>
+              <input type="date" id="dday-target" min="1900-01-01" max="2100-12-31">
+              <span class="hint">D-dayを数える日を選んでください。基準日と同じ日はD-DAY、後ならD-n、前ならD+nです。</span>
+            </div>
+
+            <div class="field">
+              <label for="add-days">基準日から何日足す・引く</label>
+              <div class="segmented" role="radiogroup" aria-label="足すまたは引く">
+                <input type="radio" name="add-sign" id="add-plus" value="plus" checked><label for="add-plus">＋ 足す</label>
+                <input type="radio" name="add-sign" id="add-minus" value="minus"><label for="add-minus">− 引く</label>
+              </div>
+              <div class="input-affix" style="margin-top:8px"><input type="number" id="add-days" value="100" min="0" max="36500" step="1" inputmode="numeric"><span class="affix">日</span></div>
+              <span class="hint">0〜36,500日（約100年）の整数を入れてください。うるう年も自動で反映します。</span>
+            </div>
+
+            <p class="tool-meta">日付の計算は時差・夏時間の影響を受けないようUTCの日数で処理します。入力した値はどこにも保存されません。</p>
+          </section>
+
+          <aside aria-labelledby="dday-result-title add-result-title" style="display:grid;gap:16px">
+            <div class="result">
+              <div class="badge warn" id="dday-badge">目標日 未入力</div>
+              <div class="result-label" id="dday-result-title">D-day</div>
+              <div class="result-main" id="dday-main">—</div>
+              <div class="result-sub" id="dday-sub">目標日を選ぶと、基準日からの日数を計算します。</div>
+              <dl class="rows">
+                <div><dt>基準日</dt><dd id="dday-base-row">—</dd></div>
+                <div><dt>目標日</dt><dd id="dday-target-row">—</dd></div>
+                <div><dt>曜日</dt><dd id="dday-weekday">—</dd></div>
+                <div><dt>残り日数</dt><dd id="dday-days">—</dd></div>
+              </dl>
+              <div class="callout good" id="dday-callout" style="margin-top:12px">—</div>
+            </div>
+            <div class="result">
+              <div class="badge ok" id="add-badge">日付の加算・減算</div>
+              <div class="result-label" id="add-result-title">日付の足し引き</div>
+              <div class="result-main" id="add-main">—</div>
+              <div class="result-sub" id="add-sub">—</div>
+              <div class="callout good" id="add-callout">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-holiday" role="tabpanel" aria-labelledby="tab-holiday" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="hol-input-title">
+            <h2 id="hol-input-title">2027年の祝日を調べる</h2>
+
+            <div class="field">
+              <label id="hol-country-label">国</label>
+              <div class="segmented" role="radiogroup" aria-labelledby="hol-country-label">
+                <input type="radio" name="hol-country" id="hol-kr" value="kr"><label for="hol-kr">🇰🇷 韓国</label>
+                <input type="radio" name="hol-country" id="hol-jp" value="jp" checked><label for="hol-jp">🇯🇵 日本</label>
+                <input type="radio" name="hol-country" id="hol-us" value="us"><label for="hol-us">🇺🇸 アメリカ</label>
+              </div>
+              <span class="hint">韓国 24日・日本 17日・アメリカ 11日（2027年）。各国の公式発表をそのまま載せています。</span>
+            </div>
+
+            <div class="field">
+              <label for="hol-ref">基準日（既定：今日）</label>
+              <input type="date" id="hol-ref" min="1900-01-01" max="2100-12-31">
+              <span class="hint">空欄なら今日。基準日と同じ日、またはその次に来る祝日を探してD-dayで表示します。</span>
+            </div>
+
+            <p class="tool-meta">2027年の祝日のみ提供します。臨時休日・選挙日、会社・学校独自の休日は含みません。日本の3/22、米国の6/18・7/5・12/24のように振替・繰り上げされた日は、実際に休みになる日付で載せています。</p>
+          </section>
+
+          <aside aria-labelledby="hol-result-title">
+            <div class="result">
+              <div class="badge ok" id="hol-badge">2027年の祝日</div>
+              <div class="result-label" id="hol-result-title">次の祝日まで</div>
+              <div class="result-main" id="hol-main">—</div>
+              <div class="result-sub" id="hol-sub">国と基準日を選ぶと、次の祝日を表示します。</div>
+              <dl class="rows">
+                <div><dt>基準日</dt><dd id="hol-ref-row">—</dd></div>
+                <div><dt>次の祝日</dt><dd id="hol-next" class="long">—</dd></div>
+                <div><dt>残り日数</dt><dd id="hol-days">—</dd></div>
+                <div><dt>2027年の祝日数</dt><dd id="hol-count">—</dd></div>
+                <div><dt>2027年の最後の祝日</dt><dd id="hol-last" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="hol-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="section" aria-labelledby="hol-list-title">
+          <h2 id="hol-list-title">2027年 <span id="hol-list-country">日本</span> の祝日一覧</h2>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>日付</th><th>曜日</th><th>祝日</th></tr></thead>
+              <tbody id="hol-body"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="hol-list-note">基準日より前の祝日は薄く、次の祝日は青、基準日が祝日なら緑で表示します。臨時休日・選挙日は含みません。</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="sleep-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🌙</span>
+            <span class="quick-text">
+              <span class="quick-name">睡眠サイクル計算機</span>
+              <span class="quick-desc">朝早く出かける日の前夜に。90分の睡眠サイクルから、起きる時刻に合わせた就寝時刻を逆算できます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="large-memo.html">
+            <span class="quick-icon" aria-hidden="true">✍️</span>
+            <span class="quick-text">
+              <span class="quick-name">大きな文字メモ・文字数カウンター</span>
+              <span class="quick-desc">案内文や招待状の文字数を数えて、読みやすい大きな文字のメモ画面に切り替えられます。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="how-age-title">
+        <h2 id="how-age-title">満年齢と数え年の数え方</h2>
+        <p><strong>満年齢</strong>は、生まれた日を0歳として、誕生日が来るたびに1つ増える数え方です。誕生日の当日から新しい年齢になり、誕生日の前日までは前の年齢です。法律上は「年齢計算ニ関スル法律」により誕生日の前日の終了時に1つ加算されますが、カレンダーの日付で見た結果は「誕生日当日に+1」と同じです。このツールは満年齢で計算します。</p>
+        <ul>
+          <li><strong>計算式</strong> — 基準日の月日が誕生日の月日より前なら「基準年 − 生まれ年 − 1」、同じか後なら「基準年 − 生まれ年」です。</li>
+          <li><strong>誕生日当日</strong> — 1988年7月8日生まれの人は、2026年7月8日から満38歳、2027年7月8日から満39歳です。基準日を誕生日にすると、次の誕生日がD-DAYと表示されます。</li>
+          <li><strong>1歳未満</strong> — 月数で表示します。生まれた日は0か月です。</li>
+          <li><strong>2月29日生まれ</strong> — うるう年は2月29日、平年は<strong>3月1日</strong>に1つ加算します（民法143条2項の考え方に沿った扱い）。窓口や制度によって扱いが異なる場合があるため、手続きの際は確認してください。</li>
+        </ul>
+        <h3>数え年（参考・法的効力なし）</h3>
+        <p><strong>数え年</strong>は、生まれた年を1歳とし、元日（1月1日）に全員が1つ増える伝統的な数え方です。満年齢に単純に1を足した値とは一致しないことがあります。たとえば1988年7月8日生まれの人は、2027年1月1日時点で満38歳・数え年40歳です。数え年は法律・行政上の年齢ではないため、<strong>参考値</strong>として表示しています（法的効力なし）。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>生年月日</th><th>基準日</th><th>満年齢</th><th>次の誕生日</th><th class="num">生まれてからの日数</th></tr></thead>
+            <tbody>
+              <tr><td>1988-07-08</td><td>2027-01-01</td><td>38歳</td><td>2027-07-08 (木) · D-188</td><td class="num">14,056日</td></tr>
+              <tr><td>2000-02-29</td><td>2027-01-01</td><td>26歳</td><td>2027-03-01 (月) · D-59</td><td class="num">9,803日</td></tr>
+              <tr><td>2026-10-15</td><td>2026-12-31</td><td>2か月</td><td>2027-10-15 (金) · D-288</td><td class="num">77日</td></tr>
+              <tr><td>2000-02-29</td><td>2027-03-01</td><td>27歳</td><td>2027-03-01 (月) · D-DAY</td><td class="num">9,862日</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>上の表と同じ値を<strong>満年齢</strong>タブに入れると、同じ結果が表示されます。</p>
+      </section>
+
+      <section class="section" aria-labelledby="how-dday-title">
+        <h2 id="how-dday-title">日数計算（D-day）と日付の足し引き</h2>
+        <p>D-dayは基準日を0日として、目標日までの日数を数えます。目標日が基準日と同じなら<strong>D-DAY</strong>、翌日なら<strong>D-1</strong>、前日なら<strong>D+1</strong>です。初日を含めて数えるかどうかで1日ずれることがあるので、試験・契約・締め切りの日は基準日を確かめてください。</p>
+        <ul>
+          <li><strong>D-dayの例</strong> — 2027-01-01を基準日にすると、成人の日 2027-01-11(月)は<strong>D-10</strong>、春分の日の振替休日 2027-03-22(月)は<strong>D-80</strong>、敬老の日 2027-09-20(月)は<strong>D-262</strong>です。</li>
+          <li><strong>日付を足す</strong> — 2027-01-01に100日足すと2027-04-11(日)、32日足すと2027-02-02(火)です。</li>
+          <li><strong>日付を引く</strong> — 2027-01-01から32日引くと2026-11-30(月)です。</li>
+          <li><strong>うるう年</strong> — 2027年は365日、2028年は2月29日のある366日です。日付の計算はうるう年と月ごとの日数を自動で反映します（1900年〜2100年に対応）。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="jp-holiday-title">
+        <h2 id="jp-holiday-title">2027年の日本の祝日 — 17日</h2>
+        <p>内閣府「令和9年(2027年)の国民の祝日・休日」と国立天文台「令和9年(2027年)暦要項」によると、2027年の国民の祝日は16日、春分の日（3月21日・日曜）の<strong>振替休日</strong>である3月22日（月）を合わせて<strong>17日</strong>です。振替休日は「国民の祝日に関する法律」第3条第2項により、祝日が日曜日に当たるとき、その後の最初の平日を休日とする制度です。</p>
+        <ul>
+          <li><strong>ゴールデンウィーク</strong> — 5月3日(月)憲法記念日、5月4日(火)みどりの日、5月5日(水)こどもの日が3日連続。</li>
+          <li><strong>9月</strong> — 9月20日(月)敬老の日と9月23日(木)秋分の日の間の9月22日(水)に有給休暇を取ると5連休になります。</li>
+          <li><strong>海外旅行・予定</strong> — 3月22日(月)、5月3〜5日、9月20日・23日は日本の官公庁や銀行も休みです。</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>日付</th><th>曜日</th><th>祝日</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>金</td><td>元日</td></tr>
+              <tr><td>2027-01-11</td><td>月</td><td>成人の日</td></tr>
+              <tr><td>2027-02-11</td><td>木</td><td>建国記念の日</td></tr>
+              <tr><td>2027-02-23</td><td>火</td><td>天皇誕生日</td></tr>
+              <tr><td>2027-03-21</td><td>日</td><td>春分の日</td></tr>
+              <tr><td>2027-03-22</td><td>月</td><td>休日（振替休日）</td></tr>
+              <tr><td>2027-04-29</td><td>木</td><td>昭和の日</td></tr>
+              <tr><td>2027-05-03</td><td>月</td><td>憲法記念日</td></tr>
+              <tr><td>2027-05-04</td><td>火</td><td>みどりの日</td></tr>
+              <tr><td>2027-05-05</td><td>水</td><td>こどもの日</td></tr>
+              <tr><td>2027-07-19</td><td>月</td><td>海の日</td></tr>
+              <tr><td>2027-08-11</td><td>水</td><td>山の日</td></tr>
+              <tr><td>2027-09-20</td><td>月</td><td>敬老の日</td></tr>
+              <tr><td>2027-09-23</td><td>木</td><td>秋分の日</td></tr>
+              <tr><td>2027-10-11</td><td>月</td><td>スポーツの日</td></tr>
+              <tr><td>2027-11-03</td><td>水</td><td>文化の日</td></tr>
+              <tr><td>2027-11-23</td><td>火</td><td>勤労感謝の日</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="kr-holiday-title">
+        <h2 id="kr-holiday-title">2027年の韓国の祝日 — 24日</h2>
+        <p>韓国の宇宙航空庁「2027년 월력요항」（2026年6月29日発表）と韓国天文研究院（KASI）の2027年カレンダー資料によると、2027年の官公庁の祝日・代替休日（대체공휴일）は全部で<strong>24日</strong>です。24日のうち9日が土・日と重なるため、平日の休日は15日、週5日制の場合は土・日を合わせて年間<strong>119日</strong>が休みになります。</p>
+        <ul>
+          <li><strong>ソルラル（旧正月）</strong> — 2月7日(日)。連休は2月6日(土)〜9日(火)の<strong>4日間</strong>で、2月9日(火)が代替休日です。</li>
+          <li><strong>チュソク（秋夕）</strong> — 9月15日(水)。連休は9月14日(火)〜16日(木)の<strong>3日間</strong>です。</li>
+          <li><strong>代替休日 7日</strong> — 2/9、5/3（労働者の日）、7/19（制憲節）、8/16（光復節）、10/4（開天節）、10/11（ハングルの日）、12/27（クリスマス）。</li>
+          <li><strong>代替休日がない日</strong> — 元日（1/1）と顕忠日（6/6）は、日曜・他の祝日と重なっても代替休日はありません。</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>日付</th><th>曜日</th><th>祝日</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>金</td><td>신정</td></tr>
+              <tr><td>2027-02-06</td><td>土</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-07</td><td>日</td><td>설날</td></tr>
+              <tr><td>2027-02-08</td><td>月</td><td>설날 연휴</td></tr>
+              <tr><td>2027-02-09</td><td>火</td><td>대체공휴일(설날)</td></tr>
+              <tr><td>2027-03-01</td><td>月</td><td>3·1절</td></tr>
+              <tr><td>2027-05-01</td><td>土</td><td>노동절</td></tr>
+              <tr><td>2027-05-03</td><td>月</td><td>대체공휴일(노동절)</td></tr>
+              <tr><td>2027-05-05</td><td>水</td><td>어린이날</td></tr>
+              <tr><td>2027-05-13</td><td>木</td><td>부처님오신날</td></tr>
+              <tr><td>2027-06-06</td><td>日</td><td>현충일</td></tr>
+              <tr><td>2027-07-17</td><td>土</td><td>제헌절</td></tr>
+              <tr><td>2027-07-19</td><td>月</td><td>대체공휴일(제헌절)</td></tr>
+              <tr><td>2027-08-15</td><td>日</td><td>광복절</td></tr>
+              <tr><td>2027-08-16</td><td>月</td><td>대체공휴일(광복절)</td></tr>
+              <tr><td>2027-09-14</td><td>火</td><td>추석 연휴</td></tr>
+              <tr><td>2027-09-15</td><td>水</td><td>추석</td></tr>
+              <tr><td>2027-09-16</td><td>木</td><td>추석 연휴</td></tr>
+              <tr><td>2027-10-03</td><td>日</td><td>개천절</td></tr>
+              <tr><td>2027-10-04</td><td>月</td><td>대체공휴일(개천절)</td></tr>
+              <tr><td>2027-10-09</td><td>土</td><td>한글날</td></tr>
+              <tr><td>2027-10-11</td><td>月</td><td>대체공휴일(한글날)</td></tr>
+              <tr><td>2027-12-25</td><td>土</td><td>기독탄신일</td></tr>
+              <tr><td>2027-12-27</td><td>月</td><td>대체공휴일(기독탄신일)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="us-holiday-title">
+        <h2 id="us-holiday-title">2027年のアメリカの連邦祝日 — 11日</h2>
+        <p>アメリカ人事管理局（OPM）の「Federal Holidays 2027」によると、2027年の連邦祝日は<strong>11日</strong>です。連邦祝日が土曜日に当たるときは前の金曜日、日曜日に当たるときは次の月曜日が休みになります（5 U.S.C. 6103(b)、Executive Order 11582）。そのため2027年は、6月18日(金)・7月5日(月)・12月24日(金)が振り替えられた休日（observed）です。</p>
+        <ul>
+          <li><strong>observed 3日</strong> — 6/18 Juneteenth National Independence Day（6/19が土曜）、7/5 Independence Day（7/4が日曜）、12/24 Christmas Day（12/25が土曜）。</li>
+          <li><strong>州・会社の休み</strong> — 州の祝日や会社・学校の休みは連邦祝日と異なる場合があります。銀行・郵便局の休みも各機関の案内を確認してください。</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>日付</th><th>曜日</th><th>祝日</th></tr></thead>
+            <tbody>
+              <tr><td>2027-01-01</td><td>金</td><td>New Year's Day</td></tr>
+              <tr><td>2027-01-18</td><td>月</td><td>Birthday of Martin Luther King, Jr.</td></tr>
+              <tr><td>2027-02-15</td><td>月</td><td>Washington's Birthday</td></tr>
+              <tr><td>2027-05-31</td><td>月</td><td>Memorial Day</td></tr>
+              <tr><td>2027-06-18</td><td>金</td><td>Juneteenth National Independence Day (observed)</td></tr>
+              <tr><td>2027-07-05</td><td>月</td><td>Independence Day (observed)</td></tr>
+              <tr><td>2027-09-06</td><td>月</td><td>Labor Day</td></tr>
+              <tr><td>2027-10-11</td><td>月</td><td>Columbus Day</td></tr>
+              <tr><td>2027-11-11</td><td>木</td><td>Veterans Day</td></tr>
+              <tr><td>2027-11-25</td><td>木</td><td>Thanksgiving Day</td></tr>
+              <tr><td>2027-12-24</td><td>金</td><td>Christmas Day (observed)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>満年齢と数え年はどう違いますか？</summary>
+          <div class="faq-body"><p><strong>満年齢</strong>は生まれた日を0歳として、誕生日が来るたびに1つ増えます。<strong>数え年</strong>は生まれた年を1歳として、元日に1つ増える伝統的な数え方です。1988年7月8日生まれの人は、2027年1月1日時点で満38歳・数え年40歳になります。数え年は法律上の年齢ではないため、このツールでは参考値として表示しています（法的効力なし）。</p></div>
+        </details>
+        <details class="faq">
+          <summary>誕生日の当日は何歳ですか？</summary>
+          <div class="faq-body"><p>誕生日の当日から新しい年齢になります。1988年7月8日生まれの人は、2027年7月7日まで満38歳、2027年7月8日から満39歳です。満年齢タブで基準日を誕生日にすると、次の誕生日がD-DAYと表示されます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>2月29日生まれの人は平年にいつ1つ増えますか？</summary>
+          <div class="faq-body"><p>このツールでは平年に<strong>3月1日</strong>で1つ加算します。2月28日はまだ前の年齢で、3月1日から新しい年齢です。民法143条2項の考え方に沿った扱いですが、窓口や制度によって異なる場合があるため、免許・学校・契約など年齢が大事な手続きでは確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>1歳未満はどう表示されますか？</summary>
+          <div class="faq-body"><p>月数で表示します。生まれた日は0か月で、生まれてからの日数もあわせて計算します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>D-dayは基準日を含めて数えますか？</summary>
+          <div class="faq-body"><p>基準日を0日として数えます。今日がD-DAY、明日がD-1、昨日がD+1です。初日を含めて数える数え方とは1日ずれることがあるので、試験・契約・締め切りは基準日を確認してください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>2027年の日本の祝日は全部で何日ですか？</summary>
+          <div class="faq-body"><p>国民の祝日16日と、3月22日(月)の振替休日1日を合わせて<strong>17日</strong>です（内閣府・国立天文台）。5月3〜5日と、9月20日・23日が主な連休になります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>臨時休日や選挙日も入っていますか？</summary>
+          <div class="faq-body"><p>入っていません。各国の公式な祝日一覧（日本の国民の祝日、韓国の月暦要項の祝日表、米国の連邦祝日）をそのまま載せています。臨時休日・選挙日・会社や学校の休みは含みません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>2027年以外の日付も計算できますか？</summary>
+          <div class="faq-body"><p>満年齢・D-day・日付の足し引きは、1900年〜2100年の間ならどの日付でも計算できます。祝日は<strong>2027年のみ</strong>で、基準日が2027年以外のときはその旨を表示します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>計算した祝日が実際の休みと違うことはありますか？</summary>
+          <div class="faq-body"><p>各国の公式発表をそのまま載せていますが、臨時休日・選挙日、会社・学校・州の休み、機関ごとの事情で変わることがあります。大事な予定は官報や機関の案内を確認してください。基準日は2027年1月1日です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した生年月日は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。生年月日や日付はサーバーに送信せず、お使いのブラウザ内だけで計算します。ページを再読み込みしたり閉じたりすると入力は残りません。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2027年1月1日確認 · <strong>計算の前提</strong> 満年齢は誕生日当日に+1、1歳未満は月数、2月29日生まれは平年に3月1日で加算します（民法第158条・行政基本法第7条の2ほかの考え方）。D-dayは基準日を0日とし、日付の計算はUTCの日数で処理します。祝日は2027年の各国公式発表をそのまま載せたもので、臨時休日・選挙日は含みません。参考情報であり法的効力はありません — 大事な予定は公式の案内を確認してください。<br>
+          <strong>公式出典</strong>
+          <ul>
+            <li><a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" target="_blank" rel="noopener noreferrer">内閣府「令和9年(2027年)の国民の祝日・休日」</a></li>
+            <li><a href="https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou271.html" target="_blank" rel="noopener noreferrer">国立天文台「令和9年(2027年)暦要項」</a></li>
+            <li><a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474" target="_blank" rel="noopener noreferrer">韓国 宇宙航空庁「2027년 월력요항」報道資料（2026年6月29日）</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/calendarData?bbs_uniq_id=calendarData&amp;search_year=2027" target="_blank" rel="noopener noreferrer">韓国天文研究院（KASI）「2027년 달력자료」</a></li>
+            <li><a href="https://astro.kasi.re.kr/kor/life/post/almanac?search_year=2027" target="_blank" rel="noopener noreferrer">韓国天文研究院「2027년 월력요항」</a></li>
+            <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EA%B3%B5%EC%84%9C%EC%9D%98%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95" target="_blank" rel="noopener noreferrer">韓国法令情報センター「관공서의 공휴일에 관한 규정」</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=015800&amp;lsNm=%EB%AF%BC%EB%B2%95&amp;mode=11" target="_blank" rel="noopener noreferrer">韓国民法第158条（年齢の計算と表示）</a></li>
+            <li><a href="https://www.law.go.kr/lsLinkProc.do?joNo=000702000&amp;lsNm=%ED%96%89%EC%A0%95%EA%B8%B0%EB%B3%B8%EB%B2%95&amp;mode=10" target="_blank" rel="noopener noreferrer">韓国 行政基本法第7条の2（行政に関する年齢の計算及び表示）</a></li>
+            <li><a href="https://www.moleg.go.kr/board.es?act=view&amp;bid=0048&amp;list_no=135763&amp;mid=a10501000000" target="_blank" rel="noopener noreferrer">韓国法制処「6월부터는 만 나이로 셉니다!」（2023年5月31日）</a></li>
+            <li><a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/" target="_blank" rel="noopener noreferrer">米国人事管理局（OPM）「Federal Holidays 2027」</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見ると便利なツール</h2>
+        <div class="grid">
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>90分の睡眠サイクルに合わせて、起きる時刻から就寝時刻を、寝る時刻から起床時刻を提案します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="large-memo.html">
+            <span class="card-icon" aria-hidden="true">✍️</span>
+            <span class="card-tag">便利ツール · 文章</span>
+            <h3>大きな文字メモ・文字数カウンター</h3>
+            <p>文字数・行数・読了時間を数えて、同じ文章を読みやすい大きな文字のメモ画面に切り替えられます。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">便利ツール · 健康</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>性別・年齢・身長・体重・活動量から、BMI・適正体重・1日のたんぱく質量・水分量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さな道具をひとつにまとめた無料ツールサイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">在職老齢年金 減額チェッカー</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+            <li><a href="kiso-taisha.html">基礎代謝量・1日の必要カロリー計算機</a></li>
+            <li><a href="ketsuatsu.html">家庭血圧チェッカー・7日記録帳</a></li>
+            <li><a href="date-calculator.html">満年齢・数え年・日数計算（2027年祝日）</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>このサイトの計算結果は参考の推定値であり、法的効力はありません。満年齢は誕生日当日に+1・1歳未満は月数で計算し、2月29日生まれは平年に3月1日で加算しています。祝日は各国の2027年の公式発表を載せたもので、臨時休日・会社の休みは異なる場合があります。</p>
+        <p>© 2026 くらしツールハブ · 入力値はサーバーに保存されず、ブラウザ内だけで処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var DATE_MIN_YEAR = 1900;
+var DATE_MAX_YEAR = 2100;
+var HOLIDAY_YEAR = 2027;
+var HOL_KR = [
+  { date: "2027-01-01", name: "신정" },
+  { date: "2027-02-06", name: "설날 연휴" },
+  { date: "2027-02-07", name: "설날" },
+  { date: "2027-02-08", name: "설날 연휴" },
+  { date: "2027-02-09", name: "대체공휴일(설날)" },
+  { date: "2027-03-01", name: "3·1절" },
+  { date: "2027-05-01", name: "노동절" },
+  { date: "2027-05-03", name: "대체공휴일(노동절)" },
+  { date: "2027-05-05", name: "어린이날" },
+  { date: "2027-05-13", name: "부처님오신날" },
+  { date: "2027-06-06", name: "현충일" },
+  { date: "2027-07-17", name: "제헌절" },
+  { date: "2027-07-19", name: "대체공휴일(제헌절)" },
+  { date: "2027-08-15", name: "광복절" },
+  { date: "2027-08-16", name: "대체공휴일(광복절)" },
+  { date: "2027-09-14", name: "추석 연휴" },
+  { date: "2027-09-15", name: "추석" },
+  { date: "2027-09-16", name: "추석 연휴" },
+  { date: "2027-10-03", name: "개천절" },
+  { date: "2027-10-04", name: "대체공휴일(개천절)" },
+  { date: "2027-10-09", name: "한글날" },
+  { date: "2027-10-11", name: "대체공휴일(한글날)" },
+  { date: "2027-12-25", name: "기독탄신일" },
+  { date: "2027-12-27", name: "대체공휴일(기독탄신일)" }
+];
+var HOL_JP = [
+  { date: "2027-01-01", name: "元日" },
+  { date: "2027-01-11", name: "成人の日" },
+  { date: "2027-02-11", name: "建国記念の日" },
+  { date: "2027-02-23", name: "天皇誕生日" },
+  { date: "2027-03-21", name: "春分の日" },
+  { date: "2027-03-22", name: "休日（振替休日）" },
+  { date: "2027-04-29", name: "昭和の日" },
+  { date: "2027-05-03", name: "憲法記念日" },
+  { date: "2027-05-04", name: "みどりの日" },
+  { date: "2027-05-05", name: "こどもの日" },
+  { date: "2027-07-19", name: "海の日" },
+  { date: "2027-08-11", name: "山の日" },
+  { date: "2027-09-20", name: "敬老の日" },
+  { date: "2027-09-23", name: "秋分の日" },
+  { date: "2027-10-11", name: "スポーツの日" },
+  { date: "2027-11-03", name: "文化の日" },
+  { date: "2027-11-23", name: "勤労感謝の日" }
+];
+var HOL_US = [
+  { date: "2027-01-01", name: "New Year's Day" },
+  { date: "2027-01-18", name: "Birthday of Martin Luther King, Jr." },
+  { date: "2027-02-15", name: "Washington's Birthday" },
+  { date: "2027-05-31", name: "Memorial Day" },
+  { date: "2027-06-18", name: "Juneteenth National Independence Day (observed)" },
+  { date: "2027-07-05", name: "Independence Day (observed)" },
+  { date: "2027-09-06", name: "Labor Day" },
+  { date: "2027-10-11", name: "Columbus Day" },
+  { date: "2027-11-11", name: "Veterans Day" },
+  { date: "2027-11-25", name: "Thanksgiving Day" },
+  { date: "2027-12-24", name: "Christmas Day (observed)" }
+];
+var WD_NAMES = ["日", "月", "火", "水", "木", "金", "土"];
+
+function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+function isoInfo(s) {
+  if (s === null || s === undefined) return { valid: false, reason: "empty" };
+  s = String(s).trim();
+  if (!s) return { valid: false, reason: "empty" };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return { valid: false, reason: "invalid" };
+  var y = Number(s.slice(0, 4)), m = Number(s.slice(5, 7)), d = Number(s.slice(8, 10));
+  if (y < DATE_MIN_YEAR || y > DATE_MAX_YEAR) return { valid: false, reason: "range" };
+  var t = new Date(Date.UTC(y, m - 1, d));
+  if (t.getUTCFullYear() !== y || t.getUTCMonth() !== m - 1 || t.getUTCDate() !== d) return { valid: false, reason: "invalid" };
+  return { valid: true, y: y, m: m, d: d, iso: s };
+}
+
+function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
+
+function dayNum(iso) {
+  return Math.round(Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)) - 1, Number(iso.slice(8, 10))) / 86400000);
+}
+
+function addDaysIso(iso, n) {
+  var dt = new Date((dayNum(iso) + n) * 86400000);
+  return dt.getUTCFullYear() + "-" + pad2(dt.getUTCMonth() + 1) + "-" + pad2(dt.getUTCDate());
+}
+
+function diffDaysIso(a, b) { return dayNum(b) - dayNum(a); }
+
+function weekdayIdx(iso) { return new Date(dayNum(iso) * 86400000).getUTCDay(); }
+
+function wdName(iso) { return WD_NAMES[weekdayIdx(iso)]; }
+
+function fmtNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+function birthdayInYear(b, year) {
+  if (b.m === 2 && b.d === 29 && !isLeap(year)) return year + "-03-01";
+  return year + "-" + pad2(b.m) + "-" + pad2(b.d);
+}
+
+function calcAge(birthIso, refIso) {
+  var b = isoInfo(birthIso);
+  if (!b.valid) return { valid: false, reason: "birth-" + b.reason };
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var bn = dayNum(b.iso), rn = dayNum(r.iso);
+  if (bn > rn) return { valid: false, reason: "future" };
+  var years = r.y - b.y;
+  if (r.m < b.m || (r.m === b.m && r.d < b.d)) years -= 1;
+  var months = (r.y - b.y) * 12 + (r.m - b.m);
+  if (r.d < b.d) months -= 1;
+  if (months < 0) months = 0;
+  var nb = birthdayInYear(b, r.y);
+  if (dayNum(nb) < rn) nb = birthdayInYear(b, r.y + 1);
+  return {
+    valid: true,
+    years: years,
+    months: months,
+    under1: years < 1,
+    daysAlive: rn - bn,
+    nextBirthday: nb,
+    nextDays: dayNum(nb) - rn,
+    birthdayPassed: (r.m > b.m || (r.m === b.m && r.d >= b.d)),
+    kazoe: r.y - b.y + 1,
+    feb29: (b.m === 2 && b.d === 29),
+    birth: b.iso,
+    ref: r.iso
+  };
+}
+
+function calcDday(baseIso, targetIso) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  var t = isoInfo(targetIso);
+  if (!t.valid) return { valid: false, reason: "target-" + t.reason };
+  var days = dayNum(t.iso) - dayNum(b.iso);
+  return {
+    valid: true,
+    days: days,
+    label: days > 0 ? "D-" + days : (days === 0 ? "D-DAY" : "D+" + (-days)),
+    base: b.iso,
+    target: t.iso
+  };
+}
+
+function calcAdd(baseIso, daysVal, sign) {
+  var b = isoInfo(baseIso);
+  if (!b.valid) return { valid: false, reason: "base-" + b.reason };
+  if (daysVal === null || daysVal === undefined || String(daysVal).trim() === "") return { valid: false, reason: "days-empty" };
+  var n = Number(daysVal);
+  if (!isFinite(n) || Math.floor(n) !== n || n < 0) return { valid: false, reason: "days-invalid" };
+  if (n > 36500) return { valid: false, reason: "days-range" };
+  var s = (sign === -1 || sign === "-" || sign === "minus") ? -1 : 1;
+  return { valid: true, date: addDaysIso(b.iso, s * n), days: s * n, base: b.iso };
+}
+
+function holData(country) {
+  if (country === "jp") return HOL_JP;
+  if (country === "us") return HOL_US;
+  return HOL_KR;
+}
+
+function holCount(country) { return holData(country).length; }
+
+function nextHoliday(country, refIso) {
+  var cc = (country === "jp" || country === "us") ? country : "kr";
+  var r = isoInfo(refIso);
+  if (!r.valid) return { valid: false, reason: "ref-" + r.reason };
+  var list = holData(cc);
+  var out = {
+    valid: true, country: cc, ref: r.iso, count: list.length,
+    inYear: r.y === HOLIDAY_YEAR, next: null, nextIndex: -1, days: null, label: null,
+    last: list[list.length - 1]
+  };
+  if (!out.inYear) return out;
+  var rn = dayNum(r.iso);
+  for (var i = 0; i < list.length; i++) {
+    if (dayNum(list[i].date) >= rn) {
+      out.next = list[i];
+      out.nextIndex = i;
+      out.days = dayNum(list[i].date) - rn;
+      out.label = out.days === 0 ? "D-DAY" : "D-" + out.days;
+      break;
+    }
+  }
+  return out;
+}
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function todayIso() { var d = new Date(); return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
+  function dateW(iso) { return iso + " (" + wdName(iso) + ")"; }
+  function ddLabel(n) { return n === 0 ? "D-DAY" : "D-" + n; }
+  var COUNTRY_NAME = { kr: "韓国", jp: "日本", us: "アメリカ" };
+
+  function calcAgeUi() {
+    var refVal0 = $("age-ref").value || todayIso();
+    var r = calcAge($("birth").value, refVal0);
+    if (!r.valid) {
+      setText("age-main", "—");
+      setText("age-years", "—");
+      setText("age-next-bday", "—");
+      setText("age-kazoe", "—");
+      setText("age-days", "—");
+      var refInfo = isoInfo(refVal0);
+      setText("age-ref-row", refInfo.valid ? dateW(refInfo.iso) : "—");
+      if (r.reason === "birth-empty") {
+        setBadge("age-badge", "warn", "生年月日 未入力");
+        setText("age-sub", "生年月日を選ぶと、今日時点の満年齢を計算します。");
+        setCallout("age-callout", "good", "生年月日を入れると、<strong>満年齢・次の誕生日までのD-day・数え年・生まれてからの日数</strong>をまとめて表示します。基準日を空欄にすると今日で計算します。");
+      } else if (r.reason === "birth-invalid" || r.reason === "birth-range" || r.reason === "ref-invalid" || r.reason === "ref-range") {
+        setBadge("age-badge", "warn", "日付を確認");
+        setText("age-sub", r.reason.indexOf("ref") === 0 ? "基準日を確認してください。" : "生年月日を確認してください。");
+        if (r.reason === "birth-range" || r.reason === "ref-range") setCallout("age-callout", "warn", "日付は<strong>1900年〜2100年</strong>の間で選んでください。");
+        else setCallout("age-callout", "warn", (r.reason.indexOf("ref") === 0 ? "基準日" : "生年月日") + "を正しい日付（YYYY-MM-DD）で選んでください。");
+      } else {
+        setBadge("age-badge", "warn", "日付を確認");
+        setText("age-sub", "生年月日が基準日より後になっています。");
+        setCallout("age-callout", "warn", "生年月日が基準日より後です。2つの日付を確認してください。");
+      }
+      return;
+    }
+    setBadge("age-badge", "ok", "満年齢");
+    setText("age-main", r.under1 ? r.months + "か月" : r.years + "歳");
+    setText("age-sub", "生まれ " + r.birth + " · 基準日 " + r.ref + " (" + wdName(r.ref) + ")");
+    setText("age-years", r.under1 ? r.months + "か月 (1歳未満)" : r.years + "歳");
+    setText("age-next-bday", r.nextBirthday + " (" + wdName(r.nextBirthday) + ") · " + ddLabel(r.nextDays));
+    setText("age-kazoe", r.kazoe + "歳");
+    setText("age-days", fmtNum(r.daysAlive) + "日");
+    setText("age-ref-row", dateW(r.ref));
+    var msg;
+    if (r.nextDays === 0) {
+      if (r.years === 0) msg = "今日が生まれた日です。まだ0か月（1歳未満）です。";
+      else msg = "今日が誕生日です！ " + r.birth + " 生まれは今日から<strong>満" + r.years + "歳</strong>です。";
+    } else if (r.under1) {
+      msg = r.birth + " 生まれは基準日時点で<strong>" + r.months + "か月</strong>（1歳未満）です。次の誕生日 " + dateW(r.nextBirthday) + " まであと " + r.nextDays + "日（D-" + r.nextDays + "）です。";
+    } else if (r.birthdayPassed) {
+      msg = "誕生日を過ぎたので<strong>満" + r.years + "歳</strong>です。次の誕生日 " + dateW(r.nextBirthday) + " まであと " + r.nextDays + "日（D-" + r.nextDays + "）です。";
+    } else {
+      msg = "誕生日前なので<strong>満" + r.years + "歳</strong>です。" + dateW(r.nextBirthday) + " に " + (r.years + 1) + "歳になり、あと " + r.nextDays + "日（D-" + r.nextDays + "）です。";
+    }
+    msg += " 数え年は" + r.kazoe + "歳（生まれた年を1歳とし、元日に1つ増える数え方・参考値で法的効力なし）。";
+    if (r.feb29) msg += " 2月29日生まれは平年に3月1日で1つ加算します（民法160条3項の解釈）。窓口で扱いが異なる場合があるので確認してください。";
+    setCallout("age-callout", "good", msg);
+  }
+
+  function calcDdayUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var r = calcDday(baseVal, $("dday-target").value);
+    var baseInfo = isoInfo(baseVal);
+    setText("dday-base-row", baseInfo.valid ? dateW(baseInfo.iso) : "—");
+    if (!r.valid) {
+      setText("dday-main", "—");
+      setText("dday-target-row", "—");
+      setText("dday-weekday", "—");
+      setText("dday-days", "—");
+      if (r.reason === "target-empty") {
+        setBadge("dday-badge", "warn", "目標日 未入力");
+        setText("dday-sub", "目標日を選ぶと、基準日からの日数を計算します。");
+        setCallout("dday-callout", "good", "目標日を選ぶと<strong>D-n / D-DAY / D+n</strong>と曜日を表示します。基準日と同じ日ならD-DAYです。");
+      } else if (r.reason === "target-invalid" || r.reason === "target-range" || r.reason === "base-invalid" || r.reason === "base-range") {
+        setBadge("dday-badge", "warn", "日付を確認");
+        setText("dday-sub", r.reason.indexOf("base") === 0 ? "基準日を確認してください。" : "目標日を確認してください。");
+        if (r.reason === "target-range" || r.reason === "base-range") setCallout("dday-callout", "warn", "日付は1900年〜2100年の間で選んでください。");
+        else setCallout("dday-callout", "warn", (r.reason.indexOf("base") === 0 ? "基準日" : "目標日") + "を正しい日付（YYYY-MM-DD）で選んでください。");
+      } else {
+        setBadge("dday-badge", "warn", "日付を確認");
+        setText("dday-sub", "日付を確認してください。");
+        setCallout("dday-callout", "warn", "日付を確認してください。");
+      }
+      return;
+    }
+    setBadge("dday-badge", "ok", "D-day");
+    setText("dday-main", r.label);
+    setText("dday-sub", dateW(r.target) + " · 基準日 " + dateW(r.base));
+    setText("dday-target-row", dateW(r.target));
+    setText("dday-weekday", wdName(r.target) + "曜日");
+    setText("dday-days", r.days === 0 ? "今日 (D-DAY)" : (r.days > 0 ? "あと" + r.days + "日" : (-r.days) + "日 経過"));
+    if (r.days === 0) setCallout("dday-callout", "good", "目標日が基準日と同じです。今日が<strong>D-DAY</strong>です。");
+    else if (r.days > 0) setCallout("dday-callout", "good", "目標日 " + dateW(r.target) + " まであと<strong>" + r.days + "日</strong>（D-" + r.days + "）です。");
+    else setCallout("dday-callout", "good", "目標日 " + dateW(r.target) + " は基準日より<strong>" + (-r.days) + "日</strong>前です（D+" + (-r.days) + "）。");
+  }
+
+  function calcAddUi() {
+    var baseVal = $("dday-base").value || todayIso();
+    var signVal = radioVal("add-sign") === "minus" ? -1 : 1;
+    var r = calcAdd(baseVal, $("add-days").value, signVal);
+    if (!r.valid) {
+      setBadge("add-badge", "warn", r.reason === "days-empty" ? "日数 未入力" : "日付を確認");
+      setText("add-main", "—");
+      setText("add-sub", "基準日と日数を確認してください。");
+      if (r.reason === "days-empty") setCallout("add-callout", "warn", "足す・引く日数を数字で入れてください。");
+      else if (r.reason === "days-invalid") setCallout("add-callout", "warn", "日数は0以上の整数で入れてください。");
+      else if (r.reason === "days-range") setCallout("add-callout", "warn", "日数は0〜36,500日（約100年）の間で入れてください。");
+      else if (r.reason.indexOf("base") === 0) setCallout("add-callout", "warn", "基準日を正しい日付（YYYY-MM-DD）で選んでください。");
+      else setCallout("add-callout", "warn", "基準日と日数を確認してください。");
+      return;
+    }
+    var abs = Math.abs(r.days);
+    setBadge("add-badge", "ok", "日付の加算・減算");
+    setText("add-main", r.date);
+    setText("add-sub", "(" + wdName(r.date) + ") · " + r.base + (r.days >= 0 ? " + " : " − ") + abs + "日");
+    if (r.days === 0) setCallout("add-callout", "good", "0日を足しても日付はそのまま<strong>" + dateW(r.date) + "</strong>です。");
+    else if (r.days > 0) setCallout("add-callout", "good", "基準日 " + dateW(r.base) + " に " + abs + "日足すと<strong>" + dateW(r.date) + "</strong>です。");
+    else setCallout("add-callout", "good", "基準日 " + dateW(r.base) + " から " + abs + "日引くと<strong>" + dateW(r.date) + "</strong>です。");
+  }
+
+  function calcHolUi() {
+    var country = radioVal("hol-country") || "jp";
+    if (country !== "kr" && country !== "jp" && country !== "us") country = "jp";
+    var refVal = $("hol-ref").value || todayIso();
+    var r = nextHoliday(country, refVal);
+    var list = holData(country);
+    setText("hol-list-country", COUNTRY_NAME[country]);
+    var refInfo = isoInfo(r.valid ? r.ref : refVal);
+    var rn = refInfo.valid ? dayNum(refInfo.iso) : null;
+    var html = "";
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i];
+      var cls = "";
+      if (rn !== null && r.valid && r.inYear) {
+        var dn = dayNum(it.date);
+        if (dn < rn) cls = "hol-past";
+        else if (dn === rn) cls = "hol-today";
+        else if (r.next && it.date === r.next.date) cls = "hol-next";
+      }
+      html += "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + it.date + "</td><td>" + wdName(it.date) + "</td><td>" + it.name + "</td></tr>";
+    }
+    $("hol-body").innerHTML = html;
+    var last = list[list.length - 1];
+    setText("hol-count", list.length + "日");
+    setText("hol-last", last.date + " (" + wdName(last.date) + ") · " + last.name);
+    if (!r.valid) {
+      setBadge("hol-badge", "warn", "日付を確認");
+      setText("hol-main", "—");
+      setText("hol-sub", "基準日を正しい日付で選んでください。");
+      setText("hol-ref-row", "—");
+      setText("hol-next", "—");
+      setText("hol-days", "—");
+      setCallout("hol-callout", "warn", "基準日を正しい日付（YYYY-MM-DD）で選んでください。");
+      return;
+    }
+    setText("hol-ref-row", dateW(r.ref));
+    setText("hol-days", r.days === null ? "—" : (r.days === 0 ? "今日 (D-DAY)" : "あと" + r.days + "日"));
+    if (!r.inYear) {
+      setBadge("hol-badge", "warn", "2027年のみ");
+      setText("hol-main", "—");
+      setText("hol-sub", "2027年の祝日のみ提供します。");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "基準日 " + r.ref + " は2027年ではありません。このツールは<strong>2027年の祝日のみ</strong>提供しています。基準日を2027-01-01〜2027-12-31の間で選んでください。");
+      return;
+    }
+    if (!r.next) {
+      setBadge("hol-badge", "warn", "2027年終わり");
+      setText("hol-main", "—");
+      setText("hol-sub", "2027年の残りの祝日はありません。");
+      setText("hol-next", "—");
+      setCallout("hol-callout", "warn", "基準日 " + r.ref + " より後の2027年の祝日はありません。2028年の祝日はまだ提供していません。");
+      return;
+    }
+    setBadge("hol-badge", "ok", "2027年の祝日");
+    setText("hol-main", r.label);
+    setText("hol-sub", dateW(r.next.date) + " · " + r.next.name);
+    setText("hol-next", dateW(r.next.date) + " · " + r.next.name);
+    var msg;
+    if (r.days === 0) {
+      msg = "今日は祝日です — <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong>。";
+      var after = nextHoliday(country, addDaysIso(r.next.date, 1));
+      var afterDays = (after.valid && after.next) ? after.days + 1 : 0;
+      if (after.valid && after.next) msg += " 次の祝日は " + dateW(after.next.date) + " " + after.next.name + " で、あと " + afterDays + "日（D-" + afterDays + "）です。";
+      else msg += " 2027年の残りの祝日はこれが最後です。";
+    } else {
+      msg = "基準日 " + dateW(r.ref) + " の次に来る" + COUNTRY_NAME[country] + "の祝日は <strong>" + dateW(r.next.date) + " " + r.next.name + "</strong> で、あと " + r.days + "日（D-" + r.days + "）です。2027年の" + COUNTRY_NAME[country] + "の祝日は全部で " + r.count + "日です。";
+    }
+    setCallout("hol-callout", "good", msg);
+  }
+
+  function showTab(name) {
+    ["age", "dday", "holiday"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["birth", "age-ref"].forEach(function (id) {
+    $(id).addEventListener("input", calcAgeUi);
+    $(id).addEventListener("change", calcAgeUi);
+  });
+  $("age-today").addEventListener("click", function () {
+    $("age-ref").value = todayIso();
+    calcAgeUi();
+  });
+  ["dday-base", "dday-target"].forEach(function (id) {
+    $(id).addEventListener("input", function () { calcDdayUi(); calcAddUi(); });
+    $(id).addEventListener("change", function () { calcDdayUi(); calcAddUi(); });
+  });
+  $("add-days").addEventListener("input", calcAddUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="add-sign"]'), function (el) {
+    el.addEventListener("change", calcAddUi);
+  });
+  $("hol-ref").addEventListener("input", calcHolUi);
+  $("hol-ref").addEventListener("change", calcHolUi);
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="hol-country"]'), function (el) {
+    el.addEventListener("change", calcHolUi);
+  });
+  if (!$("age-ref").value) $("age-ref").value = todayIso();
+  if (!$("dday-base").value) $("dday-base").value = todayIso();
+  if (!$("hol-ref").value) $("hol-ref").value = todayIso();
+  calcAgeUi();
+  calcDdayUi();
+  calcAddUi();
+  calcHolUi();
+})();
+  </script>
+</body>
+</html>
