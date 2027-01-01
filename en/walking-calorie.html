@@ -727,7 +727,7 @@ var L = {"badgeOk": "Calculated", "badgeWarn": "Check input", "needFix": "Check 
       var e = MET_TABLE[i];
       r = calcSteps(10000, prof.height, prof.weight, prof.sex, e.speed, prof.direct);
       html += '<tr' + (e.speed === prof.speed ? ' class="spd-sel"' : '') + ' data-speed="' + e.speed.toFixed(1) + '">'
-        + '<td>' + e.speed.toFixed(1) + ' km/h<span class="tbl-note">' + L.speedDesc[String(e.speed)] + '</span></td>'
+        + '<td>' + e.speed.toFixed(1) + ' km/h<span class="tbl-note">' + L.speedDesc[e.speed.toFixed(1)] + '</span></td>'
         + '<td>' + L.intensity[r.intensity] + '</td>'
         + '<td class="num">' + e.met.toFixed(1) + '</td>'
         + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
