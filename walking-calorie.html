@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>걸음수·걷기 칼로리 계산기 — 만 보는 몇 km, 소모 열량은? | 생활툴허브</title>
+  <meta name="description" content="성별·키·체중·걸음수와 걷기 속도를 넣으면 보폭·이동 거리·걸은 시간·소모 칼로리(총·순)·강도·주 150분 목표 대비를 계산합니다. 거리→걸음수 역산과 5단계 속도별·걸음수별 표도 함께 제공합니다.">
+  <link rel="canonical" href="https://nk4578.github.io/walking-calorie.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/walking-calorie.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/walking-calorie.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sanpo-calorie.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/walking-calorie.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="걸음수·걷기 칼로리 계산기 — 만 보는 몇 km, 소모 열량은? | 생활툴허브">
+  <meta property="og:description" content="걸음수와 걷기 속도로 보폭·거리·시간·소모 칼로리·강도·주 150분 목표 비율을 바로 계산합니다. 거리→걸음수 역산과 속도별 표 포함.">
+  <meta property="og:url" content="https://nk4578.github.io/walking-calorie.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .profile-grid { display: grid; gap: 0 20px; grid-template-columns: 1fr 1fr; }
+    .spd-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 720px) { .profile-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .tab { font-size: .84rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "걸음수·걷기 칼로리 계산기",
+  "url": "https://nk4578.github.io/walking-calorie.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "성별·키·체중·걸음수와 걷기 속도를 넣으면 보폭·이동 거리·걸은 시간·소모 칼로리(총·순)·강도·주 150분 목표 대비를 계산합니다. 거리→걸음수 역산과 5단계 속도별·걸음수별 표도 함께 제공합니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#senior-welfare">시니어·복지 진단</a> › 걸음수·걷기 칼로리 계산기</nav>
+
+      <div class="page-head">
+        <h1>걸음수·걷기 칼로리 계산기</h1>
+        <p><strong>성별·키·체중·걸음수·걷기 속도</strong>를 넣으면 <strong>보폭(어림)·이동 거리·걸은 시간·소모 칼로리</strong>를 바로 계산합니다. 총 칼로리와 <strong>순 활동 칼로리(MET−1)</strong>, 걸음당 칼로리, 강도(저/중강도), 주 150분 목표 대비 비율, 1만 보 환산까지 한 화면에 보여 드리고, <strong>거리 → 필요 걸음수</strong>와 <strong>속도별·걸음수별 표</strong>도 함께 제공합니다.</p>
+        <p style="font-size:.9rem;color:#475569">기준: 질병관리청 국가건강정보포털 「신체활동!」「노인 운동」, 보건복지부·한국건강증진개발원 「한국인을 위한 신체활동 지침서(2023) 개정판」, 2024 Adult Compendium of Physical Activities(걷기 MET·단위 환산) (2027년 1월 1일 확인).</p>
+      </div>
+
+      <section class="panel" id="profile-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">공통 입력 — 성별·키·체중·걷기 속도</h2>
+        <div class="profile-grid">
+          <div class="field">
+            <label id="sex-label">성별</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="M" checked><label for="sex-m">남성</label>
+              <input type="radio" name="sex" id="sex-f" value="F"><label for="sex-f">여성</label>
+            </div>
+            <span class="hint">보폭 어림값이 달라집니다 — 남성 키×0.415, 여성 키×0.413.</span>
+          </div>
+
+          <div class="field">
+            <label for="height">키 (cm)</label>
+            <div class="input-affix"><input type="number" id="height" value="170" min="100" max="230" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <span class="hint">100~230cm. 소수 첫째 자리까지 입력할 수 있습니다(예: 167.5).</span>
+          </div>
+
+          <div class="field">
+            <label for="weight">체중 (kg)</label>
+            <div class="input-affix"><input type="number" id="weight" value="70" min="25" max="250" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <span class="hint">25~250kg. 칼로리 공식에 그대로 곱해지는 값입니다.</span>
+          </div>
+
+          <div class="field">
+            <label for="stride-direct">보폭 직접 입력 (선택, cm)</label>
+            <div class="input-affix"><input type="number" id="stride-direct" min="30" max="150" step="0.1" inputmode="decimal" placeholder="자동 (키로 어림)"><span class="affix">cm</span></div>
+            <span class="hint">비워 두면 키로 어림한 보폭을 씁니다. 10걸음 걸은 거리를 재어 10으로 나눈 값을 넣으면 더 정확합니다(30~150cm).</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label id="speed-label">걷기 속도 (km/h)</label>
+          <div class="segmented" role="radiogroup" aria-labelledby="speed-label">
+            <input type="radio" name="speed" id="speed-32" value="3.2"><label for="speed-32">3.2</label>
+            <input type="radio" name="speed" id="speed-40" value="4.0"><label for="speed-40">4.0</label>
+            <input type="radio" name="speed" id="speed-48" value="4.8" checked><label for="speed-48">4.8</label>
+            <input type="radio" name="speed" id="speed-56" value="5.6"><label for="speed-56">5.6</label>
+            <input type="radio" name="speed" id="speed-64" value="6.4"><label for="speed-64">6.4</label>
+          </div>
+          <span class="hint">3.2 천천히·산책(2.8 MET·저강도) / 4.0 보통(3.0 MET·중강도) / 4.8 조금 빠르게(3.8 MET·중강도) / 5.6 빠르게·운동(4.8 MET·중강도) / 6.4 아주 빠르게(5.5 MET·중강도).</span>
+        </div>
+
+        <p class="tool-meta">모든 계산은 브라우저 안에서만 처리되며 입력한 값은 서버로 전송·저장되지 않습니다. 성별·키·체중·속도·보폭을 바꾸면 세 탭의 결과와 표가 함께 다시 계산됩니다.</p>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="계산기 선택">
+        <button type="button" class="tab" role="tab" id="tab-steps" aria-selected="true" aria-controls="panel-steps" data-tab="steps">👣 걸음수 → 칼로리</button>
+        <button type="button" class="tab" role="tab" id="tab-distance" aria-selected="false" aria-controls="panel-distance" data-tab="distance" tabindex="-1">🛣️ 거리 → 걸음수</button>
+        <button type="button" class="tab" role="tab" id="tab-tables" aria-selected="false" aria-controls="panel-tables" data-tab="tables" tabindex="-1">📊 속도·걸음수 표</button>
+      </div>
+
+      <div class="tab-panel" id="panel-steps" role="tabpanel" aria-labelledby="tab-steps">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="steps-input-title">
+            <h2 id="steps-input-title">걸음수 입력</h2>
+            <div class="field">
+              <label for="steps">걸음수 (보)</label>
+              <div class="input-affix"><input type="number" id="steps" value="10000" min="1" max="100000" step="1" inputmode="numeric"><span class="affix">보</span></div>
+              <span class="hint">1~100,000 사이의 정수. 스마트폰·스마트워치에 찍힌 오늘 걸음수를 그대로 넣어 보세요.</span>
+            </div>
+            <p class="tool-meta">기본값은 남성 · 170cm · 70kg · 10,000보 · 4.8km/h입니다. 페이지를 열자마자 이 값으로 계산한 결과가 오른쪽에 표시됩니다.</p>
+          </section>
+
+          <aside aria-labelledby="res-label">
+            <div class="result">
+              <div class="badge ok" id="res-badge">계산 완료</div>
+              <div class="result-label" id="res-label">소모 칼로리 (총)</div>
+              <div class="result-main" id="res-kcal">—</div>
+              <div class="result-sub" id="res-sub">—</div>
+              <dl class="rows">
+                <div><dt>보폭</dt><dd id="res-stride">—</dd></div>
+                <div><dt>이동 거리</dt><dd id="res-distance">—</dd></div>
+                <div><dt>걸은 시간</dt><dd id="res-time">—</dd></div>
+                <div class="total"><dt>총 소모 칼로리</dt><dd id="res-total">—</dd></div>
+                <div class="minus"><dt>순 활동 칼로리 <span class="sub-note">MET−1</span></dt><dd id="res-net">—</dd></div>
+                <div><dt>걸음당 칼로리</dt><dd id="res-perstep">—</dd></div>
+                <div><dt>강도</dt><dd id="res-intensity">—</dd></div>
+                <div><dt>주 150분 목표 대비</dt><dd id="res-weekly">—</dd></div>
+                <div><dt>1만 보 환산</dt><dd id="res-10k" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>참고용 추정치</strong> — 보폭·MET은 평균값이라 실제 소모량은 ±10~15% 차이 날 수 있고, MET 목록은 성인 기준이라 고령자는 차이가 있습니다. 의학적 진단·처방이 아닙니다. 가슴 통증·어지럼·평소와 다른 심한 숨참이 있으면 즉시 운동을 멈추고 119 또는 진료를 받으세요.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-distance" role="tabpanel" aria-labelledby="tab-distance" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dist-input-title">
+            <h2 id="dist-input-title">목표 거리 입력</h2>
+            <div class="field">
+              <label for="distance">목표 거리 (km)</label>
+              <div class="input-affix"><input type="number" id="distance" value="5" min="0.05" max="100" step="0.01" inputmode="decimal"><span class="affix">km</span></div>
+              <span class="hint">0.05~100km. 위 공통 입력의 성별·키·체중·걷기 속도·보폭을 그대로 써서 필요 걸음수를 계산합니다. 결과 걸음수가 1~100,000보 범위를 넘으면 안내합니다.</span>
+            </div>
+            <p class="tool-meta">예: 5km를 170cm 남성이 4.8km/h로 걸으면 약 7,087보 · 1시간 2분 · 291kcal입니다.</p>
+          </section>
+
+          <aside aria-labelledby="dist-label">
+            <div class="result">
+              <div class="badge ok" id="dist-badge">계산 완료</div>
+              <div class="result-label" id="dist-label">필요 걸음수</div>
+              <div class="result-main" id="dist-steps">—</div>
+              <div class="result-sub" id="dist-sub">—</div>
+              <dl class="rows">
+                <div><dt>목표 거리</dt><dd id="dist-target">—</dd></div>
+                <div><dt>보폭</dt><dd id="dist-stride">—</dd></div>
+                <div class="total"><dt>필요 걸음수 (정수 반올림)</dt><dd id="dist-steps-row">—</dd></div>
+                <div><dt>환산 거리</dt><dd id="dist-km">—</dd></div>
+                <div><dt>소요 시간</dt><dd id="dist-time">—</dd></div>
+                <div><dt>총 소모 칼로리</dt><dd id="dist-total">—</dd></div>
+                <div class="minus"><dt>순 활동 칼로리 <span class="sub-note">MET−1</span></dt><dd id="dist-net">—</dd></div>
+                <div><dt>주 150분 목표 대비</dt><dd id="dist-weekly">—</dd></div>
+              </dl>
+              <div class="callout good" id="dist-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-tables" role="tabpanel" aria-labelledby="tab-tables" hidden>
+        <section class="panel" aria-labelledby="tables-title">
+          <h2 id="tables-title">속도별·걸음수별 표</h2>
+          <h3>5가지 속도 × 1만 보</h3>
+          <p class="hint" id="speed-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>속도</th><th>강도</th><th class="num">MET</th><th class="num">1만 보 시간</th><th class="num">총 kcal</th><th class="num">순 kcal</th></tr></thead>
+              <tbody id="speed-body"></tbody>
+            </table>
+          </div>
+          <h3>걸음수 구간별 (현재 속도 기준)</h3>
+          <p class="hint" id="steps-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th class="num">걸음수</th><th class="num">거리</th><th class="num">시간</th><th class="num">총 kcal</th><th class="num">순 kcal</th></tr></thead>
+              <tbody id="steps-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">표는 위 공통 입력(성별·키·체중·걷기 속도·보폭)을 바꾸면 바로 다시 계산됩니다. 지금 고른 속도 행은 파란색으로 강조됩니다.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="bmr-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">기초대사량·하루 필요 열량 계산기</span>
+              <span class="quick-desc">걸어서 태운 칼로리를 먹는 칼로리와 견줘 보세요. 2025 한국인 영양소 섭취기준 공식으로 기초대사량(BEE)과 하루 필요 열량(EER)을 계산합니다.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">시니어 건강 지표 계산기</span>
+              <span class="quick-desc">BMI·적정 체중과 65세 이상 하루 단백질·수분 섭취량을 계산해, 걸음수와 함께 체력 관리를 점검해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">걸음수로 거리·시간·칼로리를 구하는 방법</h2>
+        <p>걷기 계산의 출발점은 <strong>보폭</strong>입니다. 사람마다 다리 길이와 걸음 습관이 달라 보폭이 다르지만, 키가 클수록 보폭도 대체로 비례해 길어집니다. 그래서 키에 계수(<strong>남성 0.415, 여성 0.413</strong>)를 곱한 값을 어림 보폭으로 씁니다. 170cm 남성이면 70.55cm, 170cm 여성이면 70.21cm입니다.</p>
+        <div class="callout">
+          <strong>계산 공식</strong>
+          <ul>
+            <li><strong>보폭(cm)</strong> = 키(cm) × 0.415(남성) / 0.413(여성) — 직접 입력하면 그 값 우선</li>
+            <li><strong>거리(km)</strong> = 걸음수 × 보폭(cm) ÷ 100,000</li>
+            <li><strong>시간(분)</strong> = 거리(km) ÷ 속도(km/h) × 60</li>
+            <li><strong>총 칼로리(kcal)</strong> = MET × 3.5 × 체중(kg) ÷ 200 × 시간(분)</li>
+            <li><strong>순 활동 칼로리(kcal)</strong> = (MET − 1) × 3.5 × 체중(kg) ÷ 200 × 시간(분)</li>
+          </ul>
+        </div>
+        <p>170cm 남성·70kg이 10,000보를 4.8km/h로 걸으면 보폭 70.55cm → 거리 <strong>7.055km</strong> → 시간 <strong>88.2분</strong>(1시간 28분) → 총 <strong>410.5kcal</strong>(반올림 411kcal)입니다. 여기에 쓰인 4.8km/h의 MET는 3.8(2024 Adult Compendium 17190)이고, 3.8 × 3.5 × 70 ÷ 200 × 88.2분 = 410.5kcal입니다.</p>
+        <p><strong>순 활동 칼로리</strong>는 가만히 앉아 있을 때도 쓰는 1 MET를 뺀 값입니다. 4.8km/h(3.8 MET)로 10,000보를 걸으면 총 411kcal 가운데 실제 걷기로 더 쓴 양은 약 <strong>302kcal</strong>입니다. 운동 앱마다 총량과 순량을 다르게 표시하는 이유가 여기에 있습니다.</p>
+        <p>보폭은 <strong>10걸음 걸은 거리를 10으로 나눈 값</strong>으로 직접 재는 것이 가장 정확합니다. 위 입력창의 <strong>보폭 직접 입력</strong>에 넣으면 키 어림값 대신 그 값을 씁니다. 나이·다리 길이·걸음 속도·지형에 따라 어림값과 5~10% 차이가 날 수 있습니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="stride-title">
+        <h2 id="stride-title">키별 보폭과 1만 보 거리</h2>
+        <p>같은 10,000보라도 키가 155cm면 약 6.4km, 180cm면 약 7.5km입니다. 아래 표는 키별 어림 보폭과 10,000보 이동 거리를 남성·여성으로 나눠 계산한 값입니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>키</th><th class="num">남성 보폭</th><th class="num">여성 보폭</th><th class="num">1만 보(남)</th><th class="num">1만 보(여)</th></tr></thead>
+            <tbody>
+              <tr><td>155cm</td><td class="num">64.3cm</td><td class="num">64.0cm</td><td class="num">6.43km</td><td class="num">6.40km</td></tr>
+              <tr><td>160cm</td><td class="num">66.4cm</td><td class="num">66.1cm</td><td class="num">6.64km</td><td class="num">6.61km</td></tr>
+              <tr><td>165cm</td><td class="num">68.5cm</td><td class="num">68.1cm</td><td class="num">6.85km</td><td class="num">6.81km</td></tr>
+              <tr><td>170cm</td><td class="num">70.6cm</td><td class="num">70.2cm</td><td class="num">7.06km</td><td class="num">7.02km</td></tr>
+              <tr><td>175cm</td><td class="num">72.6cm</td><td class="num">72.3cm</td><td class="num">7.26km</td><td class="num">7.23km</td></tr>
+              <tr><td>180cm</td><td class="num">74.7cm</td><td class="num">74.3cm</td><td class="num">7.47km</td><td class="num">7.43km</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예를 들어 160cm 여성이 10,000보를 걸으면 보폭 66.08cm × 10,000 ÷ 100,000 = <strong>6.608km</strong>입니다. 같은 걸음수라도 키가 작으면 이동 거리가 짧아지고, 속도가 같으면 걸리는 시간도 그만큼 짧아집니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="speed-title">
+        <h2 id="speed-title">속도별 MET·강도 — 같은 1만 보라도 다르다</h2>
+        <p>걷기 속도가 빨라질수록 <strong>MET(대사당량)</strong>가 커집니다. MET는 가만히 앉아 있을 때를 1로 두고, 그 몇 배의 에너지를 쓰는지 나타내는 값입니다. 2024 Adult Compendium of Physical Activities의 걷기 항목에서 이 계산기가 쓰는 값은 아래 5가지입니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>속도</th><th>강도 (MET)</th><th class="num">1만 보 시간</th><th class="num">총 칼로리</th><th class="num">걸음당</th></tr></thead>
+            <tbody>
+              <tr><td>3.2km/h 천천히·산책</td><td>저강도 (2.8)</td><td class="num">2시간 12분 (132분)</td><td class="num">454kcal</td><td class="num">0.0454kcal</td></tr>
+              <tr><td>4.0km/h 보통</td><td>중강도 (3.0)</td><td class="num">1시간 46분 (106분)</td><td class="num">389kcal</td><td class="num">0.0389kcal</td></tr>
+              <tr><td>4.8km/h 조금 빠르게</td><td>중강도 (3.8)</td><td class="num">1시간 28분 (88분)</td><td class="num">411kcal</td><td class="num">0.0411kcal</td></tr>
+              <tr><td>5.6km/h 빠르게·운동</td><td>중강도 (4.8)</td><td class="num">1시간 16분 (76분)</td><td class="num">444kcal</td><td class="num">0.0444kcal</td></tr>
+              <tr><td>6.4km/h 아주 빠르게</td><td>중강도 (5.5)</td><td class="num">1시간 6분 (66분)</td><td class="num">446kcal</td><td class="num">0.0446kcal</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">키 170cm 남성·체중 70kg·10,000보(7.055km) 기준. MET 출처: 2024 Adult Compendium of Physical Activities — 3.2km/h 17152(2.8), 4.0km/h 17170(3.0), 4.8km/h 17190(3.8), 5.6km/h 17200(4.8), 6.4km/h 17220(5.5).</p>
+        <p>표를 보면 <strong>천천히 오래 걸으면 총 칼로리가 더 클 수 있다</strong>는 점이 눈에 띕니다. 3.2km/h로 10,000보를 걸으면 2시간 12분이 걸려 454kcal로, 4.8km/h(411kcal)보다 오히려 많습니다. 다만 그만큼 시간이 더 필요하고 강도는 낮습니다. 같은 4.8km/h에서 체중이 85kg이면 10,000보에 약 498kcal로 늘어나듯, 칼로리는 체중에 거의 정비례합니다.</p>
+        <p>걸음수 구간별로는 4.8km/h·170cm 남성·70kg 기준으로 3,000보 2.12km·26분·123kcal, 5,000보 3.53km·44분·205kcal, 7,000보 4.94km·62분·287kcal, 10,000보 7.06km·88분·411kcal입니다. <strong>속도·걸음수 표</strong> 탭에서 내 키와 체중으로 바꿔 바로 확인할 수 있습니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="intensity-title">
+        <h2 id="intensity-title">강도 판정과 주 150분 목표</h2>
+        <p>질병관리청은 MET를 기준으로 강도를 나눕니다. <strong>3 MET 미만은 저강도</strong>(천천히 걷기), <strong>3 MET 이상 6 MET 미만은 중강도</strong>(예: 시속 4km 이상 빠르게 걷기), 6 MET 이상은 고강도(시속 6.4km 이상 달리기)입니다. 이 계산기의 5가지 속도 가운데 3.2km/h(2.8 MET)만 저강도이고, <strong>4.0km/h 이상 4가지는 모두 중강도</strong>입니다.</p>
+        <p>중강도는 숫자보다 몸으로 느끼는 정도로 확인하는 것이 쉽습니다. <strong>숨이 조금 차지만 대화는 되고 노래는 어려운 정도</strong>가 중강도입니다. 옆 사람과 대화하면서 노래를 부르기는 어렵다면 그 속도가 중강도라고 보면 됩니다.</p>
+        <ul>
+          <li><strong>성인(19~64세)</strong> — 중강도 유산소 운동 주 150~300분 또는 고강도 유산소 주 75~150분, 여기에 근력 운동 주 2일 이상.</li>
+          <li><strong>65세 이상</strong> — 성인 권장량을 기본으로 하되, 낙상 예방과 기능 향상을 위해 평형성·근력·유산소를 섞은 복합 신체활동을 주 3일 이상.</li>
+          <li><strong>짧게 나눠 걸어도 됩니다</strong> — 10분 미만의 걷기도 누적해서 효과가 있습니다. 처음에는 5~10분 걷기부터 시작하세요.</li>
+          <li><strong>주 150분 채우기</strong> — 하루 30분씩 5일이면 150분입니다. 4.8km/h로 10,000보를 걸으면 88분으로 목표의 58.8%에 해당합니다.</li>
+        </ul>
+        <p>이 계산기의 <strong>주 150분 목표 대비 %</strong>는 걸은 시간을 150분으로 나눈 비율입니다. 3.2km/h(저강도)는 중강도 목표에 그대로 더하지 말고, 4.0km/h 이상 걷기로 채우는 것이 정확합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="safe-title">
+        <h2 id="safe-title">안전하게 걷기 — 멈춰야 하는 신호 5가지</h2>
+        <p>걷기는 누구나 쉽게 시작할 수 있는 운동이지만, 평소보다 무리하면 위험할 수 있습니다. 질병관리청 안내에 따르면 아래 신호가 나타나면 <strong>즉시 운동을 멈추고 119에 신고하거나 진료</strong>를 받아야 합니다.</p>
+        <ol>
+          <li>가슴 통증이나 압박감</li>
+          <li>어지럼증 또는 실신</li>
+          <li>평소와 다른 심한 숨참</li>
+          <li>새로 생긴 불규칙한 심장박동</li>
+          <li>갑작스러운 심한 통증</li>
+        </ol>
+        <ul>
+          <li><strong>준비·정리운동</strong> — 걷기 전후 5분 정도 천천히 몸을 풀고, 처음에는 5~10분씩 늘려 가세요.</li>
+          <li><strong>겨울 빙판·어둠</strong> — 미끄러운 길은 우회하고, 해가 지기 전이나 밝은 조끼를 입고 걷는 것이 안전합니다.</li>
+          <li><strong>신발·수분</strong> — 발이 편한 운동화를 신고, 목이 마르기 전에 물을 조금씩 마시세요.</li>
+          <li><strong>지병이 있다면</strong> — 심장·혈관 질환, 관절 질환, 당뇨가 있으면 걷기 강도와 시간을 의사와 먼저 상의하세요.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">이 계산기 사용법 — 탭 3개</h2>
+        <ul>
+          <li><strong>걸음수 → 칼로리</strong> — 걸음수를 넣으면 보폭·거리·시간·총 칼로리·순 활동 칼로리·걸음당 칼로리·강도·주 150분 목표 대비·1만 보 환산을 한 번에 보여 드립니다. 기본값(남·170cm·70kg·10,000보·4.8km/h)으로 열자마자 결과가 나옵니다.</li>
+          <li><strong>거리 → 걸음수</strong> — 목표 거리(km)를 넣으면 필요 걸음수를 정수로 반올림해 소요 시간과 칼로리까지 계산합니다.</li>
+          <li><strong>속도·걸음수 표</strong> — 현재 키·체중 기준으로 5가지 속도 × 1만 보 표(선택한 속도 행 강조)와 3,000·5,000·7,000·10,000보 표를 보여 드립니다.</li>
+        </ul>
+        <p>입력할 수 있는 범위는 걸음수 1~100,000보, 키 100~230cm, 체중 25~250kg, 보폭 30~150cm, 거리 0.05~100km입니다. 빈칸·글자·소수(걸음수)처럼 범위를 벗어난 값은 결과를 비우고 이유를 안내합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>만 보는 몇 km인가요?</summary>
+          <div class="faq-body"><p>키 170cm 남성이면 약 <strong>7.06km</strong>, 160cm 여성이면 약 <strong>6.61km</strong>입니다. 보폭을 키×0.415(남성)·키×0.413(여성)로 어림해 계산한 값입니다. 표시된 보폭이 내 걸음과 다르다고 느껴지면 10걸음 걸은 거리를 재어 '보폭 직접 입력'에 넣어 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>하루 1만 보를 꼭 채워야 하나요?</summary>
+          <div class="faq-body"><p>꼭 그렇지는 않습니다. 권장 기준은 걸음 수가 아니라 <strong>시간과 강도</strong>입니다. 성인은 중강도 유산소 운동 주 150~300분(또는 고강도 75~150분)에 근력 운동 주 2일 이상, 65세 이상은 여기에 평형성·근력·유산소를 섞은 복합 신체활동 주 3일 이상을 더합니다(질병관리청). 10분 미만의 걷기도 누적하면 효과가 있으니 5~10분 걷기부터 시작하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>걷기 칼로리 공식은 무엇인가요?</summary>
+          <div class="faq-body"><p><strong>칼로리(kcal) = MET × 3.5 × 체중(kg) ÷ 200 × 시간(분)</strong>입니다. 1 MET를 3.5ml/kg/min으로 보고 분당 소모량을 구하는 Compendium의 단위 환산식입니다. 순 활동 칼로리는 여기서 앉아 있을 때 쓰는 1 MET를 뺀 (MET − 1)로 계산합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>같은 1만 보인데 왜 칼로리가 다른가요?</summary>
+          <div class="faq-body"><p>속도에 따라 MET가 2.8~5.5로 달라지고, 칼로리는 체중에 거의 정비례하기 때문입니다. 170cm 남성·70kg·1만 보 기준으로 3.2km/h는 454kcal, 4.8km/h는 411kcal, 6.4km/h는 446kcal입니다. 천천히 오래 걸으면 시간이 길어져 총량이 오히려 많아질 수 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>속도별 MET 값은 어디서 왔나요?</summary>
+          <div class="faq-body"><p>2024 Adult Compendium of Physical Activities의 걷기 항목입니다. 3.2km/h 17152(2.8), 4.0km/h 17170(3.0), 4.8km/h 17190(3.8), 5.6km/h 17200(4.8), 6.4km/h 17220(5.5)을 씁니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>중강도가 정확히 무슨 뜻인가요?</summary>
+          <div class="faq-body"><p>MET 기준으로 <strong>3 MET 이상 6 MET 미만</strong>입니다. 몸으로 느끼는 정도로는 <strong>숨이 조금 차지만 대화는 되고 노래는 어려운 정도</strong>입니다. 질병관리청은 시속 4km 이상 빠르게 걷기를 중강도의 예로 듭니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>65세 이상도 만 보를 걸어도 되나요?</summary>
+          <div class="faq-body"><p>같은 1만 보라도 속도와 체력에 따라 부담이 크게 다릅니다. 숨이 조금 차지만 대화는 되는 중강도로 본인 체력에 맞춰 시작하세요. 가슴 통증·압박감, 어지럼·실신, 평소와 다른 심한 숨참, 새로 생긴 불규칙한 심장박동, 갑작스러운 심한 통증이 있으면 즉시 멈추고 119 또는 진료를 받으세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>보폭은 어떻게 직접 재나요?</summary>
+          <div class="faq-body"><p>평평한 곳에서 평소 속도로 10걸음 걷고, 출발점부터 도착점까지의 거리를 재어 10으로 나눕니다. 그 값을 '보폭 직접 입력'에 넣으면 키 어림값 대신 적용됩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>거리에서 걸음수를 알려면 어떻게 하나요?</summary>
+          <div class="faq-body"><p>'거리 → 걸음수' 탭에 목표 거리를 넣으세요. 예를 들어 5km를 170cm 남성이 4.8km/h로 걸으면 <strong>7,087보</strong>, 약 1시간 2분, 291kcal입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 키·체중이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 키·체중·걸음수는 서버로 보내지 않고 지금 쓰는 브라우저 안에서만 계산합니다. 페이지를 새로 고치거나 닫으면 입력값은 남지 않습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>고령자는 계산 결과가 다를 수 있나요?</summary>
+          <div class="faq-body"><p>네. MET 목록은 성인 기준이라 고령자·환자는 실제 소모량과 차이가 날 수 있습니다. 보폭·MET 모두 평균 추정치로 실제 소모량은 ±10~15% 다를 수 있으며, 이 계산기는 의학적 진단·처방이 아닙니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">기준일 · 공식 출처</h2>
+        <div class="callout">
+          <strong>기준일</strong> 2027년 1월 1일 확인 · <strong>계산 가정</strong> 보폭은 키×0.415(남)·0.413(여) 어림값(직접 입력 우선), 거리·시간은 산술 계산, 칼로리는 2024 Adult Compendium의 걷기 MET와 단위 환산(MET × 3.5 × 체중 ÷ 200 × 분)을 따릅니다. 강도는 3 MET 이상 6 MET 미만을 중강도로, 주 150분 목표는 성인·노인 중강도 유산소 권장량(주 150~300분)의 하한을 기준으로 했습니다. 보폭·MET은 평균 추정치라 실제 소모량은 ±10~15% 다를 수 있고, MET 목록은 성인 기준이라 고령자는 차이가 있습니다. 의학적 진단·처방이 아닙니다. 가슴 통증·어지럼 등이 있으면 운동을 멈추고 119 또는 진료를 받으세요.<br>
+          <strong>공식 출처</strong>
+          <ul>
+            <li><a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6965" target="_blank" rel="noopener noreferrer">질병관리청 국가건강정보포털 「신체활동! 알려드리겠습니다!」</a></li>
+            <li><a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6758" target="_blank" rel="noopener noreferrer">질병관리청 국가건강정보포털 「노인 운동」</a></li>
+            <li><a href="https://www.mohw.go.kr/board.es?act=view&amp;bid=0019&amp;list_no=1479208&amp;mid=a10411010100&amp;nPage=1&amp;tag=" target="_blank" rel="noopener noreferrer">보건복지부·한국건강증진개발원 「한국인을 위한 신체활동 지침서(2023) 개정판」</a></li>
+            <li><a href="https://pacompendium.com/walking/" target="_blank" rel="noopener noreferrer">2024 Adult Compendium of Physical Activities — Walking</a></li>
+            <li><a href="https://pacompendium.com/unite-conversions/" target="_blank" rel="noopener noreferrer">Compendium — Unit Conversions (METs → kcal/min)</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10818145/" target="_blank" rel="noopener noreferrer">Herrmann et al. (2024), 2024 Adult Compendium of Physical Activities (PMC)</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="bmr-calculator.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">건강 · 대사량</span>
+            <h3>기초대사량·하루 필요 열량 계산기</h3>
+            <p>걸어서 태운 칼로리와 하루에 먹어야 할 열량을 나란히 비교해 보세요. 성별·나이·신장·체중·활동수준으로 기초대사량(BEE)과 하루 필요 열량(EER)을 계산합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">건강 · 시니어</span>
+            <h3>시니어 건강 지표 계산기</h3>
+            <p>키·체중·활동량을 넣으면 BMI, 적정 체중, 65세 이상 하루 단백질과 수분 섭취량을 계산합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">일상 · 수면</span>
+            <h3>수면 주기 계산기</h3>
+            <p>90분 수면 주기로 기상 시간이나 취침 시간을 역산해, 개운하게 일어날 시간대를 알려 드립니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="hourly-wage.html">시급·주휴수당·월급 계산기</a></li>
+            <li><a href="severance-pay.html">퇴직금·퇴직소득세 계산기</a></li>
+            <li><a href="gift-tax.html">증여세 계산기</a></li>
+            <li><a href="inheritance-tax.html">상속세 계산기</a></li>
+            <li><a href="pension-income-tax.html">연금소득세 계산기 (연금저축·IRP)</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="senior-job-pension.html">노인일자리 소득·연금 감액 체크 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+            <li><a href="wind-chill.html">겨울 체감온도·실내 적정 습도 계산기</a></li>
+            <li><a href="bmr-calculator.html">기초대사량·하루 필요 열량 계산기</a></li>
+            <li><a href="blood-pressure.html">가정혈압 단계 판정·7일 기록기</a></li>
+            <li><a href="date-calculator.html">만 나이·D-day·2027 공휴일 계산기</a></li>
+            <li><a href="walking-calorie.html">걸음수·걷기 칼로리 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 추정치이며 의학적 진단·처방이 아닙니다. 보폭·MET은 평균값으로 실제 소모량은 ±10~15% 다를 수 있고, 걷기 중 가슴 통증·어지럼 등이 있으면 즉시 멈추고 119 또는 진료를 받으세요.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var MET_TABLE = [
+  { speed: 3.2, met: 2.8, code: "17152" },
+  { speed: 4.0, met: 3.0, code: "17170" },
+  { speed: 4.8, met: 3.8, code: "17190" },
+  { speed: 5.6, met: 4.8, code: "17200" },
+  { speed: 6.4, met: 5.5, code: "17220" }
+];
+var WEEKLY_TARGET_MIN = 150;
+var STRIDE_K = { M: 0.415, F: 0.413 };
+var LIMITS = {
+  stepsMin: 1, stepsMax: 100000,
+  heightMin: 100, heightMax: 230,
+  weightMin: 25, weightMax: 250,
+  strideMin: 30, strideMax: 150,
+  distMin: 0.05, distMax: 100
+};
+var TABLE_STEPS = [3000, 5000, 7000, 10000];
+
+function metEntry(speed) {
+  for (var i = 0; i < MET_TABLE.length; i++) {
+    if (Math.abs(MET_TABLE[i].speed - speed) < 1e-9) return MET_TABLE[i];
+  }
+  return null;
+}
+
+function strideCm(heightCm, sex, directCm) {
+  if (directCm !== null && directCm !== undefined && isFinite(directCm)) return directCm;
+  return heightCm * (sex === "F" ? STRIDE_K.F : STRIDE_K.M);
+}
+
+function intensityOf(met) {
+  if (met < 3) return "low";
+  if (met < 6) return "moderate";
+  return "vigorous";
+}
+
+function calcSteps(steps, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(steps) && Math.floor(steps) === steps && steps >= LIMITS.stepsMin && steps <= LIMITS.stepsMax)) {
+    return { valid: false, reason: "steps-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var km = steps * st / 100000;
+  var minutes = km / entry.speed * 60;
+  var kcal = entry.met * 3.5 * weightKg / 200 * minutes;
+  var net = (entry.met - 1) * 3.5 * weightKg / 200 * minutes;
+  return {
+    valid: true, steps: steps, strideCm: st, distanceKm: km, minutes: minutes,
+    met: entry.met, speed: entry.speed, code: entry.code, intensity: intensityOf(entry.met),
+    kcal: kcal, netKcal: net, kcalPerStep: kcal / steps,
+    weeklyPct: minutes / WEEKLY_TARGET_MIN * 100,
+    directStride: !(directCm === null || directCm === undefined)
+  };
+}
+
+function calcDistance(distanceKm, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(distanceKm) && distanceKm >= LIMITS.distMin && distanceKm <= LIMITS.distMax)) {
+    return { valid: false, reason: "distance-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var raw = distanceKm * 100000 / st;
+  var steps = Math.floor(raw + 0.5);
+  if (steps < LIMITS.stepsMin) return { valid: false, reason: "steps-too-small" };
+  if (steps > LIMITS.stepsMax) return { valid: false, reason: "steps-over" };
+  var res = calcSteps(steps, heightCm, weightKg, sex, speed, directCm);
+  if (res.valid) { res.targetKm = distanceKm; res.rawSteps = raw; }
+  return res;
+}
+
+var L = {"badgeOk": "계산 완료", "badgeWarn": "입력 확인", "needFix": "입력값을 확인해 주세요.", "underMin": "1분 미만", "durHM": "{h}시간 {m}분", "durM": "{m}분", "minSuffix": "분", "stepSuffix": "보", "intensity": {"low": "저강도", "moderate": "중강도", "vigorous": "고강도"}, "speedDesc": {"3.2": "천천히·산책", "4.0": "보통", "4.8": "조금 빠르게", "5.6": "빠르게·운동", "6.4": "아주 빠르게"}, "sexName": {"M": "남성", "F": "여성"}, "strideAutoM": "키×0.415", "strideAutoF": "키×0.413", "strideDirect": "직접 입력", "strideRow": "{cm} cm ({basis})", "subSteps": "{steps} · {km} km · {dur} · {intensity} {met} MET", "weeklyRow": "{pct}% ({min} / 150분)", "row10k": "{km} km · {dur} · {kcal} kcal", "subDist": "목표 {target} km · {speed} km/h · {sex} · 키 {height} · 체중 {weight}", "speedBasis": "{sex} · 키 {height} · 체중 {weight} · 1만 보 = {km}km 기준 (선택한 속도 행 강조)", "stepsBasis": "{speed} km/h · {intensity}({met} MET) · {sex} · 키 {height} · 체중 {weight} 기준", "calloutSteps": "{steps}보를 {speed}km/h({intensity} · {met} MET)로 걸으면 {km}km를 {dur}에 걸어 총 {kcal}kcal(순 활동 {net}kcal)를 씁니다. 중강도 유산소 주 150분 목표의 {pct}%에 해당합니다.", "calloutLow": " 다만 3.2km/h는 저강도(2.8 MET)라 주 150분 중강도 목표에는 그대로 더하지 말고, 4.0km/h 이상 걷기로 세는 것이 정확합니다.", "calloutDist": "목표 {target}km를 {speed}km/h({intensity} · {met} MET)로 걸으면 약 {steps}보가 필요합니다. {dur} 걸려 총 {kcal}kcal(순 활동 {net}kcal)를 씁니다.", "err": {"height-input": "키를 숫자로 입력해 주세요.", "height-range": "키는 100~230cm 범위의 숫자로 입력해 주세요.", "weight-input": "체중을 숫자로 입력해 주세요.", "weight-range": "체중은 25~250kg 범위의 숫자로 입력해 주세요.", "stride-input": "보폭은 숫자로 입력해 주세요(비워 두면 자동).", "stride-range": "보폭은 30~150cm 범위로 입력해 주세요.", "speed-preset": "걷기 속도는 3.2 / 4.0 / 4.8 / 5.6 / 6.4 km/h 중에서 골라 주세요.", "steps-input": "걸음수를 숫자로 입력해 주세요.", "steps-integer": "걸음수는 소수점 없는 정수로 입력해 주세요.", "steps-range": "걸음수는 1~100,000 사이로 입력해 주세요.", "distance-input": "목표 거리를 숫자로 입력해 주세요.", "distance-range": "거리는 0.05~100km 범위로 입력해 주세요.", "steps-over": "이 거리는 걸음수가 100,000보를 넘습니다. 거리를 줄이거나 보폭을 확인해 주세요.", "steps-too-small": "거리가 너무 짧아 걸음수가 1보가 되지 않습니다. 거리를 확인해 주세요.", "generic": "입력값을 확인해 주세요."}};
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function fmtFixed(x, dp) {
+    var f = Math.pow(10, dp);
+    var v = Math.floor(x * f + 0.5 + 1e-9) / f;
+    return v.toFixed(dp);
+  }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function fmtDuration(min) {
+    var total = Math.floor(min + 0.5);
+    if (total < 1) return L.underMin;
+    var h = Math.floor(total / 60), m = total % 60;
+    if (h > 0) return fill(L.durHM, { h: h, m: m });
+    return fill(L.durM, { m: m });
+  }
+  function fmtMin(min) { return fmtFixed(min, 1) + L.minSuffix; }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function readProfile() {
+    var h = parseInput($("height").value);
+    if (h.state !== "ok") return { valid: false, reason: "height-input" };
+    if (h.value < LIMITS.heightMin || h.value > LIMITS.heightMax) return { valid: false, reason: "height-range" };
+    var w = parseInput($("weight").value);
+    if (w.state !== "ok") return { valid: false, reason: "weight-input" };
+    if (w.value < LIMITS.weightMin || w.value > LIMITS.weightMax) return { valid: false, reason: "weight-range" };
+    var st = parseInput($("stride-direct").value);
+    var direct = null;
+    if (st.state === "nan") return { valid: false, reason: "stride-input" };
+    if (st.state === "ok") {
+      if (st.value < LIMITS.strideMin || st.value > LIMITS.strideMax) return { valid: false, reason: "stride-range" };
+      direct = st.value;
+    }
+    var sex = radioVal("sex") === "F" ? "F" : "M";
+    var entry = metEntry(Number(radioVal("speed")));
+    if (!entry) return { valid: false, reason: "speed-preset" };
+    return { valid: true, sex: sex, speed: entry.speed, height: h.value, weight: w.value, direct: direct };
+  }
+
+  function clearStepsUi(reason) {
+    setBadge("res-badge", "warn", L.badgeWarn);
+    setText("res-kcal", "—");
+    setText("res-sub", L.needFix);
+    ["res-stride", "res-distance", "res-time", "res-total", "res-net", "res-perstep", "res-intensity", "res-weekly", "res-10k"].forEach(function (id) { setText(id, "—"); });
+    setCallout("res-callout", "warn", errText(reason));
+  }
+
+  function calcStepsUi(prof) {
+    if (!prof.valid) { clearStepsUi(prof.reason); return; }
+    var s = parseInput($("steps").value);
+    if (s.state !== "ok") { clearStepsUi("steps-input"); return; }
+    if (Math.floor(s.value) !== s.value) { clearStepsUi("steps-integer"); return; }
+    if (s.value < LIMITS.stepsMin || s.value > LIMITS.stepsMax) { clearStepsUi("steps-range"); return; }
+    var r = calcSteps(s.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearStepsUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("res-badge", "ok", L.badgeOk);
+    setText("res-kcal", Math.round(r.kcal) + " kcal");
+    setText("res-sub", fill(L.subSteps, { steps: groupNum(r.steps) + L.stepSuffix, km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), intensity: inten, met: fmtFixed(r.met, 1) }));
+    setText("res-stride", fill(L.strideRow, { cm: fmtFixed(r.strideCm, 2), basis: r.directStride ? L.strideDirect : (prof.sex === "F" ? L.strideAutoF : L.strideAutoM) }));
+    setText("res-distance", fmtFixed(r.distanceKm, 2) + " km");
+    setText("res-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("res-total", Math.round(r.kcal) + " kcal");
+    setText("res-net", Math.round(r.netKcal) + " kcal");
+    setText("res-perstep", fmtFixed(r.kcalPerStep, 4) + " kcal");
+    setText("res-intensity", inten + " (" + fmtFixed(r.met, 1) + " MET)");
+    setText("res-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("res-10k", r10.valid ? fill(L.row10k, { km: fmtFixed(r10.distanceKm, 2), dur: fmtDuration(r10.minutes), kcal: Math.round(r10.kcal) }) : "—");
+    var msg = fill(L.calloutSteps, { steps: groupNum(r.steps), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal), pct: fmtFixed(r.weeklyPct, 1) });
+    if (r.intensity === "low") msg += L.calloutLow;
+    setCallout("res-callout", "good", msg);
+  }
+
+  function clearDistUi(reason) {
+    setBadge("dist-badge", "warn", L.badgeWarn);
+    setText("dist-steps", "—");
+    setText("dist-sub", L.needFix);
+    ["dist-target", "dist-stride", "dist-steps-row", "dist-km", "dist-time", "dist-total", "dist-net", "dist-weekly"].forEach(function (id) { setText(id, "—"); });
+    setCallout("dist-callout", "warn", errText(reason));
+  }
+
+  function calcDistUi(prof) {
+    if (!prof.valid) { clearDistUi(prof.reason); return; }
+    var d = parseInput($("distance").value);
+    if (d.state !== "ok") { clearDistUi("distance-input"); return; }
+    if (d.value < LIMITS.distMin || d.value > LIMITS.distMax) { clearDistUi("distance-range"); return; }
+    var r = calcDistance(d.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearDistUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("dist-badge", "ok", L.badgeOk);
+    setText("dist-steps", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-sub", fill(L.subDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    setText("dist-target", trimNum(d.value) + " km");
+    setText("dist-stride", fmtFixed(r.strideCm, 2) + " cm");
+    setText("dist-steps-row", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-km", fmtFixed(r.distanceKm, 2) + " km");
+    setText("dist-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("dist-total", Math.round(r.kcal) + " kcal");
+    setText("dist-net", Math.round(r.netKcal) + " kcal");
+    setText("dist-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    setCallout("dist-callout", "good", fill(L.calloutDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), steps: groupNum(r.steps), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal) }));
+  }
+
+  function renderTables(prof) {
+    if (!prof.valid) {
+      var msg = errText(prof.reason);
+      $("speed-body").innerHTML = '<tr><td colspan="6">' + msg + '</td></tr>';
+      $("steps-body").innerHTML = '<tr><td colspan="5">' + msg + '</td></tr>';
+      setText("speed-basis", "—");
+      setText("steps-basis", "—");
+      return;
+    }
+    var i, r, html;
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("speed-basis", fill(L.speedBasis, { sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg", km: fmtFixed(r10.distanceKm, 2) }));
+    html = "";
+    for (i = 0; i < MET_TABLE.length; i++) {
+      var e = MET_TABLE[i];
+      r = calcSteps(10000, prof.height, prof.weight, prof.sex, e.speed, prof.direct);
+      html += '<tr' + (e.speed === prof.speed ? ' class="spd-sel"' : '') + ' data-speed="' + e.speed.toFixed(1) + '">'
+        + '<td>' + e.speed.toFixed(1) + ' km/h<span class="tbl-note">' + L.speedDesc[String(e.speed)] + '</span></td>'
+        + '<td>' + L.intensity[r.intensity] + '</td>'
+        + '<td class="num">' + e.met.toFixed(1) + '</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("speed-body").innerHTML = html;
+    var cur = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("steps-basis", fill(L.stepsBasis, { speed: prof.speed.toFixed(1), intensity: L.intensity[cur.intensity], met: fmtFixed(cur.met, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    html = "";
+    for (i = 0; i < TABLE_STEPS.length; i++) {
+      r = calcSteps(TABLE_STEPS[i], prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+      html += '<tr><td class="num">' + groupNum(TABLE_STEPS[i]) + L.stepSuffix + '</td>'
+        + '<td class="num">' + fmtFixed(r.distanceKm, 2) + ' km</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("steps-body").innerHTML = html;
+  }
+
+  function updateAll() {
+    var prof = readProfile();
+    calcStepsUi(prof);
+    calcDistUi(prof);
+    renderTables(prof);
+  }
+
+  function showTab(name) {
+    ["steps", "distance", "tables"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["height", "weight", "stride-direct", "steps", "distance"].forEach(function (id) {
+    $(id).addEventListener("input", updateAll);
+    $(id).addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="speed"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walking Calorie &amp; Steps Calculator — Distance, Time &amp; Calories | LifeToolHub</title>
+  <meta name="description" content="Enter sex, height, weight, steps and walking speed to get stride, distance, time, calories (total and net), intensity and weekly goal progress.">
+  <link rel="canonical" href="https://nk4578.github.io/en/walking-calorie.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/walking-calorie.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/walking-calorie.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sanpo-calorie.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/walking-calorie.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Walking Calorie &amp; Steps Calculator — Distance, Time &amp; Calories | LifeToolHub">
+  <meta property="og:description" content="Turn your step count and walking speed into stride, distance, time, calories (total and net), intensity and weekly goal progress — plus a distance-to-steps converter and speed tables.">
+  <meta property="og:url" content="https://nk4578.github.io/en/walking-calorie.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .profile-grid { display: grid; gap: 0 20px; grid-template-columns: 1fr 1fr; }
+    .spd-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 720px) { .profile-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .tab { font-size: .84rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Walking Calorie & Steps Calculator",
+  "url": "https://nk4578.github.io/en/walking-calorie.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Enter sex, height, weight, steps and walking speed to get stride, distance, time, calories (total and net), intensity and weekly goal progress.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Utilities</a> › Walking Calorie &amp; Steps Calculator</nav>
+
+      <div class="page-head">
+        <h1>Walking Calorie &amp; Steps Calculator</h1>
+        <p>Enter your <strong>sex, height, weight, step count and walking speed</strong> to get your <strong>estimated stride, distance, walking time and calories burned</strong>. See total calories and <strong>net active calories (MET − 1)</strong>, calories per step, intensity (light or moderate), progress toward a 150-minute weekly goal and the 10,000-step equivalent — plus a <strong>distance → steps</strong> converter and <strong>speed-by-speed and step-count tables</strong>.</p>
+        <p style="font-size:.9rem;color:#475569">Basis: 2024 Adult Compendium of Physical Activities (walking METs and unit conversions); WHO 2020 Guidelines on physical activity and sedentary behaviour (150–300 minutes of moderate activity per week). Checked January 1, 2027.</p>
+      </div>
+
+      <section class="panel" id="profile-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">Shared inputs — sex, height, weight and walking speed</h2>
+        <div class="profile-grid">
+          <div class="field">
+            <label id="sex-label">Sex</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="M" checked><label for="sex-m">Male</label>
+              <input type="radio" name="sex" id="sex-f" value="F"><label for="sex-f">Female</label>
+            </div>
+            <span class="hint">Changes the stride estimate — men: height × 0.415, women: height × 0.413.</span>
+          </div>
+
+          <div class="field">
+            <label for="height">Height (cm)</label>
+            <div class="input-affix"><input type="number" id="height" value="170" min="100" max="230" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <span class="hint">100–230 cm; one decimal is allowed (e.g. 167.5).</span>
+          </div>
+
+          <div class="field">
+            <label for="weight">Weight (kg)</label>
+            <div class="input-affix"><input type="number" id="weight" value="70" min="25" max="250" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <span class="hint">25–250 kg. Weight multiplies directly into the calorie formula.</span>
+          </div>
+
+          <div class="field">
+            <label for="stride-direct">Custom stride (optional, cm)</label>
+            <div class="input-affix"><input type="number" id="stride-direct" min="30" max="150" step="0.1" inputmode="decimal" placeholder="Auto (from height)"><span class="affix">cm</span></div>
+            <span class="hint">Leave blank to estimate from height. Measure 10 steps and divide by 10 for a more accurate figure (30–150 cm).</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label id="speed-label">Walking speed (km/h)</label>
+          <div class="segmented" role="radiogroup" aria-labelledby="speed-label">
+            <input type="radio" name="speed" id="speed-32" value="3.2"><label for="speed-32">3.2</label>
+            <input type="radio" name="speed" id="speed-40" value="4.0"><label for="speed-40">4.0</label>
+            <input type="radio" name="speed" id="speed-48" value="4.8" checked><label for="speed-48">4.8</label>
+            <input type="radio" name="speed" id="speed-56" value="5.6"><label for="speed-56">5.6</label>
+            <input type="radio" name="speed" id="speed-64" value="6.4"><label for="speed-64">6.4</label>
+          </div>
+          <span class="hint">3.2 slow stroll (2.8 MET, light) / 4.0 average (3.0 MET, moderate) / 4.8 fairly brisk (3.8 MET, moderate) / 5.6 brisk (4.8 MET, moderate) / 6.4 very brisk (5.5 MET, moderate).</span>
+        </div>
+
+        <p class="tool-meta">Everything is computed inside your browser — nothing you type is sent or stored on a server. Changing sex, height, weight, speed or stride recalculates all three tabs and both tables.</p>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="Choose a calculator">
+        <button type="button" class="tab" role="tab" id="tab-steps" aria-selected="true" aria-controls="panel-steps" data-tab="steps">👣 Steps → Calories</button>
+        <button type="button" class="tab" role="tab" id="tab-distance" aria-selected="false" aria-controls="panel-distance" data-tab="distance" tabindex="-1">🛣️ Distance → Steps</button>
+        <button type="button" class="tab" role="tab" id="tab-tables" aria-selected="false" aria-controls="panel-tables" data-tab="tables" tabindex="-1">📊 Speed &amp; Step Tables</button>
+      </div>
+
+      <div class="tab-panel" id="panel-steps" role="tabpanel" aria-labelledby="tab-steps">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="steps-input-title">
+            <h2 id="steps-input-title">Step count</h2>
+            <div class="field">
+              <label for="steps">Steps</label>
+              <div class="input-affix"><input type="number" id="steps" value="10000" min="1" max="100000" step="1" inputmode="numeric"><span class="affix">steps</span></div>
+              <span class="hint">A whole number from 1 to 100,000. Type today's step count from your phone or watch.</span>
+            </div>
+            <p class="tool-meta">Defaults are male · 170 cm · 70 kg · 10,000 steps · 4.8 km/h, and the result on the right is calculated as soon as the page opens.</p>
+          </section>
+
+          <aside aria-labelledby="res-label">
+            <div class="result">
+              <div class="badge ok" id="res-badge">Calculated</div>
+              <div class="result-label" id="res-label">Calories burned (total)</div>
+              <div class="result-main" id="res-kcal">—</div>
+              <div class="result-sub" id="res-sub">—</div>
+              <dl class="rows">
+                <div><dt>Stride</dt><dd id="res-stride">—</dd></div>
+                <div><dt>Distance</dt><dd id="res-distance">—</dd></div>
+                <div><dt>Walking time</dt><dd id="res-time">—</dd></div>
+                <div class="total"><dt>Total calories</dt><dd id="res-total">—</dd></div>
+                <div class="minus"><dt>Net active calories <span class="sub-note">MET−1</span></dt><dd id="res-net">—</dd></div>
+                <div><dt>Calories per step</dt><dd id="res-perstep">—</dd></div>
+                <div><dt>Intensity</dt><dd id="res-intensity">—</dd></div>
+                <div><dt>Of the 150-min weekly goal</dt><dd id="res-weekly">—</dd></div>
+                <div><dt>Per 10,000 steps</dt><dd id="res-10k" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>Estimate only</strong> — stride and MET values are population averages, so actual calories can differ by ±10–15%; the MET list is for adults, and older adults may burn less. This is not medical advice or a diagnosis. Stop immediately and call your local emergency number (911 in the US) or seek care if you feel chest pain, dizziness, unusual breathlessness or an irregular heartbeat.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-distance" role="tabpanel" aria-labelledby="tab-distance" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dist-input-title">
+            <h2 id="dist-input-title">Goal distance</h2>
+            <div class="field">
+              <label for="distance">Goal distance (km)</label>
+              <div class="input-affix"><input type="number" id="distance" value="5" min="0.05" max="100" step="0.01" inputmode="decimal"><span class="affix">km</span></div>
+              <span class="hint">0.05–100 km. Uses the sex, height, weight, speed and stride entered above. If the rounded step count falls outside 1–100,000 steps, the page says so.</span>
+            </div>
+            <p class="tool-meta">Example: 5 km at 4.8 km/h for a 170 cm man is about 7,087 steps, 1 h 2 min and 291 kcal.</p>
+          </section>
+
+          <aside aria-labelledby="dist-label">
+            <div class="result">
+              <div class="badge ok" id="dist-badge">Calculated</div>
+              <div class="result-label" id="dist-label">Steps needed</div>
+              <div class="result-main" id="dist-steps">—</div>
+              <div class="result-sub" id="dist-sub">—</div>
+              <dl class="rows">
+                <div><dt>Goal distance</dt><dd id="dist-target">—</dd></div>
+                <div><dt>Stride</dt><dd id="dist-stride">—</dd></div>
+                <div class="total"><dt>Steps needed (rounded)</dt><dd id="dist-steps-row">—</dd></div>
+                <div><dt>Converted distance</dt><dd id="dist-km">—</dd></div>
+                <div><dt>Time</dt><dd id="dist-time">—</dd></div>
+                <div><dt>Total calories</dt><dd id="dist-total">—</dd></div>
+                <div class="minus"><dt>Net active calories <span class="sub-note">MET−1</span></dt><dd id="dist-net">—</dd></div>
+                <div><dt>Of the 150-min weekly goal</dt><dd id="dist-weekly">—</dd></div>
+              </dl>
+              <div class="callout good" id="dist-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-tables" role="tabpanel" aria-labelledby="tab-tables" hidden>
+        <section class="panel" aria-labelledby="tables-title">
+          <h2 id="tables-title">Speed and step-count tables</h2>
+          <h3>Five walking speeds × 10,000 steps</h3>
+          <p class="hint" id="speed-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>Speed</th><th>Intensity</th><th class="num">MET</th><th class="num">Time for 10,000 steps</th><th class="num">Total kcal</th><th class="num">Net kcal</th></tr></thead>
+              <tbody id="speed-body"></tbody>
+            </table>
+          </div>
+          <h3>By step count (current speed)</h3>
+          <p class="hint" id="steps-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th class="num">Steps</th><th class="num">Distance</th><th class="num">Time</th><th class="num">Total kcal</th><th class="num">Net kcal</th></tr></thead>
+              <tbody id="steps-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">The tables recalculate as soon as you change the shared inputs. The row for the selected speed is highlighted in blue.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="bmr-calculator.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</span>
+              <span class="quick-desc">Compare calories burned by walking with the calories you eat. Get your basal metabolic rate and daily calories at five activity levels, plus a BMI check.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">Track BMI, healthy weight and daily protein and water for older adults alongside your step count.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">How steps become distance, time and calories</h2>
+        <p>Everything starts with your <strong>stride length</strong>. People differ in leg length and walking habit, but taller people generally take longer steps, so this calculator multiplies your height by a factor (<strong>0.415 for men, 0.413 for women</strong>) to estimate your stride. At 170 cm that gives 70.55 cm for a man and 70.21 cm for a woman.</p>
+        <div class="callout">
+          <strong>Formulas</strong>
+          <ul>
+            <li><strong>Stride (cm)</strong> = height (cm) × 0.415 (men) / 0.413 (women) — a custom stride overrides it</li>
+            <li><strong>Distance (km)</strong> = steps × stride (cm) ÷ 100,000</li>
+            <li><strong>Time (min)</strong> = distance (km) ÷ speed (km/h) × 60</li>
+            <li><strong>Total calories (kcal)</strong> = MET × 3.5 × weight (kg) ÷ 200 × minutes</li>
+            <li><strong>Net active calories (kcal)</strong> = (MET − 1) × 3.5 × weight (kg) ÷ 200 × minutes</li>
+          </ul>
+        </div>
+        <p>A 170 cm man weighing 70 kg who walks 10,000 steps at 4.8 km/h has a stride of 70.55 cm → <strong>7.055 km</strong> → <strong>88.2 minutes</strong> (1 h 28 min) → <strong>410.5 kcal</strong> (411 kcal rounded). The MET for 4.8 km/h is 3.8 (2024 Adult Compendium 17190): 3.8 × 3.5 × 70 ÷ 200 × 88.2 minutes = 410.5 kcal.</p>
+        <p><strong>Net active calories</strong> subtract the 1 MET you would burn sitting still. Walking 10,000 steps at 4.8 km/h (3.8 MET) burns 411 kcal in total, of which roughly <strong>302 kcal</strong> is the extra energy spent walking. That is why fitness apps differ on whether they show gross or net figures.</p>
+        <p>A stride is most accurate when you <strong>measure 10 steps and divide by 10</strong>. Put that number into <strong>Custom stride</strong> above and it replaces the height estimate. Age, leg length, walking speed and terrain can shift the estimate by 5–10%.</p>
+      </section>
+
+      <section class="section" aria-labelledby="stride-title">
+        <h2 id="stride-title">Stride and distance for 10,000 steps by height</h2>
+        <p>The same 10,000 steps cover about 6.4 km at 155 cm and about 7.5 km at 180 cm. The table shows the estimated stride and the distance of 10,000 steps for men and women at each height.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Height</th><th class="num">Men's stride</th><th class="num">Women's stride</th><th class="num">10,000 steps (men)</th><th class="num">10,000 steps (women)</th></tr></thead>
+            <tbody>
+              <tr><td>155 cm</td><td class="num">64.3 cm</td><td class="num">64.0 cm</td><td class="num">6.43 km</td><td class="num">6.40 km</td></tr>
+              <tr><td>160 cm</td><td class="num">66.4 cm</td><td class="num">66.1 cm</td><td class="num">6.64 km</td><td class="num">6.61 km</td></tr>
+              <tr><td>165 cm</td><td class="num">68.5 cm</td><td class="num">68.1 cm</td><td class="num">6.85 km</td><td class="num">6.81 km</td></tr>
+              <tr><td>170 cm</td><td class="num">70.6 cm</td><td class="num">70.2 cm</td><td class="num">7.06 km</td><td class="num">7.02 km</td></tr>
+              <tr><td>175 cm</td><td class="num">72.6 cm</td><td class="num">72.3 cm</td><td class="num">7.26 km</td><td class="num">7.23 km</td></tr>
+              <tr><td>180 cm</td><td class="num">74.7 cm</td><td class="num">74.3 cm</td><td class="num">7.47 km</td><td class="num">7.43 km</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For example, a 160 cm woman walking 10,000 steps covers 66.08 cm × 10,000 ÷ 100,000 = <strong>6.608 km</strong>. The same step count covers less ground for a shorter person, and at the same speed it also takes proportionally less time.</p>
+      </section>
+
+      <section class="section" aria-labelledby="speed-title">
+        <h2 id="speed-title">MET and intensity by speed — not all 10,000 steps are equal</h2>
+        <p>The faster you walk, the higher the <strong>MET (metabolic equivalent of task)</strong>. MET expresses how many times the energy used while sitting still (1 MET) you expend. The five values this calculator uses come from the walking entries of the 2024 Adult Compendium of Physical Activities.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Speed</th><th>Intensity (MET)</th><th class="num">Time for 10,000 steps</th><th class="num">Total calories</th><th class="num">Per step</th></tr></thead>
+            <tbody>
+              <tr><td>3.2 km/h slow stroll</td><td>Light (2.8)</td><td class="num">2 h 12 min (132 min)</td><td class="num">454 kcal</td><td class="num">0.0454 kcal</td></tr>
+              <tr><td>4.0 km/h average</td><td>Moderate (3.0)</td><td class="num">1 h 46 min (106 min)</td><td class="num">389 kcal</td><td class="num">0.0389 kcal</td></tr>
+              <tr><td>4.8 km/h fairly brisk</td><td>Moderate (3.8)</td><td class="num">1 h 28 min (88 min)</td><td class="num">411 kcal</td><td class="num">0.0411 kcal</td></tr>
+              <tr><td>5.6 km/h brisk</td><td>Moderate (4.8)</td><td class="num">1 h 16 min (76 min)</td><td class="num">444 kcal</td><td class="num">0.0444 kcal</td></tr>
+              <tr><td>6.4 km/h very brisk</td><td>Moderate (5.5)</td><td class="num">1 h 6 min (66 min)</td><td class="num">446 kcal</td><td class="num">0.0446 kcal</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">170 cm man, 70 kg, 10,000 steps (7.055 km). MET source: 2024 Adult Compendium of Physical Activities — 3.2 km/h 17152 (2.8), 4.0 km/h 17170 (3.0), 4.8 km/h 17190 (3.8), 5.6 km/h 17200 (4.8), 6.4 km/h 17220 (5.5).</p>
+        <p>The table shows something surprising: <strong>walking slowly for longer can burn more calories in total</strong>. At 3.2 km/h, 10,000 steps take 2 h 12 min and burn 454 kcal — more than the 411 kcal at 4.8 km/h. It takes more time and the intensity is lower, though. At the same 4.8 km/h a walker weighing 85 kg burns about 498 kcal for 10,000 steps, because calories scale almost in proportion to body weight.</p>
+        <p>By step count at 4.8 km/h (170 cm man, 70 kg): 3,000 steps 2.12 km · 26 min · 123 kcal; 5,000 steps 3.53 km · 44 min · 205 kcal; 7,000 steps 4.94 km · 62 min · 287 kcal; 10,000 steps 7.06 km · 88 min · 411 kcal. Switch to the <strong>Speed &amp; Step Tables</strong> tab to see the same table for your own height and weight.</p>
+      </section>
+
+      <section class="section" aria-labelledby="intensity-title">
+        <h2 id="intensity-title">Intensity and the 150-minute weekly goal</h2>
+        <p>Intensity is judged by MET: <strong>under 3 MET is light</strong> (slow walking), <strong>3 to under 6 MET is moderate</strong> (for example brisk walking at 4 km/h or faster) and 6 MET or more is vigorous (running at 6.4 km/h or faster). Of the five speeds here, only 3.2 km/h (2.8 MET) is light — <strong>the four speeds from 4.0 km/h up are moderate</strong>.</p>
+        <p>The easiest way to recognise moderate intensity is by feel: <strong>your breathing gets a little harder, you can still talk, but you cannot sing</strong>. If you can hold a conversation but not carry a tune, you are walking at moderate intensity.</p>
+        <ul>
+          <li><strong>Adults (18–64)</strong> — 150–300 minutes of moderate aerobic activity a week (or 75–150 minutes of vigorous activity), plus muscle-strengthening activity on 2 or more days.</li>
+          <li><strong>Adults 65 and over</strong> — the same aerobic target, plus varied multicomponent balance and strength work on 3 or more days a week to help prevent falls (WHO 2020 guidelines).</li>
+          <li><strong>Short walks count</strong> — bouts under 10 minutes add up. Start with 5–10 minutes at a time.</li>
+          <li><strong>Filling 150 minutes</strong> — 30 minutes on 5 days is 150 minutes. Walking 10,000 steps at 4.8 km/h takes 88 minutes, which is 58.8% of the target.</li>
+        </ul>
+        <p>The <strong>Of the 150-min weekly goal</strong> row divides your walking time by 150 minutes. Do not count 3.2 km/h (light) toward the moderate goal — walking at 4.0 km/h or faster is what counts.</p>
+      </section>
+
+      <section class="section" aria-labelledby="safe-title">
+        <h2 id="safe-title">Walking safely — five warning signs to stop</h2>
+        <p>Walking is easy to start, but pushing harder than usual can be risky. Stop immediately and call your local emergency number (911 in the US) or seek medical care if you notice any of these:</p>
+        <ol>
+          <li>Chest pain or pressure</li>
+          <li>Dizziness or fainting</li>
+          <li>Unusual shortness of breath</li>
+          <li>A new irregular heartbeat</li>
+          <li>Sudden severe pain</li>
+        </ol>
+        <ul>
+          <li><strong>Warm up and cool down</strong> — walk slowly for about 5 minutes before and after, and build up from 5–10 minutes at a time.</li>
+          <li><strong>Ice and darkness</strong> — avoid icy pavements and walk in daylight or with a bright vest.</li>
+          <li><strong>Shoes and water</strong> — wear comfortable walking shoes and sip water before you feel thirsty.</li>
+          <li><strong>If you have a condition</strong> — heart or blood vessel disease, joint problems or diabetes: check intensity and duration with your doctor first.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">How to use this calculator — three tabs</h2>
+        <ul>
+          <li><strong>Steps → Calories</strong> — enter a step count to see stride, distance, time, total calories, net active calories, calories per step, intensity, progress toward 150 minutes a week and the 10,000-step equivalent. The result is already filled in with the defaults (male, 170 cm, 70 kg, 10,000 steps, 4.8 km/h) when the page opens.</li>
+          <li><strong>Distance → Steps</strong> — enter a goal distance in kilometres to get the steps needed (rounded to a whole number), the time it takes and the calories burned.</li>
+          <li><strong>Speed &amp; Step Tables</strong> — five speeds × 10,000 steps for your height and weight (the selected speed row is highlighted), plus a table for 3,000, 5,000, 7,000 and 10,000 steps.</li>
+        </ul>
+        <p>Accepted ranges: steps 1–100,000; height 100–230 cm; weight 25–250 kg; stride 30–150 cm; distance 0.05–100 km. An empty field, letters, or a decimal step count clears the result and explains why.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How many kilometres is 10,000 steps?</summary>
+          <div class="faq-body"><p>About <strong>7.06 km</strong> for a 170 cm man and about <strong>6.61 km</strong> for a 160 cm woman, using a stride of height × 0.415 (men) and height × 0.413 (women). If that stride does not feel like yours, measure 10 steps and enter the result in Custom stride.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Do I have to walk 10,000 steps a day?</summary>
+          <div class="faq-body"><p>Not necessarily. The guideline is built on <strong>time and intensity</strong>, not step count: 150–300 minutes of moderate aerobic activity a week (or 75–150 minutes vigorous) plus muscle strengthening on 2 or more days for adults, and the same plus multicomponent balance and strength work 3+ days for adults 65 and over (WHO 2020). Short walks of under 10 minutes add up too — start with 5–10 minutes.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the walking calorie formula?</summary>
+          <div class="faq-body"><p><strong>Calories (kcal) = MET × 3.5 × weight (kg) ÷ 200 × minutes.</strong> This is the Compendium unit conversion, treating 1 MET as 3.5 ml/kg/min. Net active calories use (MET − 1) to subtract the 1 MET you would use sitting still.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why do the same 10,000 steps burn different calories?</summary>
+          <div class="faq-body"><p>Because the MET changes with speed (2.8 to 5.5 here) and calories rise almost in proportion to body weight. For a 170 cm man weighing 70 kg, 10,000 steps burn 454 kcal at 3.2 km/h, 411 kcal at 4.8 km/h and 446 kcal at 6.4 km/h — slower walking for longer can burn more in total.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Where do the MET values come from?</summary>
+          <div class="faq-body"><p>From the walking entries of the 2024 Adult Compendium of Physical Activities: 3.2 km/h 17152 (2.8), 4.0 km/h 17170 (3.0), 4.8 km/h 17190 (3.8), 5.6 km/h 17200 (4.8), 6.4 km/h 17220 (5.5).</p></div>
+        </details>
+        <details class="faq">
+          <summary>What counts as moderate intensity?</summary>
+          <div class="faq-body"><p>3 MET to under 6 MET. By feel: <strong>your breathing is a little harder, you can still talk but cannot sing</strong>. Brisk walking at 4 km/h (2.5 mph) or faster is the classic example.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is 10,000 steps too much after 65?</summary>
+          <div class="faq-body"><p>It depends on your pace and fitness. Start at a moderate intensity that suits you, and stop immediately if you feel chest pain or pressure, dizziness or fainting, unusual breathlessness, a new irregular heartbeat or sudden severe pain — then call emergency services or see a doctor.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do I measure my stride?</summary>
+          <div class="faq-body"><p>On flat ground, walk 10 normal steps, measure the distance from start to finish and divide by 10. Enter that number in Custom stride and it replaces the height estimate.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How do I turn a distance into steps?</summary>
+          <div class="faq-body"><p>Use the Distance → Steps tab. For example, 5 km at 4.8 km/h for a 170 cm man needs <strong>7,087 steps</strong>, takes about 1 h 2 min and burns 291 kcal.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is my height and weight saved?</summary>
+          <div class="faq-body"><p>No. Your inputs stay in the browser's memory and are never sent to a server or stored. Refresh or close the page and they are gone.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Can results differ for older adults?</summary>
+          <div class="faq-body"><p>Yes. The MET list is based on adults, so older adults and people with health conditions may use energy at different rates. Stride and MET are population averages and actual calories can vary by ±10–15%. This calculator is not a medical diagnosis or prescription.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">As of &amp; Official Sources</h2>
+        <div class="callout">
+          <strong>Checked</strong> January 1, 2027 · <strong>Assumptions</strong> stride is estimated as height × 0.415 (men) / 0.413 (women) unless a custom stride is entered; distance and time are arithmetic; calories use the 2024 Adult Compendium walking METs and unit conversion (MET × 3.5 × weight ÷ 200 × minutes). Intensity is light under 3 MET, moderate from 3 to under 6 MET, vigorous at 6 MET or more; the 150-minute weekly goal uses the lower bound of the WHO recommendation of 150–300 minutes of moderate activity. Stride and MET are averages, so actual calories can differ by ±10–15%, and the MET list is based on adults — older adults may differ. This is not medical advice or a diagnosis. Stop and call your local emergency number or seek care if you feel chest pain or dizziness.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://pacompendium.com/walking/" target="_blank" rel="noopener noreferrer">2024 Adult Compendium of Physical Activities — Walking</a></li>
+            <li><a href="https://pacompendium.com/unite-conversions/" target="_blank" rel="noopener noreferrer">Compendium — Unit Conversions (METs → kcal/min)</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10818145/" target="_blank" rel="noopener noreferrer">Herrmann et al. (2024), 2024 Adult Compendium of Physical Activities (PMC)</a></li>
+            <li><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">WHO — Physical activity fact sheet</a></li>
+            <li><a href="https://www.who.int/publications/i/item/9789240015128" target="_blank" rel="noopener noreferrer">WHO 2020 Guidelines on physical activity and sedentary behaviour</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">Related tools</h2>
+        <div class="grid">
+          <a class="card" href="bmr-calculator.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">Health · Metabolism</span>
+            <h3>BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</h3>
+            <p>Compare the calories you burn walking with the calories you eat. Get your basal metabolic rate and daily calories at five activity levels, with a reference BMI.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Health · Seniors</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter sex, age, height, weight and activity level to see BMI, healthy weight range, daily protein for older adults and daily water.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">Everyday · Sleep</span>
+            <h3>Sleep Cycle Calculator</h3>
+            <p>Work backwards from 90-minute sleep cycles to find bedtimes or wake-up times that leave you refreshed.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+            <li><a href="bmr-calculator.html">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</a></li>
+            <li><a href="blood-pressure.html">Home Blood Pressure Checker &amp; 7-Day Log</a></li>
+            <li><a href="date-calculator.html">Age Calculator, Day Counter &amp; 2027 Holidays</a></li>
+            <li><a href="walking-calorie.html">Walking Calorie &amp; Steps Calculator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Results are estimates for reference only and are not medical advice or a diagnosis. Stride and MET values are population averages, so actual calories can vary by ±10–15%. Stop walking and call your local emergency number (911 in the US) or seek medical care if you feel chest pain, dizziness or unusual breathlessness.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var MET_TABLE = [
+  { speed: 3.2, met: 2.8, code: "17152" },
+  { speed: 4.0, met: 3.0, code: "17170" },
+  { speed: 4.8, met: 3.8, code: "17190" },
+  { speed: 5.6, met: 4.8, code: "17200" },
+  { speed: 6.4, met: 5.5, code: "17220" }
+];
+var WEEKLY_TARGET_MIN = 150;
+var STRIDE_K = { M: 0.415, F: 0.413 };
+var LIMITS = {
+  stepsMin: 1, stepsMax: 100000,
+  heightMin: 100, heightMax: 230,
+  weightMin: 25, weightMax: 250,
+  strideMin: 30, strideMax: 150,
+  distMin: 0.05, distMax: 100
+};
+var TABLE_STEPS = [3000, 5000, 7000, 10000];
+
+function metEntry(speed) {
+  for (var i = 0; i < MET_TABLE.length; i++) {
+    if (Math.abs(MET_TABLE[i].speed - speed) < 1e-9) return MET_TABLE[i];
+  }
+  return null;
+}
+
+function strideCm(heightCm, sex, directCm) {
+  if (directCm !== null && directCm !== undefined && isFinite(directCm)) return directCm;
+  return heightCm * (sex === "F" ? STRIDE_K.F : STRIDE_K.M);
+}
+
+function intensityOf(met) {
+  if (met < 3) return "low";
+  if (met < 6) return "moderate";
+  return "vigorous";
+}
+
+function calcSteps(steps, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(steps) && Math.floor(steps) === steps && steps >= LIMITS.stepsMin && steps <= LIMITS.stepsMax)) {
+    return { valid: false, reason: "steps-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var km = steps * st / 100000;
+  var minutes = km / entry.speed * 60;
+  var kcal = entry.met * 3.5 * weightKg / 200 * minutes;
+  var net = (entry.met - 1) * 3.5 * weightKg / 200 * minutes;
+  return {
+    valid: true, steps: steps, strideCm: st, distanceKm: km, minutes: minutes,
+    met: entry.met, speed: entry.speed, code: entry.code, intensity: intensityOf(entry.met),
+    kcal: kcal, netKcal: net, kcalPerStep: kcal / steps,
+    weeklyPct: minutes / WEEKLY_TARGET_MIN * 100,
+    directStride: !(directCm === null || directCm === undefined)
+  };
+}
+
+function calcDistance(distanceKm, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(distanceKm) && distanceKm >= LIMITS.distMin && distanceKm <= LIMITS.distMax)) {
+    return { valid: false, reason: "distance-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var raw = distanceKm * 100000 / st;
+  var steps = Math.floor(raw + 0.5);
+  if (steps < LIMITS.stepsMin) return { valid: false, reason: "steps-too-small" };
+  if (steps > LIMITS.stepsMax) return { valid: false, reason: "steps-over" };
+  var res = calcSteps(steps, heightCm, weightKg, sex, speed, directCm);
+  if (res.valid) { res.targetKm = distanceKm; res.rawSteps = raw; }
+  return res;
+}
+
+var L = {"badgeOk": "Calculated", "badgeWarn": "Check input", "needFix": "Check the values you entered.", "underMin": "under 1 min", "durHM": "{h} h {m} min", "durM": "{m} min", "minSuffix": " min", "stepSuffix": " steps", "intensity": {"low": "Light", "moderate": "Moderate", "vigorous": "Vigorous"}, "speedDesc": {"3.2": "slow stroll", "4.0": "average", "4.8": "fairly brisk", "5.6": "brisk", "6.4": "very brisk"}, "sexName": {"M": "male", "F": "female"}, "strideAutoM": "height × 0.415", "strideAutoF": "height × 0.413", "strideDirect": "custom", "strideRow": "{cm} cm ({basis})", "subSteps": "{steps} · {km} km · {dur} · {intensity} {met} MET", "weeklyRow": "{pct}% ({min} / 150 min)", "row10k": "{km} km · {dur} · {kcal} kcal", "subDist": "Goal {target} km · {speed} km/h · {sex} · height {height} · weight {weight}", "speedBasis": "{sex} · height {height} · weight {weight} · 10,000 steps = {km} km (selected speed row highlighted)", "stepsBasis": "{speed} km/h · {intensity} ({met} MET) · {sex} · height {height} · weight {weight}", "calloutSteps": "{steps} at {speed} km/h ({intensity}, {met} MET) covers {km} km in {dur} for about {kcal} kcal total ({net} kcal net). That is {pct}% of the 150-minute weekly moderate-intensity target.", "calloutLow": " Note that 3.2 km/h is light intensity (2.8 MET), so do not count it toward the 150-minute moderate goal — walking at 4.0 km/h or faster is what counts.", "calloutDist": "To cover {target} km at {speed} km/h ({intensity}, {met} MET) you need about {steps}. That takes {dur} and burns about {kcal} kcal total ({net} kcal net).", "err": {"height-input": "Enter your height as a number.", "height-range": "Height must be between 100 and 230 cm.", "weight-input": "Enter your weight as a number.", "weight-range": "Weight must be between 25 and 250 kg.", "stride-input": "Enter a custom stride as a number, or leave it blank.", "stride-range": "Custom stride must be between 30 and 150 cm.", "speed-preset": "Choose a walking speed from 3.2, 4.0, 4.8, 5.6 or 6.4 km/h.", "steps-input": "Enter your step count as a number.", "steps-integer": "Step count must be a whole number (no decimals).", "steps-range": "Step count must be between 1 and 100,000.", "distance-input": "Enter the goal distance as a number.", "distance-range": "Distance must be between 0.05 and 100 km.", "steps-over": "That distance needs more than 100,000 steps. Shorten the distance or check the stride.", "steps-too-small": "The distance is too short to make even one step. Check the distance.", "generic": "Check the values you entered."}};
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function fmtFixed(x, dp) {
+    var f = Math.pow(10, dp);
+    var v = Math.floor(x * f + 0.5 + 1e-9) / f;
+    return v.toFixed(dp);
+  }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function fmtDuration(min) {
+    var total = Math.floor(min + 0.5);
+    if (total < 1) return L.underMin;
+    var h = Math.floor(total / 60), m = total % 60;
+    if (h > 0) return fill(L.durHM, { h: h, m: m });
+    return fill(L.durM, { m: m });
+  }
+  function fmtMin(min) { return fmtFixed(min, 1) + L.minSuffix; }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function readProfile() {
+    var h = parseInput($("height").value);
+    if (h.state !== "ok") return { valid: false, reason: "height-input" };
+    if (h.value < LIMITS.heightMin || h.value > LIMITS.heightMax) return { valid: false, reason: "height-range" };
+    var w = parseInput($("weight").value);
+    if (w.state !== "ok") return { valid: false, reason: "weight-input" };
+    if (w.value < LIMITS.weightMin || w.value > LIMITS.weightMax) return { valid: false, reason: "weight-range" };
+    var st = parseInput($("stride-direct").value);
+    var direct = null;
+    if (st.state === "nan") return { valid: false, reason: "stride-input" };
+    if (st.state === "ok") {
+      if (st.value < LIMITS.strideMin || st.value > LIMITS.strideMax) return { valid: false, reason: "stride-range" };
+      direct = st.value;
+    }
+    var sex = radioVal("sex") === "F" ? "F" : "M";
+    var entry = metEntry(Number(radioVal("speed")));
+    if (!entry) return { valid: false, reason: "speed-preset" };
+    return { valid: true, sex: sex, speed: entry.speed, height: h.value, weight: w.value, direct: direct };
+  }
+
+  function clearStepsUi(reason) {
+    setBadge("res-badge", "warn", L.badgeWarn);
+    setText("res-kcal", "—");
+    setText("res-sub", L.needFix);
+    ["res-stride", "res-distance", "res-time", "res-total", "res-net", "res-perstep", "res-intensity", "res-weekly", "res-10k"].forEach(function (id) { setText(id, "—"); });
+    setCallout("res-callout", "warn", errText(reason));
+  }
+
+  function calcStepsUi(prof) {
+    if (!prof.valid) { clearStepsUi(prof.reason); return; }
+    var s = parseInput($("steps").value);
+    if (s.state !== "ok") { clearStepsUi("steps-input"); return; }
+    if (Math.floor(s.value) !== s.value) { clearStepsUi("steps-integer"); return; }
+    if (s.value < LIMITS.stepsMin || s.value > LIMITS.stepsMax) { clearStepsUi("steps-range"); return; }
+    var r = calcSteps(s.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearStepsUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("res-badge", "ok", L.badgeOk);
+    setText("res-kcal", Math.round(r.kcal) + " kcal");
+    setText("res-sub", fill(L.subSteps, { steps: groupNum(r.steps) + L.stepSuffix, km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), intensity: inten, met: fmtFixed(r.met, 1) }));
+    setText("res-stride", fill(L.strideRow, { cm: fmtFixed(r.strideCm, 2), basis: r.directStride ? L.strideDirect : (prof.sex === "F" ? L.strideAutoF : L.strideAutoM) }));
+    setText("res-distance", fmtFixed(r.distanceKm, 2) + " km");
+    setText("res-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("res-total", Math.round(r.kcal) + " kcal");
+    setText("res-net", Math.round(r.netKcal) + " kcal");
+    setText("res-perstep", fmtFixed(r.kcalPerStep, 4) + " kcal");
+    setText("res-intensity", inten + " (" + fmtFixed(r.met, 1) + " MET)");
+    setText("res-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("res-10k", r10.valid ? fill(L.row10k, { km: fmtFixed(r10.distanceKm, 2), dur: fmtDuration(r10.minutes), kcal: Math.round(r10.kcal) }) : "—");
+    var msg = fill(L.calloutSteps, { steps: groupNum(r.steps), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal), pct: fmtFixed(r.weeklyPct, 1) });
+    if (r.intensity === "low") msg += L.calloutLow;
+    setCallout("res-callout", "good", msg);
+  }
+
+  function clearDistUi(reason) {
+    setBadge("dist-badge", "warn", L.badgeWarn);
+    setText("dist-steps", "—");
+    setText("dist-sub", L.needFix);
+    ["dist-target", "dist-stride", "dist-steps-row", "dist-km", "dist-time", "dist-total", "dist-net", "dist-weekly"].forEach(function (id) { setText(id, "—"); });
+    setCallout("dist-callout", "warn", errText(reason));
+  }
+
+  function calcDistUi(prof) {
+    if (!prof.valid) { clearDistUi(prof.reason); return; }
+    var d = parseInput($("distance").value);
+    if (d.state !== "ok") { clearDistUi("distance-input"); return; }
+    if (d.value < LIMITS.distMin || d.value > LIMITS.distMax) { clearDistUi("distance-range"); return; }
+    var r = calcDistance(d.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearDistUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("dist-badge", "ok", L.badgeOk);
+    setText("dist-steps", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-sub", fill(L.subDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    setText("dist-target", trimNum(d.value) + " km");
+    setText("dist-stride", fmtFixed(r.strideCm, 2) + " cm");
+    setText("dist-steps-row", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-km", fmtFixed(r.distanceKm, 2) + " km");
+    setText("dist-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("dist-total", Math.round(r.kcal) + " kcal");
+    setText("dist-net", Math.round(r.netKcal) + " kcal");
+    setText("dist-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    setCallout("dist-callout", "good", fill(L.calloutDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), steps: groupNum(r.steps), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal) }));
+  }
+
+  function renderTables(prof) {
+    if (!prof.valid) {
+      var msg = errText(prof.reason);
+      $("speed-body").innerHTML = '<tr><td colspan="6">' + msg + '</td></tr>';
+      $("steps-body").innerHTML = '<tr><td colspan="5">' + msg + '</td></tr>';
+      setText("speed-basis", "—");
+      setText("steps-basis", "—");
+      return;
+    }
+    var i, r, html;
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("speed-basis", fill(L.speedBasis, { sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg", km: fmtFixed(r10.distanceKm, 2) }));
+    html = "";
+    for (i = 0; i < MET_TABLE.length; i++) {
+      var e = MET_TABLE[i];
+      r = calcSteps(10000, prof.height, prof.weight, prof.sex, e.speed, prof.direct);
+      html += '<tr' + (e.speed === prof.speed ? ' class="spd-sel"' : '') + ' data-speed="' + e.speed.toFixed(1) + '">'
+        + '<td>' + e.speed.toFixed(1) + ' km/h<span class="tbl-note">' + L.speedDesc[String(e.speed)] + '</span></td>'
+        + '<td>' + L.intensity[r.intensity] + '</td>'
+        + '<td class="num">' + e.met.toFixed(1) + '</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("speed-body").innerHTML = html;
+    var cur = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("steps-basis", fill(L.stepsBasis, { speed: prof.speed.toFixed(1), intensity: L.intensity[cur.intensity], met: fmtFixed(cur.met, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    html = "";
+    for (i = 0; i < TABLE_STEPS.length; i++) {
+      r = calcSteps(TABLE_STEPS[i], prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+      html += '<tr><td class="num">' + groupNum(TABLE_STEPS[i]) + L.stepSuffix + '</td>'
+        + '<td class="num">' + fmtFixed(r.distanceKm, 2) + ' km</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("steps-body").innerHTML = html;
+  }
+
+  function updateAll() {
+    var prof = readProfile();
+    calcStepsUi(prof);
+    calcDistUi(prof);
+    renderTables(prof);
+  }
+
+  function showTab(name) {
+    ["steps", "distance", "tables"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["height", "weight", "stride-direct", "steps", "distance"].forEach(function (id) {
+    $(id).addEventListener("input", updateAll);
+    $(id).addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="speed"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>

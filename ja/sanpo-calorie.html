@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>歩数・散歩カロリー計算機 — 1万歩の距離・時間・消費カロリー | くらしツールハブ</title>
+  <meta name="description" content="性別・身長・体重・歩数・歩く速さから、歩幅の目安・距離・時間・消費カロリー（合計・純消費）・強度・週150分の目標割合を計算します。距離から歩数の逆算と、速さ別・歩数別の表もあります。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/sanpo-calorie.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/walking-calorie.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/walking-calorie.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/sanpo-calorie.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/walking-calorie.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="歩数・散歩カロリー計算機 — 1万歩の距離・時間・消費カロリー | くらしツールハブ">
+  <meta property="og:description" content="歩数と歩く速さから歩幅の目安・距離・時間・消費カロリー・強度・週150分の目標割合を計算。距離から歩数の逆算と速さ別の表も使えます。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/sanpo-calorie.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .profile-grid { display: grid; gap: 0 20px; grid-template-columns: 1fr 1fr; }
+    .spd-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 720px) { .profile-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .tab { font-size: .84rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "歩数・散歩カロリー計算機",
+  "url": "https://nk4578.github.io/ja/sanpo-calorie.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "性別・身長・体重・歩数・歩く速さから、歩幅の目安・距離・時間・消費カロリー（合計・純消費）・強度・週150分の目標割合を計算します。距離から歩数の逆算と、速さ別・歩数別の表もあります。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 歩数・散歩カロリー計算機</nav>
+
+      <div class="page-head">
+        <h1>歩数・散歩カロリー計算機</h1>
+        <p><strong>性別・身長・体重・歩数・歩く速さ</strong>を入れると、<strong>歩幅の目安・移動距離・歩いた時間・消費カロリー</strong>をすぐに計算します。合計カロリーと<strong>純消費カロリー（MET−1）</strong>、1歩あたりの消費、強度（低強度・中強度）、週150分の目標に対する割合、1万歩換算までまとめて表示し、<strong>距離→必要歩数</strong>の逆算と<strong>速さ別・歩数別の表</strong>も使えます。</p>
+        <p style="font-size:.9rem;color:#475569">基準：厚生労働省「健康づくりのための身体活動・運動ガイド2023」、2024 Adult Compendium of Physical Activities（歩行のMET・単位換算）、WHO「身体活動と座位行動に関するガイドライン（2020）」（2027年1月1日確認）。</p>
+      </div>
+
+      <section class="panel" id="profile-panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">共通入力 — 性別・身長・体重・歩く速さ</h2>
+        <div class="profile-grid">
+          <div class="field">
+            <label id="sex-label">性別</label>
+            <div class="segmented" role="radiogroup" aria-labelledby="sex-label">
+              <input type="radio" name="sex" id="sex-m" value="M" checked><label for="sex-m">男性</label>
+              <input type="radio" name="sex" id="sex-f" value="F"><label for="sex-f">女性</label>
+            </div>
+            <span class="hint">歩幅の目安が変わります — 男性 身長×0.415、女性 身長×0.413。</span>
+          </div>
+
+          <div class="field">
+            <label for="height">身長 (cm)</label>
+            <div class="input-affix"><input type="number" id="height" value="170" min="100" max="230" step="0.1" inputmode="decimal"><span class="affix">cm</span></div>
+            <span class="hint">100〜230cm。小数点以下1桁まで入力できます（例：167.5）。</span>
+          </div>
+
+          <div class="field">
+            <label for="weight">体重 (kg)</label>
+            <div class="input-affix"><input type="number" id="weight" value="70" min="25" max="250" step="0.1" inputmode="decimal"><span class="affix">kg</span></div>
+            <span class="hint">25〜250kg。カロリーの式にそのまま掛かります。</span>
+          </div>
+
+          <div class="field">
+            <label for="stride-direct">歩幅を直接入力（任意・cm）</label>
+            <div class="input-affix"><input type="number" id="stride-direct" min="30" max="150" step="0.1" inputmode="decimal" placeholder="自動（身長から目安）"><span class="affix">cm</span></div>
+            <span class="hint">空欄なら身長から目安を計算します。10歩歩いた距離を10で割った値を入れるとより正確です（30〜150cm）。</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label id="speed-label">歩く速さ (km/h)</label>
+          <div class="segmented" role="radiogroup" aria-labelledby="speed-label">
+            <input type="radio" name="speed" id="speed-32" value="3.2"><label for="speed-32">3.2</label>
+            <input type="radio" name="speed" id="speed-40" value="4.0"><label for="speed-40">4.0</label>
+            <input type="radio" name="speed" id="speed-48" value="4.8" checked><label for="speed-48">4.8</label>
+            <input type="radio" name="speed" id="speed-56" value="5.6"><label for="speed-56">5.6</label>
+            <input type="radio" name="speed" id="speed-64" value="6.4"><label for="speed-64">6.4</label>
+          </div>
+          <span class="hint">3.2 ゆっくり散歩（2.8 MET・低強度）／4.0 ふつう（3.0 MET・中強度）／4.8 やや速歩（3.8 MET・中強度）／5.6 速歩（4.8 MET・中強度）／6.4 かなり速歩（5.5 MET・中強度）。</span>
+        </div>
+
+        <p class="tool-meta">計算はすべてブラウザの中で行われ、入力した値をサーバーに送信・保存することはありません。性別・身長・体重・速さ・歩幅を変えると、3つのタブの結果と表がまとめて計算し直されます。</p>
+      </section>
+
+      <div class="tabs" role="tablist" aria-label="計算機の選択">
+        <button type="button" class="tab" role="tab" id="tab-steps" aria-selected="true" aria-controls="panel-steps" data-tab="steps">👣 歩数 → カロリー</button>
+        <button type="button" class="tab" role="tab" id="tab-distance" aria-selected="false" aria-controls="panel-distance" data-tab="distance" tabindex="-1">🛣️ 距離 → 歩数</button>
+        <button type="button" class="tab" role="tab" id="tab-tables" aria-selected="false" aria-controls="panel-tables" data-tab="tables" tabindex="-1">📊 速さ・歩数の表</button>
+      </div>
+
+      <div class="tab-panel" id="panel-steps" role="tabpanel" aria-labelledby="tab-steps">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="steps-input-title">
+            <h2 id="steps-input-title">歩数の入力</h2>
+            <div class="field">
+              <label for="steps">歩数（歩）</label>
+              <div class="input-affix"><input type="number" id="steps" value="10000" min="1" max="100000" step="1" inputmode="numeric"><span class="affix">歩</span></div>
+              <span class="hint">1〜100,000の整数。スマートフォンやスマートウォッチの今日の歩数をそのまま入れてみましょう。</span>
+            </div>
+            <p class="tool-meta">初期値は男性・170cm・70kg・1万歩・4.8km/hです。ページを開くとすぐに、この値で計算した結果が右に表示されます。</p>
+          </section>
+
+          <aside aria-labelledby="res-label">
+            <div class="result">
+              <div class="badge ok" id="res-badge">計算完了</div>
+              <div class="result-label" id="res-label">消費カロリー（合計）</div>
+              <div class="result-main" id="res-kcal">—</div>
+              <div class="result-sub" id="res-sub">—</div>
+              <dl class="rows">
+                <div><dt>歩幅</dt><dd id="res-stride">—</dd></div>
+                <div><dt>移動距離</dt><dd id="res-distance">—</dd></div>
+                <div><dt>歩いた時間</dt><dd id="res-time">—</dd></div>
+                <div class="total"><dt>合計消費カロリー</dt><dd id="res-total">—</dd></div>
+                <div class="minus"><dt>純消費カロリー <span class="sub-note">MET−1</span></dt><dd id="res-net">—</dd></div>
+                <div><dt>1歩あたり</dt><dd id="res-perstep">—</dd></div>
+                <div><dt>強度</dt><dd id="res-intensity">—</dd></div>
+                <div><dt>週150分目標に対する割合</dt><dd id="res-weekly">—</dd></div>
+                <div><dt>1万歩換算</dt><dd id="res-10k" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="res-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>参考の推定値</strong> — 歩幅・METは平均値のため、実際の消費量は±10〜15%程度違うことがあります。METの一覧は成人向けの値で、高齢者は差が出ることがあります。医学的な診断・処方ではありません。胸の痛み・めまい・普段と違う強い息切れなどがあるときは、すぐに運動を中止し、119番（救急）または医療機関へ。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-distance" role="tabpanel" aria-labelledby="tab-distance" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="dist-input-title">
+            <h2 id="dist-input-title">目標距離の入力</h2>
+            <div class="field">
+              <label for="distance">目標距離 (km)</label>
+              <div class="input-affix"><input type="number" id="distance" value="5" min="0.05" max="100" step="0.01" inputmode="decimal"><span class="affix">km</span></div>
+              <span class="hint">0.05〜100km。上の共通入力の性別・身長・体重・速さ・歩幅を使って必要歩数を計算します。計算した歩数が1〜100,000歩の範囲を外れるときは案内を表示します。</span>
+            </div>
+            <p class="tool-meta">例：5kmを身長170cmの男性が4.8km/hで歩くと約7,087歩・1時間2分・291kcalです。</p>
+          </section>
+
+          <aside aria-labelledby="dist-label">
+            <div class="result">
+              <div class="badge ok" id="dist-badge">計算完了</div>
+              <div class="result-label" id="dist-label">必要歩数</div>
+              <div class="result-main" id="dist-steps">—</div>
+              <div class="result-sub" id="dist-sub">—</div>
+              <dl class="rows">
+                <div><dt>目標距離</dt><dd id="dist-target">—</dd></div>
+                <div><dt>歩幅</dt><dd id="dist-stride">—</dd></div>
+                <div class="total"><dt>必要歩数（四捨五入）</dt><dd id="dist-steps-row">—</dd></div>
+                <div><dt>換算距離</dt><dd id="dist-km">—</dd></div>
+                <div><dt>所要時間</dt><dd id="dist-time">—</dd></div>
+                <div><dt>合計消費カロリー</dt><dd id="dist-total">—</dd></div>
+                <div class="minus"><dt>純消費カロリー <span class="sub-note">MET−1</span></dt><dd id="dist-net">—</dd></div>
+                <div><dt>週150分目標に対する割合</dt><dd id="dist-weekly">—</dd></div>
+              </dl>
+              <div class="callout good" id="dist-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-tables" role="tabpanel" aria-labelledby="tab-tables" hidden>
+        <section class="panel" aria-labelledby="tables-title">
+          <h2 id="tables-title">速さ別・歩数別の表</h2>
+          <h3>5つの速さ × 1万歩</h3>
+          <p class="hint" id="speed-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>速さ</th><th>強度</th><th class="num">MET</th><th class="num">1万歩の時間</th><th class="num">合計 kcal</th><th class="num">純 kcal</th></tr></thead>
+              <tbody id="speed-body"></tbody>
+            </table>
+          </div>
+          <h3>歩数別（現在の速さ）</h3>
+          <p class="hint" id="steps-basis">—</p>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th class="num">歩数</th><th class="num">距離</th><th class="num">時間</th><th class="num">合計 kcal</th><th class="num">純 kcal</th></tr></thead>
+              <tbody id="steps-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">表は上の共通入力（性別・身長・体重・速さ・歩幅）を変えるとすぐに計算し直されます。いま選んでいる速さの行は青色で強調されます。</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="kiso-taisha.html">
+            <span class="quick-icon" aria-hidden="true">🔥</span>
+            <span class="quick-text">
+              <span class="quick-name">基礎代謝量・1日の必要カロリー計算機</span>
+              <span class="quick-desc">歩いて使うカロリーと、食べて摂るカロリーを並べて確認しましょう。日本人の食事摂取基準（2025年版）から基礎代謝量と1日の推定エネルギー必要量を計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">シニア健康指標計算機</span>
+              <span class="quick-desc">BMI・適正体重と、高齢者の1日のたんぱく質量・水分量を計算。歩数とあわせて体力づくりを点検してみましょう。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">歩数から距離・時間・カロリーを求める方法</h2>
+        <p>歩行計算の出発点は<strong>歩幅</strong>です。歩幅は人によって違いますが、身長が高いほど歩幅も大きくなる傾向があります。そこで身長に係数（<strong>男性 0.415、女性 0.413</strong>）を掛けた値を目安として使います。身長170cmなら男性70.55cm、女性70.21cmです。</p>
+        <div class="callout">
+          <strong>計算式</strong>
+          <ul>
+            <li><strong>歩幅(cm)</strong> = 身長(cm) × 0.415（男性）／0.413（女性） — 直接入力があればそちらを優先</li>
+            <li><strong>距離(km)</strong> = 歩数 × 歩幅(cm) ÷ 100,000</li>
+            <li><strong>時間(分)</strong> = 距離(km) ÷ 速さ(km/h) × 60</li>
+            <li><strong>合計カロリー(kcal)</strong> = MET × 3.5 × 体重(kg) ÷ 200 × 時間(分)</li>
+            <li><strong>純消費カロリー(kcal)</strong> = (MET − 1) × 3.5 × 体重(kg) ÷ 200 × 時間(分)</li>
+          </ul>
+        </div>
+        <p>身長170cm・体重70kgの男性が1万歩を4.8km/hで歩くと、歩幅70.55cm → 距離<strong>7.055km</strong> → 時間<strong>88.2分</strong>（1時間28分）→ 合計<strong>410.5kcal</strong>（四捨五入して411kcal）です。使った4.8km/hのMETは3.8（2024 Adult Compendium 17190）で、3.8 × 3.5 × 70 ÷ 200 × 88.2分 = 410.5kcalとなります。</p>
+        <p><strong>純消費カロリー</strong>は、座っているときにも使う1 METを差し引いた値です。4.8km/h（3.8 MET）で1万歩歩くと、合計411kcalのうち歩くことで余分に使ったのは約<strong>302kcal</strong>です。アプリによって合計と純消費の表示が違うのはこのためです。</p>
+        <p>歩幅は<strong>10歩歩いた距離を10で割った値</strong>を直接測るのがいちばん正確です。上の入力欄の「歩幅を直接入力」に入れると、身長からの目安に代わってその値を使います。年齢・脚の長さ・歩く速さ・地形によって、目安とは5〜10%程度違うことがあります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="stride-title">
+        <h2 id="stride-title">身長別の歩幅と1万歩の距離</h2>
+        <p>同じ1万歩でも、身長155cmなら約6.4km、180cmなら約7.5kmになります。下の表は、身長ごとの歩幅の目安と1万歩の移動距離を男女別に計算した値です。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>身長</th><th class="num">男性の歩幅</th><th class="num">女性の歩幅</th><th class="num">1万歩（男性）</th><th class="num">1万歩（女性）</th></tr></thead>
+            <tbody>
+              <tr><td>155cm</td><td class="num">64.3cm</td><td class="num">64.0cm</td><td class="num">6.43km</td><td class="num">6.40km</td></tr>
+              <tr><td>160cm</td><td class="num">66.4cm</td><td class="num">66.1cm</td><td class="num">6.64km</td><td class="num">6.61km</td></tr>
+              <tr><td>165cm</td><td class="num">68.5cm</td><td class="num">68.1cm</td><td class="num">6.85km</td><td class="num">6.81km</td></tr>
+              <tr><td>170cm</td><td class="num">70.6cm</td><td class="num">70.2cm</td><td class="num">7.06km</td><td class="num">7.02km</td></tr>
+              <tr><td>175cm</td><td class="num">72.6cm</td><td class="num">72.3cm</td><td class="num">7.26km</td><td class="num">7.23km</td></tr>
+              <tr><td>180cm</td><td class="num">74.7cm</td><td class="num">74.3cm</td><td class="num">7.47km</td><td class="num">7.43km</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>たとえば身長160cmの女性が1万歩歩くと、歩幅66.08cm × 10,000 ÷ 100,000 = <strong>6.608km</strong>です。同じ歩数でも身長が低いと移動距離は短くなり、同じ速さならかかる時間もその分短くなります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="speed-title">
+        <h2 id="speed-title">速さ別のMET・強度 — 同じ1万歩でも違う</h2>
+        <p>歩く速さが上がるほど<strong>MET（メッツ）</strong>は大きくなります。METは座って安静にしているときを1とし、その何倍のエネルギーを使うかを表す値です。2024 Adult Compendium of Physical Activitiesの歩行の項目から、この計算機は次の5つの値を使います。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>速さ</th><th>強度 (MET)</th><th class="num">1万歩の時間</th><th class="num">合計カロリー</th><th class="num">1歩あたり</th></tr></thead>
+            <tbody>
+              <tr><td>3.2km/h ゆっくり散歩</td><td>低強度 (2.8)</td><td class="num">2時間12分 (132分)</td><td class="num">454kcal</td><td class="num">0.0454kcal</td></tr>
+              <tr><td>4.0km/h ふつう</td><td>中強度 (3.0)</td><td class="num">1時間46分 (106分)</td><td class="num">389kcal</td><td class="num">0.0389kcal</td></tr>
+              <tr><td>4.8km/h やや速歩</td><td>中強度 (3.8)</td><td class="num">1時間28分 (88分)</td><td class="num">411kcal</td><td class="num">0.0411kcal</td></tr>
+              <tr><td>5.6km/h 速歩</td><td>中強度 (4.8)</td><td class="num">1時間16分 (76分)</td><td class="num">444kcal</td><td class="num">0.0444kcal</td></tr>
+              <tr><td>6.4km/h かなり速歩</td><td>中強度 (5.5)</td><td class="num">1時間6分 (66分)</td><td class="num">446kcal</td><td class="num">0.0446kcal</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">身長170cmの男性・体重70kg・1万歩（7.055km）の条件。METの出典：2024 Adult Compendium of Physical Activities — 3.2km/h 17152（2.8）、4.0km/h 17170（3.0）、4.8km/h 17190（3.8）、5.6km/h 17200（4.8）、6.4km/h 17220（5.5）。</p>
+        <p>表を見ると、<strong>ゆっくり長く歩くほうが合計カロリーが多くなる</strong>ことがあります。3.2km/hで1万歩歩くと2時間12分かかって454kcalとなり、4.8km/hの411kcalより多くなります。ただし時間がかかり、強度は低くなります。同じ4.8km/hでも体重85kgなら1万歩で約498kcalになるように、カロリーは体重にほぼ比例します。</p>
+        <p>歩数別では、4.8km/h・身長170cm男性・70kgの条件で、3,000歩 2.12km・26分・123kcal、5,000歩 3.53km・44分・205kcal、7,000歩 4.94km・62分・287kcal、1万歩 7.06km・88分・411kcalです。「速さ・歩数の表」タブで自分の身長と体重に変えてすぐ確認できます。</p>
+      </section>
+
+      <section class="section" aria-labelledby="intensity-title">
+        <h2 id="intensity-title">強度の判定と週150分の目標</h2>
+        <p>強度はMETで区分します。<strong>3 MET未満は低強度</strong>（ゆっくり歩く）、<strong>3 MET以上6 MET未満は中強度</strong>（例：時速4km以上の速歩）、6 MET以上は高強度（時速6.4km以上のランニング）です。この計算機の5つの速さのうち、低強度は3.2km/h（2.8 MET）だけで、<strong>4.0km/h以上の4つはすべて中強度</strong>です。</p>
+        <p>中強度は、数字よりも体の感覚で確かめるのが簡単です。<strong>息が少し弾むけれど会話はでき、歌は歌えない程度</strong>が中強度の目安です。隣の人と話しながら歌うのが難しいなら、その速さは中強度と考えてよいでしょう。</p>
+        <ul>
+          <li><strong>成人</strong> — 厚生労働省「健康づくりのための身体活動・運動ガイド2023」は、3メッツ以上の身体活動を1日60分以上（約8,000歩、週23メッツ・時以上）と、筋力トレーニングを週2〜3日行うことを勧めています。</li>
+          <li><strong>高齢者</strong> — 同じガイドは、3メッツ以上の身体活動を1日40分以上（約6,000歩、週15メッツ・時以上）と、有酸素運動・筋力トレーニング・バランス運動などを組み合わせた多要素な運動を週3日以上行うことを勧めています。</li>
+          <li><strong>短い時間を分けて歩いてもよい</strong> — ガイドのQ&amp;Aでは、1回20分以上続けなければ効果がないということはなく、短い時間の積み重ねでも健康増進効果が得られるとされています。まずは5〜10分の歩行から。</li>
+          <li><strong>週150分の目標</strong> — WHOのガイドラインは、成人に中強度の有酸素運動を週150〜300分（または高強度75〜150分）を勧めています。30分を週5日で150分です。4.8km/hで1万歩歩くと88分で、この目標の58.8%に当たります。</li>
+        </ul>
+        <p>この計算機の<strong>週150分目標に対する割合</strong>は、歩いた時間を150分で割った比率です。3.2km/h（低強度）は中強度の目標にそのまま足さず、4.0km/h以上の歩行で満たすのが正確です。</p>
+      </section>
+
+      <section class="section" aria-labelledby="safe-title">
+        <h2 id="safe-title">安全に歩くために — 運動をやめるべき5つのサイン</h2>
+        <p>歩行は誰でも始めやすい運動ですが、普段より無理をすると危険なことがあります。次のサインが出たら、<strong>すぐに運動を中止し、119番（救急）または医療機関</strong>を受診してください。</p>
+        <ol>
+          <li>胸の痛みや圧迫感</li>
+          <li>めまい、または失神</li>
+          <li>普段と違う強い息切れ</li>
+          <li>新たに生じた不規則な心拍</li>
+          <li>突然の強い痛み</li>
+        </ol>
+        <ul>
+          <li><strong>準備・整理運動</strong> — 歩く前後は5分ほどゆっくり体をほぐし、最初は5〜10分ずつ延ばしましょう。</li>
+          <li><strong>冬の凍結路面・暗い道</strong> — 滑りやすい道は避け、日が暮れる前や明るい色の服で歩くと安全です。</li>
+          <li><strong>靴と水分</strong> — 足に合った歩きやすい靴を履き、のどが渇く前に少しずつ水を飲みましょう。</li>
+          <li><strong>持病がある場合</strong> — 心臓・血管の病気、関節の病気、糖尿病があるときは、歩く強さと時間を先に医師へ相談してください。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">この計算機の使い方 — 3つのタブ</h2>
+        <ul>
+          <li><strong>歩数 → カロリー</strong> — 歩数を入れると、歩幅・距離・時間・合計消費カロリー・純消費カロリー・1歩あたり・強度・週150分目標に対する割合・1万歩換算をまとめて表示します。初期値（男性・170cm・70kg・1万歩・4.8km/h）ですぐに結果が出ます。</li>
+          <li><strong>距離 → 歩数</strong> — 目標距離(km)を入れると、必要歩数を整数に四捨五入し、所要時間とカロリーまで計算します。</li>
+          <li><strong>速さ・歩数の表</strong> — 現在の身長・体重で、5つの速さ × 1万歩の表（選んだ速さの行を強調）と、3,000・5,000・7,000・10,000歩の表を表示します。</li>
+        </ul>
+        <p>入力できる範囲は、歩数 1〜100,000歩、身長 100〜230cm、体重 25〜250kg、歩幅 30〜150cm、距離 0.05〜100kmです。空欄・文字・小数（歩数）など範囲を外れた値は、結果を空にして理由を案内します。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>1万歩は何kmですか？</summary>
+          <div class="faq-body"><p>身長170cmの男性で約<strong>7.06km</strong>、160cmの女性で約<strong>6.61km</strong>です。歩幅を身長×0.415（男性）・身長×0.413（女性）として計算した値です。表示された歩幅が自分に合わないと感じたら、10歩歩いた距離を測って「歩幅を直接入力」に入れてみてください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>1日1万歩は必ず必要ですか？</summary>
+          <div class="faq-body"><p>必ずしもそうではありません。厚生労働省「健康づくりのための身体活動・運動ガイド2023」は、成人に3メッツ以上の身体活動を1日60分以上（約8,000歩）、高齢者に1日40分以上（約6,000歩）と、多要素な運動を週3日以上行うことを勧めています。WHOは中強度の有酸素運動を週150〜300分としています。短い時間の積み重ねでも効果があるので、5〜10分の歩行から始めてください。</p></div>
+        </details>
+        <details class="faq">
+          <summary>歩行の消費カロリーの式は何ですか？</summary>
+          <div class="faq-body"><p><strong>カロリー(kcal) = MET × 3.5 × 体重(kg) ÷ 200 × 時間(分)</strong>です。1 METを3.5ml/kg/minとみなして1分あたりの消費量を求める、Compendiumの単位換算式です。純消費カロリーは、座っているときの1 METを引いた（MET − 1）で計算します。</p></div>
+        </details>
+        <details class="faq">
+          <summary>同じ1万歩でもカロリーが違うのはなぜですか？</summary>
+          <div class="faq-body"><p>速さによってMETが2.8〜5.5と変わり、カロリーは体重にほぼ比例するからです。身長170cm男性・70kg・1万歩で、3.2km/hは454kcal、4.8km/hは411kcal、6.4km/hは446kcalです。ゆっくり長く歩くと時間が延びて、合計が多くなることがあります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>速さ別のMETはどこから来ていますか？</summary>
+          <div class="faq-body"><p>2024 Adult Compendium of Physical Activitiesの歩行の項目です。3.2km/h 17152（2.8）、4.0km/h 17170（3.0）、4.8km/h 17190（3.8）、5.6km/h 17200（4.8）、6.4km/h 17220（5.5）を使っています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>中強度とはどういう状態ですか？</summary>
+          <div class="faq-body"><p>METでは<strong>3 MET以上6 MET未満</strong>です。体感では<strong>息が少し弾むが会話はでき、歌は歌えない程度</strong>が目安です。時速4km以上の速歩が中強度の例として挙げられます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>高齢者でも1万歩歩いてよいですか？</summary>
+          <div class="faq-body"><p>同じ1万歩でも、速さと体力によって負担は大きく変わります。息が少し弾むけれど会話はできる中強度で、自分の体力に合わせて始めてください。胸の痛み・圧迫感、めまい・失神、普段と違う強い息切れ、新たな不整脈、突然の強い痛みがあるときは、すぐに中止して119番（救急）または医療機関へ。</p></div>
+        </details>
+        <details class="faq">
+          <summary>歩幅はどうやって測りますか？</summary>
+          <div class="faq-body"><p>平らな場所で普段どおりの速さで10歩歩き、スタートからゴールまでの距離を測って10で割ります。その値を「歩幅を直接入力」に入れると、身長からの目安に代わって使われます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>距離から歩数を知りたいときは？</summary>
+          <div class="faq-body"><p>「距離 → 歩数」タブに目標距離を入れてください。たとえば5kmを身長170cmの男性が4.8km/hで歩くと<strong>7,087歩</strong>、約1時間2分、291kcalです。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した身長・体重は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。身長・体重・歩数はサーバーに送信せず、使っているブラウザの中でだけ計算します。ページを再読み込みしたり閉じたりすると、入力値は残りません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>高齢者では結果が違うことがありますか？</summary>
+          <div class="faq-body"><p>はい。METの一覧は成人向けの値のため、高齢者や病気のある方は実際の消費量と差が出ることがあります。歩幅・METはどちらも平均の推定値で、実際の消費量は±10〜15%程度違うことがあります。この計算機は医学的な診断・処方ではありません。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・公式出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2027年1月1日確認 · <strong>計算の前提</strong> 歩幅は身長×0.415（男性）・0.413（女性）の目安（直接入力があれば優先）、距離・時間は算術計算、カロリーは2024 Adult Compendiumの歩行METと単位換算（MET × 3.5 × 体重 ÷ 200 × 分）によります。強度は3 MET以上6 MET未満を中強度、週150分の目標は中強度の有酸素運動の推奨量（週150〜300分）の下限を基準にしました。歩幅・METは平均の推定値で実際の消費量は±10〜15%程度違うことがあり、METの一覧は成人向けのため高齢者では差が出ることがあります。医学的な診断・処方ではありません。胸の痛み・めまいなどがあるときは運動を中止し、119番（救急）または医療機関へ。<br>
+          <strong>公式出典</strong>
+          <ul>
+            <li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html" target="_blank" rel="noopener noreferrer">厚生労働省「身体活動・運動の推進 — 健康づくりのための身体活動・運動ガイド2023」</a></li>
+            <li><a href="https://www.mhlw.go.jp/content/001194020.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「健康づくりのための身体活動・運動ガイド2023」本編（PDF）</a></li>
+            <li><a href="https://pacompendium.com/walking/" target="_blank" rel="noopener noreferrer">2024 Adult Compendium of Physical Activities — Walking</a></li>
+            <li><a href="https://pacompendium.com/unite-conversions/" target="_blank" rel="noopener noreferrer">Compendium — Unit Conversions (METs → kcal/min)</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10818145/" target="_blank" rel="noopener noreferrer">Herrmann et al. (2024), 2024 Adult Compendium of Physical Activities (PMC)</a></li>
+            <li><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">WHO — Physical activity fact sheet</a></li>
+            <li><a href="https://www.who.int/publications/i/item/9789240015128" target="_blank" rel="noopener noreferrer">WHO 2020 Guidelines on physical activity and sedentary behaviour</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見たいツール</h2>
+        <div class="grid">
+          <a class="card" href="kiso-taisha.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">健康 · 代謝</span>
+            <h3>基礎代謝量・1日の必要カロリー計算機</h3>
+            <p>歩いて使ったカロリーと、1日に必要なカロリーを並べて比べましょう。性別・年齢・体重・身体活動レベルから基礎代謝量と推定エネルギー必要量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">健康 · シニア</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>性別・年齢・身長・体重・活動量から、適正体重・BMI判定と、高齢者の1日のたんぱく質量・水分量を計算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+          <a class="card" href="sleep-calculator.html">
+            <span class="card-icon" aria-hidden="true">🌙</span>
+            <span class="card-tag">毎日 · 睡眠</span>
+            <h3>睡眠サイクル計算機</h3>
+            <p>90分の睡眠サイクルから、起きる時刻や寝る時刻を逆算します。</p>
+            <span class="card-cta">開く →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さな道具をひとつにまとめた無料ツールサイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">在職老齢年金 減額チェッカー</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+            <li><a href="kiso-taisha.html">基礎代謝量・1日の必要カロリー計算機</a></li>
+            <li><a href="ketsuatsu.html">家庭血圧チェッカー・7日記録帳</a></li>
+            <li><a href="date-calculator.html">満年齢・数え年・日数計算（2027年祝日）</a></li>
+            <li><a href="sanpo-calorie.html">歩数・散歩カロリー計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>このサイトの計算結果は参考の推定値であり、医学的な診断・処方ではありません。歩幅・METは平均値のため実際の消費量は±10〜15%程度違うことがあります。歩行中に胸の痛み・めまい・普段と違う息切れなどがあるときは、すぐに中止して119番（救急）または医療機関へ。</p>
+        <p>© 2026 くらしツールハブ · 入力値はサーバーに保存されず、ブラウザ内だけで処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var MET_TABLE = [
+  { speed: 3.2, met: 2.8, code: "17152" },
+  { speed: 4.0, met: 3.0, code: "17170" },
+  { speed: 4.8, met: 3.8, code: "17190" },
+  { speed: 5.6, met: 4.8, code: "17200" },
+  { speed: 6.4, met: 5.5, code: "17220" }
+];
+var WEEKLY_TARGET_MIN = 150;
+var STRIDE_K = { M: 0.415, F: 0.413 };
+var LIMITS = {
+  stepsMin: 1, stepsMax: 100000,
+  heightMin: 100, heightMax: 230,
+  weightMin: 25, weightMax: 250,
+  strideMin: 30, strideMax: 150,
+  distMin: 0.05, distMax: 100
+};
+var TABLE_STEPS = [3000, 5000, 7000, 10000];
+
+function metEntry(speed) {
+  for (var i = 0; i < MET_TABLE.length; i++) {
+    if (Math.abs(MET_TABLE[i].speed - speed) < 1e-9) return MET_TABLE[i];
+  }
+  return null;
+}
+
+function strideCm(heightCm, sex, directCm) {
+  if (directCm !== null && directCm !== undefined && isFinite(directCm)) return directCm;
+  return heightCm * (sex === "F" ? STRIDE_K.F : STRIDE_K.M);
+}
+
+function intensityOf(met) {
+  if (met < 3) return "low";
+  if (met < 6) return "moderate";
+  return "vigorous";
+}
+
+function calcSteps(steps, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(steps) && Math.floor(steps) === steps && steps >= LIMITS.stepsMin && steps <= LIMITS.stepsMax)) {
+    return { valid: false, reason: "steps-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var km = steps * st / 100000;
+  var minutes = km / entry.speed * 60;
+  var kcal = entry.met * 3.5 * weightKg / 200 * minutes;
+  var net = (entry.met - 1) * 3.5 * weightKg / 200 * minutes;
+  return {
+    valid: true, steps: steps, strideCm: st, distanceKm: km, minutes: minutes,
+    met: entry.met, speed: entry.speed, code: entry.code, intensity: intensityOf(entry.met),
+    kcal: kcal, netKcal: net, kcalPerStep: kcal / steps,
+    weeklyPct: minutes / WEEKLY_TARGET_MIN * 100,
+    directStride: !(directCm === null || directCm === undefined)
+  };
+}
+
+function calcDistance(distanceKm, heightCm, weightKg, sex, speed, directCm) {
+  if (!(isFinite(distanceKm) && distanceKm >= LIMITS.distMin && distanceKm <= LIMITS.distMax)) {
+    return { valid: false, reason: "distance-range" };
+  }
+  if (!(isFinite(heightCm) && heightCm >= LIMITS.heightMin && heightCm <= LIMITS.heightMax)) {
+    return { valid: false, reason: "height-range" };
+  }
+  if (!(isFinite(weightKg) && weightKg >= LIMITS.weightMin && weightKg <= LIMITS.weightMax)) {
+    return { valid: false, reason: "weight-range" };
+  }
+  var entry = metEntry(speed);
+  if (!entry) return { valid: false, reason: "speed-preset" };
+  var st = strideCm(heightCm, sex, directCm);
+  if (!(isFinite(st) && st >= LIMITS.strideMin && st <= LIMITS.strideMax)) {
+    return { valid: false, reason: "stride-range" };
+  }
+  var raw = distanceKm * 100000 / st;
+  var steps = Math.floor(raw + 0.5);
+  if (steps < LIMITS.stepsMin) return { valid: false, reason: "steps-too-small" };
+  if (steps > LIMITS.stepsMax) return { valid: false, reason: "steps-over" };
+  var res = calcSteps(steps, heightCm, weightKg, sex, speed, directCm);
+  if (res.valid) { res.targetKm = distanceKm; res.rawSteps = raw; }
+  return res;
+}
+
+var L = {"badgeOk": "計算完了", "badgeWarn": "入力確認", "needFix": "入力値を確認してください。", "underMin": "1分未満", "durHM": "{h}時間{m}分", "durM": "{m}分", "minSuffix": "分", "stepSuffix": "歩", "intensity": {"low": "低強度", "moderate": "中強度", "vigorous": "高強度"}, "speedDesc": {"3.2": "ゆっくり散歩", "4.0": "ふつう", "4.8": "やや速歩", "5.6": "速歩", "6.4": "かなり速歩"}, "sexName": {"M": "男性", "F": "女性"}, "strideAutoM": "身長×0.415", "strideAutoF": "身長×0.413", "strideDirect": "直接入力", "strideRow": "{cm} cm（{basis}）", "subSteps": "{steps} · {km} km · {dur} · {intensity} {met} MET", "weeklyRow": "{pct}%（{min} / 150分）", "row10k": "{km} km · {dur} · {kcal} kcal", "subDist": "目標 {target} km・{speed} km/h・{sex}・身長 {height}・体重 {weight}", "speedBasis": "{sex}・身長 {height}・体重 {weight}・1万歩 = {km}km の条件（選んだ速さの行を強調）", "stepsBasis": "{speed} km/h・{intensity}（{met} MET）・{sex}・身長 {height}・体重 {weight} の条件", "calloutSteps": "{steps}を時速{speed}km（{intensity}・{met} MET）で歩くと{km}km、{dur}かかり、消費カロリーは合計{kcal}kcal（純消費{net}kcal）です。中強度の有酸素運動・週150分の目標の{pct}%に当たります。", "calloutLow": " ただし3.2km/hは低強度（2.8 MET）なので、週150分の「中強度」目標にはそのまま足さず、4.0km/h以上の歩行で満たすのが正確です。", "calloutDist": "目標{target}kmを時速{speed}km（{intensity}・{met} MET）で歩くには約{steps}が必要です。{dur}かかり、合計{kcal}kcal（純消費{net}kcal）を消費します。", "err": {"height-input": "身長を数字で入力してください。", "height-range": "身長は100〜230cmの範囲で入力してください。", "weight-input": "体重を数字で入力してください。", "weight-range": "体重は25〜250kgの範囲で入力してください。", "stride-input": "歩幅は数字で入力してください（空欄なら自動）。", "stride-range": "歩幅は30〜150cmの範囲で入力してください。", "speed-preset": "歩く速さは3.2／4.0／4.8／5.6／6.4 km/hから選んでください。", "steps-input": "歩数を数字で入力してください。", "steps-integer": "歩数は小数点のない整数で入力してください。", "steps-range": "歩数は1〜100,000の範囲で入力してください。", "distance-input": "距離を数字で入力してください。", "distance-range": "距離は0.05〜100kmの範囲で入力してください。", "steps-over": "この距離だと歩数が100,000歩を超えます。距離を短くするか歩幅を確認してください。", "steps-too-small": "距離が短すぎて歩数が1歩になりません。距離を確認してください。", "generic": "入力値を確認してください。"}};
+
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function radioVal(name) { var el = document.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function fmtFixed(x, dp) {
+    var f = Math.pow(10, dp);
+    var v = Math.floor(x * f + 0.5 + 1e-9) / f;
+    return v.toFixed(dp);
+  }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function fmtDuration(min) {
+    var total = Math.floor(min + 0.5);
+    if (total < 1) return L.underMin;
+    var h = Math.floor(total / 60), m = total % 60;
+    if (h > 0) return fill(L.durHM, { h: h, m: m });
+    return fill(L.durM, { m: m });
+  }
+  function fmtMin(min) { return fmtFixed(min, 1) + L.minSuffix; }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function readProfile() {
+    var h = parseInput($("height").value);
+    if (h.state !== "ok") return { valid: false, reason: "height-input" };
+    if (h.value < LIMITS.heightMin || h.value > LIMITS.heightMax) return { valid: false, reason: "height-range" };
+    var w = parseInput($("weight").value);
+    if (w.state !== "ok") return { valid: false, reason: "weight-input" };
+    if (w.value < LIMITS.weightMin || w.value > LIMITS.weightMax) return { valid: false, reason: "weight-range" };
+    var st = parseInput($("stride-direct").value);
+    var direct = null;
+    if (st.state === "nan") return { valid: false, reason: "stride-input" };
+    if (st.state === "ok") {
+      if (st.value < LIMITS.strideMin || st.value > LIMITS.strideMax) return { valid: false, reason: "stride-range" };
+      direct = st.value;
+    }
+    var sex = radioVal("sex") === "F" ? "F" : "M";
+    var entry = metEntry(Number(radioVal("speed")));
+    if (!entry) return { valid: false, reason: "speed-preset" };
+    return { valid: true, sex: sex, speed: entry.speed, height: h.value, weight: w.value, direct: direct };
+  }
+
+  function clearStepsUi(reason) {
+    setBadge("res-badge", "warn", L.badgeWarn);
+    setText("res-kcal", "—");
+    setText("res-sub", L.needFix);
+    ["res-stride", "res-distance", "res-time", "res-total", "res-net", "res-perstep", "res-intensity", "res-weekly", "res-10k"].forEach(function (id) { setText(id, "—"); });
+    setCallout("res-callout", "warn", errText(reason));
+  }
+
+  function calcStepsUi(prof) {
+    if (!prof.valid) { clearStepsUi(prof.reason); return; }
+    var s = parseInput($("steps").value);
+    if (s.state !== "ok") { clearStepsUi("steps-input"); return; }
+    if (Math.floor(s.value) !== s.value) { clearStepsUi("steps-integer"); return; }
+    if (s.value < LIMITS.stepsMin || s.value > LIMITS.stepsMax) { clearStepsUi("steps-range"); return; }
+    var r = calcSteps(s.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearStepsUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("res-badge", "ok", L.badgeOk);
+    setText("res-kcal", Math.round(r.kcal) + " kcal");
+    setText("res-sub", fill(L.subSteps, { steps: groupNum(r.steps) + L.stepSuffix, km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), intensity: inten, met: fmtFixed(r.met, 1) }));
+    setText("res-stride", fill(L.strideRow, { cm: fmtFixed(r.strideCm, 2), basis: r.directStride ? L.strideDirect : (prof.sex === "F" ? L.strideAutoF : L.strideAutoM) }));
+    setText("res-distance", fmtFixed(r.distanceKm, 2) + " km");
+    setText("res-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("res-total", Math.round(r.kcal) + " kcal");
+    setText("res-net", Math.round(r.netKcal) + " kcal");
+    setText("res-perstep", fmtFixed(r.kcalPerStep, 4) + " kcal");
+    setText("res-intensity", inten + " (" + fmtFixed(r.met, 1) + " MET)");
+    setText("res-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("res-10k", r10.valid ? fill(L.row10k, { km: fmtFixed(r10.distanceKm, 2), dur: fmtDuration(r10.minutes), kcal: Math.round(r10.kcal) }) : "—");
+    var msg = fill(L.calloutSteps, { steps: groupNum(r.steps), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), km: fmtFixed(r.distanceKm, 2), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal), pct: fmtFixed(r.weeklyPct, 1) });
+    if (r.intensity === "low") msg += L.calloutLow;
+    setCallout("res-callout", "good", msg);
+  }
+
+  function clearDistUi(reason) {
+    setBadge("dist-badge", "warn", L.badgeWarn);
+    setText("dist-steps", "—");
+    setText("dist-sub", L.needFix);
+    ["dist-target", "dist-stride", "dist-steps-row", "dist-km", "dist-time", "dist-total", "dist-net", "dist-weekly"].forEach(function (id) { setText(id, "—"); });
+    setCallout("dist-callout", "warn", errText(reason));
+  }
+
+  function calcDistUi(prof) {
+    if (!prof.valid) { clearDistUi(prof.reason); return; }
+    var d = parseInput($("distance").value);
+    if (d.state !== "ok") { clearDistUi("distance-input"); return; }
+    if (d.value < LIMITS.distMin || d.value > LIMITS.distMax) { clearDistUi("distance-range"); return; }
+    var r = calcDistance(d.value, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    if (!r.valid) { clearDistUi(r.reason); return; }
+    var inten = L.intensity[r.intensity];
+    setBadge("dist-badge", "ok", L.badgeOk);
+    setText("dist-steps", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-sub", fill(L.subDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    setText("dist-target", trimNum(d.value) + " km");
+    setText("dist-stride", fmtFixed(r.strideCm, 2) + " cm");
+    setText("dist-steps-row", groupNum(r.steps) + L.stepSuffix);
+    setText("dist-km", fmtFixed(r.distanceKm, 2) + " km");
+    setText("dist-time", fmtDuration(r.minutes) + " (" + fmtMin(r.minutes) + ")");
+    setText("dist-total", Math.round(r.kcal) + " kcal");
+    setText("dist-net", Math.round(r.netKcal) + " kcal");
+    setText("dist-weekly", fill(L.weeklyRow, { pct: fmtFixed(r.weeklyPct, 1), min: fmtMin(r.minutes) }));
+    setCallout("dist-callout", "good", fill(L.calloutDist, { target: trimNum(d.value), speed: fmtFixed(r.speed, 1), intensity: inten, met: fmtFixed(r.met, 1), steps: groupNum(r.steps), dur: fmtDuration(r.minutes), kcal: Math.round(r.kcal), net: Math.round(r.netKcal) }));
+  }
+
+  function renderTables(prof) {
+    if (!prof.valid) {
+      var msg = errText(prof.reason);
+      $("speed-body").innerHTML = '<tr><td colspan="6">' + msg + '</td></tr>';
+      $("steps-body").innerHTML = '<tr><td colspan="5">' + msg + '</td></tr>';
+      setText("speed-basis", "—");
+      setText("steps-basis", "—");
+      return;
+    }
+    var i, r, html;
+    var r10 = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("speed-basis", fill(L.speedBasis, { sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg", km: fmtFixed(r10.distanceKm, 2) }));
+    html = "";
+    for (i = 0; i < MET_TABLE.length; i++) {
+      var e = MET_TABLE[i];
+      r = calcSteps(10000, prof.height, prof.weight, prof.sex, e.speed, prof.direct);
+      html += '<tr' + (e.speed === prof.speed ? ' class="spd-sel"' : '') + ' data-speed="' + e.speed.toFixed(1) + '">'
+        + '<td>' + e.speed.toFixed(1) + ' km/h<span class="tbl-note">' + L.speedDesc[String(e.speed)] + '</span></td>'
+        + '<td>' + L.intensity[r.intensity] + '</td>'
+        + '<td class="num">' + e.met.toFixed(1) + '</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("speed-body").innerHTML = html;
+    var cur = calcSteps(10000, prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+    setText("steps-basis", fill(L.stepsBasis, { speed: prof.speed.toFixed(1), intensity: L.intensity[cur.intensity], met: fmtFixed(cur.met, 1), sex: L.sexName[prof.sex], height: trimNum(prof.height) + "cm", weight: trimNum(prof.weight) + "kg" }));
+    html = "";
+    for (i = 0; i < TABLE_STEPS.length; i++) {
+      r = calcSteps(TABLE_STEPS[i], prof.height, prof.weight, prof.sex, prof.speed, prof.direct);
+      html += '<tr><td class="num">' + groupNum(TABLE_STEPS[i]) + L.stepSuffix + '</td>'
+        + '<td class="num">' + fmtFixed(r.distanceKm, 2) + ' km</td>'
+        + '<td class="num">' + fmtDuration(r.minutes) + '</td>'
+        + '<td class="num">' + Math.round(r.kcal) + ' kcal</td>'
+        + '<td class="num">' + Math.round(r.netKcal) + ' kcal</td></tr>';
+    }
+    $("steps-body").innerHTML = html;
+  }
+
+  function updateAll() {
+    var prof = readProfile();
+    calcStepsUi(prof);
+    calcDistUi(prof);
+    renderTables(prof);
+  }
+
+  function showTab(name) {
+    ["steps", "distance", "tables"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["height", "weight", "stride-direct", "steps", "distance"].forEach(function (id) {
+    $(id).addEventListener("input", updateAll);
+    $(id).addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="sex"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="speed"]'), function (el) {
+    el.addEventListener("change", updateAll);
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>
