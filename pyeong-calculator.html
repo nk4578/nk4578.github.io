@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>평수 계산기 — 84㎡는 몇 평? ㎡·평 환산과 전용률 | 생활툴허브</title>
+  <meta name="description" content="84㎡는 25.41평. ㎡를 평으로, 평을 ㎡로 바꾸고 평방피트(ft²)까지 계산합니다. 전용면적·공급면적·전용률과 계약면적, 85㎡ 국민주택규모 경계도 함께 보여 드립니다.">
+  <link rel="canonical" href="https://nk4578.github.io/pyeong-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/pyeong-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/area-converter.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/tsubo-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/pyeong-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="생활툴허브">
+  <meta property="og:title" content="평수 계산기 — 84㎡는 몇 평? ㎡·평 환산과 전용률 | 생활툴허브">
+  <meta property="og:description" content="㎡를 평으로, 평을 ㎡로 바꾸고 평방피트·전용률·공급면적·계약면적까지 한 번에 계산합니다. 84㎡ = 25.41평, 85㎡ 국민주택규모 경계 포함.">
+  <meta property="og:url" content="https://nk4578.github.io/pyeong-calculator.html">
+  <meta property="og:locale" content="ko_KR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .stack-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 560px) { .tab { font-size: .82rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "평수·면적 환산 계산기",
+  "url": "https://nk4578.github.io/pyeong-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ko",
+  "description": "84㎡는 25.41평. ㎡를 평으로, 평을 ㎡로 바꾸고 평방피트(ft²)까지 계산합니다. 전용면적·공급면적·전용률과 계약면적, 85㎡ 국민주택규모 경계도 함께 보여 드립니다.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="생활툴허브 홈">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>생활툴허브</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#tax-finance">💰 세금·금융</a>
+        <a href="index.html#senior-welfare">👴 시니어·복지</a>
+        <a href="index.html#daily-utils">🛠️ 일상 유틸</a>
+        <a href="about.html">소개</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <a href="/" hreflang="ko" lang="ko" aria-current="true">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="index.html#daily-utils">일상 유틸리티</a> › 평수·면적 환산 계산기</nav>
+
+      <div class="page-head">
+        <h1>평수·면적 환산 계산기</h1>
+        <p><strong>㎡를 평으로, 평을 ㎡로</strong> 바꾸고 <strong>평방피트(ft²)·전용률·공급면적·계약면적</strong>까지 한 화면에서 계산합니다. <strong>84㎡ = 25.41평</strong>, 59㎡ = 17.85평, 25평 = 82.64㎡처럼 자주 쓰는 면적은 버튼 한 번으로 넣을 수 있고, <strong>85㎡ 국민주택규모</strong> 경계와 <strong>전용률 참고 범위(아파트 70~80%·오피스텔 30~40%)</strong>도 함께 알려 드립니다.</p>
+        <p style="font-size:.9rem;color:#475569">기준: 국가기술표준원 「법정단위 FAQ」, 산업통상자원부 「법정계량단위 사용」 안내, 「계량에 관한 법률」, 「주택법」 제2조·「주택법 시행규칙」 제2조·「주택공급에 관한 규칙」 제21조, 국토교통부 면적 용어 안내 (2027년 1월 2일 확인).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="계산기 선택">
+        <button type="button" class="tab" role="tab" id="tab-area" aria-selected="true" aria-controls="panel-area" data-tab="area">📐 ㎡ → 평</button>
+        <button type="button" class="tab" role="tab" id="tab-reverse" aria-selected="false" aria-controls="panel-reverse" data-tab="reverse" tabindex="-1">🔁 평 → ㎡</button>
+        <button type="button" class="tab" role="tab" id="tab-ratio" aria-selected="false" aria-controls="panel-ratio" data-tab="ratio" tabindex="-1">🏠 전용률·공급면적</button>
+      </div>
+
+      <div class="tab-panel" id="panel-area" role="tabpanel" aria-labelledby="tab-area">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="area-input-title">
+            <h2 id="area-input-title">면적 입력 (㎡)</h2>
+            <div class="field">
+              <label for="area">면적 (㎡)</label>
+              <div class="input-affix"><input type="number" id="area" value="84" min="0.01" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">0.01~1,000,000㎡. 기본값 84㎡(아파트 전용면적의 대표 값)로 열자마자 결과가 나옵니다. 소수 둘째 자리까지 넣을 수 있습니다.</span>
+            </div>
+            <div class="chips" role="group" aria-label="자주 쓰는 면적 빠른 선택">
+              <button type="button" class="chip" data-p1="59">59㎡</button>
+              <button type="button" class="chip" data-p1="74">74㎡</button>
+              <button type="button" class="chip" data-p1="84">84㎡</button>
+              <button type="button" class="chip" data-p1="85">85㎡</button>
+              <button type="button" class="chip" data-p1="101">101㎡</button>
+              <button type="button" class="chip" data-p1="120">120㎡</button>
+            </div>
+            <p class="tool-meta">계산은 브라우저 안에서만 처리되며 입력한 값은 서버로 전송·저장되지 않습니다. 값을 고치면 결과가 바로 다시 계산됩니다.</p>
+          </section>
+
+          <aside aria-labelledby="a-label">
+            <div class="result">
+              <div class="badge ok" id="a-badge">계산 완료</div>
+              <div class="result-label" id="a-label">평수 (평)</div>
+              <div class="result-main" id="a-main">—</div>
+              <div class="result-sub" id="a-sub">—</div>
+              <dl class="rows">
+                <div><dt>평방피트</dt><dd id="a-ft2">—</dd></div>
+                <div><dt>3초 근사 <span class="sub-note">㎡ × 0.3</span></dt><dd id="a-quick">—</dd></div>
+                <div><dt>85㎡ 국민주택규모</dt><dd id="a-limit">—</dd></div>
+                <div><dt>평↔㎡ 왕복</dt><dd id="a-rev" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="a-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>참고용 환산</strong> — 1평 = 400/121㎡(3.305785…)와 1ft² = 0.09290304㎡의 정의값으로 계산하고 소수 둘째 자리에서 반올림합니다. 면적은 매물·단지마다 다르니 계약서·등기부·건축물대장의 면적을 확인하세요.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-reverse" role="tabpanel" aria-labelledby="tab-reverse" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="py-input-title">
+            <h2 id="py-input-title">평수 입력 (평)</h2>
+            <div class="field">
+              <label for="py">평수 (평)</label>
+              <div class="input-affix"><input type="number" id="py" value="25" min="0.01" max="300000" step="0.01" inputmode="decimal"><span class="affix">평</span></div>
+              <span class="hint">0.01~300,000평. 1평 = 3.305785㎡(400/121㎡)로 계산합니다. 기본값 25평은 82.64㎡로 85㎡ 이하입니다.</span>
+            </div>
+            <div class="chips" role="group" aria-label="자주 쓰는 평수 빠른 선택">
+              <button type="button" class="chip" data-p2="18">18평</button>
+              <button type="button" class="chip" data-p2="24">24평</button>
+              <button type="button" class="chip" data-p2="25">25평</button>
+              <button type="button" class="chip" data-p2="32">32평</button>
+              <button type="button" class="chip" data-p2="33">33평</button>
+              <button type="button" class="chip" data-p2="34">34평</button>
+            </div>
+            <p class="tool-meta">예: 25평 = 82.64㎡ = 889.58ft²(85㎡ 이하) · 32평 = 105.79㎡ = 1,138.66ft²(85㎡ 초과) · 33평 = 109.09㎡ · 34평 = 112.40㎡.</p>
+          </section>
+
+          <aside aria-labelledby="b-label">
+            <div class="result">
+              <div class="badge ok" id="b-badge">계산 완료</div>
+              <div class="result-label" id="b-label">면적 (㎡)</div>
+              <div class="result-main" id="b-main">—</div>
+              <div class="result-sub" id="b-sub">—</div>
+              <dl class="rows">
+                <div><dt>평방피트</dt><dd id="b-ft2">—</dd></div>
+                <div><dt>85㎡ 국민주택규모</dt><dd id="b-limit">—</dd></div>
+              </dl>
+              <div class="callout good" id="b-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-ratio" role="tabpanel" aria-labelledby="tab-ratio" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="ratio-input-title">
+            <h2 id="ratio-input-title">전용면적·공급면적 입력</h2>
+            <div class="field">
+              <label for="excl">전용면적 (㎡)</label>
+              <div class="input-affix"><input type="number" id="excl" value="84.97" min="0.01" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">집 안 실제 면적 — 거실·침실·주방·화장실·현관(발코니 제외). 계약서·등기부의 전용면적 숫자를 그대로 넣으세요.</span>
+            </div>
+            <div class="field">
+              <label for="common">주거공용면적 (㎡)</label>
+              <div class="input-affix"><input type="number" id="common" value="31.05" min="0" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">계단·복도·엘리베이터 등 공급면적 − 전용면적. 공급면적을 알고 있으면 아래 '공급면적 직접 입력'에 넣고 여기는 비워 두세요.</span>
+            </div>
+            <div class="field">
+              <label for="other">기타공용면적 (선택, ㎡)</label>
+              <div class="input-affix"><input type="number" id="other" min="0" max="1000000" step="0.01" inputmode="decimal" placeholder="예: 20"><span class="affix">㎡</span></div>
+              <span class="hint">주차장·경비실·관리사무소·커뮤니티 시설 등. 넣으면 계약면적(공급 + 기타공용)을 계산합니다.</span>
+            </div>
+            <div class="field">
+              <label for="supply-direct">공급면적 직접 입력 (선택, ㎡)</label>
+              <div class="input-affix"><input type="number" id="supply-direct" min="0.01" max="1000000" step="0.01" inputmode="decimal" placeholder="비워 두면 전용 + 주거공용"><span class="affix">㎡</span></div>
+              <span class="hint">공급면적을 이미 알고 있으면 여기에 넣으세요. 이 경우 주거공용면적은 공급 − 전용으로 계산하며, 둘 다 입력하면 직접 입력값을 씁니다.</span>
+            </div>
+          </section>
+
+          <aside aria-labelledby="c-label">
+            <div class="result">
+              <div class="badge ok" id="c-badge">계산 완료</div>
+              <div class="result-label" id="c-label">전용률</div>
+              <div class="result-main" id="c-main">—</div>
+              <div class="result-sub" id="c-sub">—</div>
+              <dl class="rows">
+                <div><dt>공급면적</dt><dd id="c-supply">—</dd></div>
+                <div><dt>주거공용면적</dt><dd id="c-common">—</dd></div>
+                <div><dt>계약면적</dt><dd id="c-contract" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="c-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+        <section class="panel" aria-labelledby="stack-title" style="margin-top:14px">
+          <h3 id="stack-title">면적 구성표</h3>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>구분</th><th class="num">면적 (㎡)</th><th class="num">평</th></tr></thead>
+              <tbody id="c-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">전용률(%) = 전용면적 ÷ 공급면적 × 100 (소수 첫째 자리 반올림). 공급면적이 0이거나 전용면적이 공급면적보다 크면 계산하지 않고 안내합니다.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 함께 많이 쓰는 계산기</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="date-calculator.html">
+            <span class="quick-icon" aria-hidden="true">📅</span>
+            <span class="quick-text">
+              <span class="quick-name">만 나이·D-day·2027 공휴일 계산기</span>
+              <span class="quick-desc">이사·계약·잔금 날짜를 D-day로 세어 보세요. 만 나이·다음 생일 D-day와 2027년 한국 24일·일본 17일·미국 11일 공휴일, 날짜 더하기·빼기를 계산합니다.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">시니어 건강 지표 계산기</span>
+              <span class="quick-desc">BMI·적정 체중과 65세 이상 하루 단백질·수분 섭취량을 계산해, 이사·집 정리 같은 생활 변화를 건강과 함께 점검해 보세요.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">평수 계산 공식 — 1평은 정확히 몇 ㎡인가</h2>
+        <p><strong>1평 = 400/121㎡ = 3.305785123…㎡</strong>이고, 반대로 <strong>1㎡ = 121/400평 = 0.3025평</strong>입니다. 0.3025는 400/121의 역수(121/400)라서 소수점 아래가 딱 떨어지는 정확한 값입니다. 1평이 400/121㎡가 되는 것은 전통 단위인 1자(尺)를 10/33m로 정하고, 1평을 한 변이 6자인 정사각형(6자 × 6자)의 넓이로 보았기 때문입니다. (6 × 10/33)² = (20/11)² = 400/121입니다.</p>
+        <div class="callout">
+          <strong>계산 공식</strong>
+          <ul>
+            <li><strong>㎡ → 평</strong> = ㎡ × 0.3025</li>
+            <li><strong>평 → ㎡</strong> = 평 × 400 ÷ 121 (≈ 평 × 3.305785)</li>
+            <li><strong>㎡ → 평방피트(ft²)</strong> = ㎡ ÷ 0.09290304 (≈ ㎡ × 10.763910)</li>
+            <li><strong>평방피트(ft²) → ㎡</strong> = ft² × 0.09290304</li>
+            <li><strong>평 → ft²</strong> = 평 × 400 ÷ 121 ÷ 0.09290304 (≈ 평 × 35.5832)</li>
+            <li><strong>3초 근사</strong> = ㎡ × 3 ÷ 10 (㎡ × 0.3) — 예: 84 × 0.3 = 25.2평</li>
+          </ul>
+        </div>
+        <p>예를 들어 84㎡는 84 × 0.3025 = <strong>25.41평</strong>, 74㎡는 74 × 0.3025 = 22.385로 소수 셋째 자리에서 올림해 <strong>22.39평</strong>입니다. 반대로 25평은 25 × 400 ÷ 121 = 82.6446… → <strong>82.64㎡</strong>, 32평은 105.7851… → <strong>105.79㎡</strong>입니다.</p>
+        <p>컴퓨터로 계산하면 74 × 0.3025가 22.384999999…처럼 아주 작게 모자라게 나올 수 있습니다. 그래서 이 계산기는 반올림 전에 값을 유효숫자 15자리에서 정규화한 뒤 <strong>half-up</strong>(0.5 이상 올림)으로 소수 둘째 자리까지 표시합니다. Python 검산 72건과 브라우저 JavaScript 결과가 같은 이유입니다.</p>
+        <p><strong>3초 근사</strong>는 ㎡에 3을 곱해 소수점을 한 자리 왼쪽으로 옮기는 방법(㎡ × 0.3)입니다. 84㎡면 25.2평으로 실제 25.41평보다 0.2평쯤 작게 나오고, 59㎡면 17.7평(실제 17.85평)처럼 조금 작게 나옵니다. 암산으로 빠르게 가늠할 때만 쓰고, 계약처럼 정확해야 할 때는 0.3025를 곱하세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">자주 쓰는 면적 환산표</h2>
+        <p>아파트 전용면적과 평형으로 가장 많이 검색되는 숫자를 모았습니다. 이 계산기와 같은 정의값(1평 = 400/121㎡, 1ft² = 0.09290304㎡)으로 소수 둘째 자리까지 반올림한 값입니다.</p>
+        <h3>㎡ → 평 · 평방피트</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">㎡</th><th class="num">평</th><th class="num">평방피트(ft²)</th><th class="num">3초 근사</th><th>85㎡ 국민주택규모</th></tr></thead>
+            <tbody>
+              <tr><td class="num">59</td><td class="num">17.85</td><td class="num">635.07</td><td class="num">17.7</td><td>이하</td></tr>
+              <tr><td class="num">74</td><td class="num">22.39</td><td class="num">796.53</td><td class="num">22.2</td><td>이하</td></tr>
+              <tr><td class="num"><strong>84</strong></td><td class="num"><strong>25.41</strong></td><td class="num"><strong>904.17</strong></td><td class="num">25.2</td><td>이하</td></tr>
+              <tr><td class="num">85</td><td class="num">25.71</td><td class="num">914.93</td><td class="num">25.5</td><td>이하(경계)</td></tr>
+              <tr><td class="num">101</td><td class="num">30.55</td><td class="num">1,087.15</td><td class="num">30.3</td><td>초과</td></tr>
+              <tr><td class="num">120</td><td class="num">36.30</td><td class="num">1,291.67</td><td class="num">36.0</td><td>초과</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>평 → ㎡ · 평방피트</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">평</th><th class="num">㎡</th><th class="num">평방피트(ft²)</th><th>85㎡ 국민주택규모</th></tr></thead>
+            <tbody>
+              <tr><td class="num">18</td><td class="num">59.50</td><td class="num">640.50</td><td>이하</td></tr>
+              <tr><td class="num">24</td><td class="num">79.34</td><td class="num">854.00</td><td>이하</td></tr>
+              <tr><td class="num"><strong>25</strong></td><td class="num"><strong>82.64</strong></td><td class="num"><strong>889.58</strong></td><td>이하</td></tr>
+              <tr><td class="num">32</td><td class="num">105.79</td><td class="num">1,138.66</td><td>초과</td></tr>
+              <tr><td class="num">33</td><td class="num">109.09</td><td class="num">1,174.24</td><td>초과</td></tr>
+              <tr><td class="num">34</td><td class="num">112.40</td><td class="num">1,209.83</td><td>초과</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>평방피트(ft²) → ㎡ · 평</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">ft²</th><th class="num">㎡</th><th class="num">평</th></tr></thead>
+            <tbody>
+              <tr><td class="num">500</td><td class="num">46.45</td><td class="num">14.05</td></tr>
+              <tr><td class="num">1,000</td><td class="num">92.90</td><td class="num">28.10</td></tr>
+              <tr><td class="num">1,500</td><td class="num">139.35</td><td class="num">42.15</td></tr>
+              <tr><td class="num">2,000</td><td class="num">185.81</td><td class="num">56.21</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">예: 1,000ft² = 1,000 × 0.09290304 = 92.90304㎡ → 92.90㎡, 92.90304 × 0.3025 = 28.1032 → 28.10평. 미국·캐나다 매물의 sq ft를 볼 때 참고하세요.</p>
+      </section>
+
+      <section class="section" aria-labelledby="terms-title">
+        <h2 id="terms-title">84㎡가 33평이 아니라 25평인 이유 — 전용·공급·계약면적</h2>
+        <p>같은 아파트를 두고 <strong>84㎡</strong>와 <strong>33평</strong>이 함께 불리는 이유는 <strong>면적을 재는 기준이 다르기 때문</strong>입니다. 84㎡는 <strong>전용면적</strong>(집 안 실제 면적)이고, 33평은 전용면적에 계단·복도·엘리베이터 같은 <strong>주거공용면적</strong>을 더한 <strong>공급면적</strong>(116㎡ 안팎 = 35평 안팎, 단지에 따라 33평형대로 불리기도 함)을 예전 '평형'으로 부른 것입니다.</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>구분</th><th>포함 면적</th><th>예시 (가상 단지)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>전용면적</strong>(주거전용면적)</td><td>거실·침실·주방·화장실·현관 (발코니 제외)</td><td>84.97㎡ = <strong>25.70평</strong></td></tr>
+              <tr><td>주거공용면적</td><td>현관·계단·복도·엘리베이터 등 지상층 공용</td><td>31.05㎡ = 9.39평</td></tr>
+              <tr><td><strong>공급면적</strong></td><td>전용 + 주거공용</td><td>116.02㎡ = <strong>35.10평</strong></td></tr>
+              <tr><td>기타공용면적</td><td>주차장·경비실·관리사무소·커뮤니티 시설 등</td><td>단지별 차이</td></tr>
+              <tr><td><strong>계약면적</strong></td><td>공급 + 기타공용 (오피스텔 분양면적 기준)</td><td>단지별 차이</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">위 예시(84.97 / 31.05 / 116.02㎡)는 설명을 위한 가상의 전형적인 단지 예시이며, 실제 면적은 단지·평형마다 다릅니다.</p>
+        <p>국토교통부 안내에 따르면 <strong>분양 공고는 전용면적</strong>을, <strong>부동산 매물은 주로 공급면적</strong>을 씁니다. 그래서 매물을 볼 때 <strong>전용인지 공급인지</strong>를 먼저 확인하지 않으면 같은 집을 84㎡(25.41평)와 35평으로 다르게 읽게 됩니다. 이 계산기의 3번 탭에 전용면적과 주거공용면적을 넣으면 공급면적·전용률·계약면적을 한 번에 확인할 수 있습니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="ratio-title">
+        <h2 id="ratio-title">전용률 — 아파트 70~80%, 오피스텔 30~40%</h2>
+        <p><strong>전용률(%) = 전용면적 ÷ 공급면적 × 100</strong>입니다. 같은 공급면적이라면 전용률이 높을수록 실제로 쓸 수 있는 면적이 넓습니다. 국토교통부 안내는 전용률을 <strong>아파트 보통 70~80%, 오피스텔 보통 30~40%</strong>로 설명합니다. 다만 이는 '보통' 기준이라 단지·평형마다 달라지므로, 범위를 벗어나면 면적 표기를 한 번 더 확인하는 것이 좋습니다.</p>
+        <ul>
+          <li><strong>예 1</strong> — 전용 84.97㎡ ÷ 공급 116.02㎡ × 100 = <strong>73.2%</strong> (아파트 참고 범위 안)</li>
+          <li><strong>예 2</strong> — 전용 59.98㎡ ÷ 공급 81.98㎡ × 100 = <strong>73.2%</strong></li>
+          <li><strong>전용 = 공급</strong> — 84.97 ÷ 84.97 = 100.0% (주거공용이 없는 경우)</li>
+          <li><strong>오피스텔</strong> — 복도·엘리베이터·기계실 같은 공용 면적이 커서 30~40%대가 흔합니다.</li>
+        </ul>
+        <p><strong>계약면적</strong>은 공급면적에 주차장·경비실·관리사무소·커뮤니티 시설 같은 기타공용면적을 더한 값입니다. 오피스텔 분양면적이 계약면적을 기준으로 표시되며, 같은 '20평형'이라도 전용면적은 훨씬 작아질 수 있습니다. 3번 탭의 '기타공용면적'에 단지의 기타공용면적을 넣으면 계약면적과 평수를 함께 계산합니다.</p>
+        <p>전용률이 계산되지 않는 경우도 안내합니다. 공급면적이 0이거나, 전용면적이 공급면적보다 큰 값(입력 실수)이면 계산을 멈추고 어떤 값을 고쳐야 하는지 표시합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="law-title">
+        <h2 id="law-title">85㎡ 국민주택규모 — 왜 85㎡가 기준인가</h2>
+        <p>「주택법」 제2조 제6호는 <strong>국민주택규모를 주거전용면적 1호 또는 1세대당 85㎡ 이하</strong>로 정하고 있습니다(수도권을 제외한 도시지역이 아닌 읍·면 지역은 100㎡ 이하). <strong>85㎡ = 25.71평</strong>입니다. 청약·대출·세제 등 여러 제도가 이 85㎡(국민주택규모)를 기준으로 나뉘기 때문에, 계산기는 85㎡ 이하인지 초과인지도 함께 표시합니다.</p>
+        <p>이 계산기의 <strong>85㎡ 국민주택규모 판정</strong>은 85㎡를 입력하면 '이하', 85.01㎡처럼 85㎡를 넘으면 '초과'입니다. 표시는 소수 둘째 자리 반올림이지만 판정은 반올림 전 원래 값으로 하므로, 85.004㎡처럼 85㎡ 이하인 값이 반올림으로 85.00평대가 되어도 판정이 뒤바뀌지 않습니다. 판정 대상은 <strong>전용면적(주거전용면적)</strong>이므로 공급면적이 아니라 전용면적을 넣어 확인하세요.</p>
+        <p>참고로 <strong>2007년부터</strong> 부동산 면적 표시는 법정단위인 <strong>㎡</strong>만 쓰도록 바뀌어 <strong>'평'은 비법정단위</strong>입니다. 국가기술표준원은 평·돈 같은 비법정단위 대신 ㎡를 쓰도록 안내하고, 산업통상자원부는 2007년 계도, 2010년 6월 신문광고 과태료, 2013년 1월 인터넷·부동산 중개사무소 광고로 단속을 넓혔다고 밝혔습니다(위반 시 50만 원 이하 과태료). 이 계산기의 '평'은 이해를 돕기 위한 환산값으로만 씁니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="check-title">
+        <h2 id="check-title">집을 보거나 계약할 때 확인할 5가지</h2>
+        <ol>
+          <li><strong>전용인지 공급인지</strong> — 매물의 숫자가 전용면적(84㎡ = 25.41평)인지 공급면적(33~35평)인지 먼저 확인합니다.</li>
+          <li><strong>전용률</strong> — 같은 공급면적이면 전용률이 높은 집이 실제 생활 면적이 넓습니다. 70~80% 밴드 밖이면 표기 이유를 확인하세요.</li>
+          <li><strong>발코니(서비스면적)</strong> — 발코니는 전용·주거공용·기타공용 어디에도 들어가지 않는 서비스면적입니다. 확장해 생활공간이 넓어져도 계약서·등기부의 면적 숫자는 그대로입니다.</li>
+          <li><strong>기타공용면적</strong> — 주차장·커뮤니티 시설 포함 여부에 따라 계약면적과 관리비가 달라집니다.</li>
+          <li><strong>최종 숫자 확인</strong> — 계약서·등기부등본·건축물대장의 면적을 확인하세요. 광고·모델하우스의 평형 표기와 실제 면적은 다를 수 있습니다.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">이 계산기 사용법 — 탭 3개</h2>
+        <ul>
+          <li><strong>㎡ → 평</strong> — 면적(㎡)을 넣으면 평(소수 2자리)·평방피트(ft²)·3초 근사(㎡ × 0.3)·85㎡ 국민주택규모 여부·평↔㎡ 왕복 값을 보여 드립니다. 59·74·84·85·101·120㎡ 버튼으로 바로 넣을 수 있습니다.</li>
+          <li><strong>평 → ㎡</strong> — 평수를 넣으면 ㎡(소수 2자리)·평방피트·85㎡ 초과 여부를 계산합니다. 18·24·25·32·33·34평 버튼이 있습니다.</li>
+          <li><strong>전용률·공급면적</strong> — 전용면적과 주거공용면적(또는 공급면적 직접 입력), 기타공용면적(선택)을 넣으면 공급면적·전용률·계약면적과 면적 구성표를 보여 드립니다. 전용률이 아파트(70~80%)·오피스텔(30~40%) 참고 범위 안인지도 함께 판정합니다.</li>
+        </ul>
+        <p>입력 범위는 ㎡ 0.01~1,000,000㎡, 평 0.01~300,000평, 평방피트 0.01~10,000,000ft², 전용·공급면적 0.01~1,000,000㎡, 주거공용·기타공용 0~1,000,000㎡입니다. 빈칸·글자·음수·범위 밖 값, 전용면적이 공급면적보다 큰 값은 결과를 비우고 이유를 안내합니다. 입력한 값은 서버로 보내지 않고 지금 쓰는 브라우저 안에서만 계산합니다.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details class="faq">
+          <summary>84㎡는 몇 평인가요?</summary>
+          <div class="faq-body"><p>84 × 0.3025 = <strong>25.41평</strong>입니다. 84㎡가 전용면적이면 25.41평이 맞고, 흔히 말하는 '33평형'은 전용면적에 주거공용면적을 더한 <strong>공급면적(110~116㎡ 안팎)</strong>을 예전 평형으로 부른 값입니다. 매물을 볼 때 전용인지 공급인지 먼저 확인하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>1평은 정확히 몇 ㎡인가요?</summary>
+          <div class="faq-body"><p>1평 = <strong>400/121㎡ = 3.305785123…㎡</strong>이고, 1㎡ = 121/400평 = <strong>0.3025평</strong>(정확)입니다. 보통 안내할 때는 1평 ≒ 3.3058㎡로 줄여 쓰지만, 이 계산기는 400/121의 정의값을 그대로 씁니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>전용면적과 공급면적은 어떻게 다른가요?</summary>
+          <div class="faq-body"><p><strong>전용면적</strong>은 거실·침실·주방·화장실·현관 등 집 안 실제 면적(발코니 제외), <strong>공급면적</strong>은 전용면적에 계단·복도·엘리베이터 같은 주거공용면적을 더한 값입니다. 분양 공고는 전용면적, 매물은 주로 공급면적을 씁니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>전용률은 어떻게 계산하나요?</summary>
+          <div class="faq-body"><p><strong>전용률(%) = 전용면적 ÷ 공급면적 × 100</strong>입니다. 예를 들어 전용 84.97㎡, 공급 116.02㎡면 84.97 ÷ 116.02 × 100 = <strong>73.2%</strong>입니다. 아파트는 보통 70~80%, 오피스텔은 보통 30~40%이며, 이 범위 밖이면 면적 표기를 확인해 보세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>계약면적이란 무엇인가요?</summary>
+          <div class="faq-body"><p>계약면적은 <strong>공급면적 + 기타공용면적</strong>입니다. 기타공용면적에는 주차장·경비실·관리사무소·커뮤니티 시설 등이 포함됩니다. 오피스텔 분양면적은 이 계약면적을 기준으로 표시되며, 3번 탭의 '기타공용면적'에 넣으면 계약면적과 평수를 계산합니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>85㎡는 왜 기준이 되나요?</summary>
+          <div class="faq-body"><p>「주택법」 제2조 제6호의 <strong>국민주택규모</strong>가 주거전용면적 1호·1세대당 <strong>85㎡ 이하</strong>(수도권 제외 도시지역이 아닌 읍·면은 100㎡ 이하)이기 때문입니다. 85㎡는 25.71평이고, 청약·대출·세제 등 여러 제도가 이 경계를 기준으로 나뉩니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>발코니 확장 면적은 전용면적에 들어가나요?</summary>
+          <div class="faq-body"><p>아니요. 발코니는 전용·주거공용·기타공용 어디에도 들어가지 않는 <strong>서비스면적</strong>입니다. 확장해서 실제 생활공간이 넓어져도 계약서·등기부의 전용면적 숫자는 그대로입니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>3초 근사는 어떻게 계산하나요?</summary>
+          <div class="faq-body"><p><strong>㎡ × 3 ÷ 10 = ㎡ × 0.3</strong>입니다. 84 × 0.3 = 25.2평처럼 실제 값(25.41평)보다 0.2평쯤 작게 나오는 어림값입니다. 빠른 암산용으로만 쓰고, 계약·등기처럼 정확해야 할 때는 0.3025를 곱하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>평방피트(ft²)는 어떻게 환산하나요?</summary>
+          <div class="faq-body"><p><strong>1ft² = 0.09290304㎡</strong>(정확)이므로 1㎡ = 10.7639ft², 1평 = 35.5832ft²입니다. 예: 1,000ft² = 92.90㎡ = 28.10평, 84㎡ = 904.17ft². 이 계산기 1번 탭에서 ㎡와 평방피트를 함께 확인할 수 있습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>아파트와 오피스텔의 전용률 차이는 왜 큰가요?</summary>
+          <div class="faq-body"><p>오피스텔은 긴 복도·엘리베이터 홀·기계실 등 주거공용면적이 상대적으로 커서 전용률이 보통 30~40%대로 낮습니다. 아파트는 보통 70~80%입니다. 같은 '20평형'이라도 전용면적은 크게 달라지므로, 계약 전에 전용면적과 계약면적을 나눠서 확인하세요.</p></div>
+        </details>
+        <details class="faq">
+          <summary>입력한 면적이 저장되나요?</summary>
+          <div class="faq-body"><p>아니요. 면적은 서버로 보내지 않고 지금 쓰는 브라우저 안에서만 계산합니다. 페이지를 새로 고치거나 닫으면 입력값은 남지 않으며, 브라우저 저장소(localStorage)도 쓰지 않습니다.</p></div>
+        </details>
+        <details class="faq">
+          <summary>계산 결과가 계약서 면적과 다를 수 있나요?</summary>
+          <div class="faq-body"><p>이 계산기는 입력한 숫자를 정의값으로 환산만 합니다. 실제 면적은 계약서·등기부등본·건축물대장에 적힌 숫자가 우선이며, 단지·평형마다 다릅니다. 결과는 참고용이고 법률·세무 자문이 아닙니다.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">기준일 · 공식 출처</h2>
+        <div class="callout">
+          <strong>기준일</strong> 2027년 1월 2일 확인 · <strong>계산 가정</strong> 1평 = 400/121㎡(정확), 1㎡ = 0.3025평, 1ft² = 0.09290304㎡(정확)의 정의값을 쓰고 소수 둘째 자리에서 half-up 반올림합니다. 전용률은 전용면적 ÷ 공급면적 × 100이며, 아파트 70~80%·오피스텔 30~40%는 국토교통부 안내의 '보통' 기준으로 단지·평형마다 다릅니다. 85㎡ 국민주택규모는 「주택법」 제2조 제6호의 주거전용면적 기준입니다. 면적은 매물·단지마다 다르므로 계약서·등기부·건축물대장의 면적을 확인하세요. 법률·세무 자문이 아닙니다.<br>
+          <strong>공식 출처</strong>
+          <ul>
+            <li><a href="https://www.kats.go.kr/content.do?cmsid=78" target="_blank" rel="noopener noreferrer">국가기술표준원 「법정단위 FAQ」 — 1평 ≒ 3.3058㎡, 평은 비법정단위</a></li>
+            <li><a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/78697/view?mno=&amp;pageIndex=1333" target="_blank" rel="noopener noreferrer">산업통상자원부 보도자료(2014-02-05) 「법정계량단위 사용 생활주변으로 확산」</a></li>
+            <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%84%EB%9F%89%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0" target="_blank" rel="noopener noreferrer">국가법령정보센터 「계량에 관한 법률」</a></li>
+            <li><a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%ED%83%9D%EB%B2%95" target="_blank" rel="noopener noreferrer">국가법령정보센터 「주택법」 — 제2조 제6호 국민주택규모 85㎡ 이하</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1033500883" target="_blank" rel="noopener noreferrer">「주택법」 제2조 제6호 조문</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=000200&amp;lsNm=%EC%A3%BC%ED%83%9D%EB%B2%95+%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99&amp;mode=11" target="_blank" rel="noopener noreferrer">「주택법 시행규칙」 제2조 — 주거전용면적 산정</a></li>
+            <li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028344703" target="_blank" rel="noopener noreferrer">「주택공급에 관한 규칙」 제21조 제5항 — 공급면적 표시</a></li>
+            <li><a href="https://v.daum.net/v/cT1rL9rhDN" target="_blank" rel="noopener noreferrer">국토교통부 「아파트 전용면적, 공급면적, 계약면적? 헷갈리는 용어들 정리해드립니다」(2020-03-10)</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">함께 보면 좋은 도구</h2>
+        <div class="grid">
+          <a class="card" href="heating-cost.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">유틸 · 겨울 생활비</span>
+            <h3>난방비 비교 계산기 (도시가스 vs 전기히터)</h3>
+            <p>같은 면적이라도 난방 방식에 따라 비용이 달라집니다. 전기히터 소비전력·사용시간과 도시가스 사용량으로 이번 달 예상 난방비를 비교합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="date-calculator.html">
+            <span class="card-icon" aria-hidden="true">📅</span>
+            <span class="card-tag">유틸 · 날짜·공휴일</span>
+            <h3>만 나이·D-day·2027 공휴일 계산기</h3>
+            <p>이사·계약·잔금 날짜를 D-day로 세고, 2027년 한국 24일·일본 17일·미국 11일 공휴일과 다음 공휴일 D-day를 확인합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">건강 · 시니어</span>
+            <h3>시니어 건강 지표 계산기</h3>
+            <p>키·체중·활동량을 넣으면 BMI, 적정 체중, 65세 이상 하루 단백질과 수분 섭취량을 계산합니다.</p>
+            <span class="card-cta">계산해 보기 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>생활툴허브</h4>
+          <p>생활 속 계산과 작은 도구를 한곳에 모은 무료 도구 사이트입니다. 모든 계산은 브라우저 안에서만 처리됩니다.</p>
+        </div>
+        <div>
+          <h4>도구 모음</h4>
+          <ul>
+            <li><a href="car-tax.html">2027 자동차세 연납 할인 계산기</a></li>
+            <li><a href="salary.html">2027 연봉·월급 실수령액 계산기</a></li>
+            <li><a href="hourly-wage.html">시급·주휴수당·월급 계산기</a></li>
+            <li><a href="severance-pay.html">퇴직금·퇴직소득세 계산기</a></li>
+            <li><a href="gift-tax.html">증여세 계산기</a></li>
+            <li><a href="inheritance-tax.html">상속세 계산기</a></li>
+            <li><a href="pension-income-tax.html">연금소득세 계산기 (연금저축·IRP)</a></li>
+            <li><a href="basic-pension.html">기초연금 수급 모의계산기</a></li>
+            <li><a href="compound-interest.html">복리·은퇴자산 계산기</a></li>
+            <li><a href="deposit-interest.html">예·적금 세후이자 &amp; 비과세 계산기</a></li>
+            <li><a href="retirement-drawdown.html">노후자금 소진 나이 계산기</a></li>
+            <li><a href="unemployment-benefit.html">2026년 실업급여 모의계산기</a></li>
+            <li><a href="loan-calculator.html">대출·모기지 월 상환액 계산기</a></li>
+            <li><a href="national-pension.html">국민연금 조기·연기 수령액 계산기</a></li>
+            <li><a href="senior-health.html">시니어 건강 지표 계산기</a></li>
+            <li><a href="senior-job-pension.html">노인일자리 소득·연금 감액 체크 계산기</a></li>
+            <li><a href="char-counter.html">큰글씨 글자수·메모 변환기</a></li>
+            <li><a href="sleep-calculator.html">수면 주기 계산기</a></li>
+            <li><a href="heating-cost.html">난방비 비교 계산기</a></li>
+            <li><a href="wind-chill.html">겨울 체감온도·실내 적정 습도 계산기</a></li>
+            <li><a href="bmr-calculator.html">기초대사량·하루 필요 열량 계산기</a></li>
+            <li><a href="blood-pressure.html">가정혈압 단계 판정·7일 기록기</a></li>
+            <li><a href="date-calculator.html">만 나이·D-day·2027 공휴일 계산기</a></li>
+            <li><a href="walking-calorie.html">걸음수·걷기 칼로리 계산기</a></li>
+            <li><a href="pyeong-calculator.html">평수·면적 환산 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>안내</h4>
+          <ul>
+            <li><a href="about.html">사이트 소개</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub 저장소</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>이 사이트의 계산 결과는 참고용 환산값입니다. 1평 = 400/121㎡(3.305785…), 1ft² = 0.09290304㎡의 정의값으로 소수 둘째 자리에서 반올림하며, 면적은 매물·단지마다 다르므로 계약서·등기부·건축물대장의 면적을 확인하세요. 법률·세무 자문이 아닙니다.</p>
+        <p>© 2026 생활툴허브 · 입력값은 서버에 저장되지 않고 브라우저에서만 처리됩니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var M2_PER_PYEONG = 400 / 121;
+var M2_TO_PYEONG = 0.3025;
+var FT2_TO_M2 = 0.09290304;
+var ACRE_M2 = 4046.8564224;
+var TATAMI = { chugyo: 1.82 * 0.91, edo: 1.76 * 0.88, kyo: 1.91 * 0.955, danchi: 1.70 * 0.85, ad: 1.62 };
+var LIMITS = {
+  m2Min: 0.01, m2Max: 1000000,
+  pyeongMin: 0.01, pyeongMax: 300000,
+  ft2Min: 0.01, ft2Max: 10000000,
+  exclMin: 0.01, exclMax: 1000000,
+  commonMin: 0, commonMax: 1000000,
+  otherMin: 0, otherMax: 1000000
+};
+
+function normalizeNum(x) { return Number(Number(x).toPrecision(15)); }
+function rh(x, dp) {
+  var f = Math.pow(10, dp);
+  return Math.floor(normalizeNum(x) * f + 0.5 + 1e-9) / f;
+}
+function fmt(x, dp) { return rh(x, dp).toFixed(dp); }
+function inRange(v, lo, hi) { return typeof v === "number" && isFinite(v) && v >= lo && v <= hi; }
+
+function m2ToPyeong(m2) { return rh(m2 * M2_TO_PYEONG, 2); }
+function pyeongToM2(p) { return rh(p * M2_PER_PYEONG, 2); }
+function m2ToFt2(m2) { return rh(m2 / FT2_TO_M2, 2); }
+function ft2ToM2(ft2) { return rh(ft2 * FT2_TO_M2, 2); }
+function pyeongToFt2(p) { return rh(p * M2_PER_PYEONG / FT2_TO_M2, 2); }
+function ft2ToPyeong(ft2) { return rh(ft2 * FT2_TO_M2 * M2_TO_PYEONG, 2); }
+function m2ToAcre(m2) { return rh(m2 / ACRE_M2, 6); }
+function ft2ToAcre(ft2) { return rh(ft2 / 43560, 6); }
+function tatamiOf(m2, size) { return rh(m2 / size, 2); }
+function quickPyeong(m2) { return rh(m2 * 0.3, 1); }
+
+function calcM2(m2) {
+  if (!inRange(m2, LIMITS.m2Min, LIMITS.m2Max)) return { valid: false, reason: "m2-range" };
+  var p = m2ToPyeong(m2);
+  return {
+    valid: true, m2: m2, pyeong: p, tsubo: p, ft2: m2ToFt2(m2), quick: quickPyeong(m2),
+    within85: m2 <= 85, acre: m2ToAcre(m2),
+    chugyo: tatamiOf(m2, TATAMI.chugyo), edo: tatamiOf(m2, TATAMI.edo), kyo: tatamiOf(m2, TATAMI.kyo),
+    danchi: tatamiOf(m2, TATAMI.danchi), ad: tatamiOf(m2, TATAMI.ad)
+  };
+}
+
+function calcPyeong(p) {
+  if (!inRange(p, LIMITS.pyeongMin, LIMITS.pyeongMax)) return { valid: false, reason: "pyeong-range" };
+  var raw = p * M2_PER_PYEONG;
+  return {
+    valid: true, pyeong: p, m2Raw: raw, m2: rh(raw, 2), ft2: pyeongToFt2(p), over85: raw > 85,
+    chugyo: tatamiOf(raw, TATAMI.chugyo), edo: tatamiOf(raw, TATAMI.edo), kyo: tatamiOf(raw, TATAMI.kyo),
+    danchi: tatamiOf(raw, TATAMI.danchi), ad: tatamiOf(raw, TATAMI.ad)
+  };
+}
+
+function calcFt2(ft2) {
+  if (!inRange(ft2, LIMITS.ft2Min, LIMITS.ft2Max)) return { valid: false, reason: "ft2-range" };
+  var raw = ft2 * FT2_TO_M2;
+  var p = rh(raw * M2_TO_PYEONG, 2);
+  return { valid: true, ft2: ft2, m2Raw: raw, m2: rh(raw, 2), pyeong: p, tsubo: p, acre: rh(raw / ACRE_M2, 6) };
+}
+
+function ratioBand(ratio) {
+  if (ratio >= 70 && ratio <= 80) return "apt";
+  if (ratio >= 30 && ratio <= 40) return "officetel";
+  return "check";
+}
+
+function calcRatio(excl, common, other, supplyDirect) {
+  if (!inRange(excl, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "excl-range" };
+  var directOn = (supplyDirect !== null && supplyDirect !== undefined);
+  var commonOn = (common !== null && common !== undefined);
+  var otherOn = (other !== null && other !== undefined);
+  if (directOn && !inRange(supplyDirect, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "supply-direct-range" };
+  if (!directOn) {
+    if (!commonOn) return { valid: false, reason: "common-empty" };
+    if (!inRange(common, LIMITS.commonMin, LIMITS.commonMax)) return { valid: false, reason: "common-range" };
+  }
+  if (otherOn && !inRange(other, LIMITS.otherMin, LIMITS.otherMax)) return { valid: false, reason: "other-range" };
+  var supplyRaw = directOn ? supplyDirect : excl + common;
+  if (!(supplyRaw > 0)) return { valid: false, reason: "supply-zero" };
+  if (excl > supplyRaw + 1e-9) return { valid: false, reason: "exclusive-over" };
+  var ratio = rh(excl / supplyRaw * 100, 1);
+  var commonOut = rh(supplyRaw - excl, 2);
+  var contractRaw = otherOn ? supplyRaw + other : null;
+  return {
+    valid: true, exclusive: excl, common: commonOut, commonPyeong: rh(commonOut * M2_TO_PYEONG, 2),
+    exclPyeong: rh(excl * M2_TO_PYEONG, 2), supply: rh(supplyRaw, 2), supplyPyeong: rh(supplyRaw * M2_TO_PYEONG, 2),
+    ratio: ratio, band: ratioBand(ratio), other: otherOn ? other : null,
+    otherPyeong: otherOn ? rh(other * M2_TO_PYEONG, 2) : null,
+    contract: contractRaw === null ? null : rh(contractRaw, 2),
+    contractPyeong: contractRaw === null ? null : rh(contractRaw * M2_TO_PYEONG, 2),
+    direct: directOn
+  };
+}
+
+var L = {"badgeOk": "계산 완료", "badgeWarn": "입력 확인", "needFix": "입력값을 확인해 주세요.", "mode1": "m2", "units": {"m2": "{v}㎡", "pyeong": "{v}평", "ft2": "{v}ft²", "acre": "{v}acre", "jo": "{v}畳", "tsubo": "{v}坪"}, "subA1": "{m2}㎡ = {pyeong}평 = {ft2}ft²", "quickRow": "약 {q}평 (㎡ × 0.3)", "revA": "{pyeong}평 → {m2}㎡ (반올림 왕복)", "calloutA1": "{m2}㎡는 {pyeong}평, 평방피트로는 {ft2}ft²입니다. 85㎡ 국민주택규모 기준: {limit}. 3초 근사(㎡ × 0.3)로는 약 {quick}평입니다.", "subB": "{pyeong}평 = {m2}㎡ = {ft2}ft²", "calloutB": "{pyeong}평은 {m2}㎡({ft2}ft²)입니다. 85㎡ 국민주택규모 기준: {limit}.", "subC": "전용 {excl}㎡ ÷ 공급 {supply}㎡ = {ratio}%", "m2PyeongRow": "{m2}㎡ ({pyeong}평)", "noOther": "기타공용면적을 입력하면 계산됩니다", "stackLabels": ["전용면적", "주거공용면적", "공급면적", "기타공용면적", "계약면적"], "band": {"apt": "아파트 전용률 참고 범위(70~80%)에 들어옵니다.", "officetel": "오피스텔 전용률 참고 범위(30~40%)에 들어옵니다.", "check": "아파트(70~80%)·오피스텔(30~40%) 참고 범위 밖이라 면적 표기를 확인해 보세요."}, "calloutC": "전용률 = 전용면적 {excl}㎡ ÷ 공급면적 {supply}㎡ × 100 = {ratio}%입니다. {band} 공급면적은 {supplyPyeong}평입니다.", "within85": "85㎡ 이하 (국민주택규모)", "over85": "85㎡ 초과", "err": {"area-empty": "면적(㎡)을 입력해 주세요.", "area-input": "면적은 숫자로 입력해 주세요.", "m2-range": "면적은 0.01~1,000,000㎡ 범위로 입력해 주세요.", "py-empty": "평수를 입력해 주세요.", "py-input": "평수는 숫자로 입력해 주세요.", "pyeong-range": "평수는 0.01~300,000평 범위로 입력해 주세요.", "ft2-range": "평방피트는 0.01~10,000,000ft² 범위로 입력해 주세요.", "excl-input": "전용면적을 숫자로 입력해 주세요.", "excl-range": "전용면적은 0.01~1,000,000㎡ 범위로 입력해 주세요.", "common-empty": "주거공용면적을 입력하거나 공급면적을 직접 입력해 주세요.", "common-input": "주거공용면적은 숫자로 입력해 주세요.", "common-range": "주거공용면적은 0~1,000,000㎡ 범위로 입력해 주세요.", "other-input": "기타공용면적은 숫자로 입력해 주세요.", "other-range": "기타공용면적은 0~1,000,000㎡ 범위로 입력해 주세요.", "supply-direct-input": "공급면적은 숫자로 입력해 주세요.", "supply-direct-range": "공급면적은 0.01~1,000,000㎡ 범위로 입력해 주세요.", "exclusive-over": "전용면적이 공급면적보다 클 수 없습니다. 공급면적을 확인해 주세요.", "supply-zero": "공급면적은 0보다 커야 합니다.", "generic": "입력값을 확인해 주세요."}};
+
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function numIn(n) { return groupNum(trimNum(n)); }
+  function unit(key, v) { return fill(L.units[key], { v: v }); }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function clearA(reason) {
+    setBadge("a-badge", "warn", L.badgeWarn);
+    setText("a-main", "—");
+    setText("a-sub", L.needFix);
+    ["a-pyeong", "a-tsubo", "a-ft2", "a-acre", "a-quick", "a-limit", "a-rev", "a-chugyo", "a-edo", "a-kyo", "a-danchi", "a-ad"].forEach(function (id) { setText(id, "—"); });
+    setCallout("a-callout", "warn", errText(reason));
+  }
+
+  function calcA() {
+    var v = parseInput($("area").value);
+    if (v.state === "empty") { clearA("area-empty"); return; }
+    if (v.state === "nan") { clearA("area-input"); return; }
+    if (L.mode1 === "ft2") {
+      var f = calcFt2(v.value);
+      if (!f.valid) { clearA(f.reason); return; }
+      setBadge("a-badge", "ok", L.badgeOk);
+      setText("a-main", unit("m2", fmt(f.m2, 2)));
+      setText("a-sub", fill(L.subA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      setText("a-pyeong", unit("pyeong", fmt(f.pyeong, 2)));
+      setText("a-tsubo", unit("tsubo", fmt(f.tsubo, 2)));
+      setText("a-acre", unit("acre", fmt(f.acre, 6)));
+      setText("a-rev", fill(L.revA, { m2: fmt(f.m2, 2), ft2: numIn(f.ft2) }));
+      setCallout("a-callout", "good", fill(L.calloutA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      return;
+    }
+    var r = calcM2(v.value);
+    if (!r.valid) { clearA(r.reason); return; }
+    var limitText = r.within85 ? L.within85 : L.over85;
+    setBadge("a-badge", "ok", L.badgeOk);
+    setText("a-main", unit("pyeong", fmt(r.pyeong, 2)));
+    setText("a-sub", fill(L.subA1, { m2: fmt(r.m2, 2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), tsubo: fmt(r.tsubo, 2), quick: fmt(r.quick, 1) }));
+    setText("a-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("a-quick", fill(L.quickRow, { q: fmt(r.quick, 1), m2: numIn(r.m2) }));
+    setText("a-limit", limitText);
+    setText("a-rev", fill(L.revA, { pyeong: fmt(r.pyeong, 2), m2: fmt(pyeongToM2(r.pyeong), 2) }));
+    setText("a-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("a-edo", unit("jo", fmt(r.edo, 2)));
+    setText("a-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("a-danchi", unit("jo", fmt(r.danchi, 2)));
+    setText("a-ad", unit("jo", fmt(r.ad, 2)));
+    setCallout("a-callout", "good", fill(L.calloutA1, { m2: numIn(r.m2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), quick: fmt(r.quick, 1), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearB(reason) {
+    setBadge("b-badge", "warn", L.badgeWarn);
+    setText("b-main", "—");
+    setText("b-sub", L.needFix);
+    ["b-ft2", "b-limit", "b-chugyo", "b-edo", "b-kyo", "b-danchi"].forEach(function (id) { setText(id, "—"); });
+    setCallout("b-callout", "warn", errText(reason));
+  }
+
+  function calcB() {
+    var v = parseInput($("py").value);
+    if (v.state === "empty") { clearB("py-empty"); return; }
+    if (v.state === "nan") { clearB("py-input"); return; }
+    var r = calcPyeong(v.value);
+    if (!r.valid) { clearB(r.reason); return; }
+    var limitText = r.over85 ? L.over85 : L.within85;
+    setBadge("b-badge", "ok", L.badgeOk);
+    setText("b-main", unit("m2", fmt(r.m2, 2)));
+    setText("b-sub", fill(L.subB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2) }));
+    setText("b-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("b-limit", limitText);
+    setText("b-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("b-edo", unit("jo", fmt(r.edo, 2)));
+    setText("b-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("b-danchi", unit("jo", fmt(r.danchi, 2)));
+    setCallout("b-callout", "good", fill(L.calloutB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearC(reason) {
+    setBadge("c-badge", "warn", L.badgeWarn);
+    setText("c-main", "—");
+    setText("c-sub", L.needFix);
+    ["c-supply", "c-common", "c-contract"].forEach(function (id) { setText(id, "—"); });
+    var body = $("c-body");
+    if (body) body.innerHTML = "";
+    setCallout("c-callout", "warn", errText(reason));
+  }
+
+  function calcC() {
+    var e = parseInput($("excl").value);
+    if (e.state !== "ok") { clearC("excl-input"); return; }
+    var c = parseInput($("common").value);
+    if (c.state === "nan") { clearC("common-input"); return; }
+    var o = parseInput($("other").value);
+    if (o.state === "nan") { clearC("other-input"); return; }
+    var d = parseInput($("supply-direct").value);
+    if (d.state === "nan") { clearC("supply-direct-input"); return; }
+    var r = calcRatio(e.value, c.state === "ok" ? c.value : null, o.state === "ok" ? o.value : null, d.state === "ok" ? d.value : null);
+    if (!r.valid) { clearC(r.reason); return; }
+    setBadge("c-badge", "ok", L.badgeOk);
+    setText("c-main", fmt(r.ratio, 1) + "%");
+    setText("c-sub", fill(L.subC, { excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), ratio: fmt(r.ratio, 1) }));
+    setText("c-supply", fill(L.m2PyeongRow, { m2: fmt(r.supply, 2), pyeong: fmt(r.supplyPyeong, 2) }));
+    setText("c-common", fill(L.m2PyeongRow, { m2: fmt(r.common, 2), pyeong: fmt(r.commonPyeong, 2) }));
+    setText("c-contract", r.contract === null ? L.noOther : fill(L.m2PyeongRow, { m2: fmt(r.contract, 2), pyeong: fmt(r.contractPyeong, 2) }));
+    setCallout("c-callout", r.band === "check" ? "warn" : "good", fill(L.calloutC, { ratio: fmt(r.ratio, 1), excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), supplyPyeong: fmt(r.supplyPyeong, 2), band: L.band[r.band] }));
+    var lab = L.stackLabels;
+    var tb = $("c-body");
+    if (tb) {
+      var rows = "";
+      rows += "<tr><td>" + lab[0] + "</td><td class=\"num\">" + fmt(r.exclusive, 2) + "</td><td class=\"num\">" + fmt(r.exclPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[1] + "</td><td class=\"num\">" + fmt(r.common, 2) + "</td><td class=\"num\">" + fmt(r.commonPyeong, 2) + "</td></tr>";
+      rows += "<tr class=\"stack-sel\"><td>" + lab[2] + "</td><td class=\"num\">" + fmt(r.supply, 2) + "</td><td class=\"num\">" + fmt(r.supplyPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[3] + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.other, 2)) + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.otherPyeong, 2)) + "</td></tr>";
+      rows += "<tr><td>" + lab[4] + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contract, 2)) + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contractPyeong, 2)) + "</td></tr>";
+      tb.innerHTML = rows;
+    }
+  }
+
+  function updateAll() { calcA(); calcB(); calcC(); }
+
+  function showTab(name) {
+    ["area", "reverse", "ratio"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["area", "py", "excl", "common", "other", "supply-direct"].forEach(function (id) {
+    var el = $(id);
+    if (el) { el.addEventListener("input", updateAll); el.addEventListener("change", updateAll); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p1]"), function (btn) {
+    btn.addEventListener("click", function () { $("area").value = btn.getAttribute("data-p1"); calcA(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p2]"), function (btn) {
+    btn.addEventListener("click", function () { $("py").value = btn.getAttribute("data-p2"); calcB(); });
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>

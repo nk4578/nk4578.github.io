@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Area Converter — m², sq ft & pyeong/tsubo | LifeToolHub</title>
+  <meta name="description" content="Convert sq ft, m², pyeong (평), tsubo (坪) and acres. 1,000 sq ft = 92.90 m² = 28.10 pyeong — with exclusive/common area and efficiency ratio.">
+  <link rel="canonical" href="https://nk4578.github.io/en/area-converter.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/pyeong-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/area-converter.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/tsubo-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/pyeong-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LifeToolHub">
+  <meta property="og:title" content="Area Converter — m², sq ft & pyeong/tsubo | LifeToolHub">
+  <meta property="og:description" content="Convert square feet, square meters, pyeong (평), tsubo (坪) and acres, plus exclusive area, common area and the efficiency ratio. Exact NIST factors.">
+  <meta property="og:url" content="https://nk4578.github.io/en/area-converter.html">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .stack-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 560px) { .tab { font-size: .82rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Area Converter — Square Feet, Square Meters, Pyeong & Tsubo",
+  "url": "https://nk4578.github.io/en/area-converter.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "en",
+  "description": "Convert sq ft, m², pyeong (평), tsubo (坪) and acres. 1,000 sq ft = 92.90 m² = 28.10 pyeong — with exclusive/common area and efficiency ratio.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="LifeToolHub home">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>LifeToolHub</span>
+      </a>
+      <nav class="site-nav" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#money">💰 Money &amp; Retirement</a>
+        <a href="index.html#utilities">🛠️ Utilities</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en" aria-current="true">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="index.html#utilities">Everyday Utilities</a> › Area Converter</nav>
+
+      <div class="page-head">
+        <h1>Area Converter — Square Feet, Square Meters, Pyeong &amp; Tsubo</h1>
+        <p>Convert <strong>square feet (ft²), square meters (m²), pyeong (평), tsubo (坪) and acres</strong> in one place: <strong>1,000 sq ft = 92.90 m² = 28.10 pyeong</strong>, <strong>84 m² = 904.17 sq ft = 25.41 pyeong</strong>. A third tab splits a home into <strong>exclusive area, common area and supply area</strong> and shows the <strong>efficiency ratio</strong> (typically 70–80% for apartments, 30–40% for officetels).</p>
+        <p style="font-size:.9rem;color:#475569">Basis: NIST Handbook 44 Appendix C and NIST SP 811 Appendix B.9 (exact unit factors), Federal Register 85 FR 62698 (international foot, 2023) (checked January 2, 2027).</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Calculator tabs">
+        <button type="button" class="tab" role="tab" id="tab-area" aria-selected="true" aria-controls="panel-area" data-tab="area">📐 sq ft → m²</button>
+        <button type="button" class="tab" role="tab" id="tab-reverse" aria-selected="false" aria-controls="panel-reverse" data-tab="reverse" tabindex="-1">🔁 pyeong → m²</button>
+        <button type="button" class="tab" role="tab" id="tab-ratio" aria-selected="false" aria-controls="panel-ratio" data-tab="ratio" tabindex="-1">🏠 Exclusive area &amp; ratio</button>
+      </div>
+
+      <div class="tab-panel" id="panel-area" role="tabpanel" aria-labelledby="tab-area">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="area-input-title">
+            <h2 id="area-input-title">Enter an area in square feet</h2>
+            <div class="field">
+              <label for="area">Area (sq ft)</label>
+              <div class="input-affix"><input type="number" id="area" value="1000" min="0.01" max="10000000" step="0.01" inputmode="decimal"><span class="affix">sq ft</span></div>
+              <span class="hint">0.01–10,000,000 sq ft. The page opens with 1,000 sq ft (about 92.90 m², 28.10 pyeong) already calculated.</span>
+            </div>
+            <div class="chips" role="group" aria-label="Common sizes">
+              <button type="button" class="chip" data-p1="500">500 sq ft</button>
+              <button type="button" class="chip" data-p1="750">750 sq ft</button>
+              <button type="button" class="chip" data-p1="1000">1,000 sq ft</button>
+              <button type="button" class="chip" data-p1="1500">1,500 sq ft</button>
+              <button type="button" class="chip" data-p1="2000">2,000 sq ft</button>
+            </div>
+            <p class="tool-meta">Everything is computed inside your browser and nothing you type is sent to or stored on a server.</p>
+          </section>
+
+          <aside aria-labelledby="a-label">
+            <div class="result">
+              <div class="badge ok" id="a-badge">Calculated</div>
+              <div class="result-label" id="a-label">Area (m²)</div>
+              <div class="result-main" id="a-main">—</div>
+              <div class="result-sub" id="a-sub">—</div>
+              <dl class="rows">
+                <div><dt>Pyeong (평)</dt><dd id="a-pyeong">—</dd></div>
+                <div><dt>Tsubo (坪)</dt><dd id="a-tsubo">—</dd></div>
+                <div><dt>Acres</dt><dd id="a-acre">—</dd></div>
+                <div><dt>Round trip</dt><dd id="a-rev" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="a-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>Reference conversion only</strong> — factors are exact (1 ft² = 0.09290304 m², 1 acre = 43,560 ft²) and rounded half-up to two decimals (six for acres). Floor areas differ by listing; confirm the deed or registry numbers.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-reverse" role="tabpanel" aria-labelledby="tab-reverse" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="py-input-title">
+            <h2 id="py-input-title">Enter pyeong (평) or tsubo (坪)</h2>
+            <div class="field">
+              <label for="py">Area (pyeong / tsubo)</label>
+              <div class="input-affix"><input type="number" id="py" value="25" min="0.01" max="300000" step="0.01" inputmode="decimal"><span class="affix">pyeong</span></div>
+              <span class="hint">0.01–300,000 pyeong. One pyeong equals one tsubo and 400/121 m² (3.305785 m²). The default 25 pyeong is 82.64 m².</span>
+            </div>
+            <div class="chips" role="group" aria-label="Common pyeong sizes">
+              <button type="button" class="chip" data-p2="18">18</button>
+              <button type="button" class="chip" data-p2="24">24</button>
+              <button type="button" class="chip" data-p2="25">25</button>
+              <button type="button" class="chip" data-p2="32">32</button>
+              <button type="button" class="chip" data-p2="33">33</button>
+              <button type="button" class="chip" data-p2="34">34</button>
+            </div>
+            <p class="tool-meta">Examples: 18 pyeong = 59.50 m² = 640.50 sq ft · 25 pyeong = 82.64 m² · 32 pyeong = 105.79 m² = 1,138.66 sq ft · 34 pyeong = 112.40 m².</p>
+          </section>
+
+          <aside aria-labelledby="b-label">
+            <div class="result">
+              <div class="badge ok" id="b-badge">Calculated</div>
+              <div class="result-label" id="b-label">Area (m²)</div>
+              <div class="result-main" id="b-main">—</div>
+              <div class="result-sub" id="b-sub">—</div>
+              <dl class="rows">
+                <div><dt>Square feet</dt><dd id="b-ft2">—</dd></div>
+              </dl>
+              <div class="callout good" id="b-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-ratio" role="tabpanel" aria-labelledby="tab-ratio" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="ratio-input-title">
+            <h2 id="ratio-input-title">Exclusive area, common area and supply area</h2>
+            <div class="field">
+              <label for="excl">Exclusive area (m²)</label>
+              <div class="input-affix"><input type="number" id="excl" value="84.97" min="0.01" max="1000000" step="0.01" inputmode="decimal"><span class="affix">m²</span></div>
+              <span class="hint">The space inside the home — living room, bedrooms, kitchen, bathroom, entry (balcony excluded). This is the number on a Korean sale notice.</span>
+            </div>
+            <div class="field">
+              <label for="common">Residential common area (m²)</label>
+              <div class="input-affix"><input type="number" id="common" value="31.05" min="0" max="1000000" step="0.01" inputmode="decimal"><span class="affix">m²</span></div>
+              <span class="hint">Stairs, corridors, elevators and the shared entry = supply area − exclusive area. If you already know the supply area, use the direct box below instead.</span>
+            </div>
+            <div class="field">
+              <label for="other">Other common area (optional, m²)</label>
+              <div class="input-affix"><input type="number" id="other" min="0" max="1000000" step="0.01" inputmode="decimal" placeholder="e.g. 20"><span class="affix">m²</span></div>
+              <span class="hint">Parking, security office, management office, community rooms. Add it to see the contract area (supply + other common).</span>
+            </div>
+            <div class="field">
+              <label for="supply-direct">Enter supply area directly (optional, m²)</label>
+              <div class="input-affix"><input type="number" id="supply-direct" min="0.01" max="1000000" step="0.01" inputmode="decimal" placeholder="Leave blank to use exclusive + common"><span class="affix">m²</span></div>
+              <span class="hint">If you already know the supply area, put it here. The common area is then shown as supply − exclusive; if both are filled, this value wins.</span>
+            </div>
+          </section>
+
+          <aside aria-labelledby="c-label">
+            <div class="result">
+              <div class="badge ok" id="c-badge">Calculated</div>
+              <div class="result-label" id="c-label">Efficiency ratio</div>
+              <div class="result-main" id="c-main">—</div>
+              <div class="result-sub" id="c-sub">—</div>
+              <dl class="rows">
+                <div><dt>Supply area</dt><dd id="c-supply">—</dd></div>
+                <div><dt>Residential common area</dt><dd id="c-common">—</dd></div>
+                <div><dt>Contract area</dt><dd id="c-contract" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="c-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+        <section class="panel" aria-labelledby="stack-title" style="margin-top:14px">
+          <h3 id="stack-title">Area breakdown</h3>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>Item</th><th class="num">Area (m²)</th><th class="num">Pyeong</th></tr></thead>
+              <tbody id="c-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">Efficiency ratio (%) = exclusive area ÷ supply area × 100, rounded to one decimal. If the supply area is 0 or the exclusive area is larger than the supply area, the tool explains what to fix instead of showing a number.</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 Related Calculators</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="date-calculator.html">
+            <span class="quick-icon" aria-hidden="true">📅</span>
+            <span class="quick-text">
+              <span class="quick-name">Age Calculator, Day Counter &amp; 2027 Holidays</span>
+              <span class="quick-desc">Moving or signing a lease? Count the D-day between two dates, add or subtract days, and check the 2027 holidays for the US (11), Japan (17) and Korea (24).</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">Senior Health &amp; BMI Calculator</span>
+              <span class="quick-desc">Enter height, weight and activity to get BMI, a target weight and daily protein and water needs for ages 65 and over.</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">The formulas — how many square meters is a square foot?</h2>
+        <p><strong>1 square foot = 0.09290304 m²</strong> exactly, because the international foot is defined as exactly 0.3048 m and 0.3048² = 0.09290304. Going the other way, <strong>1 m² = 10.7639104 sq ft</strong>. For the Korean and Japanese units, <strong>1 pyeong (평) = 1 tsubo (坪) = 400/121 m² = 3.305785… m²</strong>, which is <strong>35.5832 sq ft</strong>. An acre is <strong>43,560 sq ft = 4,046.8564224 m²</strong> exactly.</p>
+        <div class="callout">
+          <strong>Conversion formulas</strong>
+          <ul>
+            <li><strong>sq ft → m²</strong> = sq ft × 0.09290304</li>
+            <li><strong>m² → sq ft</strong> = m² ÷ 0.09290304 (≈ m² × 10.763910)</li>
+            <li><strong>m² → pyeong / tsubo</strong> = m² × 0.3025</li>
+            <li><strong>pyeong / tsubo → m²</strong> = pyeong × 400 ÷ 121 (≈ × 3.305785)</li>
+            <li><strong>pyeong / tsubo → sq ft</strong> = pyeong × 400 ÷ 121 ÷ 0.09290304 (≈ × 35.5832)</li>
+            <li><strong>sq ft → acres</strong> = sq ft ÷ 43,560</li>
+          </ul>
+        </div>
+        <p>Worked examples: 1,000 sq ft × 0.09290304 = 92.90304 → <strong>92.90 m²</strong>; 92.90304 × 0.3025 = 28.1032 → <strong>28.10 pyeong</strong>. 84 m² ÷ 0.09290304 = 904.17 → <strong>904.17 sq ft</strong>; 84 × 0.3025 = <strong>25.41 pyeong</strong>. 25 pyeong × 400 ÷ 121 = 82.6446 → <strong>82.64 m²</strong>.</p>
+        <p>Rounding matters at the second decimal. In floating-point arithmetic, 74 × 0.3025 can come out as 22.38499999… instead of 22.385, which would round down to 22.38. This calculator normalises the value to 15 significant digits and then rounds <strong>half-up</strong> (0.5 rounds up), so 74 m² gives <strong>22.39 pyeong</strong> — matching an independent Python check of 72 cases. Acres are shown to six decimals because a house lot is a small fraction of an acre (1,000 sq ft = 0.022957 acre).</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">Quick reference tables</h2>
+        <p>The sizes people look up most often, calculated with the same exact factors and half-up rounding as the converter.</p>
+        <h3>Square feet → m² · pyeong · tsubo · acres</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">sq ft</th><th class="num">m²</th><th class="num">pyeong (평)</th><th class="num">tsubo (坪)</th><th class="num">acres</th></tr></thead>
+            <tbody>
+              <tr><td class="num">500</td><td class="num">46.45</td><td class="num">14.05</td><td class="num">14.05</td><td class="num">0.011478</td></tr>
+              <tr><td class="num">750</td><td class="num">69.68</td><td class="num">21.08</td><td class="num">21.08</td><td class="num">0.017218</td></tr>
+              <tr><td class="num"><strong>1,000</strong></td><td class="num"><strong>92.90</strong></td><td class="num"><strong>28.10</strong></td><td class="num"><strong>28.10</strong></td><td class="num">0.022957</td></tr>
+              <tr><td class="num">1,500</td><td class="num">139.35</td><td class="num">42.15</td><td class="num">42.15</td><td class="num">0.034435</td></tr>
+              <tr><td class="num">2,000</td><td class="num">185.81</td><td class="num">56.21</td><td class="num">56.21</td><td class="num">0.045914</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Square meters → sq ft · pyeong</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">m²</th><th class="num">sq ft</th><th class="num">pyeong / tsubo</th></tr></thead>
+            <tbody>
+              <tr><td class="num">59</td><td class="num">635.07</td><td class="num">17.85</td></tr>
+              <tr><td class="num">74</td><td class="num">796.53</td><td class="num">22.39</td></tr>
+              <tr><td class="num"><strong>84</strong></td><td class="num"><strong>904.17</strong></td><td class="num"><strong>25.41</strong></td></tr>
+              <tr><td class="num">85</td><td class="num">914.93</td><td class="num">25.71</td></tr>
+              <tr><td class="num">101</td><td class="num">1,087.15</td><td class="num">30.55</td></tr>
+              <tr><td class="num">120</td><td class="num">1,291.67</td><td class="num">36.30</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Pyeong / tsubo → m² · sq ft</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">pyeong / tsubo</th><th class="num">m²</th><th class="num">sq ft</th></tr></thead>
+            <tbody>
+              <tr><td class="num">18</td><td class="num">59.50</td><td class="num">640.50</td></tr>
+              <tr><td class="num">24</td><td class="num">79.34</td><td class="num">854.00</td></tr>
+              <tr><td class="num"><strong>25</strong></td><td class="num"><strong>82.64</strong></td><td class="num"><strong>889.58</strong></td></tr>
+              <tr><td class="num">32</td><td class="num">105.79</td><td class="num">1,138.66</td></tr>
+              <tr><td class="num">33</td><td class="num">109.09</td><td class="num">1,174.24</td></tr>
+              <tr><td class="num">34</td><td class="num">112.40</td><td class="num">1,209.83</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">Area units: 1 acre = 43,560 sq ft = 4,046.86 m² = 1,224.17 pyeong. 1 hectare (10,000 m²) = 107,639 sq ft = 3,025 pyeong. 1 m² = 0.000247 acre.</p>
+      </section>
+
+      <section class="section" aria-labelledby="pyeong-title">
+        <h2 id="pyeong-title">Why 1,000 sq ft is 28.10 pyeong — pyeong, tsubo and the shaku</h2>
+        <p><strong>Pyeong (평)</strong> is the Korean name and <strong>tsubo (坪)</strong> the Japanese name for the same unit of area: a square six <em>shaku</em> on a side. When Japan set the shaku at 10/33 metre in 1891, one tsubo became (6 × 10/33)² = (20/11)² = <strong>400/121 m²</strong>, about 3.305785 m². Korea used the same 6-shaku square as pyeong, so the two names convert identically: 1 pyeong = 1 tsubo = 3.305785 m² = 35.5832 sq ft.</p>
+        <p>Neither unit is part of the International System of Units. In Korea the legal unit for area is the square metre (계량에 관한 법률), and since 2007 real-estate notices have been expected to show m²; in Japan the Real Estate Fair Trade Council's rules likewise require advertisements to state areas in metres, and when a room is described in tatami mats, the rules say one mat means at least 1.62 m². Pyeong and tsubo remain in everyday speech because they are intuitive: a "33-pyeong apartment" in Korea is an apartment whose <em>supply area</em> is around 109 m², while its <em>exclusive area</em> is 84 m² — 25.41 pyeong.</p>
+        <p>That is why listings can describe the same home as 84 m² and as "33 pyeong" at the same time. Check which area the number refers to before comparing prices per pyeong: 84 m² of exclusive area at 3.305785 m² per pyeong is 25.41 pyeong, and the gap to 33 pyeong is the shared building area (stairs, corridors, elevators).</p>
+      </section>
+
+      <section class="section" aria-labelledby="foot-title">
+        <h2 id="foot-title">Square feet and the international foot — why 0.09290304</h2>
+        <p>The foot used in the United States is the <strong>international foot</strong>, defined since a 1959 agreement as exactly <strong>0.3048 metre</strong>. Squaring it gives one square foot = 0.09290304 m² exactly — the factor printed in NIST Handbook 44 Appendix C and NIST SP 811 Appendix B.9. For sixty years a second definition, the "U.S. survey foot" (1200/3937 m), was used for surveying; its square was 0.0929034116 m², about 4 parts per million larger.</p>
+        <p>In 2020 NIST and NOAA published a final determination (Federal Register, 85 FR 62698) retiring the U.S. survey foot after December 31, 2022, so that from January 1, 2023 every foot-based measurement — including area — uses 0.3048 m exactly. This converter therefore uses <strong>0.09290304 m² per sq ft</strong> for every copy of the page, including survey-style conversions. The difference is only about 0.4 square feet per acre, but using a single factor keeps census records, deeds and this tool consistent.</p>
+        <p>An acre is exactly 43,560 sq ft (a chain by a furlong: 66 ft × 660 ft), or 4,046.8564224 m². A hectare is 10,000 m² = 107,639.1 sq ft = 2.47105 acres. If you are comparing a U.S. lot in acres with a Korean or Japanese listing in pyeong, convert acres → sq ft → m² → pyeong with the same factors above.</p>
+      </section>
+
+      <section class="section" aria-labelledby="ratio-title">
+        <h2 id="ratio-title">Exclusive area, supply area and the efficiency ratio</h2>
+        <p>Korean apartment listings quote three areas that are easy to mix up:</p>
+        <ul>
+          <li><strong>Exclusive area (전용면적)</strong> — the space inside your front door: living room, bedrooms, kitchen, bathroom, entry. Balconies are not counted.</li>
+          <li><strong>Residential common area (주거공용면적)</strong> — stairs, corridors, elevators and the shared entrance on the residential floors.</li>
+          <li><strong>Supply area (공급면적)</strong> = exclusive area + residential common area. This is the number brokers usually quote, and the old "pyeong" size was based on it.</li>
+          <li><strong>Contract area (계약면적)</strong> = supply area + other common area (parking, security office, management office, community rooms). Officetel sale areas are quoted on this basis.</li>
+        </ul>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Item</th><th>What it covers</th><th>Example (illustrative)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Exclusive area</strong></td><td>Living room, bedrooms, kitchen, bathroom, entry (no balcony)</td><td>84.97 m² = <strong>25.70 pyeong</strong></td></tr>
+              <tr><td>Residential common area</td><td>Entry, stairs, corridors, elevators (residential floors)</td><td>31.05 m² = 9.39 pyeong</td></tr>
+              <tr><td><strong>Supply area</strong></td><td>Exclusive + residential common</td><td>116.02 m² = <strong>35.10 pyeong</strong></td></tr>
+              <tr><td>Other common area</td><td>Parking, security office, management office, community rooms</td><td>Varies by complex</td></tr>
+              <tr><td><strong>Contract area</strong></td><td>Supply + other common (basis for officetel sale area)</td><td>Varies by complex</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">The example numbers (84.97 / 31.05 / 116.02 m²) are a made-up but typical complex; actual areas differ by complex and unit type.</p>
+        <p>The <strong>efficiency ratio</strong> (전용률) is <strong>exclusive area ÷ supply area × 100</strong>. Korea's Ministry of Land, Infrastructure and Transport describes the usual range as about <strong>70–80% for apartments</strong> and <strong>30–40% for officetels</strong> (studios with long corridors and shared facilities). In the example, 84.97 ÷ 116.02 × 100 = <strong>73.2%</strong>. For the same supply area, a higher ratio means more usable space; a result outside the usual bands is a prompt to check which area the listing is quoting.</p>
+        <p>The third tab also handles the case where you know the supply area directly: enter it in the direct box and the tool works out the common area as supply − exclusive. If you add an other-common area, it also returns the contract area.</p>
+      </section>
+
+      <section class="section" aria-labelledby="check-title">
+        <h2 id="check-title">What to check before you sign a lease or buy</h2>
+        <ol>
+          <li><strong>Exclusive or supply?</strong> A Korean "84 m²" listing is usually the exclusive area (25.41 pyeong); a "33-pyeong" listing is the supply area (about 109 m²). Compare like with like.</li>
+          <li><strong>Efficiency ratio</strong> — the same supply area can hide very different living space, especially between apartments and officetels.</li>
+          <li><strong>Balcony</strong> — a balcony is a "service area" counted in none of the three areas. Extending it enlarges your living space but does not change the registered area.</li>
+          <li><strong>Other common area</strong> — parking, community rooms and management offices change the contract area and the maintenance fee.</li>
+          <li><strong>Confirm the document</strong> — the sale contract, registry and building register hold the official numbers; advertising and show units can round or relabel them.</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">How to use this converter — three tabs</h2>
+        <ul>
+          <li><strong>sq ft → m²</strong> — enter an area in square feet to get m² (two decimals), pyeong, tsubo, acres and a round-trip check. Quick buttons cover 500 to 2,000 sq ft.</li>
+          <li><strong>pyeong → m²</strong> — enter pyeong (or tsubo) to get m² and square feet. Buttons cover 18, 24, 25, 32, 33 and 34 pyeong.</li>
+          <li><strong>Exclusive area &amp; ratio</strong> — enter exclusive area and residential common area (or the supply area directly) plus an optional other common area to see supply area, efficiency ratio, contract area and a breakdown table.</li>
+        </ul>
+        <p>Accepted ranges: sq ft 0.01–10,000,000, pyeong 0.01–300,000, exclusive and supply area 0.01–1,000,000 m², common areas 0–1,000,000 m². Blank, non-numeric, negative or out-of-range values, or an exclusive area larger than the supply area, clear the result and explain what to fix. Nothing you type leaves the browser, and the page does not use localStorage.</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details class="faq">
+          <summary>How many square feet is 84 m²?</summary>
+          <div class="faq-body"><p>84 ÷ 0.09290304 = <strong>904.17 sq ft</strong>. In pyeong that is 84 × 0.3025 = <strong>25.41 pyeong</strong>. Korean apartments sold as "84 m²" usually quote the exclusive area, which is why they are also called 25-pyeong units.</p></div>
+        </details>
+        <details class="faq">
+          <summary>How many square meters is 1,000 sq ft?</summary>
+          <div class="faq-body"><p>1,000 × 0.09290304 = <strong>92.90 m²</strong>, which is <strong>28.10 pyeong</strong> (or 28.10 tsubo) and 0.022957 acre.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is a pyeong the same as a tsubo?</summary>
+          <div class="faq-body"><p>Yes. Both name a six-shaku square: 400/121 m², or about 3.305785 m² and 35.5832 sq ft. Pyeong (평) is the Korean spelling and tsubo (坪) the Japanese one.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why is 1 square foot 0.09290304 m²?</summary>
+          <div class="faq-body"><p>Because the international foot is exactly 0.3048 m, and 0.3048 × 0.3048 = 0.09290304. NIST lists this exact factor in Handbook 44 Appendix C and SP 811 Appendix B.9. The old U.S. survey foot was retired on January 1, 2023 (85 FR 62698).</p></div>
+        </details>
+        <details class="faq">
+          <summary>How many acres is a lot of 10,000 sq ft?</summary>
+          <div class="faq-body"><p>10,000 ÷ 43,560 = <strong>0.2296 acre</strong> (0.229568). One acre is exactly 43,560 sq ft = 4,046.8564224 m² = about 1,224 pyeong.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the difference between exclusive area and supply area?</summary>
+          <div class="faq-body"><p>Exclusive area is the space inside the home (living room, bedrooms, kitchen, bathroom, entry — no balcony). Supply area adds the residential common area: stairs, corridors and elevators. Sale notices in Korea quote exclusive area, while brokers usually quote supply area.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is a good efficiency ratio?</summary>
+          <div class="faq-body"><p>Korea's Ministry of Land, Infrastructure and Transport describes about <strong>70–80% for apartments</strong> and <strong>30–40% for officetels</strong>. In our example, 84.97 m² exclusive ÷ 116.02 m² supply = <strong>73.2%</strong>. A value outside the usual bands means you should check which area is being quoted.</p></div>
+        </details>
+        <details class="faq">
+          <summary>What is the contract area?</summary>
+          <div class="faq-body"><p>Contract area = supply area + other common area (parking, security office, management office, community rooms). Officetel sale areas use this basis, so a "20-pyeong" officetel can have a much smaller exclusive area.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Does a balcony count in the area?</summary>
+          <div class="faq-body"><p>No. A balcony is a service area counted in none of the exclusive, common or contract areas. Extending it into the living room adds usable space but does not change the registered exclusive area.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Why does 74 m² show 22.39 pyeong instead of 22.38?</summary>
+          <div class="faq-body"><p>74 × 0.3025 = 22.385 exactly, which rounds half-up to 22.39. Floating-point arithmetic can produce 22.384999…, which would round down, so the page normalises to 15 significant digits before rounding.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Is anything I type stored or sent?</summary>
+          <div class="faq-body"><p>No. Every conversion runs in JavaScript in your browser; nothing is sent to a server and the page does not use localStorage or cookies. Reloading clears your inputs.</p></div>
+        </details>
+        <details class="faq">
+          <summary>Are the results legal or tax advice?</summary>
+          <div class="faq-body"><p>No. These are reference conversions of the numbers you enter. Official areas come from the sale contract, property registry and building register, and taxes or fees based on area follow the rules of the country concerned — check with the relevant authority or a qualified professional.</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">Basis date &amp; official sources</h2>
+        <div class="callout">
+          <strong>Basis date</strong> checked January 2, 2027 · <strong>Assumptions</strong> 1 ft² = 0.09290304 m² and 1 acre = 43,560 ft² (exact, international foot), 1 m² = 0.3025 pyeong and 1 pyeong = 1 tsubo = 400/121 m² (exact). Results are rounded half-up to two decimals (six for acres). The efficiency ratio is exclusive area ÷ supply area × 100, and the 70–80% / 30–40% bands are the usual ranges described by Korea's Ministry of Land, Infrastructure and Transport — they vary by complex and unit type. This page is not legal, tax or real-estate advice.<br>
+          <strong>Official sources</strong>
+          <ul>
+            <li><a href="https://www.nist.gov/system/files/documents/2024/01/14/NIST%20HB%2044%202024%20Appendix%20C%20General%20Tables%20of%20Units%20of%20Measurement.pdf" target="_blank" rel="noopener noreferrer">NIST Handbook 44 (2024) Appendix C — General Tables of Units of Measurement (1 ft² = 0.09290304 m², 1 acre = 4,046.8564224 m²)</a></li>
+            <li><a href="https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9" target="_blank" rel="noopener noreferrer">NIST SP 811 Appendix B.9 — Factors for units listed by kind of quantity (square foot to square meter)</a></li>
+            <li><a href="https://www.federalregister.gov/documents/2020/10/05/2020-21902/deprecation-of-the-united-states-us-survey-foot" target="_blank" rel="noopener noreferrer">Federal Register 85 FR 62698 (2020) — Deprecation of the United States (U.S.) Survey Foot (1 foot = 0.3048 m exactly)</a></li>
+            <li><a href="https://www.nist.gov/pml/us-surveyfoot" target="_blank" rel="noopener noreferrer">NIST — U.S. Survey Foot: Revised Unit Conversion Factors</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">More tools you may like</h2>
+        <div class="grid">
+          <a class="card" href="electricity-cost.html">
+            <span class="card-icon" aria-hidden="true">🔌</span>
+            <span class="card-tag">Utility · Energy bills</span>
+            <h3>Appliance Electricity Cost Calculator</h3>
+            <p>Enter an appliance's watts, hours of use and your price per kWh to see the cost per day, month and year — with presets for heaters, dryers and air conditioners.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="date-calculator.html">
+            <span class="card-icon" aria-hidden="true">📅</span>
+            <span class="card-tag">Utility · Dates &amp; holidays</span>
+            <h3>Age Calculator, Day Counter &amp; 2027 Holidays</h3>
+            <p>Get your age, the D-day to your next birthday, days between dates, and the 2027 holidays for the US (11), Japan (17) and Korea (24).</p>
+            <span class="card-cta">Open →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">Utility · Health</span>
+            <h3>Senior Health &amp; BMI Calculator</h3>
+            <p>Enter height, weight and activity to get BMI, a target weight, and daily protein and water needs for ages 65 and over.</p>
+            <span class="card-cta">Open →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>LifeToolHub</h4>
+          <p>Free calculators and small everyday tools in one place. Everything is computed inside your browser and never sent to a server.</p>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <ul>
+            <li><a href="401k-ira-calculator.html">401(k) &amp; Employer Match Calculator</a></li>
+            <li><a href="social-security-age.html">Social Security Claiming Age</a></li>
+            <li><a href="compound-interest.html">Compound Interest Calculator</a></li>
+            <li><a href="deposit-interest.html">Savings &amp; CD After-Tax Interest Calculator</a></li>
+            <li><a href="retirement-drawdown.html">Retirement Drawdown Calculator</a></li>
+            <li><a href="unemployment-benefit.html">Severance &amp; Unemployment Benefit Estimator</a></li>
+            <li><a href="hourly-to-salary.html">Hourly to Annual Salary + Overtime Calculator</a></li>
+            <li><a href="severance-pay.html">Severance Pay &amp; Final Paycheck Estimator</a></li>
+            <li><a href="gift-tax.html">US Gift Tax Calculator (2026)</a></li>
+            <li><a href="estate-tax.html">US Federal Estate Tax Calculator (2026)</a></li>
+            <li><a href="retirement-tax.html">Retirement Income Tax Calculator (2026)</a></li>
+            <li><a href="loan-calculator.html">Loan &amp; Mortgage Payoff Calculator</a></li>
+            <li><a href="senior-health.html">Senior Health &amp; BMI Calculator</a></li>
+            <li><a href="retirement-earnings-test.html">Retirement Earnings &amp; Social Security Withholding Calculator</a></li>
+            <li><a href="large-memo.html">Large-Text Notepad &amp; Word Counter</a></li>
+            <li><a href="sleep-calculator.html">Sleep Cycle Calculator</a></li>
+            <li><a href="electricity-cost.html">Appliance Electricity Cost Calculator</a></li>
+            <li><a href="wind-chill.html">Winter Wind Chill &amp; Indoor Humidity Calculator</a></li>
+            <li><a href="bmr-calculator.html">BMR &amp; Daily Calorie Calculator (Mifflin-St Jeor)</a></li>
+            <li><a href="blood-pressure.html">Home Blood Pressure Checker &amp; 7-Day Log</a></li>
+            <li><a href="date-calculator.html">Age Calculator, Day Counter &amp; 2027 Holidays</a></li>
+            <li><a href="walking-calorie.html">Walking Calorie &amp; Steps Calculator</a></li>
+            <li><a href="area-converter.html">Area Converter — Square Feet, m², Pyeong &amp; Tsubo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub repository</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>All results are reference conversions only. We use the exact definitions 1 ft² = 0.09290304 m² and 1 pyeong = 1 tsubo = 400/121 m² and round half-up to two decimals (six for acres). Floor areas vary by listing — confirm the numbers on the deed, registry or building register. Not legal or tax advice.</p>
+        <p>© 2026 LifeToolHub · Your inputs stay in your browser and are never stored on a server.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var M2_PER_PYEONG = 400 / 121;
+var M2_TO_PYEONG = 0.3025;
+var FT2_TO_M2 = 0.09290304;
+var ACRE_M2 = 4046.8564224;
+var TATAMI = { chugyo: 1.82 * 0.91, edo: 1.76 * 0.88, kyo: 1.91 * 0.955, danchi: 1.70 * 0.85, ad: 1.62 };
+var LIMITS = {
+  m2Min: 0.01, m2Max: 1000000,
+  pyeongMin: 0.01, pyeongMax: 300000,
+  ft2Min: 0.01, ft2Max: 10000000,
+  exclMin: 0.01, exclMax: 1000000,
+  commonMin: 0, commonMax: 1000000,
+  otherMin: 0, otherMax: 1000000
+};
+
+function normalizeNum(x) { return Number(Number(x).toPrecision(15)); }
+function rh(x, dp) {
+  var f = Math.pow(10, dp);
+  return Math.floor(normalizeNum(x) * f + 0.5 + 1e-9) / f;
+}
+function fmt(x, dp) { return rh(x, dp).toFixed(dp); }
+function inRange(v, lo, hi) { return typeof v === "number" && isFinite(v) && v >= lo && v <= hi; }
+
+function m2ToPyeong(m2) { return rh(m2 * M2_TO_PYEONG, 2); }
+function pyeongToM2(p) { return rh(p * M2_PER_PYEONG, 2); }
+function m2ToFt2(m2) { return rh(m2 / FT2_TO_M2, 2); }
+function ft2ToM2(ft2) { return rh(ft2 * FT2_TO_M2, 2); }
+function pyeongToFt2(p) { return rh(p * M2_PER_PYEONG / FT2_TO_M2, 2); }
+function ft2ToPyeong(ft2) { return rh(ft2 * FT2_TO_M2 * M2_TO_PYEONG, 2); }
+function m2ToAcre(m2) { return rh(m2 / ACRE_M2, 6); }
+function ft2ToAcre(ft2) { return rh(ft2 / 43560, 6); }
+function tatamiOf(m2, size) { return rh(m2 / size, 2); }
+function quickPyeong(m2) { return rh(m2 * 0.3, 1); }
+
+function calcM2(m2) {
+  if (!inRange(m2, LIMITS.m2Min, LIMITS.m2Max)) return { valid: false, reason: "m2-range" };
+  var p = m2ToPyeong(m2);
+  return {
+    valid: true, m2: m2, pyeong: p, tsubo: p, ft2: m2ToFt2(m2), quick: quickPyeong(m2),
+    within85: m2 <= 85, acre: m2ToAcre(m2),
+    chugyo: tatamiOf(m2, TATAMI.chugyo), edo: tatamiOf(m2, TATAMI.edo), kyo: tatamiOf(m2, TATAMI.kyo),
+    danchi: tatamiOf(m2, TATAMI.danchi), ad: tatamiOf(m2, TATAMI.ad)
+  };
+}
+
+function calcPyeong(p) {
+  if (!inRange(p, LIMITS.pyeongMin, LIMITS.pyeongMax)) return { valid: false, reason: "pyeong-range" };
+  var raw = p * M2_PER_PYEONG;
+  return {
+    valid: true, pyeong: p, m2Raw: raw, m2: rh(raw, 2), ft2: pyeongToFt2(p), over85: raw > 85,
+    chugyo: tatamiOf(raw, TATAMI.chugyo), edo: tatamiOf(raw, TATAMI.edo), kyo: tatamiOf(raw, TATAMI.kyo),
+    danchi: tatamiOf(raw, TATAMI.danchi), ad: tatamiOf(raw, TATAMI.ad)
+  };
+}
+
+function calcFt2(ft2) {
+  if (!inRange(ft2, LIMITS.ft2Min, LIMITS.ft2Max)) return { valid: false, reason: "ft2-range" };
+  var raw = ft2 * FT2_TO_M2;
+  var p = rh(raw * M2_TO_PYEONG, 2);
+  return { valid: true, ft2: ft2, m2Raw: raw, m2: rh(raw, 2), pyeong: p, tsubo: p, acre: rh(raw / ACRE_M2, 6) };
+}
+
+function ratioBand(ratio) {
+  if (ratio >= 70 && ratio <= 80) return "apt";
+  if (ratio >= 30 && ratio <= 40) return "officetel";
+  return "check";
+}
+
+function calcRatio(excl, common, other, supplyDirect) {
+  if (!inRange(excl, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "excl-range" };
+  var directOn = (supplyDirect !== null && supplyDirect !== undefined);
+  var commonOn = (common !== null && common !== undefined);
+  var otherOn = (other !== null && other !== undefined);
+  if (directOn && !inRange(supplyDirect, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "supply-direct-range" };
+  if (!directOn) {
+    if (!commonOn) return { valid: false, reason: "common-empty" };
+    if (!inRange(common, LIMITS.commonMin, LIMITS.commonMax)) return { valid: false, reason: "common-range" };
+  }
+  if (otherOn && !inRange(other, LIMITS.otherMin, LIMITS.otherMax)) return { valid: false, reason: "other-range" };
+  var supplyRaw = directOn ? supplyDirect : excl + common;
+  if (!(supplyRaw > 0)) return { valid: false, reason: "supply-zero" };
+  if (excl > supplyRaw + 1e-9) return { valid: false, reason: "exclusive-over" };
+  var ratio = rh(excl / supplyRaw * 100, 1);
+  var commonOut = rh(supplyRaw - excl, 2);
+  var contractRaw = otherOn ? supplyRaw + other : null;
+  return {
+    valid: true, exclusive: excl, common: commonOut, commonPyeong: rh(commonOut * M2_TO_PYEONG, 2),
+    exclPyeong: rh(excl * M2_TO_PYEONG, 2), supply: rh(supplyRaw, 2), supplyPyeong: rh(supplyRaw * M2_TO_PYEONG, 2),
+    ratio: ratio, band: ratioBand(ratio), other: otherOn ? other : null,
+    otherPyeong: otherOn ? rh(other * M2_TO_PYEONG, 2) : null,
+    contract: contractRaw === null ? null : rh(contractRaw, 2),
+    contractPyeong: contractRaw === null ? null : rh(contractRaw * M2_TO_PYEONG, 2),
+    direct: directOn
+  };
+}
+
+var L = {"badgeOk": "Calculated", "badgeWarn": "Check input", "needFix": "Check the value you entered.", "mode1": "ft2", "units": {"m2": "{v} m²", "pyeong": "{v} pyeong", "ft2": "{v} sq ft", "acre": "{v} acre", "jo": "{v} jo", "tsubo": "{v} tsubo"}, "subA1": "{ft2} sq ft = {m2} m² = {pyeong} pyeong = {tsubo} tsubo", "revA": "{m2} m² = {ft2} sq ft", "calloutA1": "{ft2} sq ft is {m2} m² — about {pyeong} pyeong (평) or {tsubo} tsubo (坪), and {acre} acre. One pyeong equals one tsubo: 3.305785 m² or 35.58 sq ft.", "subB": "{pyeong} pyeong = {m2} m² = {ft2} sq ft", "calloutB": "{pyeong} pyeong (평) equals {pyeong} tsubo (坪) — {m2} m², or {ft2} sq ft. One pyeong is 400/121 m² (3.305785 m²) and about 35.58 sq ft.", "subC": "Exclusive {excl} m² ÷ supply {supply} m² = {ratio}%", "m2PyeongRow": "{m2} m² ({pyeong} pyeong)", "noOther": "Add an other-common area to see the contract area", "stackLabels": ["Exclusive area", "Residential common area", "Supply area", "Other common area", "Contract area"], "band": {"apt": "This is within the usual apartment range (70–80%).", "officetel": "This is within the usual officetel range (30–40%).", "check": "This is outside the usual apartment (70–80%) and officetel (30–40%) bands — check which area is quoted."}, "calloutC": "Efficiency ratio = exclusive area {excl} m² ÷ supply area {supply} m² × 100 = {ratio}%. {band} The supply area is {supplyPyeong} pyeong.", "within85": "", "over85": "", "err": {"area-empty": "Enter an area in square feet.", "area-input": "Area must be a number.", "ft2-range": "Enter an area between 0.01 and 10,000,000 sq ft.", "py-empty": "Enter a pyeong value.", "py-input": "Pyeong must be a number.", "pyeong-range": "Enter pyeong between 0.01 and 300,000.", "excl-input": "Enter the exclusive area as a number.", "excl-range": "Exclusive area must be between 0.01 and 1,000,000 m².", "common-empty": "Enter the residential common area, or enter the supply area directly.", "common-input": "Residential common area must be a number.", "common-range": "Residential common area must be between 0 and 1,000,000 m².", "other-input": "Other common area must be a number.", "other-range": "Other common area must be between 0 and 1,000,000 m².", "supply-direct-input": "Supply area must be a number.", "supply-direct-range": "Supply area must be between 0.01 and 1,000,000 m².", "exclusive-over": "The exclusive area cannot be larger than the supply area. Check the supply area.", "supply-zero": "The supply area must be greater than 0.", "generic": "Check the value you entered."}};
+
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function numIn(n) { return groupNum(trimNum(n)); }
+  function unit(key, v) { return fill(L.units[key], { v: v }); }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function clearA(reason) {
+    setBadge("a-badge", "warn", L.badgeWarn);
+    setText("a-main", "—");
+    setText("a-sub", L.needFix);
+    ["a-pyeong", "a-tsubo", "a-ft2", "a-acre", "a-quick", "a-limit", "a-rev", "a-chugyo", "a-edo", "a-kyo", "a-danchi", "a-ad"].forEach(function (id) { setText(id, "—"); });
+    setCallout("a-callout", "warn", errText(reason));
+  }
+
+  function calcA() {
+    var v = parseInput($("area").value);
+    if (v.state === "empty") { clearA("area-empty"); return; }
+    if (v.state === "nan") { clearA("area-input"); return; }
+    if (L.mode1 === "ft2") {
+      var f = calcFt2(v.value);
+      if (!f.valid) { clearA(f.reason); return; }
+      setBadge("a-badge", "ok", L.badgeOk);
+      setText("a-main", unit("m2", fmt(f.m2, 2)));
+      setText("a-sub", fill(L.subA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      setText("a-pyeong", unit("pyeong", fmt(f.pyeong, 2)));
+      setText("a-tsubo", unit("tsubo", fmt(f.tsubo, 2)));
+      setText("a-acre", unit("acre", fmt(f.acre, 6)));
+      setText("a-rev", fill(L.revA, { m2: fmt(f.m2, 2), ft2: numIn(f.ft2) }));
+      setCallout("a-callout", "good", fill(L.calloutA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      return;
+    }
+    var r = calcM2(v.value);
+    if (!r.valid) { clearA(r.reason); return; }
+    var limitText = r.within85 ? L.within85 : L.over85;
+    setBadge("a-badge", "ok", L.badgeOk);
+    setText("a-main", unit("pyeong", fmt(r.pyeong, 2)));
+    setText("a-sub", fill(L.subA1, { m2: fmt(r.m2, 2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), tsubo: fmt(r.tsubo, 2), quick: fmt(r.quick, 1) }));
+    setText("a-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("a-quick", fill(L.quickRow, { q: fmt(r.quick, 1), m2: numIn(r.m2) }));
+    setText("a-limit", limitText);
+    setText("a-rev", fill(L.revA, { pyeong: fmt(r.pyeong, 2), m2: fmt(pyeongToM2(r.pyeong), 2) }));
+    setText("a-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("a-edo", unit("jo", fmt(r.edo, 2)));
+    setText("a-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("a-danchi", unit("jo", fmt(r.danchi, 2)));
+    setText("a-ad", unit("jo", fmt(r.ad, 2)));
+    setCallout("a-callout", "good", fill(L.calloutA1, { m2: numIn(r.m2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), quick: fmt(r.quick, 1), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearB(reason) {
+    setBadge("b-badge", "warn", L.badgeWarn);
+    setText("b-main", "—");
+    setText("b-sub", L.needFix);
+    ["b-ft2", "b-limit", "b-chugyo", "b-edo", "b-kyo", "b-danchi"].forEach(function (id) { setText(id, "—"); });
+    setCallout("b-callout", "warn", errText(reason));
+  }
+
+  function calcB() {
+    var v = parseInput($("py").value);
+    if (v.state === "empty") { clearB("py-empty"); return; }
+    if (v.state === "nan") { clearB("py-input"); return; }
+    var r = calcPyeong(v.value);
+    if (!r.valid) { clearB(r.reason); return; }
+    var limitText = r.over85 ? L.over85 : L.within85;
+    setBadge("b-badge", "ok", L.badgeOk);
+    setText("b-main", unit("m2", fmt(r.m2, 2)));
+    setText("b-sub", fill(L.subB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2) }));
+    setText("b-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("b-limit", limitText);
+    setText("b-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("b-edo", unit("jo", fmt(r.edo, 2)));
+    setText("b-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("b-danchi", unit("jo", fmt(r.danchi, 2)));
+    setCallout("b-callout", "good", fill(L.calloutB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearC(reason) {
+    setBadge("c-badge", "warn", L.badgeWarn);
+    setText("c-main", "—");
+    setText("c-sub", L.needFix);
+    ["c-supply", "c-common", "c-contract"].forEach(function (id) { setText(id, "—"); });
+    var body = $("c-body");
+    if (body) body.innerHTML = "";
+    setCallout("c-callout", "warn", errText(reason));
+  }
+
+  function calcC() {
+    var e = parseInput($("excl").value);
+    if (e.state !== "ok") { clearC("excl-input"); return; }
+    var c = parseInput($("common").value);
+    if (c.state === "nan") { clearC("common-input"); return; }
+    var o = parseInput($("other").value);
+    if (o.state === "nan") { clearC("other-input"); return; }
+    var d = parseInput($("supply-direct").value);
+    if (d.state === "nan") { clearC("supply-direct-input"); return; }
+    var r = calcRatio(e.value, c.state === "ok" ? c.value : null, o.state === "ok" ? o.value : null, d.state === "ok" ? d.value : null);
+    if (!r.valid) { clearC(r.reason); return; }
+    setBadge("c-badge", "ok", L.badgeOk);
+    setText("c-main", fmt(r.ratio, 1) + "%");
+    setText("c-sub", fill(L.subC, { excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), ratio: fmt(r.ratio, 1) }));
+    setText("c-supply", fill(L.m2PyeongRow, { m2: fmt(r.supply, 2), pyeong: fmt(r.supplyPyeong, 2) }));
+    setText("c-common", fill(L.m2PyeongRow, { m2: fmt(r.common, 2), pyeong: fmt(r.commonPyeong, 2) }));
+    setText("c-contract", r.contract === null ? L.noOther : fill(L.m2PyeongRow, { m2: fmt(r.contract, 2), pyeong: fmt(r.contractPyeong, 2) }));
+    setCallout("c-callout", r.band === "check" ? "warn" : "good", fill(L.calloutC, { ratio: fmt(r.ratio, 1), excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), supplyPyeong: fmt(r.supplyPyeong, 2), band: L.band[r.band] }));
+    var lab = L.stackLabels;
+    var tb = $("c-body");
+    if (tb) {
+      var rows = "";
+      rows += "<tr><td>" + lab[0] + "</td><td class=\"num\">" + fmt(r.exclusive, 2) + "</td><td class=\"num\">" + fmt(r.exclPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[1] + "</td><td class=\"num\">" + fmt(r.common, 2) + "</td><td class=\"num\">" + fmt(r.commonPyeong, 2) + "</td></tr>";
+      rows += "<tr class=\"stack-sel\"><td>" + lab[2] + "</td><td class=\"num\">" + fmt(r.supply, 2) + "</td><td class=\"num\">" + fmt(r.supplyPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[3] + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.other, 2)) + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.otherPyeong, 2)) + "</td></tr>";
+      rows += "<tr><td>" + lab[4] + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contract, 2)) + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contractPyeong, 2)) + "</td></tr>";
+      tb.innerHTML = rows;
+    }
+  }
+
+  function updateAll() { calcA(); calcB(); calcC(); }
+
+  function showTab(name) {
+    ["area", "reverse", "ratio"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["area", "py", "excl", "common", "other", "supply-direct"].forEach(function (id) {
+    var el = $(id);
+    if (el) { el.addEventListener("input", updateAll); el.addEventListener("change", updateAll); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p1]"), function (btn) {
+    btn.addEventListener("click", function () { $("area").value = btn.getAttribute("data-p1"); calcA(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p2]"), function (btn) {
+    btn.addEventListener("click", function () { $("py").value = btn.getAttribute("data-p2"); calcB(); });
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>

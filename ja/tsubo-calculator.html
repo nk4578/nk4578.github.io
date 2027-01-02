@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PEVRX04P10"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PEVRX04P10');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>坪・平米 換算計算機 — 坪↔㎡・畳・平方フィート | くらしツールハブ</title>
+  <meta name="description" content="84㎡は25.41坪。坪・㎡・畳（中京間・江戸間・京間・団地間）・平方フィートを換算します。1畳1.62㎡の不動産広告基準や、専有面積と共用面積から専有率（韓国の専用率）も計算できます。">
+  <link rel="canonical" href="https://nk4578.github.io/ja/tsubo-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://nk4578.github.io/pyeong-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://nk4578.github.io/en/area-converter.html">
+  <link rel="alternate" hreflang="ja" href="https://nk4578.github.io/ja/tsubo-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://nk4578.github.io/pyeong-calculator.html">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="くらしツールハブ">
+  <meta property="og:title" content="坪・平米 換算計算機 — 坪↔㎡・畳・平方フィート | くらしツールハブ">
+  <meta property="og:description" content="坪・平米・畳・平方フィートを換算。84㎡ = 25.41坪、中京間で約50.72畳。京間・江戸間・団地間の畳数と1畳1.62㎡の広告基準、専有率の計算も。">
+  <meta property="og:url" content="https://nk4578.github.io/ja/tsubo-calculator.html">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css?v=20261217">
+  <style>
+    .tabs { display: flex; gap: 8px; margin: 16px 0 14px; border-bottom: 2px solid #e2e6ef; }
+    .tab { flex: 1 1 0; padding: 12px 10px; font: inherit; font-weight: 700; font-size: .98rem; color: #475569; background: #f4f7fc; border: 1.5px solid #cfd6e4; border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; cursor: pointer; }
+    .tab[aria-selected="true"] { color: var(--primary-dark); background: #fff; border-color: var(--primary); box-shadow: inset 0 3px 0 var(--primary); }
+    .tab:focus-visible { outline: 3px solid rgba(29, 78, 216, .3); outline-offset: 2px; }
+    .tab-panel[hidden] { display: none; }
+    .rows dd.long { white-space: normal; overflow-wrap: anywhere; }
+    .stack-sel td { background: #eaf0ff; font-weight: 700; }
+    .tbl-note { display: block; font-size: .78rem; font-weight: 400; color: var(--muted); }
+    @media (max-width: 560px) { .tab { font-size: .82rem; padding: 11px 4px; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "坪・平米 換算計算機",
+  "url": "https://nk4578.github.io/ja/tsubo-calculator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "inLanguage": "ja",
+  "description": "84㎡は25.41坪。坪・㎡・畳（中京間・江戸間・京間・団地間）・平方フィートを換算します。1畳1.62㎡の不動産広告基準や、専有面積と共用面積から専有率（韓国の専用率）も計算できます。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="くらしツールハブ ホーム">
+        <span class="brand-mark" aria-hidden="true">🧮</span><span>くらしツールハブ</span>
+      </a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">ホーム</a>
+        <a href="index.html#money">💰 お金</a>
+        <a href="index.html#retirement">🧓 年金・老後</a>
+        <a href="index.html#utilities">🛠️ 便利ツール</a>
+        <a href="about.html">サイト紹介</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="/" hreflang="ko" lang="ko">🇰🇷 한국어</a>
+        <a href="/en/" hreflang="en" lang="en">🇺🇸 English</a>
+        <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="現在の位置"><a href="index.html">ホーム</a> › <a href="index.html#utilities">便利ツール</a> › 坪・平米 換算計算機</nav>
+
+      <div class="page-head">
+        <h1>坪・平米 換算計算機（坪↔㎡・畳・平方フィート）</h1>
+        <p><strong>坪を㎡へ、㎡を坪へ</strong>換算し、<strong>畳（京間・中京間・江戸間・団地間）と平方フィート</strong>まで一度に計算します。<strong>84㎡ = 25.41坪</strong>、59㎡ = 17.85坪、25坪 = 82.64㎡のように、よく使う面積はボタン一つで入力できます。不動産広告の<strong>1畳1.62㎡以上</strong>の基準と、専有面積・共用面積から出す<strong>専有率（韓国の専用率）</strong>も一緒に確認できます。</p>
+        <p style="font-size:.9rem;color:#475569">根拠：経済産業省「法定計量単位」「取引又は証明における規制」「計量法Q&amp;A」、不動産公正取引協議会連合会「不動産の表示に関する公正競争規約施行規則」、国土交通省「既存住宅ストックの現状について＜部屋サイズ調査＞」（2027年1月2日確認）。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="計算機の切替">
+        <button type="button" class="tab" role="tab" id="tab-area" aria-selected="true" aria-controls="panel-area" data-tab="area">📐 ㎡ → 坪・畳</button>
+        <button type="button" class="tab" role="tab" id="tab-reverse" aria-selected="false" aria-controls="panel-reverse" data-tab="reverse" tabindex="-1">🔁 坪 → ㎡・畳</button>
+        <button type="button" class="tab" role="tab" id="tab-ratio" aria-selected="false" aria-controls="panel-ratio" data-tab="ratio" tabindex="-1">🏠 専有率・共用面積</button>
+      </div>
+
+      <div class="tab-panel" id="panel-area" role="tabpanel" aria-labelledby="tab-area">
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="area-input-title">
+            <h2 id="area-input-title">面積を入力（㎡）</h2>
+            <div class="field">
+              <label for="area">面積（㎡）</label>
+              <div class="input-affix"><input type="number" id="area" value="84" min="0.01" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">0.01〜1,000,000㎡。初期値の84㎡（韓国アパートの専有面積の代表値）で、開いた瞬間に結果が出ます。小数第2位まで入力できます。</span>
+            </div>
+            <div class="chips" role="group" aria-label="よく使う面積のクイック入力">
+              <button type="button" class="chip" data-p1="59">59㎡</button>
+              <button type="button" class="chip" data-p1="74">74㎡</button>
+              <button type="button" class="chip" data-p1="84">84㎡</button>
+              <button type="button" class="chip" data-p1="85">85㎡</button>
+              <button type="button" class="chip" data-p1="101">101㎡</button>
+              <button type="button" class="chip" data-p1="120">120㎡</button>
+            </div>
+            <p class="tool-meta">計算はブラウザの中だけで行われ、入力した値はサーバーに送信・保存されません。値を変えると結果がすぐに再計算されます。</p>
+          </section>
+
+          <aside aria-labelledby="a-label">
+            <div class="result">
+              <div class="badge ok" id="a-badge">計算完了</div>
+              <div class="result-label" id="a-label">坪数（坪）</div>
+              <div class="result-main" id="a-main">—</div>
+              <div class="result-sub" id="a-sub">—</div>
+              <dl class="rows">
+                <div><dt>中京間 <span class="sub-note">1.66㎡/畳</span></dt><dd id="a-chugyo">—</dd></div>
+                <div><dt>江戸間 <span class="sub-note">1.55㎡/畳</span></dt><dd id="a-edo">—</dd></div>
+                <div><dt>京間 <span class="sub-note">1.82㎡/畳</span></dt><dd id="a-kyo">—</dd></div>
+                <div><dt>団地間 <span class="sub-note">1.45㎡/畳</span></dt><dd id="a-danchi">—</dd></div>
+                <div><dt>広告基準 <span class="sub-note">1.62㎡/畳</span></dt><dd id="a-ad">—</dd></div>
+                <div><dt>平方フィート</dt><dd id="a-ft2">—</dd></div>
+                <div><dt>坪↔㎡ 往復</dt><dd id="a-rev" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="a-callout" style="margin-top:12px">—</div>
+              <div class="callout warn" style="margin-top:12px"><strong>換算の参考値</strong> — 1坪 = 400/121㎡（3.305785…㎡）、1平方フィート = 0.09290304㎡の定義値で計算し、小数第2位で四捨五入（half-up）しています。畳の大きさは地域・建物で異なり、面積は物件ごとに違います。契約書・登記簿などでご確認ください。</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-reverse" role="tabpanel" aria-labelledby="tab-reverse" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="py-input-title">
+            <h2 id="py-input-title">坪数を入力（坪）</h2>
+            <div class="field">
+              <label for="py">坪数（坪）</label>
+              <div class="input-affix"><input type="number" id="py" value="25" min="0.01" max="300000" step="0.01" inputmode="decimal"><span class="affix">坪</span></div>
+              <span class="hint">0.01〜300,000坪。1坪 = 3.305785㎡（400/121㎡）で計算します。初期値の25坪は82.64㎡です。</span>
+            </div>
+            <div class="chips" role="group" aria-label="よく使う坪数のクイック入力">
+              <button type="button" class="chip" data-p2="18">18坪</button>
+              <button type="button" class="chip" data-p2="24">24坪</button>
+              <button type="button" class="chip" data-p2="25">25坪</button>
+              <button type="button" class="chip" data-p2="32">32坪</button>
+              <button type="button" class="chip" data-p2="33">33坪</button>
+              <button type="button" class="chip" data-p2="34">34坪</button>
+            </div>
+            <p class="tool-meta">例：18坪 = 59.50㎡ = 640.50平方フィート · 25坪 = 82.64㎡ = 889.58平方フィート · 32坪 = 105.79㎡ = 1,138.66平方フィート。</p>
+          </section>
+
+          <aside aria-labelledby="b-label">
+            <div class="result">
+              <div class="badge ok" id="b-badge">計算完了</div>
+              <div class="result-label" id="b-label">面積（㎡）</div>
+              <div class="result-main" id="b-main">—</div>
+              <div class="result-sub" id="b-sub">—</div>
+              <dl class="rows">
+                <div><dt>平方フィート</dt><dd id="b-ft2">—</dd></div>
+                <div><dt>中京間 <span class="sub-note">1.66㎡/畳</span></dt><dd id="b-chugyo">—</dd></div>
+                <div><dt>江戸間 <span class="sub-note">1.55㎡/畳</span></dt><dd id="b-edo">—</dd></div>
+                <div><dt>京間 <span class="sub-note">1.82㎡/畳</span></dt><dd id="b-kyo">—</dd></div>
+                <div><dt>団地間 <span class="sub-note">1.45㎡/畳</span></dt><dd id="b-danchi">—</dd></div>
+              </dl>
+              <div class="callout good" id="b-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-ratio" role="tabpanel" aria-labelledby="tab-ratio" hidden>
+        <div class="tool-layout">
+          <section class="panel" aria-labelledby="ratio-input-title">
+            <h2 id="ratio-input-title">専有面積・共用面積の入力</h2>
+            <div class="field">
+              <label for="excl">専有面積（㎡）</label>
+              <div class="input-affix"><input type="number" id="excl" value="84.97" min="0.01" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">住戸の中の実際の面積（居室・キッチン・浴室・玄関、バルコニーを除く）。韓国の分譲公告の「専用面積」に当たる数字です。</span>
+            </div>
+            <div class="field">
+              <label for="common">共用面積（㎡）</label>
+              <div class="input-affix"><input type="number" id="common" value="31.05" min="0" max="1000000" step="0.01" inputmode="decimal"><span class="affix">㎡</span></div>
+              <span class="hint">階段・廊下・エレベーターなど。供給面積 − 専有面積。供給面積が分かっているときは下の「供給面積を直接入力」を使い、ここは空にしてください。</span>
+            </div>
+            <div class="field">
+              <label for="other">その他共用面積（任意、㎡）</label>
+              <div class="input-affix"><input type="number" id="other" min="0" max="1000000" step="0.01" inputmode="decimal" placeholder="例: 20"><span class="affix">㎡</span></div>
+              <span class="hint">駐車場・管理室・警備室・コミュニティ施設など。入力すると契約面積（供給＋その他共用）を計算します。</span>
+            </div>
+            <div class="field">
+              <label for="supply-direct">供給面積を直接入力（任意、㎡）</label>
+              <div class="input-affix"><input type="number" id="supply-direct" min="0.01" max="1000000" step="0.01" inputmode="decimal" placeholder="空欄なら専有＋共用"><span class="affix">㎡</span></div>
+              <span class="hint">供給面積がすでに分かっている場合に入力します。共用面積は供給 − 専有として計算され、両方に入力した場合は直接入力の値を使います。</span>
+            </div>
+          </section>
+
+          <aside aria-labelledby="c-label">
+            <div class="result">
+              <div class="badge ok" id="c-badge">計算完了</div>
+              <div class="result-label" id="c-label">専有率（韓国の専用率）</div>
+              <div class="result-main" id="c-main">—</div>
+              <div class="result-sub" id="c-sub">—</div>
+              <dl class="rows">
+                <div><dt>供給面積</dt><dd id="c-supply">—</dd></div>
+                <div><dt>共用面積</dt><dd id="c-common">—</dd></div>
+                <div><dt>契約面積</dt><dd id="c-contract" class="long">—</dd></div>
+              </dl>
+              <div class="callout good" id="c-callout" style="margin-top:12px">—</div>
+            </div>
+          </aside>
+        </div>
+        <section class="panel" aria-labelledby="stack-title" style="margin-top:14px">
+          <h3 id="stack-title">面積の内訳</h3>
+          <div class="table-wrap">
+            <table class="data">
+              <thead><tr><th>区分</th><th class="num">面積（㎡）</th><th class="num">坪</th></tr></thead>
+              <tbody id="c-body"></tbody>
+            </table>
+          </div>
+          <p class="tool-meta">専有率（%）＝専有面積 ÷ 供給面積 × 100（小数第1位に四捨五入）。供給面積が0、または専有面積が供給面積より大きいときは、数値を出さずに確認する点を案内します。</p>
+        </section>
+      </div>
+
+      <section class="section quick-links" aria-labelledby="quick-title">
+        <h2 id="quick-title">🔗 あわせてよく使われる計算ツール</h2>
+        <div class="quick-grid">
+          <a class="quick-card" href="date-calculator.html">
+            <span class="quick-icon" aria-hidden="true">📅</span>
+            <span class="quick-text">
+              <span class="quick-name">満年齢・数え年・日数計算（2027年祝日）</span>
+              <span class="quick-desc">引っ越し・契約・残金の日をD-dayで数えましょう。満年齢・数え年・次の誕生日までの日数と、2027年の日本17日・韓国24日・アメリカ11日の祝日を計算します。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="quick-card" href="senior-health.html">
+            <span class="quick-icon" aria-hidden="true">💪</span>
+            <span class="quick-text">
+              <span class="quick-name">シニア健康指標計算機</span>
+              <span class="quick-desc">BMI・適正体重と、65歳以上の1日のたんぱく質・水分摂取量を計算します。住まいの見直しと合わせて健康面もチェックしてみてください。</span>
+            </span>
+            <span class="quick-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="formula-title">
+        <h2 id="formula-title">坪と㎡の換算式 — 1坪は何平方メートルか</h2>
+        <p><strong>1坪 = 400/121㎡ = 3.305785123…㎡</strong>、逆に<strong>1㎡ = 121/400坪 = 0.3025坪</strong>です。0.3025は400/121の逆数（121/400）なので、小数が割り切れる正確な値です。1坪が400/121㎡になるのは、1尺を10/33メートルとし、1坪を1辺6尺の正方形（6尺×6尺）の面積としたからです。<strong>(6 × 10/33)² = (20/11)² = 400/121</strong>になります。</p>
+        <div class="callout">
+          <strong>計算式</strong>
+          <ul>
+            <li><strong>㎡ → 坪</strong> = ㎡ × 0.3025</li>
+            <li><strong>坪 → ㎡</strong> = 坪 × 400 ÷ 121（≈ 坪 × 3.305785）</li>
+            <li><strong>㎡ → 平方フィート</strong> = ㎡ ÷ 0.09290304（≈ ㎡ × 10.763910）</li>
+            <li><strong>平方フィート → ㎡</strong> = ft² × 0.09290304</li>
+            <li><strong>坪 → 平方フィート</strong> = 坪 × 400 ÷ 121 ÷ 0.09290304（≈ 坪 × 35.5832）</li>
+          </ul>
+        </div>
+        <p>たとえば84㎡は 84 × 0.3025 = <strong>25.41坪</strong>、74㎡は 74 × 0.3025 = 22.385なので小数第3位を四捨五入して<strong>22.39坪</strong>です。逆に25坪は 25 × 400 ÷ 121 = 82.6446… → <strong>82.64㎡</strong>、32坪は105.7851… → <strong>105.79㎡</strong>です。</p>
+        <p>コンピューターでは 74 × 0.3025 が 22.384999… のようにわずかに小さく出ることがあります。そこでこの計算機は四捨五入の前に有効数字15桁で値を正規化し、<strong>half-up</strong>（0.5以上を切り上げ）で小数第2位まで表示します。Pythonで72件の検算と、ブラウザのJavaScriptの結果が一致しているのはこのためです。</p>
+        <p>なお、坪は現在の計量法における法定計量単位ではなく、不動産広告でも面積はメートル法で表示することとされています（不動産の表示に関する公正競争規約施行規則 第9条(13)）。この計算機の「坪」は、㎡の感覚をつかむための換算値として表示しています。</p>
+      </section>
+
+      <section class="section" aria-labelledby="tatami-title">
+        <h2 id="tatami-title">畳の大きさは地域で違う — 京間・中京間・江戸間・団地間</h2>
+        <p>「6畳」といっても畳1枚の寸法は地域や建物によって違います。国土交通省の資料（既存住宅ストックの現状について＜部屋サイズ調査＞）に載っている畳の種類とサイズは次のとおりです。表の「1畳あたり」はこの計算機が使う値で、寸法の実数値（1.82m×0.91m など）から出しています。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>呼び名</th><th>寸法</th><th class="num">1畳あたり</th><th>主な地域</th></tr></thead>
+            <tbody>
+              <tr><td><strong>京間</strong>（本間）</td><td>1,910mm × 955mm</td><td class="num">1.82㎡</td><td>関西地方</td></tr>
+              <tr><td>六一間</td><td>1,850mm × 925mm</td><td class="num">1.71㎡</td><td>山陽地方</td></tr>
+              <tr><td><strong>中京間</strong>（三六間）</td><td>1,820mm × 910mm</td><td class="num">1.66㎡</td><td>中京地方</td></tr>
+              <tr><td><strong>江戸間</strong>（五八間）</td><td>1,760mm × 880mm</td><td class="num">1.55㎡</td><td>関東地方</td></tr>
+              <tr><td>団地間（五六間）</td><td>1,700mm × 850mm</td><td class="num">1.45㎡</td><td>集合住宅</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>同じ「6畳」でも、京間なら10.94㎡、中京間なら9.94㎡、江戸間なら9.29㎡、団地間なら8.67㎡になります。ちょうど1坪（3.305785㎡）に近いのは中京間の畳2枚（1.6562 × 2 = 3.3124㎡）で、「2畳で1坪」は中京間を基準にした目安です。江戸間2枚は3.10㎡、京間2枚は3.65㎡と差が出ます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>畳数</th><th class="num">京間</th><th class="num">中京間</th><th class="num">江戸間</th><th class="num">団地間</th></tr></thead>
+            <tbody>
+              <tr><td>4.5畳</td><td class="num">8.21㎡</td><td class="num">7.45㎡</td><td class="num">6.97㎡</td><td class="num">6.50㎡</td></tr>
+              <tr><td><strong>6畳</strong></td><td class="num"><strong>10.94㎡</strong></td><td class="num"><strong>9.94㎡</strong></td><td class="num"><strong>9.29㎡</strong></td><td class="num"><strong>8.67㎡</strong></td></tr>
+              <tr><td>8畳</td><td class="num">14.59㎡</td><td class="num">13.25㎡</td><td class="num">12.39㎡</td><td class="num">11.56㎡</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">畳1枚の寸法×枚数で計算した面積（内法）です。部屋の広さは壁の中心で測る壁芯面積のため、これより少し広くなります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="table-title">
+        <h2 id="table-title">よく使う面積の早見表</h2>
+        <h3>㎡ → 坪・畳</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">㎡</th><th class="num">坪</th><th class="num">中京間</th><th class="num">江戸間</th><th class="num">京間</th><th class="num">広告基準</th></tr></thead>
+            <tbody>
+              <tr><td class="num">59</td><td class="num">17.85</td><td class="num">35.62畳</td><td class="num">38.09畳</td><td class="num">32.35畳</td><td class="num">36.42畳</td></tr>
+              <tr><td class="num">74</td><td class="num">22.39</td><td class="num">44.68畳</td><td class="num">47.78畳</td><td class="num">40.57畳</td><td class="num">45.68畳</td></tr>
+              <tr><td class="num"><strong>84</strong></td><td class="num"><strong>25.41</strong></td><td class="num"><strong>50.72畳</strong></td><td class="num"><strong>54.24畳</strong></td><td class="num"><strong>46.05畳</strong></td><td class="num"><strong>51.85畳</strong></td></tr>
+              <tr><td class="num">85</td><td class="num">25.71</td><td class="num">51.32畳</td><td class="num">54.88畳</td><td class="num">46.60畳</td><td class="num">52.47畳</td></tr>
+              <tr><td class="num">101</td><td class="num">30.55</td><td class="num">60.98畳</td><td class="num">65.21畳</td><td class="num">55.37畳</td><td class="num">62.35畳</td></tr>
+              <tr><td class="num">120</td><td class="num">36.30</td><td class="num">72.46畳</td><td class="num">77.48畳</td><td class="num">65.79畳</td><td class="num">74.07畳</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="hint">「広告基準」は不動産広告で1畳＝1.62㎡以上とする決まりで換算した畳数です。畳の寸法は実数値（京間1.91×0.955m等）で計算しています。</p>
+        <h3>坪 → ㎡・畳</h3>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th class="num">坪</th><th class="num">㎡</th><th class="num">平方フィート</th><th class="num">中京間</th><th class="num">江戸間</th><th class="num">京間</th></tr></thead>
+            <tbody>
+              <tr><td class="num">18</td><td class="num">59.50</td><td class="num">640.50</td><td class="num">35.93畳</td><td class="num">38.42畳</td><td class="num">32.62畳</td></tr>
+              <tr><td class="num">24</td><td class="num">79.34</td><td class="num">854.00</td><td class="num">47.90畳</td><td class="num">51.23畳</td><td class="num">43.50畳</td></tr>
+              <tr><td class="num"><strong>25</strong></td><td class="num"><strong>82.64</strong></td><td class="num">889.58</td><td class="num"><strong>49.90畳</strong></td><td class="num">53.36畳</td><td class="num">45.31畳</td></tr>
+              <tr><td class="num">32</td><td class="num">105.79</td><td class="num">1,138.66</td><td class="num">63.88畳</td><td class="num">68.30畳</td><td class="num">58.00畳</td></tr>
+              <tr><td class="num">33</td><td class="num">109.09</td><td class="num">1,174.24</td><td class="num">65.87畳</td><td class="num">70.44畳</td><td class="num">59.81畳</td></tr>
+              <tr><td class="num">34</td><td class="num">112.40</td><td class="num">1,209.83</td><td class="num">67.87畳</td><td class="num">72.57畳</td><td class="num">61.62畳</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>例：1坪 = 3.305785㎡ = 35.5832平方フィート。1平方フィート = 0.09290304㎡ なので、100㎡ = 1,076.39平方フィート = 30.25坪です。海外の物件情報の「sq ft」を坪に直すときは、平方フィート × 0.09290304 × 0.3025 で計算できます。</p>
+      </section>
+
+      <section class="section" aria-labelledby="ad-title">
+        <h2 id="ad-title">不動産広告の「畳」表示 — 1畳＝1.62㎡以上とは</h2>
+        <p>不動産公正取引協議会連合会の「不動産の表示に関する公正競争規約施行規則」第9条(16)は、住宅の居室などの広さを畳数で表示する場合、<strong>畳1枚当たりの広さは1.62㎡（各室の壁心面積を畳数で除した数値）以上</strong>という意味で用いることと定めています。つまり広告の「6畳」は、壁の中心で測った面積が9.72㎡（6 × 1.62）以上あるという意味です。</p>
+        <p>同じ規則の第9条(13)は「面積は、メートル法により表示すること」と定めており、畳や坪だけでなく㎡でも表示されます。畳は地域・建物で1枚の大きさが違ううえ、上のように「1.62㎡以上」という下限の決まりでもあるため、<strong>実際に敷ける畳の枚数とは一致しない</strong>ことがあります。広さを比べるときは㎡の表示を確認し、畳数を確かめたいときは、この計算機で畳の種類（中京間・江戸間・京間など）ごとの枚数を出して見比べてください。</p>
+        <ul>
+          <li><strong>中京間</strong>（6尺×3尺 = 1,820×910mm）— 1.66㎡。2枚で約1坪。</li>
+          <li><strong>江戸間</strong>（5尺8寸×2尺9寸 = 1,760×880mm）— 1.55㎡。関東で多く使われる。</li>
+          <li><strong>京間</strong>（6尺3寸×3尺1寸5分 = 1,910×955mm）— 1.82㎡。関西地方で多い。</li>
+          <li><strong>団地間</strong>（1,700×850mm）— 1.45㎡。集合住宅で多く使われる。</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="ratio-title">
+        <h2 id="ratio-title">専有面積・共用面積と専有率（韓国の専用率）</h2>
+        <p>韓国のアパートの物件情報では、面積を3つの言葉で表します。<strong>専用面積</strong>（전용면적）は玄関の内側の実際の面積（居間・寝室・キッチン・浴室・玄関。バルコニーは含まない）、<strong>共用面積</strong>（주거공용면적）は階段・廊下・エレベーターなど、<strong>供給面積</strong>（공급면적）は専用面積＋共用面積です。さらに駐車場・管理室・警備室・コミュニティ施設などの<strong>その他共用面積</strong>を加えたものが<strong>契約面積</strong>（계약면적）で、オフィステルの分譲面積はこの契約面積を基準に表示されます。</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>区分</th><th>含まれる面積</th><th>例（説明用の架空の団地）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>専有面積</strong></td><td>居間・寝室・キッチン・浴室・玄関（バルコニーを除く）</td><td>84.97㎡ = <strong>25.70坪</strong></td></tr>
+              <tr><td>共用面積</td><td>玄関・階段・廊下・エレベーターなど</td><td>31.05㎡ = 9.39坪</td></tr>
+              <tr><td><strong>供給面積</strong></td><td>専有＋共用</td><td>116.02㎡ = <strong>35.10坪</strong></td></tr>
+              <tr><td>その他共用面積</td><td>駐車場・管理室・警備室・コミュニティ施設など</td><td>団地によって異なる</td></tr>
+              <tr><td><strong>契約面積</strong></td><td>供給＋その他共用（オフィステル分譲面積の基準）</td><td>団地によって異なる</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>専有率（専用率）＝専有面積 ÷ 供給面積 × 100</strong>です。韓国国土交通部の説明では、専用率は<strong>アパートでふつう70〜80％、オフィステルでふつう30〜40％</strong>とされています。例の 84.97 ÷ 116.02 × 100 は<strong>73.2％</strong>です。同じ供給面積なら専有率が高いほうが実際に使える面積が広く、目安の範囲から外れるときは面積の表示のしかたを確認してください。3つ目のタブでは、供給面積を直接入力した場合の共用面積（供給 − 専有）と、その他共用面積を入れた場合の契約面積も計算します。</p>
+      </section>
+
+      <section class="section" aria-labelledby="check-title">
+        <h2 id="check-title">契約前に確認したい5つのポイント</h2>
+        <ol>
+          <li><strong>専有か供給か</strong> — 資料の数字が専有面積（84㎡ = 25.41坪）か供給面積（33〜35坪）かを先に確認。</li>
+          <li><strong>専有率</strong> — 同じ供給面積でも専有率で実際の広さが変わります。70〜80％の目安から外れたら理由を確認。</li>
+          <li><strong>バルコニー</strong> — 専有・共用・契約のどこにも含まれない「サービス面積」。広げても登記の面積は変わりません。</li>
+          <li><strong>その他共用面積</strong> — 駐車場・コミュニティ施設の有無で契約面積や管理費が変わります。</li>
+          <li><strong>書類で確認</strong> — 契約書・登記簿・建築計画概要書などの面積が最終の数字です。広告やモデルルームの表示と違うことがあります。</li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="use-title">
+        <h2 id="use-title">この計算機の使い方 — 3つのタブ</h2>
+        <ul>
+          <li><strong>㎡ → 坪・畳</strong> — 面積（㎡）を入れると、坪（小数第2位）・中京間・江戸間・京間・団地間・広告基準の畳数・平方フィート・坪↔㎡の往復値を表示します。59・74・84・85・101・120㎡のボタンがあります。</li>
+          <li><strong>坪 → ㎡・畳</strong> — 坪数を入れると、㎡（小数第2位）・平方フィート・畳の種類ごとの枚数を計算します。18・24・25・32・33・34坪のボタンがあります。</li>
+          <li><strong>専有率・共用面積</strong> — 専有面積と共用面積（または供給面積を直接入力）、その他共用面積（任意）を入れると、供給面積・専有率・契約面積と面積の内訳表を表示します。アパート（70〜80％）・オフィステル（30〜40％）の目安に入るかも判定します。</li>
+        </ul>
+        <p>入力できる範囲は、㎡ 0.01〜1,000,000㎡、坪 0.01〜300,000坪、専有・供給面積 0.01〜1,000,000㎡、共用・その他共用 0〜1,000,000㎡です。空欄・文字・マイナス・範囲外の値、専有面積が供給面積より大きい値は、結果を空にして理由を案内します。入力した値はサーバーに送信せず、ブラウザの中だけで計算します。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details class="faq">
+          <summary>84㎡は何坪ですか？</summary>
+          <div class="faq-body"><p>84 × 0.3025 = <strong>25.41坪</strong>です。中京間なら約50.72畳、江戸間なら約54.24畳、京間なら約46.05畳になります。韓国アパートの「84㎡」はふつう専用面積で、よく言う「33坪型」は共用面積を加えた供給面積（110〜116㎡前後）を昔の坪型で呼んだものです。</p></div>
+        </details>
+        <details class="faq">
+          <summary>1坪は正確に何㎡ですか？</summary>
+          <div class="faq-body"><p>1坪 = <strong>400/121㎡ = 3.305785123…㎡</strong>、逆に1㎡ = 121/400坪 = <strong>0.3025坪</strong>（正確）です。1尺 = 10/33m、1坪 = 6尺四方から (6 × 10/33)² = 400/121 と導かれます。</p></div>
+        </details>
+        <details class="faq">
+          <summary>1畳は何㎡ですか？</summary>
+          <div class="faq-body"><p>畳の種類によって違います。京間は約1.82㎡、中京間は約1.66㎡、江戸間は約1.55㎡、団地間は約1.45㎡です。不動産広告では、畳1枚当たり1.62㎡以上（各室の壁心面積を畳数で除した数値）を1畳として表示する決まりがあります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>「6畳」は何㎡ですか？</summary>
+          <div class="faq-body"><p>畳の種類で変わります。中京間なら9.94㎡、江戸間なら9.29㎡、京間なら10.94㎡、団地間なら8.67㎡です。不動産広告の基準（1.62㎡/畳）では、6畳は壁心面積9.72㎡以上という意味になります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>1坪は約2畳ですか？</summary>
+          <div class="faq-body"><p>目安としては近いですが、ぴったりではありません。中京間の畳2枚は 1.6562 × 2 = 3.3124㎡ で1坪（3.305785㎡）にほぼ等しい一方、江戸間2枚は3.10㎡、京間2枚は3.65㎡です。広告基準（1.62㎡）の2畳は3.24㎡です。</p></div>
+        </details>
+        <details class="faq">
+          <summary>平方フィートはどう換算しますか？</summary>
+          <div class="faq-body"><p><strong>1平方フィート = 0.09290304㎡</strong>（正確）なので、1㎡ = 10.7639平方フィート、1坪 = 35.5832平方フィートです。例：1,000平方フィート = 92.90㎡ = 28.10坪、84㎡ = 904.17平方フィート。</p></div>
+        </details>
+        <details class="faq">
+          <summary>74㎡が22.38坪ではなく22.39坪になるのはなぜですか？</summary>
+          <div class="faq-body"><p>74 × 0.3025 = 22.385 で、四捨五入（half-up）すると22.39です。計算機の内部では22.384999… とわずかに小さく出ることがあるため、有効数字15桁で正規化してから四捨五入しています。</p></div>
+        </details>
+        <details class="faq">
+          <summary>専有率（専用率）とは何ですか？</summary>
+          <div class="faq-body"><p>専有面積 ÷ 供給面積 × 100 です。韓国国土交通部の説明では、アパートはふつう70〜80％、オフィステルはふつう30〜40％とされています。例：84.97㎡ ÷ 116.02㎡ × 100 = <strong>73.2％</strong>。</p></div>
+        </details>
+        <details class="faq">
+          <summary>契約面積とは何ですか？</summary>
+          <div class="faq-body"><p>供給面積に駐車場・管理室・警備室・コミュニティ施設などのその他共用面積を加えた面積です。韓国のオフィステルの分譲面積はこの契約面積を基準にするため、「20坪型」でも専有面積はかなり小さくなることがあります。</p></div>
+        </details>
+        <details class="faq">
+          <summary>バルコニーは面積に含まれますか？</summary>
+          <div class="faq-body"><p>含まれません。バルコニーは専有・共用・契約のどこにも入らないサービス面積です。部屋に取り込んで広く使えても、登記上の専有面積は変わりません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>入力した値は保存されますか？</summary>
+          <div class="faq-body"><p>いいえ。面積はサーバーに送信せず、ブラウザの中で計算するだけです。ページを再読み込みしたり閉じたりすると入力値は残りません。localStorageも使いません。</p></div>
+        </details>
+        <details class="faq">
+          <summary>計算結果は契約書の面積と違うことがありますか？</summary>
+          <div class="faq-body"><p>この計算機は入力した数字を定義値で換算するだけです。実際の面積は契約書・登記簿・建築計画概要書などの数字が優先で、物件ごとに違います。結果は参考値であり、法律・税務の助言ではありません。</p></div>
+        </details>
+      </section>
+
+      <section class="section" aria-labelledby="sources-title">
+        <h2 id="sources-title">基準日・公式の出典</h2>
+        <div class="callout">
+          <strong>基準日</strong> 2027年1月2日確認 · <strong>計算の前提</strong> 1坪 = 400/121㎡（正確）、1㎡ = 0.3025坪、1平方フィート = 0.09290304㎡（正確）の定義値を使い、小数第2位でhalf-up（四捨五入）しています。畳は国土交通省資料の寸法（京間1,910×955mm、中京間1,820×910mm、江戸間1,760×880mm、団地間1,700×850mm）から1枚あたりの面積を計算し、不動産広告の基準は1畳1.62㎡以上（表示規約施行規則第9条(16)）です。専有率は専有面積 ÷ 供給面積 × 100で、アパート70〜80％・オフィステル30〜40％は韓国国土交通部の説明の「ふつう」の目安で、団地・間取りにより異なります。面積は物件ごとに違うため、契約書・登記簿などでご確認ください。法律・税務の助言ではありません。<br>
+          <strong>公式の出典</strong>
+          <ul>
+            <li><a href="https://www.meti.go.jp/policy/economy/hyojun/techno_infra/11_gaiyou_tani3.html" target="_blank" rel="noopener noreferrer">経済産業省 「３．法定計量単位」 — 面積の法定計量単位は平方メートル</a></li>
+            <li><a href="https://www.meti.go.jp/policy/economy/hyojun/techno_infra/11_gaiyou_tani2.html" target="_blank" rel="noopener noreferrer">経済産業省 「２．取引又は証明における規制」 — 非法定計量単位の使用制限</a></li>
+            <li><a href="https://www.meti.go.jp/policy/economy/hyojun/techno_infra/50_qanda.html" target="_blank" rel="noopener noreferrer">経済産業省 「Ｑ＆Ａ（よくある質問と回答）」 — Q4「坪」は面積の単位として取引又は証明に使用できるか</a></li>
+            <li><a href="https://www.rftc.jp/webkanri/kanri/wp-content/uploads/2019/02/h_sekoukisoku.pdf" target="_blank" rel="noopener noreferrer">不動産公正取引協議会連合会 「不動産の表示に関する公正競争規約施行規則」 — 第9条(13)面積はメートル法、(16)1畳1.62㎡以上</a></li>
+            <li><a href="https://www.mlit.go.jp/common/001156488.pdf" target="_blank" rel="noopener noreferrer">国土交通省 「既存住宅ストックの現状について＜部屋サイズ調査＞」 — 畳の種類とサイズ（京間・六一間・中京間・江戸間・団地間）</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <h2 id="related-title">あわせて見てほしいツール</h2>
+        <div class="grid">
+          <a class="card" href="heating-cost.html">
+            <span class="card-icon" aria-hidden="true">🔥</span>
+            <span class="card-tag">便利ツール · 冬の生活費</span>
+            <h3>暖房費比較計算機（都市ガス vs 電気ヒーター）</h3>
+            <p>同じ広さでも暖房の方法で費用は変わります。電気ヒーターの消費電力・使用時間と都市ガスの使用量から、今月の暖房費の目安を比べます。</p>
+            <span class="card-cta">計算する →</span>
+          </a>
+          <a class="card" href="date-calculator.html">
+            <span class="card-icon" aria-hidden="true">📅</span>
+            <span class="card-tag">便利ツール · 日付・祝日</span>
+            <h3>満年齢・数え年・日数計算（2027年祝日）</h3>
+            <p>引っ越し・契約・残金の日をD-dayで数え、2027年の日本17日・韓国24日・アメリカ11日の祝日と次の祝日までの日数を確認します。</p>
+            <span class="card-cta">計算する →</span>
+          </a>
+          <a class="card" href="senior-health.html">
+            <span class="card-icon" aria-hidden="true">💪</span>
+            <span class="card-tag">健康 · シニア</span>
+            <h3>シニア健康指標計算機</h3>
+            <p>身長・体重・活動量を入れると、BMI・適正体重と65歳以上の1日のたんぱく質・水分摂取量を計算します。</p>
+            <span class="card-cta">計算する →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cols">
+        <div>
+          <h4>くらしツールハブ</h4>
+          <p>暮らしの計算と小さな道具をひとつにまとめた無料ツールサイトです。計算はすべてブラウザ内で処理されます。</p>
+        </div>
+        <div>
+          <h4>ツール一覧</h4>
+          <ul>
+            <li><a href="compound-interest.html">複利・老後資産シミュレーター</a></li>
+            <li><a href="deposit-interest.html">定期預金・積立 税引後受取額・NISA比較計算機</a></li>
+            <li><a href="retirement-drawdown.html">老後資金 取り崩しシミュレーター</a></li>
+            <li><a href="unemployment-benefit.html">失業保険（雇用保険・基本手当）受給額シミュレーター</a></li>
+            <li><a href="jikyu-monthly.html">時給→月収・年収 計算</a></li>
+            <li><a href="taishokukin.html">退職金・退職所得の税金 計算</a></li>
+            <li><a href="zoyozei.html">贈与税 計算（暦年課税）</a></li>
+            <li><a href="sozokuzei.html">相続税 計算（令和8年分）</a></li>
+            <li><a href="nenkin-zei.html">公的年金等の税金 計算（令和8年分）</a></li>
+            <li><a href="furusato-tax.html">ふるさと納税 控除上限額シミュレーター</a></li>
+            <li><a href="loan-calculator.html">住宅ローン返済・利息シミュレーター</a></li>
+            <li><a href="pension-age.html">老齢年金 繰上げ・繰下げ受給シミュレーター</a></li>
+            <li><a href="zaishoku-pension.html">在職老齢年金 減額チェッカー</a></li>
+            <li><a href="senior-health.html">シニア健康指標計算機</a></li>
+            <li><a href="large-memo.html">大きな文字メモ・文字数カウンター</a></li>
+            <li><a href="sleep-calculator.html">睡眠サイクル計算機</a></li>
+            <li><a href="heating-cost.html">暖房費比較計算機</a></li>
+            <li><a href="taikan-ondo.html">冬の体感温度・室内湿度チェッカー</a></li>
+            <li><a href="kiso-taisha.html">基礎代謝量・1日の必要カロリー計算機</a></li>
+            <li><a href="ketsuatsu.html">家庭血圧チェッカー・7日記録帳</a></li>
+            <li><a href="date-calculator.html">満年齢・数え年・日数計算（2027年祝日）</a></li>
+            <li><a href="sanpo-calorie.html">歩数・散歩カロリー計算機</a></li>
+            <li><a href="tsubo-calculator.html">坪・平米 換算計算機</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>ご案内</h4>
+          <ul>
+            <li><a href="about.html">サイト紹介</a></li>
+            <li><a href="privacy.html">プライバシーポリシー</a></li>
+            <li><a href="https://github.com/nk4578/nk4578.github.io" target="_blank" rel="noopener">GitHub リポジトリ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>このページの計算結果は換算の参考値です。1坪 = 400/121㎡（3.305785…㎡）、1平方フィート = 0.09290304㎡の定義値で計算し、小数第2位（四捨五入）で表示します。畳の大きさは地域・建物で異なり、面積は物件ごとに違います。契約書・登記簿・建築計画概要書などの面積をご確認ください。法律・税務の助言ではありません。</p>
+        <p>© 2026 くらしツールハブ · 入力値はサーバーに保存されず、ブラウザ内だけで処理されます。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+var M2_PER_PYEONG = 400 / 121;
+var M2_TO_PYEONG = 0.3025;
+var FT2_TO_M2 = 0.09290304;
+var ACRE_M2 = 4046.8564224;
+var TATAMI = { chugyo: 1.82 * 0.91, edo: 1.76 * 0.88, kyo: 1.91 * 0.955, danchi: 1.70 * 0.85, ad: 1.62 };
+var LIMITS = {
+  m2Min: 0.01, m2Max: 1000000,
+  pyeongMin: 0.01, pyeongMax: 300000,
+  ft2Min: 0.01, ft2Max: 10000000,
+  exclMin: 0.01, exclMax: 1000000,
+  commonMin: 0, commonMax: 1000000,
+  otherMin: 0, otherMax: 1000000
+};
+
+function normalizeNum(x) { return Number(Number(x).toPrecision(15)); }
+function rh(x, dp) {
+  var f = Math.pow(10, dp);
+  return Math.floor(normalizeNum(x) * f + 0.5 + 1e-9) / f;
+}
+function fmt(x, dp) { return rh(x, dp).toFixed(dp); }
+function inRange(v, lo, hi) { return typeof v === "number" && isFinite(v) && v >= lo && v <= hi; }
+
+function m2ToPyeong(m2) { return rh(m2 * M2_TO_PYEONG, 2); }
+function pyeongToM2(p) { return rh(p * M2_PER_PYEONG, 2); }
+function m2ToFt2(m2) { return rh(m2 / FT2_TO_M2, 2); }
+function ft2ToM2(ft2) { return rh(ft2 * FT2_TO_M2, 2); }
+function pyeongToFt2(p) { return rh(p * M2_PER_PYEONG / FT2_TO_M2, 2); }
+function ft2ToPyeong(ft2) { return rh(ft2 * FT2_TO_M2 * M2_TO_PYEONG, 2); }
+function m2ToAcre(m2) { return rh(m2 / ACRE_M2, 6); }
+function ft2ToAcre(ft2) { return rh(ft2 / 43560, 6); }
+function tatamiOf(m2, size) { return rh(m2 / size, 2); }
+function quickPyeong(m2) { return rh(m2 * 0.3, 1); }
+
+function calcM2(m2) {
+  if (!inRange(m2, LIMITS.m2Min, LIMITS.m2Max)) return { valid: false, reason: "m2-range" };
+  var p = m2ToPyeong(m2);
+  return {
+    valid: true, m2: m2, pyeong: p, tsubo: p, ft2: m2ToFt2(m2), quick: quickPyeong(m2),
+    within85: m2 <= 85, acre: m2ToAcre(m2),
+    chugyo: tatamiOf(m2, TATAMI.chugyo), edo: tatamiOf(m2, TATAMI.edo), kyo: tatamiOf(m2, TATAMI.kyo),
+    danchi: tatamiOf(m2, TATAMI.danchi), ad: tatamiOf(m2, TATAMI.ad)
+  };
+}
+
+function calcPyeong(p) {
+  if (!inRange(p, LIMITS.pyeongMin, LIMITS.pyeongMax)) return { valid: false, reason: "pyeong-range" };
+  var raw = p * M2_PER_PYEONG;
+  return {
+    valid: true, pyeong: p, m2Raw: raw, m2: rh(raw, 2), ft2: pyeongToFt2(p), over85: raw > 85,
+    chugyo: tatamiOf(raw, TATAMI.chugyo), edo: tatamiOf(raw, TATAMI.edo), kyo: tatamiOf(raw, TATAMI.kyo),
+    danchi: tatamiOf(raw, TATAMI.danchi), ad: tatamiOf(raw, TATAMI.ad)
+  };
+}
+
+function calcFt2(ft2) {
+  if (!inRange(ft2, LIMITS.ft2Min, LIMITS.ft2Max)) return { valid: false, reason: "ft2-range" };
+  var raw = ft2 * FT2_TO_M2;
+  var p = rh(raw * M2_TO_PYEONG, 2);
+  return { valid: true, ft2: ft2, m2Raw: raw, m2: rh(raw, 2), pyeong: p, tsubo: p, acre: rh(raw / ACRE_M2, 6) };
+}
+
+function ratioBand(ratio) {
+  if (ratio >= 70 && ratio <= 80) return "apt";
+  if (ratio >= 30 && ratio <= 40) return "officetel";
+  return "check";
+}
+
+function calcRatio(excl, common, other, supplyDirect) {
+  if (!inRange(excl, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "excl-range" };
+  var directOn = (supplyDirect !== null && supplyDirect !== undefined);
+  var commonOn = (common !== null && common !== undefined);
+  var otherOn = (other !== null && other !== undefined);
+  if (directOn && !inRange(supplyDirect, LIMITS.exclMin, LIMITS.exclMax)) return { valid: false, reason: "supply-direct-range" };
+  if (!directOn) {
+    if (!commonOn) return { valid: false, reason: "common-empty" };
+    if (!inRange(common, LIMITS.commonMin, LIMITS.commonMax)) return { valid: false, reason: "common-range" };
+  }
+  if (otherOn && !inRange(other, LIMITS.otherMin, LIMITS.otherMax)) return { valid: false, reason: "other-range" };
+  var supplyRaw = directOn ? supplyDirect : excl + common;
+  if (!(supplyRaw > 0)) return { valid: false, reason: "supply-zero" };
+  if (excl > supplyRaw + 1e-9) return { valid: false, reason: "exclusive-over" };
+  var ratio = rh(excl / supplyRaw * 100, 1);
+  var commonOut = rh(supplyRaw - excl, 2);
+  var contractRaw = otherOn ? supplyRaw + other : null;
+  return {
+    valid: true, exclusive: excl, common: commonOut, commonPyeong: rh(commonOut * M2_TO_PYEONG, 2),
+    exclPyeong: rh(excl * M2_TO_PYEONG, 2), supply: rh(supplyRaw, 2), supplyPyeong: rh(supplyRaw * M2_TO_PYEONG, 2),
+    ratio: ratio, band: ratioBand(ratio), other: otherOn ? other : null,
+    otherPyeong: otherOn ? rh(other * M2_TO_PYEONG, 2) : null,
+    contract: contractRaw === null ? null : rh(contractRaw, 2),
+    contractPyeong: contractRaw === null ? null : rh(contractRaw * M2_TO_PYEONG, 2),
+    direct: directOn
+  };
+}
+
+var L = {"badgeOk": "計算完了", "badgeWarn": "入力確認", "needFix": "入力値を確認してください。", "mode1": "m2", "units": {"m2": "{v}㎡", "pyeong": "{v}坪", "ft2": "{v}平方フィート", "acre": "{v}エーカー", "jo": "{v}畳", "tsubo": "{v}坪"}, "subA1": "{m2}㎡ = {pyeong}坪 = {ft2}平方フィート", "revA": "{pyeong}坪 → {m2}㎡（四捨五入の往復）", "calloutA1": "{m2}㎡は{pyeong}坪、平方フィートでは{ft2}平方フィートです。中京間なら約{chugyo}畳、江戸間なら約{edo}畳、京間なら約{kyo}畳です。", "subB": "{pyeong}坪 = {m2}㎡ = {ft2}平方フィート", "calloutB": "{pyeong}坪は{m2}㎡（{ft2}平方フィート）です。中京間なら約{chugyo}畳、江戸間なら約{edo}畳、京間なら約{kyo}畳です。", "subC": "専有 {excl}㎡ ÷ 供給 {supply}㎡ = {ratio}%", "m2PyeongRow": "{m2}㎡（{pyeong}坪）", "noOther": "その他共用面積を入れると計算します", "stackLabels": ["専有面積", "共用面積", "供給面積", "その他共用面積", "契約面積"], "band": {"apt": "韓国アパートの専用率の目安（70〜80%）に入ります。", "officetel": "韓国オフィステルの専用率の目安（30〜40%）に入ります。", "check": "アパート（70〜80%）・オフィステル（30〜40%）の目安の範囲外です。面積の表示を確認してください。"}, "calloutC": "専有率 = 専有面積 {excl}㎡ ÷ 供給面積 {supply}㎡ × 100 = {ratio}%です。{band} 供給面積は {supplyPyeong}坪です。", "within85": "", "over85": "", "err": {"area-empty": "面積（㎡）を入力してください。", "area-input": "面積は数字で入力してください。", "m2-range": "面積は0.01〜1,000,000㎡の範囲で入力してください。", "py-empty": "坪数を入力してください。", "py-input": "坪数は数字で入力してください。", "pyeong-range": "坪数は0.01〜300,000坪の範囲で入力してください。", "ft2-range": "平方フィートは0.01〜10,000,000の範囲で入力してください。", "excl-input": "専有面積を数字で入力してください。", "excl-range": "専有面積は0.01〜1,000,000㎡の範囲で入力してください。", "common-empty": "共用面積を入力するか、供給面積を直接入力してください。", "common-input": "共用面積は数字で入力してください。", "common-range": "共用面積は0〜1,000,000㎡の範囲で入力してください。", "other-input": "その他共用面積は数字で入力してください。", "other-range": "その他共用面積は0〜1,000,000㎡の範囲で入力してください。", "supply-direct-input": "供給面積は数字で入力してください。", "supply-direct-range": "供給面積は0.01〜1,000,000㎡の範囲で入力してください。", "exclusive-over": "専有面積が供給面積より大きくなることはありません。供給面積を確認してください。", "supply-zero": "供給面積は0より大きい値にしてください。", "generic": "入力値を確認してください。"}};
+
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function setText(id, v) { var el = $(id); if (el) el.textContent = v; }
+  function setCallout(id, cls, html) { var el = $(id); if (el) { el.className = "callout " + cls; el.innerHTML = html; } }
+  function setBadge(id, cls, txt) { var el = $(id); if (el) { el.className = "badge " + cls; el.textContent = txt; } }
+  function fill(tpl, map) {
+    return String(tpl).replace(/\{(\w+)\}/g, function (m, k) { return (map[k] !== undefined) ? map[k] : m; });
+  }
+  function groupNum(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function trimNum(n) { return String(Math.round(n * 100) / 100); }
+  function numIn(n) { return groupNum(trimNum(n)); }
+  function unit(key, v) { return fill(L.units[key], { v: v }); }
+  function parseInput(raw) {
+    if (raw === null || raw === undefined) return { state: "empty" };
+    var s = String(raw).trim();
+    if (s === "") return { state: "empty" };
+    if (!/^[+-]?(\d+(\.\d+)?|\.\d+)$/.test(s)) return { state: "nan" };
+    var n = Number(s);
+    if (!isFinite(n)) return { state: "nan" };
+    return { state: "ok", value: n };
+  }
+  function errText(reason) { return L.err[reason] || L.err.generic; }
+
+  function clearA(reason) {
+    setBadge("a-badge", "warn", L.badgeWarn);
+    setText("a-main", "—");
+    setText("a-sub", L.needFix);
+    ["a-pyeong", "a-tsubo", "a-ft2", "a-acre", "a-quick", "a-limit", "a-rev", "a-chugyo", "a-edo", "a-kyo", "a-danchi", "a-ad"].forEach(function (id) { setText(id, "—"); });
+    setCallout("a-callout", "warn", errText(reason));
+  }
+
+  function calcA() {
+    var v = parseInput($("area").value);
+    if (v.state === "empty") { clearA("area-empty"); return; }
+    if (v.state === "nan") { clearA("area-input"); return; }
+    if (L.mode1 === "ft2") {
+      var f = calcFt2(v.value);
+      if (!f.valid) { clearA(f.reason); return; }
+      setBadge("a-badge", "ok", L.badgeOk);
+      setText("a-main", unit("m2", fmt(f.m2, 2)));
+      setText("a-sub", fill(L.subA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      setText("a-pyeong", unit("pyeong", fmt(f.pyeong, 2)));
+      setText("a-tsubo", unit("tsubo", fmt(f.tsubo, 2)));
+      setText("a-acre", unit("acre", fmt(f.acre, 6)));
+      setText("a-rev", fill(L.revA, { m2: fmt(f.m2, 2), ft2: numIn(f.ft2) }));
+      setCallout("a-callout", "good", fill(L.calloutA1, { ft2: numIn(f.ft2), m2: fmt(f.m2, 2), pyeong: fmt(f.pyeong, 2), tsubo: fmt(f.tsubo, 2), acre: fmt(f.acre, 6) }));
+      return;
+    }
+    var r = calcM2(v.value);
+    if (!r.valid) { clearA(r.reason); return; }
+    var limitText = r.within85 ? L.within85 : L.over85;
+    setBadge("a-badge", "ok", L.badgeOk);
+    setText("a-main", unit("pyeong", fmt(r.pyeong, 2)));
+    setText("a-sub", fill(L.subA1, { m2: fmt(r.m2, 2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), tsubo: fmt(r.tsubo, 2), quick: fmt(r.quick, 1) }));
+    setText("a-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("a-quick", fill(L.quickRow, { q: fmt(r.quick, 1), m2: numIn(r.m2) }));
+    setText("a-limit", limitText);
+    setText("a-rev", fill(L.revA, { pyeong: fmt(r.pyeong, 2), m2: fmt(pyeongToM2(r.pyeong), 2) }));
+    setText("a-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("a-edo", unit("jo", fmt(r.edo, 2)));
+    setText("a-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("a-danchi", unit("jo", fmt(r.danchi, 2)));
+    setText("a-ad", unit("jo", fmt(r.ad, 2)));
+    setCallout("a-callout", "good", fill(L.calloutA1, { m2: numIn(r.m2), pyeong: fmt(r.pyeong, 2), ft2: fmt(r.ft2, 2), quick: fmt(r.quick, 1), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearB(reason) {
+    setBadge("b-badge", "warn", L.badgeWarn);
+    setText("b-main", "—");
+    setText("b-sub", L.needFix);
+    ["b-ft2", "b-limit", "b-chugyo", "b-edo", "b-kyo", "b-danchi"].forEach(function (id) { setText(id, "—"); });
+    setCallout("b-callout", "warn", errText(reason));
+  }
+
+  function calcB() {
+    var v = parseInput($("py").value);
+    if (v.state === "empty") { clearB("py-empty"); return; }
+    if (v.state === "nan") { clearB("py-input"); return; }
+    var r = calcPyeong(v.value);
+    if (!r.valid) { clearB(r.reason); return; }
+    var limitText = r.over85 ? L.over85 : L.within85;
+    setBadge("b-badge", "ok", L.badgeOk);
+    setText("b-main", unit("m2", fmt(r.m2, 2)));
+    setText("b-sub", fill(L.subB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2) }));
+    setText("b-ft2", unit("ft2", fmt(r.ft2, 2)));
+    setText("b-limit", limitText);
+    setText("b-chugyo", unit("jo", fmt(r.chugyo, 2)));
+    setText("b-edo", unit("jo", fmt(r.edo, 2)));
+    setText("b-kyo", unit("jo", fmt(r.kyo, 2)));
+    setText("b-danchi", unit("jo", fmt(r.danchi, 2)));
+    setCallout("b-callout", "good", fill(L.calloutB, { pyeong: numIn(r.pyeong), m2: fmt(r.m2, 2), ft2: fmt(r.ft2, 2), limit: limitText, chugyo: fmt(r.chugyo, 2), edo: fmt(r.edo, 2), kyo: fmt(r.kyo, 2), danchi: fmt(r.danchi, 2), ad: fmt(r.ad, 2) }));
+  }
+
+  function clearC(reason) {
+    setBadge("c-badge", "warn", L.badgeWarn);
+    setText("c-main", "—");
+    setText("c-sub", L.needFix);
+    ["c-supply", "c-common", "c-contract"].forEach(function (id) { setText(id, "—"); });
+    var body = $("c-body");
+    if (body) body.innerHTML = "";
+    setCallout("c-callout", "warn", errText(reason));
+  }
+
+  function calcC() {
+    var e = parseInput($("excl").value);
+    if (e.state !== "ok") { clearC("excl-input"); return; }
+    var c = parseInput($("common").value);
+    if (c.state === "nan") { clearC("common-input"); return; }
+    var o = parseInput($("other").value);
+    if (o.state === "nan") { clearC("other-input"); return; }
+    var d = parseInput($("supply-direct").value);
+    if (d.state === "nan") { clearC("supply-direct-input"); return; }
+    var r = calcRatio(e.value, c.state === "ok" ? c.value : null, o.state === "ok" ? o.value : null, d.state === "ok" ? d.value : null);
+    if (!r.valid) { clearC(r.reason); return; }
+    setBadge("c-badge", "ok", L.badgeOk);
+    setText("c-main", fmt(r.ratio, 1) + "%");
+    setText("c-sub", fill(L.subC, { excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), ratio: fmt(r.ratio, 1) }));
+    setText("c-supply", fill(L.m2PyeongRow, { m2: fmt(r.supply, 2), pyeong: fmt(r.supplyPyeong, 2) }));
+    setText("c-common", fill(L.m2PyeongRow, { m2: fmt(r.common, 2), pyeong: fmt(r.commonPyeong, 2) }));
+    setText("c-contract", r.contract === null ? L.noOther : fill(L.m2PyeongRow, { m2: fmt(r.contract, 2), pyeong: fmt(r.contractPyeong, 2) }));
+    setCallout("c-callout", r.band === "check" ? "warn" : "good", fill(L.calloutC, { ratio: fmt(r.ratio, 1), excl: fmt(r.exclusive, 2), supply: fmt(r.supply, 2), supplyPyeong: fmt(r.supplyPyeong, 2), band: L.band[r.band] }));
+    var lab = L.stackLabels;
+    var tb = $("c-body");
+    if (tb) {
+      var rows = "";
+      rows += "<tr><td>" + lab[0] + "</td><td class=\"num\">" + fmt(r.exclusive, 2) + "</td><td class=\"num\">" + fmt(r.exclPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[1] + "</td><td class=\"num\">" + fmt(r.common, 2) + "</td><td class=\"num\">" + fmt(r.commonPyeong, 2) + "</td></tr>";
+      rows += "<tr class=\"stack-sel\"><td>" + lab[2] + "</td><td class=\"num\">" + fmt(r.supply, 2) + "</td><td class=\"num\">" + fmt(r.supplyPyeong, 2) + "</td></tr>";
+      rows += "<tr><td>" + lab[3] + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.other, 2)) + "</td><td class=\"num\">" + (r.other === null ? "—" : fmt(r.otherPyeong, 2)) + "</td></tr>";
+      rows += "<tr><td>" + lab[4] + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contract, 2)) + "</td><td class=\"num\">" + (r.contract === null ? "—" : fmt(r.contractPyeong, 2)) + "</td></tr>";
+      tb.innerHTML = rows;
+    }
+  }
+
+  function updateAll() { calcA(); calcB(); calcC(); }
+
+  function showTab(name) {
+    ["area", "reverse", "ratio"].forEach(function (n) {
+      var panel = $("panel-" + n);
+      var tab = $("tab-" + n);
+      var on = (n === name);
+      if (panel) panel.hidden = !on;
+      if (tab) {
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.className = on ? "tab active" : "tab";
+        tab.tabIndex = on ? 0 : -1;
+      }
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tab"]'), function (btn) {
+    btn.addEventListener("click", function () { showTab(btn.getAttribute("data-tab")); });
+  });
+  ["area", "py", "excl", "common", "other", "supply-direct"].forEach(function (id) {
+    var el = $(id);
+    if (el) { el.addEventListener("input", updateAll); el.addEventListener("change", updateAll); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p1]"), function (btn) {
+    btn.addEventListener("click", function () { $("area").value = btn.getAttribute("data-p1"); calcA(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".chip[data-p2]"), function (btn) {
+    btn.addEventListener("click", function () { $("py").value = btn.getAttribute("data-p2"); calcB(); });
+  });
+  updateAll();
+})();
+
+  </script>
+</body>
+</html>
